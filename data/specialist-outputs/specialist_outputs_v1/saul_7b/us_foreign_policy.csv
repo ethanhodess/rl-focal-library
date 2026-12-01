@@ -1,0 +1,605 @@
+idx,question,prediction,label
+0,"What is the structure of the United Nations Security Council?
+A. 5 permanent members with veto power, 10 rotating members with no veto power
+B. 5 permanent members and 10 rotating members, all with veto power
+C. 10 permanent members with veto power, and 5 rotating members without veto power
+D. 15 permanent members with veto power
+Answer:","[-0.02496621012687683, -4.087466239929199, -5.415591239929199, -5.899966239929199]",0
+1,"What was the significance of the Gulf of Tonkin resolution?
+A. It allowed the US to intensify its involvement in Vietnam
+B. It illustrated the influence of public opinion on US foreign policy
+C. It enhanced Congressional control over the Vietnam War
+D. It curtailed US involvement in Vietnam
+Answer:","[-0.006054868921637535, -6.256054878234863, -6.279492378234863, -6.623242378234863]",0
+2,"Which is not a nonstate actor that poses a threat to the United States?
+A. Terrorists
+B. Organized crime
+C. Drug traffickers
+D. China
+Answer:","[-7.493104934692383, -5.719667434692383, -5.704042434692383, -0.008729983121156693]",3
+3,"Who was the first American president to visit communist China?
+A. Richard Nixon
+B. George H. W. Bush
+C. Jimmy Carter
+D. Ronald Reagan
+Answer:","[-0.014652500860393047, -5.233402729034424, -6.881840229034424, -5.545902729034424]",0
+4,"The Strategic Arms Reduction Treaty was the first accord
+A. on nuclear weapons signed between the United States and the Soviet Union.
+B. cutting conventional arms in Europe.
+C. to be rejected by the U.S. Senate.
+D. mandating the elimination of many long-range nuclear missiles.
+Answer:","[-1.346771478652954, -4.753021240234375, -3.737396478652954, -0.3467714786529541]",3
+5,"What were the implications of the Cold War for American exceptionalism?
+A. It ended the influence of American exceptionalism entirely
+B. Exceptionalism was enhanced by America's status as the 'leader of the free world'
+C. The extension of American power globally challenged core assumptions of exceptionalism
+D. Both b and c
+Answer:","[-5.389261722564697, -3.7095744609832764, -3.6158244609832764, -0.06894944608211517]",3
+6,"Why did Franklin D. Roosevelt initially favour an 'isolationist' stance on the part of the US during the 1930s?
+A. He believed that internal reform rather than international negotiation was the key to economic regeneration of the US
+B. He believed that German domination of Europe would be in US interests
+C. He always favoured isolationism
+D. All of the above
+Answer:","[-0.14583441615104675, -3.473959445953369, -3.614584445953369, -2.567709445953369]",0
+7,"What was the 'New Populism'?
+A. A strand of neo-isolationist sentiment
+B. A strand of internationalist sentiment
+C. An expression of American cultural superiority
+D. Increased incorporation of public opinion in foreign policy making
+Answer:","[-0.012073414400219917, -5.715198516845703, -5.465198516845703, -5.527698516845703]",0
+8,"How did World War I shift economic power from Europe to the United States?
+A. The war reduced European population levels below that of the United States
+B. The United States seized German resources after the war
+C. European countries paid the United States for assistance
+D. The United States became a creditor country and financial centre, with European war spending boosting the US economy
+Answer:","[-6.260189056396484, -5.682064056396484, -5.447689056396484, -0.010189183987677097]",3
+9,"In American government, the power to declare war rests with
+A. the president of the United States.
+B. the secretary of defense.
+C. the chairman of the Joint Chiefs of Staff.
+D. Congress.
+Answer:","[-2.6963465213775635, -4.633846282958984, -5.188533782958984, -0.08697152137756348]",3
+10,"How did the Cold War context shape US perceptions of the Third World?
+A. The US ignored the Third World
+B. Local developments were viewed through a geopolitical lens
+C. The US unreservedly supported decolonization
+D. None of the above
+Answer:","[-4.9222517013549805, -0.016001852229237556, -5.6722517013549805, -5.3831892013549805]",1
+11,"What was unique about the NATO intervention in Kosovo?
+A. It was the first time the US became involved in the Balkans
+B. It was the first time NATO used military force
+C. It was the first war won by airpower alone
+D. It was the first war to employ 'smart weapons'
+Answer:","[-2.1476352214813232, -0.3663853108882904, -2.3976352214813232, -2.3195102214813232]",2
+12,"What, according to Systemic theories, is the primary determinant of a state's foreign policy?
+A. The character of a state's leader
+B. The distribution of power in the international system
+C. The distribution of power within a state's governmental system
+D. A state's political ideology
+Answer:","[-5.525813579559326, -0.018001044169068336, -4.963313579559326, -5.080501079559326]",1
+13,"Why is there so much uncertainty over which states have nuclear weapons?
+A. Leaders have incentives to lie
+B. If leaders revealed their programs, they would be more likely to be attacked
+C. Leaders will not always grant foreign monitors access to their nuclear programs
+D. ALL of the above
+Answer:","[-4.294090270996094, -6.036277770996094, -4.684715270996094, -0.02846527099609375]",3
+14,"Within American politics, the power to accord official recognition to other countries belongs to
+A. the Senate.
+B. the president.
+C. the Secretary of State.
+D. the chairman of the Joint Chiefs.
+Answer:","[-3.3958332538604736, -0.177083358168602, -2.4583332538604736, -3.1614582538604736]",1
+15,"What did the Moscow Treaty on Strategic Offensive Reductions do?
+A. Required the United States and Russia to demobilize their armies
+B. Required the United States and Russia to dismantle a significant number of their nuclear weapons
+C. Prohibited the acquisition of new military bases
+D. Prohibited short-range nuclear weapons
+Answer:","[-7.060703754425049, -0.006016240455210209, -6.216953754425049, -5.896641254425049]",1
+16,"What were the 'open-door notes'?
+A. An American declaration that the US was always open to Chinese immigration
+B. An American proclamation that China should be divided up between the US, Japan and the European empires
+C. An American proclamation that China should be open to US trade and missionaries
+D. An American declaration of support for Chinese economic protectionism
+Answer:","[-5.83760929107666, -5.71260929107666, -0.009484115988016129, -5.90792179107666]",2
+17,"International trade will almost always benefit both countries, so why do countries try to protect their own firms from exposure to the world market?
+A. Irrationality on the part of the leadership
+B. Costs of free trade are concentrated, but benefits are dispersed
+C. Regime type
+D. International conflict prevents trade
+Answer:","[-4.398189067840576, -0.02318907342851162, -4.945064067840576, -5.788814067840576]",1
+18,"Why did George H.W. Bush allow Saddam Hussein to remain in power after the Gulf War of 1991?
+A. Lack of US firepower
+B. Concern over oil supplies
+C. Limited UN mandate and fear of a protracted conflict
+D. Difficult terrain and fear of civilian casualties
+Answer:","[-4.6944050788879395, -4.0303425788879395, -0.0772174596786499, -3.0615925788879395]",2
+19,"Why do Liberal Internationalists argue that international institutions are important to US grand strategy?
+A. They allow the US to withdraw from the international arena
+B. They serve American interests
+C. The US is incapable of acting alone
+D. None of the above
+Answer:","[-4.987704277038574, -0.01895434409379959, -5.276766777038574, -5.073641777038574]",1
+20,"What was the significance of the Truman Doctrine?
+A. It indicated the special place of Greece and Turkey in American interests
+B. It was Truman's first statement on European affairs
+C. It indicated US reluctance to get involved in incidents outside of its immediate sphere of influence
+D. It indicated that the US would now view all local revolts through a geopolitical lens
+Answer:","[-0.11667605489492416, -3.507301092147827, -3.616676092147827, -2.944801092147827]",3
+21,"What tend to be the effects of oil and other natural resource trade on developing states?
+A. It democratizes countries
+B. It has no real effect
+C. It encourages stability of the regime
+D. It changes the nature of the investor
+Answer:","[-2.707797050476074, -2.785922050476074, -0.801547110080719, -0.864047110080719]",2
+22,"The dominant course for foreign policy throughout most of American history can be categorized as
+A. containment.
+B. neoconservatism.
+C. isolationism.
+D. protectionism.
+Answer:","[-2.1744165420532227, -3.5337915420532227, -0.1744164675474167, -4.111916542053223]",2
+23,"What led Britain to impose new taxes on their American colonies?
+A. To increase the wealth of King George III
+B. The growing costs of war with France
+C. Anger at America's growing prosperity
+D. Pressure from rich merchants
+Answer:","[-1.104112148284912, -1.697862148284912, -1.650987148284912, -1.229112148284912]",1
+24,"Who said ""Globalization is not something we can hold off or turn off. It is the economic equivalent of a force of nature-like wind or water""?
+A. Ronald Reagan
+B. George Soros
+C. Bill Clinton
+D. George W. Bush
+Answer:","[-3.365042209625244, -0.8181672692298889, -1.5212922096252441, -1.2087922096252441]",2
+25,"The idea that war is ""the continuation of politics by other means"" helps to capture
+A. diplomacy is the quietest instrument of influence in global politics.
+B. the way political parties fight with each other.
+C. the idea that governments use their military to help pursue policy goals.
+D. the way Democrats and Republicans differ over the war in Iraq.
+Answer:","[-5.2506585121154785, -4.9303460121154785, -0.039721231907606125, -3.6490962505340576]",2
+26,"What are the key elements of the Liberal approach to US foreign policy?
+A. Promotion of Democracy, free-trade and international institutions
+B. Alliances, diplomacy and protectionism
+C. The balance of power, self-sufficiency and prudence
+D. None of the above
+Answer:","[-0.010673931799829006, -6.041923999786377, -6.213798999786377, -5.260673999786377]",0
+27,"What was the key difference between US expansion pre- and post- 1865?
+A. US expansion was based on territory rather than markets post-1865
+B. US expansion was based on markets rather than territory post-1865
+C. US expansion was limited to Latin America post-1865
+D. US expansion ended after 1865
+Answer:","[-0.19290482997894287, -1.9116548299789429, -3.9272799491882324, -4.935092449188232]",1
+28,"What case did President Eisenhower make against the 'military-industrial complex' in his farewell speech?
+A. That the capitalist search for profits was the leading cause of armed conflict
+B. That the United States no longer needed to be militarily strong
+C. That military spending gave the arms industry unwarranted influence on politics and government
+D. That private companies would undermine the role of the Armed Forces
+Answer:","[-6.786989212036133, -6.794801712036133, -0.005739043932408094, -5.755739212036133]",2
+29,"Within the United Nations, real power is located in
+A. the Security Council.
+B. the Chamber of Deputies.
+C. the Council of Ministers.
+D. the Secretariat.
+Answer:","[-0.004827273543924093, -6.075139999389648, -6.989202499389648, -6.911077499389648]",0
+30,"In general, how do conservatives and liberals differ when it comes to defense spending?
+A. Conservatives are skeptical of increases in defense spending; liberals advocate increases in defense spending.
+B. Conservatives favor social spending over defense spending; liberals favor defense spending over social spending.
+C. Conservatives advocate increases in defense spending; liberals are generally skeptical of increases in defense spending.
+D. Conservatives emphasize strong economies; liberals emphasize strong military readiness.
+Answer:","[-2.601752758026123, -3.211127758026123, -0.17987769842147827, -3.008002758026123]",2
+31,"Intergovernmental organizations SELDOM do which of the following?
+A. Provide strong enforcement
+B. Monitor parties
+C. Provide fora for discussion
+D. Reduce transaction costs for agreements
+Answer:","[-0.3127266764640808, -2.1252267360687256, -3.1252267360687256, -2.2814767360687256]",0
+32,"Which of the following are possible constraints on US foreign policy decision making?
+A. Foreign policies of other states
+B. International law
+C. Intergovernmental organizations
+D. All of the above
+Answer:","[-4.2024617195129395, -5.7024617195129395, -4.8587117195129395, -0.03058680146932602]",3
+33,"What is direct diplomacy?
+A. Members of Congress negotiating directly with foreign governments
+B. Face-to-face meetings between state leaders
+C. The president consulting Congress on foreign policy issues
+D. Bilateral talks that do not involve a third-party negotiator
+Answer:","[-4.600707530975342, -0.27258235216140747, -4.100707530975342, -1.5538322925567627]",0
+34,"What was the Clinton Administration's policy on the Russian economy?
+A. The US inhibited the marketization of the Russian economy
+B. The US promoted the marketization of the Russian economy
+C. The US supported public ownership of natural resources
+D. None, the US was only concerned with security issues
+Answer:","[-3.505570650100708, -0.05244576558470726, -4.489945888519287, -4.771195888519287]",1
+35,"How many major powers are there in a multipolar system?
+A. 0
+B. 1
+C. 2
+D. 3 or more
+Answer:","[-7.94447660446167, -7.08510160446167, -5.39760160446167, -0.00697653042152524]",3
+36,"Why did Americans believe that they could found a different kind of empire after 1776?
+A. This would be an 'empire of liberty'
+B. This empire would be multi-cultural
+C. This type of empire would be based on expansion
+D. This would be empire free of slavery
+Answer:","[-0.019276313483715057, -5.691151142120361, -5.917713642120361, -4.425526142120361]",0
+37,"The trade-off between defense and social spending is often referred to as a choice between
+A. bread and butter.
+B. war and peace.
+C. guns and butter.
+D. bombs and books.
+Answer:","[-7.303259372711182, -6.240759372711182, -0.006384334061294794, -5.834509372711182]",2
+38,"What did Charles Krauthammer mean by a 'unipolar moment' when describing the post-Cold War system?
+A. The chance for the United States to share power with other countries in the world
+B. An opportunity to use to collapse of the Soviet Union to extend US power
+C. An international system that didn't face any threats
+D. The never-ending domination of the United States
+Answer:","[-4.666661262512207, -0.2291611135005951, -3.901036024093628, -1.7447861433029175]",1
+39,"Which of the following considers it immoral to use force abroad to do good things (such human rights protection, democracy, etc)?
+A. Realism
+B. Idealism
+C. Liberalism
+D. None of the above
+Answer:","[-1.5113248825073242, -0.6206998229026794, -2.167574882507324, -2.136324882507324]",0
+40,"According to realists, what is the fundamental difference between the international system and the domestic system?
+A. Armed conflict
+B. Anarchy
+C. Institutions
+D. No common language
+Answer:","[-4.13926362991333, -0.029888685792684555, -4.94395112991333, -5.24863862991333]",1
+41,"Which is NOT a reason for why intergovernmental organizations are ineffective at promoting human rights?
+A. These organizations merely identify those states who already support human rights
+B. They cannot get enough information about which leaders will abuse their citizens
+C. These organizations have little ability to constrain abusive leaders
+D. None of the above
+Answer:","[-0.28182241320610046, -1.9068224430084229, -3.828697443008423, -2.609947443008423]",1
+42,"Why might the 'Philadelphian System' be linked to the idea of American exceptionalism?
+A. It encouraged greater involvement in European politics
+B. It was designed as the antithesis of European politics
+C. It created a large standing army
+D. It encouraged the centralization of political power in the US
+Answer:","[-2.3640432357788086, -0.2077932059764862, -3.8171682357788086, -2.6452932357788086]",1
+43,"Which of the following are possible constraints on US foreign policy decision making?
+A. Foreign policies of other states
+B. International law
+C. Intergovernmental organizations
+D. All of the above
+Answer:","[-4.2024617195129395, -5.7024617195129395, -4.8587117195129395, -0.03058680146932602]",3
+44,"Détente, or the relaxing of tensions coupled with firm guarantees of mutual security, represented a shift in American foreign policy toward the communist world ushered in by
+A. Richard Nixon.
+B. Eugene McCarthy
+C. Lyndon Johnson.
+D. Robert Kennedy.
+Answer:","[-0.004940919578075409, -6.473690986633301, -7.239315986633301, -6.794003486633301]",0
+45,"Which of these is not a component of the 'American Creed'?
+A. Liberty
+B. Equality
+C. Autocracy
+D. Individualism
+Answer:","[-5.7286834716796875, -3.4318087100982666, -0.05680859833955765, -4.0333709716796875]",2
+46,"During the early years of his administration, Reagan's foreign and defense policies emphasized
+A. nuclear disarmament.
+B. détente.
+C. anticommunism.
+D. international free trade.
+Answer:","[-4.403229236602783, -4.028229236602783, -0.04385427385568619, -4.418854236602783]",2
+47,"The Vietnam War can be understood as
+A. a war that deeply divided the United States and fostered cynicism toward the American government.
+B. an example of the doctrine of containment, because U.S. involvement was designed to prevent the fall of South Vietnam to the communists.
+C. an example of how even a great power may not be able to prevail against a determined enemy unless there is a clear objective and the national will to do so.
+D. All of the above are true.
+Answer:","[-3.7089381217956543, -5.373000621795654, -3.8964381217956543, -0.052688147872686386]",3
+48,"The departments of the executive branch that assist the president in designing and carrying out U.S. foreign policy are known as
+A. the United Nations.
+B. the National Security Council.
+C. the State Department.
+D. the National Security Agency.
+Answer:","[-5.279585838317871, -3.21708607673645, -0.060835979878902435, -4.326460838317871]",2
+49,"The largest increase in peacetime defense spending in American history occurred under which president?
+A. Jimmy Carter
+B. Ronald Reagan
+C. Bill Clinton
+D. Dwight Eisenhower
+Answer:","[-5.121222972869873, -0.0352853424847126, -5.332160472869873, -4.082160472869873]",1
+50,"What caused a public uproar involving the National Security Agency in 2005?
+A. Revelations that the NSA was monitoring the communications of American citizens without obtaining warrants
+B. A leaked memo that linked the events of September 11, 2001, with the Democratic National Committee
+C. Revelations that the NSA had tortured prisoners at Guantanamo, Cuba
+D. A scathing report condemning the George W. Bush administration for ""building a case for the war in Iraq on a quicksand foundation""
+Answer:","[-0.008906754665076733, -6.337031841278076, -6.188594341278076, -5.383906841278076]",0
+51,"What was the Marshall Plan?
+A. A plan that provided economic assistance to rebuild Europe.
+B. A plan to provide aid to Greece and Turkey in their stand against Soviet and Soviet-assisted threats
+C. A plan that provided Europe with military assistance to counter the Soviet threat
+D. The plan designed to stop communism in Asia
+Answer:","[-0.00910263229161501, -5.126290321350098, -6.680977821350098, -6.985665321350098]",0
+52,"Bureaucratic politics suggests we should be worried about which of the following with regard to nuclear weapons?
+A. Having the capability to deter the most powerful rival
+B. Having the capability to deter smaller states
+C. How nuclear attacks are identified and responded to; who controls the weapons
+D. Bureaucratic politics provides no information about nuclear proliferation and use
+Answer:","[-4.358874320983887, -4.999499320983887, -0.06981172412633896, -3.0541868209838867]",2
+53,"According to International Institutionalists, what problems have international institutions been designed to address?
+A. War
+B. Anarchy
+C. Collective action and coordination problems
+D. All of the above
+Answer:","[-4.046003341674805, -4.499128341674805, -0.7960033416748047, -0.6553783416748047]",3
+54,"What was meant by the term 'New World Order'?
+A. A new democratic internationalism led by the United States
+B. A new balance of power between the US and China
+C. A new global economic framework
+D. A new era of globalization
+Answer:","[-0.2489241510629654, -3.6707992553710938, -3.1082992553710938, -1.9051741361618042]",0
+55,"The best known and perhaps most important international organization is
+A. the United Nations.
+B. the North Atlantic Treaty Organization (NATO).
+C. the Organization of Petroleum Exporting Countries (OPEC).
+D. the World Trade Organization (WTO).
+Answer:","[-0.023465899750590324, -5.382841110229492, -5.890653610229492, -4.179716110229492]",0
+56,"What was meant by the term 'American multiplication table'?
+A. Increase in the US population
+B. Increase in US finances
+C. Increase in US military capability
+D. Increase in US international influence
+Answer:","[-5.012931823730469, -5.192619323730469, -4.216056823730469, -0.028557030484080315]",0
+57,"Global and regional international trade agreements work by using which of the following mechanisms?
+A. Reciprocity across multiple issues
+B. Reputational concerns of the actors
+C. Side payments for adjusting to the organization (such as the Common Agricultural Policy in the EU)
+D. ALL of the above
+Answer:","[-0.31187745928764343, -4.288439750671387, -2.749377489089966, -1.6712524890899658]",3
+58,"Why did Lincoln oppose the southward expansion of the US?
+A. It would have drained the US economically
+B. It would have involved compromising opposition to slavery
+C. It would have increased immigration to the US
+D. None of the above
+Answer:","[-4.8301682472229, -0.025480804964900017, -4.9707932472229, -4.6817307472229]",1
+59,"Growing tension between the United States and the Soviet Union resulted in a policy that John Foster Dulles referred to as
+A. ""mutual assured destruction.""
+B. ""brinkmanship.""
+C. ""realism.""
+D. ""not in my backyard.""
+Answer:","[-4.515352725982666, -0.023165429010987282, -5.429415225982666, -5.085665225982666]",1
+60,"Why do some scholars claim that Reagan 'won the Cold War'?
+A. Reagan's first term military spending pressured the Soviet Union to keep up its international commitments
+B. Reagan encouraged engagement with the Soviet Union
+C. Reagan encouraged a softer approach towards communism
+D. Reagan reduced military spending and this allowed the Soviet Union space to reform
+Answer:","[-0.06044026464223862, -4.8260650634765625, -4.7479400634765625, -3.1854403018951416]",0
+61,"What is the implication of American exceptionalism in terms of global economics?
+A. It encourages the use of tariffs
+B. It encourages nationalization
+C. It encourages liberalization of global trade
+D. It encourages redistribution of wealth
+Answer:","[-0.15524724125862122, -2.670872211456299, -3.483372211456299, -3.155247211456299]",2
+62,"What were the primary institutions of the liberal international economic order?
+I. GATT
+II. IMF
+III. World Bank
+IV. NATO
+A. IV only
+B. II and III
+C. I, II, and III
+D. I, II, III, and IV
+Answer:","[-4.048728942871094, -3.5018539428710938, -0.7362289428710938, -0.7518539428710938]",2
+63,"According to Rosenau, which factor is important to consider in explaining the foreign policy behavior of the United States?
+A. The external environment of the international system
+B. Domestic environment, government and bureaucracy
+C. The President's individual personality.
+D. All of the above
+Answer:","[-1.1912903785705566, -1.7850403785705566, -3.2069153785705566, -0.7225403189659119]",3
+64,"How many states in the international system are likely to have nuclear weapons right now?
+A. Fewer than 7
+B. Between 8 and 15
+C. Between 16 and 25
+D. More than 25
+Answer:","[-2.140341281890869, -1.6090911626815796, -1.2184661626815796, -0.9528411626815796]",1
+65,"Why is NSC 68 seen as a turning point in US Cold War Foreign policy?
+A. It indicated the primacy of economic containment
+B. It indicated a desire to engage with the Soviet Union
+C. It indicated a shift towards military containment
+D. It dispensed with the idea of containment
+Answer:","[-3.857630729675293, -3.748255729675293, -0.06075577065348625, -4.318568229675293]",2
+66,"What was meant by the term 'Rogue States'?
+A. States aligned with the USSR during the Cold War
+B. States outside of the 'family of nations'
+C. Communist States
+D. The former Soviet states
+Answer:","[-3.830998182296753, -0.0966232419013977, -3.737248182296753, -3.080998182296753]",1
+67,"The foreign policy doctrine that European nations should stay out of Latin America is known as
+A. the Powell Doctrine.
+B. the Roosevelt Doctrine.
+C. the Bush Doctrine.
+D. the Monroe Doctrine.
+Answer:","[-9.22775650024414, -8.13400650024414, -7.766819477081299, -0.0011942405253648758]",3
+68,"Why do contemporary European liberal democrats tend to object to the influence of exceptionalism on American foreign policy?
+A. They see it as a challenge to European global influence
+B. They see it as an ideological façade for US imperialism
+C. They see it as a temporary phenomenon
+D. None of the above
+Answer:","[-3.881082057952881, -0.037331949919462204, -5.271707057952881, -4.568582057952881]",1
+69,"In what sense might exceptionalism link isolationist and internationalist strategies?
+A. Both encourage world government
+B. Both focus on the decline of the American power
+C. It doesn't - the two are fundamentally opposed
+D. Both can be viewed as different means of achieving the same liberal ends
+Answer:","[-3.528668165206909, -3.309918165206909, -2.778668165206909, -0.13804320991039276]",3
+70,"Why do realists tend to object to the influence of exceptionalism on American foreign policy?
+A. It leads to a diminished focus on collective security
+B. It diminishes the prospects for world government
+C. It enhances the prospects for world government
+D. It leads to a diminished focus on security, power and interest
+Answer:","[-0.6312832832336426, -2.8656582832336426, -3.2406582832336426, -0.9906582832336426]",3
+71,"What features distinguish Socio-Economic accounts of US Cold War foreign policy?
+A. A focus on class and economic interests
+B. A focus on liberal ideology
+C. A focus on language and culture
+D. All of the above
+Answer:","[-0.07715576887130737, -4.647468090057373, -4.295905590057373, -2.999030828475952]",0
+72,"What did Paul Kennedy argue in his book The Rise and Fall of the Great Powers?
+A. All of the world's leading economies were declining due to low growth and inflation
+B. The United States could no longer remain a superpower and was in decline
+C. The soft power of the United States would allow it to avoid decline
+D. The rise of Japan had been exaggerated
+Answer:","[-5.123926639556885, -0.014551467262208462, -5.295801639556885, -5.764551639556885]",1
+73,"The Joint Chiefs of Staff is made up of
+A. the critical domestic and foreign policy advisers to the president.
+B. foreign policy advisers who meet with the president daily.
+C. the commanding officers of each branch of the armed services, along with a chairperson and vice chairperson.
+D. the highest-ranking generals in the U.S. Army.
+Answer:","[-7.345463752746582, -6.032963752746582, -0.009526271373033524, -5.134526252746582]",2
+74,"What is American exceptionalism?
+A. The belief that the United States is different from other major powers because it is concerned not only with Power, but also with Principles.
+B. The belief that the United States is different because it is the most powerful nation in the world.
+C. The belief that the United States is pacifist.
+D. The belief that the United States is different because it is motivated more by economic factors than other countries are.
+Answer:","[-0.01608232781291008, -5.242644786834717, -5.906707286834717, -4.953582286834717]",0
+75,"The role of gathering and interpreting intelligence about foreign countries in order to allow policymakers to make good foreign policy decisions was given to
+A. the Central Intelligence Agency (CIA).
+B. the Federal Bureau of Investigation (FBI).
+C. the National Security Council.
+D. Both A and B are correct.
+Answer:","[-0.29143282771110535, -4.807057857513428, -4.947682857513428, -1.4476828575134277]",0
+76,"The cooperative international organization of 185 countries designed to stabilize the exchange of currencies and the world economy is
+A. the World Bank.
+B. the United Nations.
+C. UNICEF.
+D. the International Monetary Fund.
+Answer:","[-8.058353424072266, -6.409916400909424, -6.691166400909424, -0.0036663473583757877]",3
+77,"What policies are part of a grand strategy of Offshore Balancing?
+A. Maintaining a balance between the United States and other countries and not entering into alliances
+B. Investing equally in domestic and international security with balanced protection against terrorism and other states
+C. Embrace multi-polarity, show greater restraint internationally and require other states to meet their own security burdens.
+D. Isolate the US from the international system and not seek global power
+Answer:","[-0.24426136910915375, -4.377073764801025, -1.869261384010315, -3.0255112648010254]",2
+78,"What was the Marshall plan?
+A. A plan designed to aid the economy recovery of Europe
+B. An attempt to diminish the potential attraction of the Soviet system to Europeans
+C. An aid programme that embedded US influence in Europe
+D. All of the above
+Answer:","[-2.383906602859497, -4.540156841278076, -1.837031602859497, -0.30578163266181946]",3
+79,"What accounted for the US avoidance of catastrophe at the hands of the British in 1814?
+A. Naval victories
+B. Diplomacy
+C. British preoccupation with Europe
+D. All of the above
+Answer:","[-4.006778240203857, -3.5536532402038574, -3.0536532402038574, -0.10052822530269623]",3
+80,"What was a main organizational change proposed by the 9/11 Commission with regard to the U.S. intelligence community?
+A. Creation of the Department of Homeland Security
+B. Moving the Department of Defense Intelligence Agencies to the CIA for better coordination
+C. Creation of the National Intelligence Director
+D. Moving the domestic intelligence component of the FBI to the CIA
+Answer:","[-0.8767915368080139, -3.033041477203369, -1.0174164772033691, -1.7517914772033691]",2
+81,"The government body formed to coordinate American foreign and military policy is known as
+A. the National Security Council.
+B. the Pentagon.
+C. the Defense Policy Institute.
+D. the Joint Chiefs of Staff.
+Answer:","[-0.0071042547933757305, -5.702416896820068, -6.374291896820068, -6.710229396820068]",0
+82,"What drives US foreign policy according to the Marxist perspective?
+A. Economic protectionism
+B. Class consciousness
+C. The search for new markets
+D. Superstructure
+Answer:","[-2.964914083480835, -0.574289083480835, -1.246164083480835, -2.339914083480835]",2
+83,"Why might American exceptionalism lead to opposition to world government?
+A. Its general anti-statism opposes centralized government
+B. It views world government as impractical
+C. It views the UN as a sufficient form of global governance
+D. None of the above
+Answer:","[-1.2687530517578125, -0.4718781113624573, -3.7218780517578125, -2.6593780517578125]",0
+84,"Which of the following considers states to be the primary actors in international relations?
+A. Realism
+B. Idealism
+C. Liberalism
+D. None of the above
+Answer:","[-0.028424717485904694, -4.7940497398376465, -4.6456122398376465, -5.2627997398376465]",0
+85,"The importance of oil in shaping U.S. foreign policy helps to highlight
+A. the importance of military superiority.
+B. how the importance of oil is often overexaggerated.
+C. the increasing importance of economic instruments of foreign policy.
+D. the need to drill for domestic sources.
+Answer:","[-0.07025231420993805, -3.4452524185180664, -3.9452524185180664, -4.148377418518066]",2
+86,"The president's principal civilian adviser on the military is the
+A. national security adviser.
+B. director of the CIA.
+C. secretary of defense.
+D. secretary of state.
+Answer:","[-1.8620131015777588, -2.940138101577759, -0.26826316118240356, -3.643263101577759]",2
+87,"How do Ideational approaches to US foreign policy during the Cold War differ from Realist accounts of the same period?
+A. They place greater emphasis on economic factors
+B. They place greater emphasis on material interests and power
+C. They place greater emphasis on ideology and beliefs
+D. They place greater emphasis on geopolitics
+Answer:","[-5.325459003448486, -5.645771503448486, -0.0129590705037117, -5.536396503448486]",2
+88,"How did the relationship between President and Congress develop under George H.W. Bush and Bill Clinton?
+A. Congress asserted its primacy in foreign policy
+B. US foreign policy became substantially decentralized
+C. The Presidency welcomed the influence of Congress
+D. None of the above
+Answer:","[-0.31747105717658997, -2.5362210273742676, -2.9580960273742676, -1.9737210273742676]",3
+89,"Which of the following points supports the argument for American unilateralism?
+A. Benevolent hegemony
+B. Ineffectiveness of multilateralism
+C. American power
+D. All of the above
+Answer:","[-3.1306986808776855, -4.5916361808776855, -2.5213236808776855, -0.14632360637187958]",3
+90,"Historically, what has been the general pattern of defense spending in the United States?
+A. Steady increases over time.
+B. Increased spending during wars, with demobilization bringing spending down but not back to prewar levels
+C. Unpredictable fluctuations.
+D. Increased spending during wars, with further increases after the war to prepare for future engagements.
+Answer:","[-3.761392116546631, -0.24576711654663086, -3.808267116546631, -1.7613921165466309]",1
+91,"International development may be tied to the security of the state, why?
+A. Threats to the state centralize political and economic power, threatening state development
+B. Too many casualties drain the productive power of the state
+C. Threats to the state encourage socialism
+D. The two are correlated, but there is no causal effect
+Answer:","[-0.4556705951690674, -1.2525455951690674, -4.479107856750488, -2.6900455951690674]",0
+92,"What was the 'Domino Theory'?
+A. The idea that the Cold War operated according to the principles of game theory
+B. The idea that certain states were of higher value than others to the US during the Cold War
+C. The idea that the fall of one state to communism would inexorably lead to the fall of its neighbors
+D. The idea that the growth of democracy in one state would inexorably lead to its growth in others
+Answer:","[-6.073040962219238, -6.112103462219238, -0.010540882125496864, -5.198040962219238]",2
+93,"What has been an effective way of disbursing US foreign aid to encourage change in target states?
+A. Conditional programs, such as the Millennium Challenge, that require change before receipt of aid
+B. the use of intergovernmental organizations to monitor aid disbursement
+C. withdrawal of aid for bad policies
+D. None of the above, international aid never works
+Answer:","[-0.036249443888664246, -4.83312463760376, -4.15343713760376, -4.57531213760376]",0
+94,"What was established at Bretton Woods in 1994 to stabilize the global economy?
+A. The International Monetary Fund (IMF)
+B. The US Dollar as the world's reserve currency
+C. The General Agreement on Tariffs and Trade (GATT)
+D. All of the above
+Answer:","[-0.30733734369277954, -4.057337284088135, -4.510462284088135, -1.4479622840881348]",3
+95,"Which of the following is NOT a good predictor of which states will get nuclear weapons?
+A. Receipt of sensitive nuclear assistance
+B. Wealth/GDP
+C. Rivalry with a nuclear state
+D. Regime type
+Answer:","[-3.6197829246520996, -0.6041579246520996, -3.5572829246520996, -0.9322829246520996]",3
+96,"What was 'democratic enlargement'?
+A. A proposal for reform of the US system of government
+B. A proposal for the extension of democratic rule globally
+C. A proposal for the extension of free markets
+D. Both b and c
+Answer:","[-4.887826442718506, -0.176889106631279, -5.278451442718506, -1.9268890619277954]",3
+97,"What is meant by the phrase 'empire by invitation'?
+A. Voluntary reliance on an external power for security
+B. Willful openness to colonization
+C. Cultural imperialism
+D. Open advocacy of imperialism for economic gain
+Answer:","[-0.01104656420648098, -5.956358909606934, -6.198546409606934, -5.167296409606934]",0
+98,"In what way did the George W Bush administration change the direction of US foreign policy?
+A. It criticized international organizations, rather than trying to strengthen them
+B. It expanded NATO to include former Soviet states
+C. It focused on a more personal style of leadership
+D. It increased international support for the United States
+Answer:","[-0.034521058201789856, -4.018896102905273, -4.862646102905273, -4.893896102905273]",0
+99,"Peace, commerce, and honest friendship with all nations, entangling alliances with none'. Identify the speaker.
+A. James Madison
+B. Abraham Lincoln
+C. Woodrow Wilson
+D. Thomas Jefferson
+Answer:","[-5.476449489593506, -5.398324489593506, -4.398324489593506, -0.023324526846408844]",3

@@ -1,0 +1,1591 @@
+idx,question,prediction,label
+0,"What size of cannula would you use in a patient who needed a rapid blood transfusion (as of 2020 medical knowledge)?
+A. 18 gauge.
+B. 20 gauge.
+C. 22 gauge.
+D. 24 gauge.
+Answer:","[-1.117044448852539, -1.304544448852539, -1.632669448852539, -1.601419448852539]",0
+1,"The key attribute in successful marathon running is:
+A. strength.
+B. power.
+C. stride length.
+D. stamina.
+Answer:","[-3.911010503768921, -3.192260503768921, -2.629760503768921, -0.1453855037689209]",3
+2,"Which of the following is the commonest cause of dementia in the UK?
+A. Alzheimer's disease.
+B. Cerebrovascular (stroke) disease.
+C. Lewy body dementia.
+D. HIV infection.
+Answer:","[-0.22513988614082336, -1.881389856338501, -3.193889856338501, -5.13139009475708]",0
+3,"Which of the following is NOT a symptom of anaphylaxis?
+A. Stridor.
+B. Bradycardia.
+C. Severe wheeze.
+D. Rash.
+Answer:","[-0.9417073726654053, -0.7854573726654053, -2.5510823726654053, -2.6292073726654053]",1
+4,"In what situation are closed pouches applied?
+A. The patient has a semi-formed or liquid output.
+B. The patient has a colostomy.
+C. In the immediate post-operative period.
+D. The patient has a urostomy.
+Answer:","[-1.0406510829925537, -0.9781510829925537, -1.9312760829925537, -2.0875260829925537]",1
+5,"With an increasing number of sprints the:
+A. anaerobic contribution progressively increases.
+B. pH of the muscle falls below 6.0.
+C. blood glucose concentration falls below 3 mmol/L.
+D. relative contribution of aerobic metabolism increases.
+Answer:","[-0.8989006876945496, -2.6489007472991943, -2.9770257472991943, -0.7582756876945496]",3
+6,"Which of the following is true in diplopia?
+A. Diplopia can never occur if one eye is covered
+B. The outer image is always the false image
+C. A fourth nerve palsy occurs when the patient looks upwards
+D. A sixth nerve palsy causes a divergent squint
+Answer:","[-1.7381713390350342, -0.941296398639679, -2.066296339035034, -1.2069213390350342]",1
+7,"Sodium bicarbonate ingestion improves middle distance running performance by:
+A. elevating the pH and buffering capacity of the extracellular fluid allowing a faster efflux of hydrogen ions from muscle.
+B. reducing the pH and buffering capacity of the extracellular fluid allowing a faster efflux of hydrogen ions from muscle.
+C. elevating the pH and buffering capacity of the extracellular fluid allowing a faster influx of hydrogen ions into muscle.
+D. elevating the pre-exercise muscle pH.
+Answer:","[-0.12775163352489471, -2.612126588821411, -3.534001588821411, -4.22150182723999]",0
+8,"Codons are composed of:
+A. triplet sequences of nucleotide bases in mRNA or DNA .
+B. quadruplet sequences of nucleotide bases in mRNA or DNA.
+C. triplet sequences of amino acids in polypeptide chains.
+D. triplet sequences of deoxyribose sugars in DNA.
+Answer:","[-0.06447006016969681, -3.470720052719116, -3.611345052719116, -6.080095291137695]",0
+9,"Fatty acids are transported into the mitochondria bound to:
+A. thiokinase.
+B. coenzyme A (CoA).
+C. acetyl-CoA.
+D. carnitine.
+Answer:","[-3.06923770904541, -1.3348627090454102, -0.4754876494407654, -2.72548770904541]",3
+10,"Which of the answers below best indicates the compatible blood types that can be given to a person with a blood group B (rhesus negative)?
+A. Blood type AB (rhesus negative), blood type B, and blood type O (rhesus negative).
+B. Blood type B (rhesus positive) and blood type O (rhesus positive).
+C. Blood type B (rhesus negative) and blood type O (rhesus negative).
+D. Blood type B (rhesus negative) only.
+Answer:","[-1.3559296131134033, -3.1996796131134033, -0.4965546727180481, -2.4028046131134033]",2
+11,"Which of the following is true of a lower motor neurone lesion in the arm?
+A. It leads to increased tone in the arm (hypertonia)
+B. Fasciculations are never seen
+C. The reflexes are brisk
+D. An ulna nerve palsy is an example of a lower motor neurone lesion
+Answer:","[-1.0628657341003418, -3.094115734100342, -3.140990734100342, -0.578490674495697]",3
+12,"Which of the following statements is false?
+A. Ammonia is produced in repeated high intensity exercise.
+B. Muscle lactate accumulation does not begin until at least 5 seconds of intermittent muscle contractions have taken place.
+C. Muscle phosphocreatine depletion begins in the first few seconds of high intensity exercise.
+D. With an increasing number of repeated sprints the rate of accumulation of lactate in muscle declines.
+Answer:","[-1.6616261005401611, -0.8960010409355164, -1.9585011005401611, -1.3647511005401611]",1
+13,"Glycogen breakdown in muscle initially results in the formation of:
+A. glucose.
+B. glucose-1-phosphate.
+C. glucose-6-phosphate.
+D. glucose-1,6-diphosphate.
+Answer:","[-1.514373779296875, -0.5612488389015198, -2.248748779296875, -2.279998779296875]",1
+14,"The two principal contractile proteins found in skeletal muscle are:
+A. actin and troponin.
+B. actin and myosin.
+C. troponin and tropomyosin.
+D. myosin and tropomyosin.
+Answer:","[-4.101109981536865, -0.06985975056886673, -3.882359743118286, -3.538609743118286]",1
+15,"Which one of the following represents a IIIrd cranial nerve palsy and is a neurosurgical emergency?
+A. Unilateral constricted pupil.
+B. Bilateral constricted pupils.
+C. Unilateral fixed dilated pupil.
+D. Oval shaped pupils.
+Answer:","[-1.6522247791290283, -1.1365997791290283, -0.8709748387336731, -2.7147247791290283]",2
+16,"Which of the following is true about a thyroid swelling?
+A. It always elevates on swallowing
+B. Lymph node enlargement is a good prognostic sign
+C. An ultrasound of the swelling is the best test to determine whether the nodule is actively secreting hormone
+D. A functioning nodule on isotope scanning is unlikely to be due to cancer
+Answer:","[-1.6286314725875854, -1.5036314725875854, -1.2692564725875854, -1.2223814725875854]",3
+17,"Which of the following is true of hepatomegaly?
+A. Emphysema is a cause
+B. The liver enlarges downwards from the left hypochondrium
+C. The presence of jaundice, spider naevi and purpura suggest alcohol as a cause
+D. The liver is usually resonant to percussion
+Answer:","[-2.8205323219299316, -0.7424072027206421, -1.070532202720642, -2.1486573219299316]",2
+18,"Which of the following is true regarding reflexes?
+A. A positive babinski reflex is the same as a normal flexor response in the assessment of the plantar reflex
+B. An extensor plantar response indicates a lower motor neurone lesion
+C. The root value of the ankle reflex is S1
+D. The root value of the knee reflex is L1, L2
+Answer:","[-1.345348834991455, -0.9547237753868103, -1.954723834991455, -1.564098834991455]",2
+19,"Which of the following is true of facial nerve palsy?
+A. Bells palsy is another term for an upper motor neurone lesion
+B. Ramsay Hunt Syndrome is an upper motor neurone lesion secondary to a Herpes Zoster infection
+C. An inability to close the eyelid on the paralysed side indicates a lower motor neurone lesion
+D. In Bell's Palsy the sense of taste is never affected
+Answer:","[-2.4284379482269287, -0.5690630078315735, -1.6784379482269287, -1.8815629482269287]",2
+20,"What is a colles fracture?
+A. Hand fracture.
+B. Elbow fracture.
+C. Finger fracture.
+D. Fracture of the radius and ulna at the wrist.
+Answer:","[-2.239515781402588, -1.380140781402588, -1.817640781402588, -0.7395157814025879]",3
+21,"If a transfusion reaction is suspected, you should:
+A. turn off the transfusion, inform medical staff immediately, and follow transfusion policy advice on dealing with acute transfusion reactions.
+B. leave the transfusion running and contact the medical staff immediately.
+C. disconnect and dispose of the blood bag immediately.
+D. leave the transfusion running and record a set of observations on the patient.
+Answer:","[-0.07612604647874832, -3.7792510986328125, -3.4198760986328125, -4.1386260986328125]",0
+22,"Once a prescribed unit of blood product has been obtained from the blood bank and is out of refrigeration, the transfusion should commence within what period of time before it starts to deteriorate (as of 2020 medical knowledge)?
+A. 30 minutes.
+B. 90 minutes.
+C. 4 hours.
+D. 12 hours.
+Answer:","[-1.2936588525772095, -1.1999088525772095, -1.4342838525772095, -1.6999088525772095]",0
+23,"Which of the following statements is true about informal carers (as of 2020)?
+A. 50% of over 65s are providing informal care.
+B. One in six over 65s is providing some form of informal care.
+C. Informal carers should not be included in discharge planning.
+D. The majority of informal carers are fit and active.
+Answer:","[-1.8334470987319946, -0.286572128534317, -3.067822217941284, -3.270947217941284]",1
+24,"Which of the following processes is not used to modify protein structure after translation has occurred?
+A. Lipidation.
+B. Attachment of more amino acids via peptide bonds.
+C. Glycosylation.
+D. Phosphorylation.
+Answer:","[-1.7838906049728394, -0.26826560497283936, -3.440140724182129, -3.455765724182129]",1
+25,"Why would you need to carry out a bladder washout for a patient at home?
+A. When their urine is clear.
+B. When the catheter is blocked.
+C. When the catheter is bypassing.
+D. When the catheter is dirty.
+Answer:","[-3.171994209289551, -0.3907441198825836, -1.8751190900802612, -2.078244209289551]",1
+26,"A 14-16 gauge needle is most likely to be used for:
+A. children.
+B. elderly patients.
+C. inserting in the back of the hand.
+D. trauma or burns patients.
+Answer:","[-1.533071517944336, -1.376821517944336, -2.126821517944336, -0.8924465775489807]",3
+27,"Which of these features suggest that a crackling sound is more likely due to a pleural friction rub than crackles?
+A. More prominent in expiration
+B. Alters with coughing
+C. No pain over the area
+D. Clubbing
+Answer:","[-1.21148681640625, -1.18023681640625, -1.33648681640625, -2.07086181640625]",0
+28,"In games like soccer the blood lactate concentration:
+A. rarely increases above 3 mM.
+B. is usually lower at the end of the game than at the end of the first half.
+C. is usually higher at the end of the game than at the end of the first half.
+D. increases throughout the course of the game as the players become more fatigued.
+Answer:","[-3.3096909523010254, -3.0440659523010254, -1.4503158330917358, -0.38781583309173584]",1
+29,"Lactate and hydrogen ions leave the muscle:
+A. via a cotransport mechanism with carnosine.
+B. via an active transport mechanism.
+C. via a protein transporter molecule.
+D. by simple diffusion.
+Answer:","[-0.763631284236908, -2.3261313438415527, -2.0917563438415527, -1.1698813438415527]",2
+30,"Which of the following is true of the spine?
+A. Back pain is an uncommon complaint
+B. Schober's test is designed to quantify the flexion of the lumbar spine
+C. Ankylosing spondylitis is a cause of hypermobility of the spine
+D. Pregnancy is a cause of loss of lordosis of the lumbar spine
+Answer:","[-3.291384696960449, -1.1351348161697388, -1.0101348161697388, -1.3070098161697388]",1
+31,"Which of the following is true of psoriatic arthropathy?
+A. The absence of plaques of psoriasis excludes the diagnosis
+B. The diagnosis can be confirmed by a blood marker
+C. Tophi can sometimes be seen over affected joints
+D. Nail pitting may give a clue to the diagnosis
+Answer:","[-2.278959035873413, -2.278959035873413, -0.5445840954780579, -1.560209035873413]",3
+32,"Which of the following is true of Graves Disease of the thyroid?
+A. It is a cause of ophthalmoplegia
+B. It causes a large multi-nodular goitre
+C. It is commoner in males than females
+D. In the past, Grave's disease sometimes caused 'Derbyshire Neck'
+Answer:","[-2.057187795639038, -0.8696877360343933, -2.166562795639038, -1.104062795639038]",0
+33,"Which of the following is true of calcium metabolism?
+A. Calcitonin causes a rise in plasma calcium
+B. Primary hyperparathyroidism is usually asymptomatic
+C. Vitamin D is secreted by the parathyroid glands
+D. Oliguria is a symptom of hypercalcaemia
+Answer:","[-1.3523426055908203, -1.8992176055908203, -0.6960925459861755, -2.4148426055908203]",1
+34,"Kinase reactions:
+A. inhibit ATP breakdown.
+B. involve the addition or removal of a phosphate group.
+C. involve the addition or removal of a ketone group.
+D. involve the addition or removal of an amino acid to a polypeptide chain.
+Answer:","[-3.8678500652313232, -0.07097511738538742, -3.5084750652313232, -4.149100303649902]",1
+35,"The normal respiratory rate for an adult male is:
+A. 10-12 breaths per minute.
+B. 8-10 breaths per minute.
+C. 20-22 breaths per minute.
+D. 14-16 breaths per minute.
+Answer:","[-2.430413007736206, -1.149163007736206, -1.617913007736206, -0.930413007736206]",3
+36,"Collagen fibres:
+A. are re-established in the first five days of wound healing.
+B. provide a bridge across the surface of a wound.
+C. take some time to re-establish.
+D. are not needed if a wound is healing by primary intention.
+Answer:","[-2.9559919834136963, -1.6903669834136963, -0.31536704301834106, -3.4716169834136963]",2
+37,"Which of the following releases most energy when completely oxidised in the body?
+A. One gram of glucose
+B. One gram of palmitic acid
+C. One gram of leucine
+D. One gram of alcohol
+Answer:","[-1.9134660959243774, -0.24159111082553864, -3.085341215133667, -4.022840976715088]",1
+38,"Embedded in the inner membrane of the mitochondrion are:
+A. the enzymes of the tricarboxylic acid cycle (Krebs' cycle).
+B. the components of the electron transport chain.
+C. glycogen molecules.
+D. triacylglycerol molecules.
+Answer:","[-0.5135382413864136, -0.9822882413864136, -4.216663360595703, -4.607288360595703]",1
+39,"If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then his rate of energy expenditure is approximately:
+A. 400 kJ/min.
+B. 200 kJ/min.
+C. 80 kJ/min.
+D. 40 kJ/min.
+Answer:","[-1.1546862125396729, -0.7015612125396729, -2.170311212539673, -2.639061212539673]",3
+40,"A normal heart rate for an adult at rest is:
+A. 60-80 bpm.
+B. 60-100 bpm.
+C. 60-90 bpm.
+D. 60-110 bpm.
+Answer:","[-1.0785603523254395, -2.0941853523254395, -0.6566853523254395, -4.1254353523254395]",1
+41,"Which of the following statements is false?
+A. Phosphofructokinase is the rate limiting enzyme in glycolysis.
+B. Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+C. Endurance training increases the amount of TCA cycle enzymes in muscle.
+D. Oxygen is consumed in the TCA cycle.
+Answer:","[-1.3994911909103394, -0.9619911909103394, -1.9776161909103394, -1.4776161909103394]",3
+42,"Which of the following is true in ulna nerve palsy?
+A. The ulna nerve can be affected by a fracture of the spiral groove of the humerus
+B. It gives rise to a positive phalen's sign
+C. It leads to loss of sensation over the medial half of the hand and medial one and a half digits on both palmar and dorsal aspects of the hand
+D. It supplies the biceps muscles
+Answer:","[-1.5862319469451904, -1.7112319469451904, -0.6331069469451904, -2.5393569469451904]",2
+43,"How much toothpaste is recommended for cleaning teeth?
+A. A smear.
+B. A pea-sized amount.
+C. The length of the toothbrush.
+D. Half an inch.
+Answer:","[-2.1645450592041016, -0.21142014861106873, -3.1489200592041016, -3.5395450592041016]",1
+44,"Which of the following is true about Cushing's Syndrome?
+A. It is due to a deficiency of cortisol hormone
+B. Enlarged extremities are commonly seen
+C. Osteoporosis is not a feature
+D. A moon face and a buffalo hump are characteristic of the disease
+Answer:","[-2.554842472076416, -0.6798423528671265, -2.914217472076416, -1.0392173528671265]",3
+45,"The main factors determining success in sport are:
+A. a high energy diet and large appetite.
+B. high intelligence and motivation to succeed.
+C. a good coach and the motivation to succeed.
+D. innate ability and the capacity to respond to the training stimulus.
+Answer:","[-3.780683994293213, -3.999433994293213, -2.811933994293213, -0.10880908370018005]",3
+46,"In a double stranded molecule of DNA, the ratio of purines : pyrimidines is:
+A. variable.
+B. determined by the base sequence in RNA.
+C. genetically determined.
+D. always 1:1.
+Answer:","[-2.6291470527648926, -3.4885220527648926, -2.8947720527648926, -0.17602215707302094]",3
+47,"Performance enhancing synthetic steroids are based on the structure of the hormone:
+A. testosterone.
+B. cortisol.
+C. progesterone.
+D. aldosterone.
+Answer:","[-0.18991020321846008, -2.7367851734161377, -3.0024101734161377, -2.8930351734161377]",0
+48,"Glycogen breakdown in exercising muscle is activated by:
+A. insulin.
+B. cortisol.
+C. increased pH.
+D. none of the above.
+Answer:","[-1.3956248760223389, -2.004999876022339, -0.8643748760223389, -1.6612498760223389]",3
+49,"Most of the free fatty acids are transported in the blood:
+A. inside the red blood cells.
+B. as lipoproteins.
+C. combined with glucose.
+D. bound to albumin.
+Answer:","[-2.0022480487823486, -0.220998153090477, -3.7834980487823486, -3.2522480487823486]",3
+50,"How often should a cannula be flushed?
+A. Every 4 hours.
+B. Every 8 hours.
+C. Every 12 hours.
+D. Every 16 hours.
+Answer:","[-1.2518588304519653, -1.1424838304519653, -1.3143588304519653, -2.126858711242676]",2
+51,"The activity of creatine kinase is:
+A. increased when intracellular ADP rises.
+B. increased when muscle pH falls below 6.9.
+C. always lower in Type II fibres than Type I fibres.
+D. increased after a period of endurance training.
+Answer:","[-0.8754531145095825, -1.0473281145095825, -2.359827995300293, -2.016077995300293]",0
+52,"The smallest increments on a mercury and aneroid sphygmomanometer measure are:
+A. 10 mmHg.
+B. 4 mmHg.
+C. 2 mmHg.
+D. 1 mmHg.
+Answer:","[-1.7200140953063965, -1.8450140953063965, -1.3606390953063965, -0.9075140953063965]",2
+53,"Which of the following is not an abnormal breathing pattern seen in head injury and altered conscious level?
+A. Cheyne-Stokes respiration.
+B. Anaerobic respiration.
+C. Hyperventilation.
+D. Ataxic breathing.
+Answer:","[-2.5940937995910645, -0.28159376978874207, -2.8597187995910645, -2.2034687995910645]",1
+54,"During CPR chest compressions and ventilations should be delivered in a ratio of:
+A. 2:25
+B. 15:02
+C. 1:05
+D. 30:02:00
+Answer:","[-1.2254074811935425, -1.5535324811935425, -1.4129074811935425, -1.3972824811935425]",3
+55,"A person weighs 62 kg. Their drug dose is 15 mg/kg. How many grams is their dose? Choose one answer from the following:
+A. 930
+B. 93
+C. 9.3
+D. 0.93
+Answer:","[-3.1188597679138184, -0.5563597083091736, -1.0876097679138184, -3.4313597679138184]",3
+56,"An expected side effect of creatine supplementation is:
+A. muscle weakness.
+B. gain in body mass.
+C. muscle cramps.
+D. loss of electrolytes.
+Answer:","[-1.4518005847930908, -1.0455505847930908, -0.936175525188446, -3.967425584793091]",1
+57,"The cardiac cycle consists of the phases:
+A. systole, diastole, and rest.
+B. contraction, relaxation, and rest.
+C. diastole and systole.
+D. diastole, systole, and contraction.
+Answer:","[-0.49355167150497437, -1.7279267311096191, -1.7748017311096191, -3.212301731109619]",2
+58,"Which of the following factors does not influence success in sport?
+A. Ability to tolerate heavy training without succumbing to illness or injury.
+B. Tactics.
+C. The diet.
+D. Ingestion of carnitine during exercise.
+Answer:","[-2.0745272636413574, -1.1370272636413574, -2.6995272636413574, -0.7307773232460022]",3
+59,"The chain of survival has four links. Put the following list in the correct order: 1. Early defibrillation; 2. Early CPR; 3. Recognition and call for help early; 4. Post-resuscitation care.
+A. 3, 1, 2, 4.
+B. 3, 2, 1, 4.
+C. 1, 2, 3, 4.
+D. 2, 1, 3, 4.
+Answer:","[-1.9431403875350952, -0.3181403577327728, -2.7243902683258057, -2.8181402683258057]",1
+60,"A fundamental cause of fatigue in high intensity exercise is:
+A. a fall in the cell concentration of ADP.
+B. inhibition of ATP production.
+C. failure of the ATP supply to match the demand.
+D. lack of skill.
+Answer:","[-2.8301620483398438, -3.1739120483398438, -0.12703703343868256, -4.158287048339844]",2
+61,"Which of the following is true about possible rectal findings?
+A. The finding of a palpable median groove in the prostate is an adverse finding
+B. Impacted faeces can sometimes be mistaken for a rectal tumour
+C. A thrombosed haemorrhoid is painless
+D. Peri-anal warts can only be demonstrated on proctoscopy
+Answer:","[-2.140693187713623, -0.2656932473182678, -2.796943187713623, -3.046943187713623]",1
+62,"What commonly causes skin excoriation?
+A. A well-fitting pouch.
+B. Changing the pouch every day.
+C. Leakage of effluent onto peristomal skin.
+D. The use of unscented soap to cleanse the skin.
+Answer:","[-3.1151342391967773, -1.943259358406067, -0.3182593286037445, -2.5057592391967773]",2
+63,"Which of the following is true of Systemic Sclerosis?
+A. It affects males more than females
+B. If telangiectasia are seen this clinches the diagnosis
+C. Arachnodactyly is a feature of the disease
+D. Patients have a beaked shaped nose and waxy skin
+Answer:","[-1.7066679000854492, -1.3472929000854492, -1.5191679000854492, -1.1285429000854492]",3
+64,"A palpable left parasternal impulse suggests which abnormality?
+A. Right ventricular hypertrophy
+B. Aortic stenosis
+C. Aortic regurgitation
+D. Left ventricular hypertrophy
+Answer:","[-1.3263195753097534, -1.4669445753097534, -1.2950695753097534, -1.4825695753097534]",0
+65,"In hypovolaemic shock, what percentage of blood can be lost before it is reflected in changes in heart rate and blood pressure?
+A. 5%
+B. 10%
+C. 20%
+D. 30%
+Answer:","[-1.2895797491073608, -1.0708297491073608, -1.2895797491073608, -2.2739548683166504]",3
+66,"Which of the following best describes the effects of morphine?
+A. Reduces pain intensity and increases alertness.
+B. Reduces pain intensity but also causes sedation.
+C. Reduces pain intensity but also causes diarrhoea.
+D. Reduces pain intensity but also causes insomnia.
+Answer:","[-3.5668282508850098, -0.08245322108268738, -3.9730782508850098, -3.4887032508850098]",1
+67,"Which of the following is true of headache?
+A. When associated with neck stiffness is always due to meningitis
+B. Severe pain usually indicates a life threatening cause
+C. Temporal arteritis is strongly associated with rheumatoid arthritis
+D. Tension headaches is a common cause of headache
+Answer:","[-3.072658061981201, -0.43203309178352356, -2.369533061981201, -1.5882830619812012]",3
+68,"Between contractions of the left ventricle the blood continues to flow through the vessels because:
+A. the atria are contracting.
+B. the vessels are contracted.
+C. the right ventricle is relaxed.
+D. the arteries have elastic recoil.
+Answer:","[-2.921894073486328, -3.546894073486328, -3.062519073486328, -0.14064399898052216]",3
+69,"What might make the nurse think a patient could not use an inhaler?
+A. Severe leg ulcers.
+B. Previous recovery from an acute exacerbation of asthma.
+C. Forthcoming surgery.
+D. Poor technique, physical impairment, or lack of understanding.
+Answer:","[-2.6160738468170166, -2.4285738468170166, -1.0066988468170166, -0.7566989064216614]",3
+70,"Removal of adhesive strips:
+A. can be carried out by the patient.
+B. should be undertaken under aseptic conditions.
+C. is a specialist skill.
+D. should not be undertaken until at least seven days after application.
+Answer:","[-1.7060229778289795, -0.45602303743362427, -3.1122729778289795, -2.0028979778289795]",0
+71,"During CPR, chest compressions should be delivered at a rate of:
+A. 80/minute.
+B. as fast as possible.
+C. 100/minute.
+D. varies with each patient.
+Answer:","[-1.064441442489624, -1.189441442489624, -1.330066442489624, -2.486316442489624]",2
+72,"Which of the following physiological characteristics is not important for success in endurance events such as the marathon race?
+A. The ability to regulate body temperature.
+B. The ability to supply oxygen to the exercising muscles.
+C. The availability of body stores of carbohydrate.
+D. Muscle ATP and phosphocreatine content.
+Answer:","[-1.1736817359924316, -1.2986817359924316, -1.3299317359924316, -1.9236817359924316]",3
+73,"When using an inhaler, when should a patient be asked to rinse their mouth?
+A. Before using their bronchodilator inhaler.
+B. After using their bronchodilator inhaler.
+C. Before using their steroid inhaler.
+D. After using their steroid inhaler.
+Answer:","[-1.3689537048339844, -0.4627036452293396, -3.1033287048339844, -2.6814537048339844]",3
+74,"Muscle lactate production increases when:
+A. oxygen is readily available.
+B. pyruvate cannot be formed from glucose breakdown.
+C. the pH of the muscle falls.
+D. glycolysis is activated at the onset of exercise.
+Answer:","[-3.190685749053955, -0.37818583846092224, -2.550060749053955, -1.6438108682632446]",3
+75,"What is the minimum time a stretch should be held for?
+A. 0-10 seconds.
+B. 10-30 seconds.
+C. 30-50 seconds.
+D. 60 seconds.
+Answer:","[-2.1308281421661377, -0.6152031421661377, -1.2402031421661377, -3.0527031421661377]",1
+76,"What three factors regulate stroke volume?
+A. Blood volume, preload, and afterload.
+B. Preload, contractility, and afterload.
+C. Contractility, blood volume, and blood pressure.
+D. Cardiac output, contractility, and blood volume.
+Answer:","[-2.676440715789795, -0.11394083499908447, -4.020190715789795, -4.004565715789795]",1
+77,"Name the bones of the middle finger in the correct order from the hand.
+A. Proximal phalynx, middle phalynx, distal phalynx.
+B. Distal phalynx, middle phalynx, proximal phalynx.
+C. Middle phalynx, distal phalynx, proximal phalynx.
+D. Distal phalynx, proximal phalynx, middle phalynx.
+Answer:","[-1.2356023788452148, -0.5637273192405701, -2.735602378845215, -2.610602378845215]",0
+78,"Which of the following promotes glucose and amino acid uptake by muscle?
+A. Adrenaline
+B. Insulin
+C. Glycogen
+D. Cortisol
+Answer:","[-3.153330087661743, -0.09083015471696854, -3.497080087661743, -4.622080326080322]",1
+79,"An ileostomy opening should be:
+A. flush with the skin.
+B. 3-5cm in length.
+C. below skin level.
+D. over 5cm in length.
+Answer:","[-1.4723832607269287, -1.2067582607269287, -0.8630083203315735, -3.0661332607269287]",1
+80,"Which of the following would not be done before catheterizing?
+A. Gain patient consent.
+B. Patient to be washed.
+C. Expiry dates to be checked.
+D. Ring patient's next of kin.
+Answer:","[-2.9611856937408447, -1.9768106937408447, -1.0861856937408447, -0.7580606341362]",3
+81,"Hydrogen ions are formed when:
+A. glycogen becomes depleted.
+B. phosphocreatine breakdown occurs.
+C. pyruvate is converted to lactate.
+D. glycolysis is being used as a major means of resynthesising ATP.
+Answer:","[-2.974790573120117, -1.4435404539108276, -2.537290573120117, -0.45916545391082764]",3
+82,"Which one of the following manoeuvres is not a central painful stimulus?
+A. Supra-orbital ridge pressure.
+B. Pressure on the little finger pulp.
+C. Trapezius squeeze.
+D. Sternal rub.
+Answer:","[-1.5348199605941772, -1.1285699605941772, -1.4566949605941772, -1.4879449605941772]",1
+83,"Dopamine is prescribed at a rate of 4 micrograms/kg/min. For a 65 kg person, how many milligrams will they receive in an hour?
+A. 156
+B. 15.6
+C. 1.56
+D. 15600
+Answer:","[-0.9162542223930359, -0.8850042223930359, -1.9475042819976807, -3.3381292819976807]",1
+84,"Which of the following is true about the rectal examination?
+A. If the patient refuses a chaperone the doctor can overrule them
+B. The rectal examination is of no value in a neurological examination
+C. The optimum position of the patient is on their right side with their knees extended
+D. The rectal examination is indicated for the assessment of some gastrointestinal disorders
+Answer:","[-2.8201794624328613, -2.7420544624328613, -1.4608044624328613, -0.44517946243286133]",3
+85,"Why can't a patient talk if the cuff is inflated?
+A. They are unable to breathe in sufficiently.
+B. They are unable to swallow properly.
+C. It is too tiring.
+D. They are unable to pass air through their vocal cords.
+Answer:","[-2.181184768676758, -2.649934768676758, -3.493684768676758, -0.24368488788604736]",3
+86,"Wound drainage should be assessed for volume and consistency:
+A. each time post-operative observations are undertaken.
+B. daily.
+C. every hour.
+D. only when the wound dressing is changed.
+Answer:","[-0.6229256987571716, -1.0916757583618164, -2.9198007583618164, -2.6385507583618164]",0
+87,"Creatine is synthesized from:
+A. amino acids in the muscles.
+B. amino acids in the liver.
+C. amino acids in the kidneys.
+D. creatinine in the kidneys.
+Answer:","[-1.1048076152801514, -0.6829326152801514, -2.7766826152801514, -2.3235576152801514]",1
+88,"If a catheter resists all attempts to unblock it and you are unable to remove it, what should you do?
+A. Try harder to remove it.
+B. Try harder to unblock it.
+C. Leave it until next time.
+D. Call for assistance from a medical practitioner.
+Answer:","[-3.7167000770568848, -4.247950077056885, -3.9979500770568848, -0.06045014038681984]",3
+89,"Bladder washout solution should be:
+A. warm.
+B. cold.
+C. refrigerated.
+D. room temperature.
+Answer:","[-1.01986825466156, -1.73861825466156, -3.2542433738708496, -0.8636182546615601]",3
+90,"When developing a plan of care relating to the management of a person's pain, attention should be given to the following needs:
+A. physical and pharmacological needs only.
+B. physical and psychological needs only.
+C. physical, psychological, and pharmacological needs followed by regular reassessment.
+D. none of the above, as the main priority is to limit drug side effects.
+Answer:","[-3.5189433097839355, -2.5814433097839355, -0.1283184289932251, -4.3939433097839355]",2
+91,"Patients with the apolipoprotein E gene are at risk of which disease?
+A. Cystic fibrosis.
+B. Huntington's dementia.
+C. Alzheimer's disease.
+D. Depression.
+Answer:","[-3.410008668899536, -2.613133668899536, -0.14438369870185852, -3.753758668899536]",2
+92,"Which of the following groups of drugs may cause a dry mouth?
+A. Steroids.
+B. Analgesics.
+C. Antidepressants.
+D. Antifungal agents.
+Answer:","[-0.620090901851654, -1.7763409614562988, -1.4482159614562988, -2.995090961456299]",2
+93,"Which of the following is not a true statement?
+A. Muscle glycogen is broken down enzymatically to glucose-1-phosphate
+B. Elite endurance runners have a high proportion of Type I fibres in their leg muscles
+C. Liver glycogen is important in the maintenance of the blood glucose concentration
+D. Insulin promotes glucose uptake by all tissues in the body
+Answer:","[-1.2482709884643555, -0.8732709288597107, -1.8420209884643555, -2.0607709884643555]",3
+94,"If a patient is cyanosed, what might their oxygen saturation level be?
+A. 98% or above.
+B. 94% or above.
+C. 80% or below.
+D. 85% or above.
+Answer:","[-3.9187428951263428, -2.5124928951263428, -0.15311789512634277, -3.2624928951263428]",2
+95,"When assessing a patient's breathing:
+A. always remove dentures.
+B. look for chest movements and use a mirror to check for exhaled air.
+C. look for chest movements, listen for breath sounds, and feel for exhaled air on your cheek.
+D. assess for 30 seconds.
+Answer:","[-3.4473655223846436, -1.837990403175354, -0.2286154180765152, -4.5567402839660645]",2
+96,"A person is prescribed Ropinirole 1.5 mg divided into three doses. How many micrograms is each dose? Choose one answer from the following:
+A. 5
+B. 50
+C. 0.5
+D. 500
+Answer:","[-2.311537027359009, -0.6865370273590088, -2.045912027359009, -1.3740370273590088]",3
+97,"Which of the following is thought to be implicated in the development of peripheral muscle fatigue during multiple sprint activities?
+A. An accumulation of inorganic phosphate.
+B. Development of hyperosmolality in the muscles.
+C. An excess of antioxidants.
+D. A lack of potassium.
+Answer:","[-0.9272313117980957, -0.8959813117980957, -2.8178563117980957, -2.0209813117980957]",0
+98,"The ATP store in muscle can only supply energy in high intensity exercise for about:
+A. 2 milliseconds.
+B. 2 seconds.
+C. 10 seconds.
+D. 20 seconds.
+Answer:","[-1.885958194732666, -0.9640831351280212, -1.260958194732666, -1.714083194732666]",1
+99,"960 mg of the antibacterial drug Cotrimoxazole is prescribed every 12 hours. What is the daily dose in grams? Choose one answer from the following:
+A. 0.192
+B. 1.92
+C. 1920
+D. 0.96
+Answer:","[-2.2009687423706055, -0.2790936529636383, -2.9353437423706055, -2.7790937423706055]",1
+100,"Which of the following is true of hypothyroidism?
+A. Weight loss
+B. Pre-tibial myxoedema
+C. A raised TSH level
+D. An aversion to warm places
+Answer:","[-2.9252376556396484, -1.597112774848938, -0.331487774848938, -3.8627376556396484]",2
+101,"What is hypochlorhydria?
+A. Increased amount of gastric acid.
+B. Gastric ulceration.
+C. Reduced amount of gastric acid.
+D. Pernicious anaemia.
+Answer:","[-2.996886968612671, -3.590636968612671, -0.09063702076673508, -4.87188720703125]",2
+102,"A 67-year-old man, three hours post-transurethral resection of prostate with irrigation, has a blocked catheter. Which solution should be used to complete bladder washout?
+A. Solution R.
+B. Normal saline.
+C. Solution G.
+D. Any of the above.
+Answer:","[-1.1421349048614502, -1.2515099048614502, -1.2827599048614502, -2.18900990486145]",1
+103,"A keloid is:
+A. evidence of infection.
+B. a firm mass of scar tissue.
+C. a fine, hairline scar.
+D. formed if a wound drain is removed too soon.
+Answer:","[-3.6282155513763428, -0.0813404768705368, -3.2844655513763428, -4.393840312957764]",1
+104,"Which of the following is not an amino acid?
+A. Glutamic acid
+B. Aspartic acid
+C. Glutamine
+D. Palmitic acid
+Answer:","[-5.069623947143555, -5.007123947143555, -4.944623947143555, -0.02274916134774685]",3
+105,"Wound drainage is described as serous if:
+A. it contains red blood cells.
+B. it is thick and yellow or green.
+C. it contains microorganisms.
+D. it is clear or slightly yellow.
+Answer:","[-1.3601329326629639, -1.2663829326629639, -2.688257932662964, -0.9382579922676086]",3
+106,"The sex of a child is dictated by the inheritance of:
+A. the number of X chromosomes from the mother.
+B. a recessive allele on the X chromosome.
+C. a single Y chromosome from the mother.
+D. a single Y chromosome from the father.
+Answer:","[-2.0132391452789307, -2.7632391452789307, -3.8726141452789307, -0.24761423468589783]",3
+107,"Which of the following is true in spastic paraplegia?
+A. Multiple Sclerosis can cause this neurological pattern
+B. Proprioceptive loss is a common feature
+C. Coordination in the legs is affected
+D. The tone is normal or flaccid
+Answer:","[-2.080174684524536, -1.1739246845245361, -0.8770496249198914, -1.9239246845245361]",0
+108,"The synthesis of glucose from lactate, glycerol, or amino acids is called:
+A. glycogenolysis.
+B. glycolysis.
+C. lipolysis.
+D. gluconeogenesis.
+Answer:","[-3.641342878341675, -4.719468116760254, -4.625718116760254, -0.0475928820669651]",3
+109,"If a blood unit has been out of refrigeration for longer than the accepted time limit, you should:
+A. transfuse it as soon as possible and annotate the patient's notes with the time of administration.
+B. dispose of the contents in the sluice area, keeping the bag for record purposes.
+C. return it to the blood bank and inform them of why you have done so.
+D. refrigerate for a minimum of 12 hours and then administer it.
+Answer:","[-2.7825515270233154, -1.4856765270233154, -0.4388015866279602, -2.7669265270233154]",2
+110,"The auscultatory gap is:
+A. when you can no longer hear the Korotkoff sounds because the bladder is equal with the diastolic pressure.
+B. when the Korotkoff sounds can be heard between systolic and diastolic phases.
+C. when the Korotkoff sounds disappear then return during phase 2 as the bladder is deflated.
+D. When the Korotkoff sounds do not disappear when the cuff is fully deflated.
+Answer:","[-1.1922504901885986, -1.3641254901885986, -1.8485004901885986, -1.2703754901885986]",2
+111,"How many different types of microorganisms may colonize the mouth?
+A. 35
+B. 100
+C. 350
+D. 500
+Answer:","[-1.1088452339172363, -1.6400952339172363, -1.1869702339172363, -1.7963452339172363]",2
+112,"Why should shampoo not be used for washing the skin when showering or bathing?
+A. It is more slippery than soap or emollients.
+B. It will not produce sufficient lather.
+C. It is not cost-effective.
+D. It can cause dryness of the skin.
+Answer:","[-1.1167314052581787, -1.4761064052581787, -2.8198564052581787, -0.9604814052581787]",3
+113,"Which of the following is the same strength as Adrenaline 1 in 1000? Choose one answer from the following:
+A. 1 mg/mL
+B. 1 mg/L
+C. 1 g/mL
+D. 100 micrograms/mL
+Answer:","[-0.6965840458869934, -2.1340839862823486, -3.3684589862823486, -1.0715839862823486]",0
+114,"An allele that is masked is referred to as:
+A. recessive.
+B. redundant.
+C. repressed.
+D. reclusive.
+Answer:","[-0.12014228850603104, -3.0263922214508057, -3.2607672214508057, -3.7607672214508057]",0
+115,"Hypernatraemic dehydration is:
+A. water intake is less than is needed to maintain balance.
+B. water intake is more than is needed to maintain balance.
+C. blood volume is lost due to trauma or burns.
+D. blood volume is lost due to surgery.
+Answer:","[-0.3545541763305664, -1.4014291763305664, -3.7608041763305664, -3.6045541763305664]",0
+116,"Which of the following is not associated with an increase in the work of breathing?
+A. Rise in respiratory rate.
+B. Noisy breathing.
+C. Increase in the use of accessory muscles.
+D. A respiratory rate of 16 breaths per minute.
+Answer:","[-2.4854390621185303, -3.0166890621185303, -3.0010640621185303, -0.2041890174150467]",3
+117,"Which of the following can act as an intracellular buffer to limit pH changes when the rate of glycolysis is high?
+A. Glutamine
+B. Glucose
+C. Carnosine
+D. Amylase
+Answer:","[-2.2357091903686523, -2.5013341903686523, -0.2513342499732971, -3.5482091903686523]",2
+118,"Which of the following is true about Addisons Disease?
+A. It is due to a deficiency of prolactin hormone
+B. Leads to generalized pigmentation
+C. It is a recognized cause of hypertension
+D. Diabetes is a complication
+Answer:","[-1.9734461307525635, -1.5828211307525635, -0.7859461903572083, -1.6609461307525635]",1
+119,"Which of the following are indicative signs and symptoms of circulatory overload?
+A. Hypothermia, hypotension, and bradycardia.
+B. Hypotension, oliguria, and uticaria.
+C. Shivering, pyrexia, and thirst.
+D. Dyspnoea, tachycardia, and distended neck veins.
+Answer:","[-1.116133213043213, -2.538008213043213, -3.147383213043213, -0.6005082130432129]",3
+120,"What is the most likely cause of acute urinary retention of urine?
+A. Haematuria.
+B. Bladder outflow obstruction.
+C. Drinking alcohol.
+D. Kidney stones.
+Answer:","[-2.738395929336548, -0.17589588463306427, -3.191520929336548, -2.941520929336548]",1
+121,"Which of the following tools is the first choice for cleaning the mouth?
+A. Small, soft toothbrush.
+B. Gloved finger wrapped in gauze.
+C. Forceps wrapped in gauze.
+D. Foam stick.
+Answer:","[-1.609755039215088, -0.4066299796104431, -2.969130039215088, -2.516005039215088]",0
+122,"Which of the following drugs may be used to enhance gastric motility?
+A. Adrenaline.
+B. Ditropan.
+C. Erythromycin.
+D. Carbemazepine.
+Answer:","[-2.48767352104187, -0.22204861044883728, -3.83142352104187, -2.44079852104187]",2
+123,"The creatine kinase reaction is:
+A. irreversible.
+B. slow compared with glycolysis.
+C. not activated until all the ATP has been used up.
+D. inhibited by low pH in the muscle.
+Answer:","[-0.991592526435852, -1.132217526435852, -1.725967526435852, -2.0853424072265625]",3
+124,"Where should a stoma be sited?
+A. The rectus sheath abdominus.
+B. Next to the umbilicus.
+C. Within an abdominal crease.
+D. In close proximity to the incision site.
+Answer:","[-1.3250020742416382, -1.5125020742416382, -1.6062520742416382, -1.1687520742416382]",0
+125,"Women's world record performances have improved rapidly in recent years mainly because:
+A. women have evolved a greater muscle mass.
+B. women can now run faster than men.
+C. women have started training at an earlier age.
+D. more women are now engaged in sport.
+Answer:","[-2.385181188583374, -2.369556188583374, -0.7601811289787292, -1.072681188583374]",3
+126,"Our genetic material is made up of:
+A. deoxyribonucleic acid.
+B. ribonucleic acid.
+C. dinitronucleic acid.
+D. protein.
+Answer:","[-0.41077733039855957, -1.1451523303985596, -4.4732770919799805, -5.3170270919799805]",0
+127,"Insensible loss does not come from:
+A. pyrexia.
+B. using unhumidified oxygen.
+C. excessive weight loss.
+D. diarrhoea.
+Answer:","[-1.023600459098816, -1.601725459098816, -0.9767254590988159, -2.8048505783081055]",2
+128,"Exhaustion, confusion, and unresponsiveness can be indicators of:
+A. respiratory failure.
+B. being generally unwell.
+C. renal failure.
+D. cardiac failure.
+Answer:","[-0.5707943439483643, -1.8207943439483643, -3.2895443439483643, -1.4614193439483643]",0
+129,"Pairs of electrons carried in the form, FADH2 and NADH+H, collectively contain enough free energy to rephosphorylate:
+A. 6 ATP.
+B. 5 ATP.
+C. 4 ATP.
+D. 3 ATP.
+Answer:","[-0.8951635360717773, -1.0514135360717773, -1.8951635360717773, -2.4420385360717773]",1
+130,"A muscle fibre relaxes when:
+A. the nerve stimulus is removed.
+B. the nerve stimulus is too forceful.
+C. the actin binding sites are uncovered.
+D. the actin binding sites are saturated.
+Answer:","[-0.3560372292995453, -3.527912139892578, -3.293537139892578, -1.4654122591018677]",0
+131,"Which of the following best describes the Golgi tendon organ?
+A. Proprioceptive motor receptor found within main muscle body.
+B. Proprioceptive sensory receptor found at the junction between muscle and tendon.
+C. Proprioceptive sensory receptor found within main muscle body.
+D. Proprioceptive motor receptor found at the junction between muscle and tendon.
+Answer:","[-2.565899133682251, -0.39402416348457336, -2.612774133682251, -1.753399133682251]",1
+132,"The pulse can be palpated:
+A. every time the atria contracts.
+B. when a vein is close to the surface of the skin.
+C. every time the left ventricle contracts.
+D. when an artery is close to the surface of the skin.
+Answer:","[-2.2363123893737793, -1.2363123893737793, -2.1738123893737793, -0.7206874489784241]",3
+133,"The pyruvate dehydrogenase complex:
+A. is located in the sarcoplasm.
+B. catalyses the conversion of pyruvate to acetyl CoA.
+C. catalyses the conversion of pyruvate to lactate.
+D. catalyses the conversion of lactate to pyruvate.
+Answer:","[-3.467348098754883, -0.09234801679849625, -3.701723098754883, -3.498598098754883]",1
+134,"Which of the following is true about the knee joint?
+A. The knee is a ball and socket joint
+B. A baker's cyst can sometimes be found anterior to the knee
+C. The patellar tap is used to demonstrate an effusion
+D. 'knock knee' deformity is due to bilateral genu varum
+Answer:","[-2.829127073287964, -0.8135020732879639, -2.594752073287964, -0.8760020732879639]",2
+135,"Who is the publication Your guide to the NHS written for?
+A. GPs.
+B. Patient lobby groups.
+C. The general public.
+D. Patients admitted to hospital.
+Answer:","[-0.976191520690918, -2.398066520690918, -1.335566520690918, -1.319941520690918]",2
+136,"Which of the following is true about the assessment of arm reflexes?
+A. The root value of the biceps reflex is C5, C6
+B. If no reflex is elicited when you tap a tendon it is documented as absent
+C. The triceps tendon is struck in the antecubital fossa
+D. Brisk finger jerks confirm a lower motor neurone lesion
+Answer:","[-1.5070005655288696, -0.7570005655288696, -1.7101255655288696, -2.08512544631958]",0
+137,"Which of these is most likely to cause deviation of the trachea?
+A. A left basal pneumonia
+B. A small right pleural effusion
+C. Previous tuberculosis of the right upper lobe
+D. Idiopathic fibrosing alveolitis
+Answer:","[-1.2960195541381836, -1.1085195541381836, -1.8428945541381836, -1.4522695541381836]",2
+138,"What is the risk if water is used for bladder washout in secondary care?
+A. Fluid may bypass when the washout is carried out.
+B. Bladder washout may be unsuccessful.
+C. Using water may cause electrolyte imbalance.
+D. The medical staff may be unhappy.
+Answer:","[-2.217773914337158, -2.014648914337158, -0.32714879512786865, -3.499023914337158]",2
+139,"What is the 'normal' range of flexion at the knee joint?
+A. 0-115 degrees.
+B. 0-135 degrees.
+C. 0-155 degrees.
+D. 0-175 degrees.
+Answer:","[-2.469412088394165, -0.500662088394165, -2.063162088394165, -1.719412088394165]",1
+140,"Which of the following is not a controlled drug?
+A. A 30 milligram ampoule of Codeine Phosphate for injection.
+B. A sustained release Morphine tablet.
+C. A 12.5 microgram Fentanyl patch.
+D. A 500 ml bottle of Morphine 10 mg in 5 ml in oral suspension.
+Answer:","[-1.7709585428237915, -2.380333423614502, -2.974083423614502, -0.3803335130214691]",3
+141,"After what period of time does maximal dynamic exercise become predominantly aerobic?
+A. 10 seconds
+B. 30 seconds
+C. 1 minute
+D. 4 minutes
+Answer:","[-2.0767645835876465, -1.076764702796936, -0.920514702796936, -2.0298895835876465]",2
+142,"The trigger to initiate the contractile process in skeletal muscle is:
+A. potassium binding to myosin.
+B. calcium binding to tropomyosin.
+C. ATP binding to the myosin cross bridges.
+D. calcium binding to troponin.
+Answer:","[-3.2346935272216797, -0.6096935868263245, -3.0471935272216797, -1.0003185272216797]",3
+143,"Which of the following is NOT a sign of phlebitis?
+A. Swelling.
+B. Redness.
+C. Exudate.
+D. Cool to the touch.
+Answer:","[-2.493102788925171, -3.243102788925171, -2.711852788925171, -0.21185272932052612]",3
+144,"The energy charge of the cell is:
+A. the difference between the charge on the outside and inside of a cell.
+B. generated by the sodium-potassium ATPase.
+C. the overall rate of energy use by the cell.
+D. the extent to which the total adenine nucleotide pool is phosphorylated.
+Answer:","[-2.1077451705932617, -2.9046201705932617, -2.7327451705932617, -0.27962014079093933]",3
+145,"The sarcoplasmic reticulum in muscle cells acts as a:
+A. store of digestive enzymes.
+B. store of sodium ions.
+C. store of lipid.
+D. store of calcium ions.
+Answer:","[-3.5704402923583984, -3.3516902923583984, -4.023565292358398, -0.08606540411710739]",3
+146,"Which of the following parameters are seen on typical neurological observation charts?
+A. Urine output.
+B. Temperature.
+C. Central venous pressure.
+D. Blood glucose.
+Answer:","[-2.6293153762817383, -0.17619039118289948, -3.4574403762817383, -3.1136903762817383]",1
+147,"In the discharge checklist recommended by the Department of Health (2004), who should be involved in completing the form?
+A. The GP, consultant, and named nurse.
+B. The nurse, patient, and ward clerk.
+C. The nurse, ward clerk, and consultant.
+D. The nurse, consultant, and GP.
+Answer:","[-0.7352572679519653, -1.4383822679519653, -2.407132148742676, -1.6571322679519653]",1
+148,"Which of the following is true regarding the complications of a large goitre?
+A. It causes stridor due to compression of the oesophagus
+B. Dysphagia is an indication for surgery
+C. It causes hoarseness due to compression of the trachea
+D. It causes a more florid thyrotoxicosis than a smaller goitre
+Answer:","[-1.4189082384109497, -1.0751582384109497, -1.7470332384109497, -1.4345332384109497]",1
+149,"The heart has:
+A. two valves and two chambers.
+B. four valves and four chambers.
+C. two valves and four chambers.
+D. four valves and two chambers.
+Answer:","[-0.9715495705604553, -0.7996745705604553, -2.9402995109558105, -2.1434245109558105]",1
+150,"Which one of the following groups of patients should be assessed using an Early Warning Score (EWS)?
+A. Only patients over 60 years of age.
+B. Only patients admitted to the Emergency Department.
+C. Only patients who have been on an Intensive care/High dependency unit.
+D. Any patient who is acutely unwell pre-operatively or post-operatively and those who have undergone major surgery.
+Answer:","[-3.968228578567505, -4.218228340148926, -3.702603578567505, -0.06197848170995712]",3
+151,"What is the purpose of the cuff on a tracheostomy tube?
+A. To create an air seal within the trachea and reduce the risk of aspirating saliva or gastric contents.
+B. To reduce local oedema.
+C. To assist with swallowing.
+D. To allow the patient to talk.
+Answer:","[-0.10820897668600082, -2.7644588947296143, -3.5457088947296143, -4.670709133148193]",0
+152,"What type of covalent bonds link the amino acids in a protein?
+A. Peptide bonds
+B. Hydrogen bonds
+C. Ionic bonds
+D. Glycosidic bonds
+Answer:","[-0.015613105148077011, -4.593738079071045, -5.546863079071045, -7.187488079071045]",0
+153,"Which is the most reliable way to assess for clubbing?
+A. Inspect the nail-bed angle from above
+B. Assessing the fluctuancy of the nail-bed
+C. Schamroth's sign
+D. Inspect the nail-bed angle from the side
+Answer:","[-1.4673813581466675, -1.8423813581466675, -0.8736313581466675, -1.6548813581466675]",3
+154,"The term gene doping refers to:
+A. the use of drugs to modify gene transcription.
+B. the use of genetic manipulation techniques to enhance performance in sport.
+C. the activation or inhibition of genes to mask drug taking by athletes.
+D. the use of drugs to modify the myostatin gene.
+Answer:","[-3.22615122795105, -0.1636512726545334, -2.69490122795105, -3.19490122795105]",1
+155,"Name three of the five main uses of the hand.
+A. Touch, feel, stroke.
+B. Grip, percussion, sensory.
+C. Tap, slap, clap.
+D. Touch, pinch, grasp.
+Answer:","[-2.3988068103790283, -0.24255676567554474, -4.055056571960449, -2.2738068103790283]",1
+156,"Which of the following is true about an abdominal mass?
+A. A pulsatile mass is always due to an aortic aneurysm
+B. An enlarged kidney is dull to percussion
+C. A large mass arising out of the pelvis which disappears following urethral catheterization is caused by an ovarian cyst
+D. An indentible mass is caused by faecal loading of the colon
+Answer:","[-2.940385103225708, -1.065385103225708, -0.956010103225708, -1.549760103225708]",3
+157,"Which of the following is not a category used to classify patients according to the Glasgow Coma Scale?
+A. Eye opening.
+B. Verbal response.
+C. Best motor response.
+D. Pupil response.
+Answer:","[-1.1272437572479248, -1.7522437572479248, -1.1272437572479248, -1.7678687572479248]",3
+158,"Which of these combinations of clinical features is most suggestive of mixed mitral valve disease with a predominance of mitral regurgitation?
+A. Displaced apex beat; soft first heart sound; pan-systolic murmur; short mid-diastolic murmur
+B. Irregularly, irregular pulse; displaced apex beat; ejection systolic murmur; short mid-diastolic murmur
+C. Displaced apex beat; normal first heart sound; pan-systolic murmur; long mid-diastolic murmur
+D. Tapping apex beat; loud first heart sound; pan-systolic murmur; long mid-diastolic murmur
+Answer:","[-1.2490936517715454, -1.4053436517715454, -1.2647186517715454, -1.7022186517715454]",0
+159,"Prior to undergoing a painful procedure, a patient should be informed about what to expect and how their pain will be controlled, as this is associated with:
+A. a reduction in anxiety and perceived pain intensity.
+B. an increased use of analgesia.
+C. a decrease in the frequency of pain-related problems such as nausea and vomiting.
+D. an increased urine output.
+Answer:","[-0.2593955397605896, -2.7750205993652344, -1.8843955993652344, -4.634395599365234]",0
+160,"The conversion of one molecule of glucose to two molecules of pyruvate results in the net formation of:
+A. six molecules of water.
+B. two molecules of ATP.
+C. three molecules of ATP.
+D. thirty-eight molecules of ATP.
+Answer:","[-2.419970989227295, -2.248095989227295, -0.6387209892272949, -1.294970989227295]",1
+161,"The net production of ATP via substrate-level phosphorylation in glycolysis is:
+A. 2 from glucose and 3 from glycogen.
+B. 2 from glucose and 4 from glycogen.
+C. 3 from glucose and 4 from glycogen.
+D. 3 from glucose and 2 from glycogen.
+Answer:","[-0.9077283143997192, -1.0327283143997192, -2.2827281951904297, -2.0014781951904297]",0
+162,"Which of the following is true about rectal bleeding?
+A. A painful digital examination suggests an anal fissure
+B. Bright red blood on the finger usually signifies a caecal lesion
+C. Proctoscopy is of no value in the assessment of rectal bleeding
+D. Rectal cancer is the commonest cause of rectal bleeding
+Answer:","[-0.9788078665733337, -0.9006828665733337, -2.5100579261779785, -2.0256829261779785]",0
+163,"Mutations are errors in DNA that:
+A. are always harmful.
+B. only occur in the presence of carcinogens.
+C. increase tumour growth.
+D. occur spontaneously at a low rate.
+Answer:","[-3.622713088989258, -5.216463088989258, -4.575838088989258, -0.04458797350525856]",3
+164,"When recording peak flow results, within how many litres/minute should the three readings be?
+A. 10 litres per minute of each other.
+B. 20 litres per minute of each other.
+C. 100 litres per minute of each other.
+D. 30 litres per minute of each other.
+Answer:","[-1.1322065591812134, -1.2103315591812134, -2.022831439971924, -1.4134565591812134]",1
+165,"Peak flow meters record:
+A. the lowest rate of air expelled from the lungs through an open mouth.
+B. forced expiratory volume.
+C. forced vital capacity.
+D. the highest rate of air expelled from the lungs through an open mouth.
+Answer:","[-1.8097419738769531, -2.419116973876953, -3.372241973876953, -0.3409920334815979]",3
+166,"Which of the following should patients remember when taking paracetamol?
+A. It can interfere with the effectiveness of other drugs such as Warfarin.
+B. It should only be given on an 'as required' basis.
+C. Patients should carefully check the contents of over-the-counter cold remedies in order to prevent accidental overdose, as such preparations often contain additional paracetamol.
+D. It is contraindicated in patients with pyrexia.
+Answer:","[-1.007790207862854, -2.7265400886535645, -0.632790207862854, -3.4609150886535645]",2
+167,"Which of the following molecules does not form part of DNA?
+A. Purine
+B. Pyrimidine
+C. Deoxyribose
+D. Amino acid
+Answer:","[-4.042553424835205, -4.276928424835205, -4.698803424835205, -0.04255354776978493]",3
+168,"Which of the following is true about jaundice?
+A. Pale stools and dark urine are characteristic of the jaundice of haemalytic anaemia
+B. Bilirubin is used by the liver in the synthesis of red blood cells
+C. Itching may be a sign of obstructive jaundice
+D. Putting a danger of infection sticker on blood samples from an intravenous drug user with jaundice is optional
+Answer:","[-1.9781363010406494, -1.1031363010406494, -0.7281363606452942, -3.1500113010406494]",2
+169,"Which of the following nucleotide bases is not found in RNA?
+A. Thymine
+B. Adenine
+C. Uracil
+D. Guanine
+Answer:","[-0.06508224457502365, -3.783832311630249, -3.658832311630249, -4.33070707321167]",0
+170,"Bronchial breathing is characterized by
+A. Inspiratory component louder and longer with a gap between expiration and inspiration
+B. Expiratory component louder and longer with a gap between inspiration and expiration
+C. Inspiratory component louder and longer with a gap between inspiration and expiration
+D. Expiratory component louder and longer with a gap between expiration and inspiration
+Answer:","[-0.6471410989761353, -1.6002660989761353, -2.2877659797668457, -1.7721410989761353]",1
+171,"Which of the following drugs is most commonly responsible for patients who present with acute confusion?
+A. Heroin (opiates).
+B. Ecstasy.
+C. Alcohol.
+D. Cannabis.
+Answer:","[-0.6229457855224609, -2.122945785522461, -1.435445785522461, -2.294820785522461]",2
+172,"The frontal lobe of the brain's cortex is responsible for which of the following?
+A. The sleep/wake cycle.
+B. The ability to draw shapes.
+C. Understanding others' speech.
+D. Visual perception.
+Answer:","[-2.1581814289093018, -2.4238064289093018, -1.2050564289093018, -0.7050564885139465]",1
+173,"The carpal bones are the small bones of the wrist - name them.
+A. Scaphoid, lunate, triquetral, pisiform, trapezium, trapezoid, capitate, hamate.
+B. Scaphoid, lunar, triquetrium, pisiform, radius, ulna, capitates.
+C. Scaphoid, proximal phalynx, humerus, hamate, capitate.
+D. Scaphoid, radius, ulna, cunniform, trapezius.
+Answer:","[-0.21159382164478302, -2.1178438663482666, -3.3209688663482666, -3.6334688663482666]",0
+174,"The process of translation requires the presence of:
+A. mRNA, tRNA and ribosomes.
+B. mRNA, ribosomes and RNA polymerase.
+C. DNA, mRNA and RNA polymerase.
+D. chromatin, DNA and amino acids.
+Answer:","[-0.05119729042053223, -3.6449472904205322, -4.082447052001953, -5.160572052001953]",0
+175,"What is 'coring'?
+A. A symptom of phlebitis.
+B. Titration of a drug with its desired effect.
+C. The delivery of medication straight into the bloodstream.
+D. When drugs are withdrawn from a sealed vial, fragments of the rubber bung can be cut out by the needle.
+Answer:","[-1.7221628427505493, -2.3784127235412598, -1.7846628427505493, -0.5815378427505493]",3
+176,"What must you ensure before a speaking valve is used?
+A. That the patient is able to swallow properly.
+B. It is seven days after the tracheostomy tube was first inserted.
+C. The cuff is deflated.
+D. The cuff is inflated.
+Answer:","[-0.7982009649276733, -2.220076084136963, -1.4700759649276733, -1.5638259649276733]",2
+177,"Which one of the following statements is true with regard to intravenous drug administration?
+A. IV administration of a drug will delay its action.
+B. IV administration carries low risk of bacteraemia.
+C. IV administration allows titration of a drug with its desired effect.
+D. An intravenous cannula should never be used for both drug and fluid administration.
+Answer:","[-3.0094475746154785, -2.3063225746154785, -0.2906976342201233, -2.3063225746154785]",2
+178,"Which of the following factors can affect enzyme activity?
+A. Temperature.
+B. pH.
+C. The presence of certain metal ions.
+D. All of the above.
+Answer:","[-5.236306190490723, -5.736306190490723, -4.970681190490723, -0.017556030303239822]",3
+179,"For very high force contractions lasting 1-2 seconds, the initial energy source is from:
+A. Glycolysis.
+B. creatine phosphorylation.
+C. phosphocreatine stores.
+D. ATP stores.
+Answer:","[-2.4080581665039062, -1.2830580472946167, -0.8299330472946167, -1.6424330472946167]",3
+180,"A change in blood pressure is detected by the:
+A. baroreceptors.
+B. chemoreceptors.
+C. vasomotor centre.
+D. cardiovascular centre.
+Answer:","[-0.12284502387046814, -2.716594934463501, -3.450969934463501, -4.13847017288208]",0
+181,"Blood clots are responsible for repeatedly blocking a catheter. What should you do?
+A. Call for help.
+B. Inform medical staff.
+C. Inform the patient.
+D. Remove the catheter and recatheterize.
+Answer:","[-0.9740199446678162, -2.489645004272461, -2.833395004272461, -0.7396449446678162]",1
+182,"What is the pH of water?
+A. 3.5
+B. 7
+C. 12
+D. 6.25
+Answer:","[-4.221139907836914, -0.03363989293575287, -4.611764907836914, -5.361764907836914]",1
+183,"How long can a cannula remain in situ?
+A. 24 hours.
+B. 36 hours.
+C. 48 hours.
+D. 96 hours.
+Answer:","[-1.887891173362732, -1.544141173362732, -0.8878911733627319, -1.528516173362732]",3
+184,"Metabolism is determined by the:
+A. size of proteins in the cell.
+B. availability of amino acids.
+C. proteins formed as dictated by the genetic material.
+D. amino acid composition of the ribonucleic acids.
+Answer:","[-2.5611910820007324, -0.5768161416053772, -1.1861910820007324, -2.9674410820007324]",2
+185,"How many chromosomes do all human somatic cells contain?
+A. 3
+B. 20
+C. 23
+D. 46
+Answer:","[-5.292506694793701, -5.011256694793701, -3.573756456375122, -0.04250647872686386]",3
+186,"Under what circumstances would you use antibiotics prior to catheterization?
+A. If the patient has had a catheter in situ for a week.
+B. If the patient does not have urinary tract infection.
+C. If patient has an artificial heart valve.
+D. If the patient requests them.
+Answer:","[-1.1619399785995483, -1.7556899785995483, -1.1306899785995483, -1.6775649785995483]",2
+187,"Which of these features suggest that a pulsation in the neck is arterial?
+A. A waggling earlobe
+B. Positive for hepatojugular reflux
+C. No variation with posture
+D. Pressure in the root of the neck reduces the impulse
+Answer:","[-2.056389331817627, -0.8845142722129822, -2.087639331817627, -1.103264331817627]",2
+188,"The rate limiting enzyme of glycolysis is:
+A. phosphorylase.
+B. hexokinase.
+C. pyruvate dehydrogenase.
+D. phosphofructokinase.
+Answer:","[-2.9136953353881836, -1.9918203353881836, -2.5230703353881836, -0.319945365190506]",3
+189,"Which of the following is true about haemorrhoids?
+A. Bleeding haemorrhoids lead to melaena per rectum (PR)
+B. Pregnancy is a predisposing factor in causing haemorrhoids
+C. Bleeding from first degree haemorrhoids is associated with pain
+D. Second degree haemorrhoids cannot be returned to the anal canal
+Answer:","[-1.394951343536377, -0.7699512839317322, -2.082451343536377, -1.848076343536377]",1
+190,"Selective Androgen Receptor Modulators (SARMs) are:
+A. steroid drugs that act on androgen receptors mimicking the effects of natural steroid hormones.
+B. steroid drugs that act on androgen receptors antagonising the effects of natural steroid hormones.
+C. non-steroid drugs that act on androgen receptors mimicking the effects of natural steroid hormones.
+D. non-steroid drugs that act on androgen receptors inhibiting the effects of natural steroid hormones.
+Answer:","[-0.5163840055465698, -2.4382591247558594, -1.2663840055465698, -3.4382591247558594]",2
+191,"The β-oxidation of a molecule of palmitic acid, CH3(CH2)14CO2H:
+A. yields 8 molecules of acetyl-CoA and some ATP and water.
+B. yields 16 molecules of acetyl-CoA only.
+C. yields carbon dioxide and water only.
+D. does not involve oxygen.
+Answer:","[-0.5442255735397339, -1.2629755735397339, -2.1848506927490234, -3.8254756927490234]",0
+192,"Which products of ADP degradation increase in concentration in the blood during multiple sprint sports?
+A. Ammonia, hypoxanthine and uric acid.
+B. Ammonia, urea and uric acid.
+C. Ammonia, urea and creatinine.
+D. Ammonia, urea and creatine.
+Answer:","[-1.6109709739685059, -1.6109709739685059, -2.423470973968506, -0.6734709739685059]",0
+193,"The optimum position for performing CPR is to position the patient:
+A. in a semi-recumbent posture.
+B. tilted to the left to keep the heart perfused.
+C. flat on a firm surface.
+D. on the floor with the legs raised.
+Answer:","[-0.8009250164031982, -0.9415500164031982, -2.1290500164031982, -3.2228000164031982]",2
+194,"The complete resynthesis of phosphocreatine after very high intensity exercise normally takes:
+A. about 10 seconds.
+B. about 30 seconds.
+C. about 1 minute.
+D. about 4 minutes.
+Answer:","[-1.0038663148880005, -1.0663663148880005, -1.4569913148880005, -2.925741195678711]",3
+195,"What type of joint is the elbow?
+A. Ball and socket joint.
+B. Fused joint.
+C. Synovial hinge joint.
+D. Plain joint.
+Answer:","[-4.085208892822266, -2.9914588928222656, -0.10083381831645966, -3.6008338928222656]",2
+196,"A hypertonic solution is:
+A. a solution that has a higher concentration of solutes than the normal human cell.
+B. a solution that blocks off enteral tubes easily.
+C. a solution that has a lower concentration of solutes than the normal human cell.
+D. a solution with a high fibre content.
+Answer:","[-0.14359630644321442, -3.3623464107513428, -2.3623464107513428, -5.862346172332764]",0
+197,"Which of these is not necessary when examining the jugular venous pulse?
+A. Patient's neck muscles should be relaxed
+B. Timing the pulsation with the radial pulse
+C. Good lighting
+D. Patient lying at 45 degree angle
+Answer:","[-2.462348461151123, -1.8060985803604126, -2.446723461151123, -0.4154735803604126]",1
+198,"The maximum sustainable power:
+A. usually remains constant during a race.
+B. declines with the distance of the race.
+C. is improved by a high fat diet.
+D. is inversely related to muscle glycogen content.
+Answer:","[-2.6543712615966797, -0.20124617218971252, -3.4668712615966797, -2.5606212615966797]",1
+199,"Fast-twitch fibres contain:
+A. a relatively large number of mitochondria and low ATPase activity.
+B. a relatively small number of mitochondria and low ATPase activity.
+C. a relatively small number of mitochondria and high ATPase activity.
+D. a relatively large number of mitochondria and high ATPase activity.
+Answer:","[-1.1365835666656494, -2.0428335666656494, -2.2147085666656494, -0.8240836262702942]",2
+200,"The rate of blood lactate accumulation is determined by:
+A. the rate of muscle lactate production and the rate of muscle lactate efflux.
+B. the rate of anaerobic glycolysis.
+C. the rate of muscle glucose uptake.
+D. the difference between the rate of lactate appearance and the rate of lactate clearance.
+Answer:","[-0.2613268494606018, -3.480076789855957, -3.683201789855957, -1.761326789855957]",3
+201,"The enzymes of glycolysis are located in the:
+A. mitochondrion.
+B. nucleus.
+C. cytoplasm.
+D. lysosomes.
+Answer:","[-2.3822882175445557, -3.6479132175445557, -0.14791320264339447, -4.069787979125977]",2
+202,"The energy released from the breakdown of the high-energy phosphates, ATP and phosphocreatine, can sustain maximal exertion exercise for about:
+A. 1-2 seconds.
+B. 5-10 seconds.
+C. 30-40 seconds.
+D. 50-60 seconds.
+Answer:","[-2.0112056732177734, -0.7768305540084839, -1.3237055540084839, -1.9799555540084839]",1
+203,"Prosthetic groups are:
+A. required by all enzymes in the cell.
+B. loosely bound to enzymes via hydrogen bonds.
+C. sites on the enzyme molecule that permit allosteric modification of enzyme activity.
+D. tightly bound to enzymes and are required for their activity.
+Answer:","[-3.305375576019287, -2.461625576019287, -1.0397506952285767, -0.6491256952285767]",3
+204,"Which of the following is true in peripheral neuropathy?
+A. Sensory loss is demonstrated in a stocking distribution
+B. The tone is increased bilaterally in the legs
+C. Reflexes are very brisk with reinforcement
+D. Weakness is more marked proximally than distally
+Answer:","[-1.0168200731277466, -2.063694953918457, -2.407444953918457, -0.8761950731277466]",0
+205,"Which of the following is true about involuntary movements in the arm?
+A. Alcohol makes the tremor of benign essential tremor worse
+B. Hemiballismus is due to a stroke causing paralysis of the distal half of the arm
+C. A 'milkmaid' grip is sometimes found in dystonia
+D. Writer's cramp is an example of a focal dystonia
+Answer:","[-2.778581380844116, -0.3410813510417938, -1.8723313808441162, -2.684831380844116]",3
+206,"Which of these options is not recognized as a cause of chronic cough?
+A. Gastro-oesophageal reflux disease
+B. Angiotensin Converting Enzyme (ACE) inhibitors
+C. Long-term smoking
+D. Sodium valproate
+Answer:","[-2.7839696407318115, -0.7839696407318115, -2.7683446407318115, -0.8777196407318115]",3
+207,"Which of the following is recommended for cleaning the mouth?
+A. Hydrogen peroxide.
+B. Water.
+C. Lemon and glycerine swabs.
+D. Normal saline.
+Answer:","[-2.070068120956421, -1.288818120956421, -1.491943120956421, -0.9919430613517761]",1
+208,"As a general principle what is the best approach to the use of analgesic drugs following surgery?
+A. Give drugs only 'as required'.
+B. Give drugs regularly with provision for additional 'as required' pain relief for breakthrough pain.
+C. Use long-acting drugs twice daily.
+D. Give only when pain scores are high.
+Answer:","[-3.1596758365631104, -0.15967582166194916, -2.3784258365631104, -4.628425598144531]",1
+209,"Which of the following best describes nociceptive pain?
+A. Pain resulting from actual or potential tissue damage, which causes the release of chemical mediators that stimulate nerve fibres to initiate pain signals to the brain.
+B. Pain resulting from pressure upon a nerve or group of nerves.
+C. A disorder of a specific nerve or group of nerves resulting in the release of abnormal pain signals.
+D. Pain resulting from a disorder of the central nervous system, i.e. following a cerebral vascular accident.
+Answer:","[-0.11327078938484192, -3.1445207595825195, -3.3632707595825195, -3.5976457595825195]",0
+210,"Complete the following: A variation of serial peak flow readings over a two week period are considered diagnostic in . . .
+A. . . . asthma.
+B. . . . COPD.
+C. . . . pneumonia.
+D. . . . tuberculosis.
+Answer:","[-1.6324819326400757, -0.2887319028377533, -3.851231813430786, -3.538731813430786]",0
+211,"Under which circumstances would you not use a catheter valve?
+A. If the patient is post-operative.
+B. If the patient chooses it.
+C. If the patient has bladder sensation.
+D. If urine does not need to be measured.
+Answer:","[-1.7236310243606567, -1.2236310243606567, -1.1923810243606567, -1.5048810243606567]",0
+212,"Which of the following is true of Paget's Disease?
+A. Bowing of a long bone is a characteristic feature
+B. Spinal cord compression is a common complication
+C. Heart failure is not a recognized complication
+D. Pathological fractures are not a feature
+Answer:","[-1.2590758800506592, -0.6028258800506592, -2.462200880050659, -2.540325880050659]",0
+213,"Your first action following confirmation of cardiac arrest is to:
+A. ensure the emergency team/services are called.
+B. give two rescue breaths.
+C. give 30 chest compressions.
+D. check the notes to see if the patient has a DNAR order.
+Answer:","[-1.9181174039840698, -0.7306174039840698, -1.0899924039840698, -3.4493675231933594]",0
+214,"What is an urgent reason for catheterizing a patient?
+A. Acute urinary retention.
+B. Urinary tract infection.
+C. Incontinence.
+D. Because they asked.
+Answer:","[-0.2873670756816864, -1.9592421054840088, -2.443617105484009, -4.02174186706543]",0
+215,"Which of the following is true?
+A. Increasing the protein intake above 3 grams per kg body mass per day will stimulate muscle growth and increase strength.
+B. Creatine supplements can increase muscle strength and power.
+C. Amino acid supplements can increase muscle strength and power.
+D. Muscle damage is induced by shortening contractions.
+Answer:","[-1.129388451576233, -0.6137634515762329, -3.1137633323669434, -2.4731383323669434]",1
+216,"Who has legal responsibility for a patient's care during hospital admission, stay, and discharge?
+A. The named nurse.
+B. The named consultant.
+C. The ward manager.
+D. The GP.
+Answer:","[-1.722875952720642, -1.051000952720642, -0.8322509527206421, -3.4416260719299316]",1
+217,"Endurance training increases the muscle's capacity to:
+A. contract faster.
+B. break down phosphocreatine.
+C. burn fat and carbohydrate.
+D. generate energy anaerobically.
+Answer:","[-3.087401866912842, -1.5561518669128418, -0.5717769265174866, -1.7436518669128418]",2
+218,"An action potential arriving at the motor endplate causes release of:
+A. acetylcholine which traverses the neuromuscular junction.
+B. sodium ions which binds to sodium receptors on the muscle membrane.
+C. calcium ions which initiate an action potential along the muscle fibre.
+D. noradrenaline which increases muscle metabolic activity.
+Answer:","[-0.23751690983772278, -2.5656418800354004, -2.2375168800354004, -3.6437668800354004]",0
+219,"Your patient has diabetes. Why is this important?
+A. These patients are more likely to bleed.
+B. These patients are more likely to get urinary tract infections if their blood sugar is unstable.
+C. These patients are more likely to have clear urine.
+D. These patients are less likely to have catheter encrustation.
+Answer:","[-2.8398361206054688, -0.1367112100124359, -3.6679611206054688, -3.2304611206054688]",1
+220,"What is meant by the term 'passive movements'?
+A. Movement with resistance, stretching at end of range.
+B. Movement without resistance, stretching at end of range.
+C. Movement with resistance, stopping at end of range.
+D. Movement without resistance, stopping at end of range.
+Answer:","[-2.869596481323242, -0.13522157073020935, -3.572721481323242, -3.228971481323242]",3
+221,"What is a tracheostomy?
+A. An opening in the anterior wall of the trachea above the cricoid cartilage.
+B. An opening in the anterior wall of the trachea below the cricoid cartilage.
+C. An opening in the anterior chest wall.
+D. An opening in the posterior wall of the trachea below the cricoid cartilage.
+Answer:","[-1.0976529121398926, -0.7226528525352478, -3.2695279121398926, -1.9570279121398926]",1
+222,"Which of the following is true of haematemesis?
+A. A low blood pressure (<90mmHg systolic) and a tachycardia (>100/min) are worrying features
+B. A pulse rate of 80/min in a patient taking Bisoprolol is reassuring
+C. Abdominal pain is always present
+D. An alcohol history is not essential
+Answer:","[-0.39888331294059753, -1.66450834274292, -2.86763334274292, -2.63325834274292]",0
+223,"Which of the following is true of rheumatoid arthritis?
+A. Rheumatoid factor is present in 25% of rheumatoid cases
+B. It is an example of an oligoarthropathy
+C. Anaemia is a common finding
+D. Heberden's nodes are a feature
+Answer:","[-2.078087091445923, -0.8280871510505676, -1.5155870914459229, -1.5624620914459229]",2
+224,"Why should careful consideration be given to providing people aged over 65 with information sources that are internet based?
+A. They may have difficulty reading the screen.
+B. Less than 30% of people over 65 years have access to the internet.
+C. The internet is aimed at younger people.
+D. They may not be able to type.
+Answer:","[-2.3364453315734863, -0.28957030177116394, -2.3989453315734863, -2.8520703315734863]",1
+225,"Which of the following is true about the carpal tunnel syndrome?
+A. It can be caused by rheumatoid arthritis
+B. It is caused by compression of the ulna nerve
+C. It causes pain and tingling in the medial three and half digits
+D. Paraesthesia is worse during the day
+Answer:","[-1.9096546173095703, -0.3471546173095703, -2.1752796173095703, -3.6127796173095703]",0
+226,"How many CO2 and ATP molecules are formed during one complete turn of the tricarboxylic acid cycle (Krebs' cycle)?
+A. 2CO2 and 2ATP
+B. 2CO2 and 16ATP
+C. 2CO2 and 12ATP
+D. 2CO2 and 1ATP
+Answer:","[-2.1202497482299805, -0.88587486743927, -0.90149986743927, -2.8858747482299805]",3
+227,"Which potential complication of IV therapy is described thus: 'Leakage of vesicant (irritant) medication or fluid into surrounding tissues, causing tissue damage'?
+A. Extravasation.
+B. Phlebitis.
+C. Inflammation.
+D. Infiltration.
+Answer:","[-0.2430853694677353, -2.7743353843688965, -3.4930853843688965, -2.1180853843688965]",0
+228,"Which of the following is present in saliva and has an antibacterial action?
+A. Lysozyme.
+B. Amylase.
+C. Sodium chloride.
+D. Mucus.
+Answer:","[-0.047832805663347244, -3.782207727432251, -4.36033296585083, -4.68845796585083]",0
+229,"The genome is:
+A. the number of chromosomes found in the somatic cells of an organism.
+B. the entire DNA sequence of an organism.
+C. the entire list of proteins that an organism is capable of producing.
+D. the DNA sequence of an entire chromosome.
+Answer:","[-4.147951126098633, -0.03857627883553505, -4.382326126098633, -4.804201126098633]",1
+230,"Alterations in which neurotransmitters in the brain by pharmacological agents has been shown to influence fatigue development?
+A. Acetyl choline and noradrenaline.
+B. Dopamine and acetyl choline.
+C. Glutamate and serotonin.
+D. Dopamine and serotonin.
+Answer:","[-2.1135764122009277, -1.4104514122009277, -1.8167014122009277, -0.7542014122009277]",3
+231,"In all-out exercise such as sprinting the first fibre types to fatigue are the:
+A. Type I fibres.
+B. Type Ia fibres.
+C. Type IIa fibres.
+D. Type IIX fibres.
+Answer:","[-1.173837423324585, -1.064462423324585, -1.376962423324585, -2.392587423324585]",3
+232,"The main fate of lactate that leaves muscle and enters the circulation is:
+A. conversion to urea in the liver.
+B. conversion to glucose in the heart.
+C. excretion via the kidneys.
+D. uptake and oxidation by other tissues.
+Answer:","[-1.1315056085586548, -3.1315054893493652, -1.2252556085586548, -1.0846306085586548]",3
+233,"The most rapid method to resynthesize ATP during exercise is through:
+A. glycolysis.
+B. phosphocreatine breakdown.
+C. tricarboxylic acid cycle (Krebs' cycle).
+D. glycogenolysis.
+Answer:","[-2.3334035873413086, -0.2552785873413086, -2.4115285873413086, -3.3177785873413086]",1
+234,"Which of the following is true in a sensory assessment of the arm?
+A. It is acceptable to test pain with a venepuncture needle
+B. Proprioception is appreciated via the same tracts as light touch
+C. It is best to test vibration sense with a 256 Hz tuning fork
+D. Impulses for pain travel principally up the dorsal columns
+Answer:","[-2.309446096420288, -0.7000711560249329, -1.918821096420288, -1.371946096420288]",1
+235,"The blood glucose concentration during 80-90 minutes of intermittent high intensity exercise:
+A. frequently rises by 1 - 3 mM.
+B. remains relatively unchanged.
+C. frequently falls by 1 - 3 mM.
+D. falls to hypoglycaemic levels.
+Answer:","[-0.7934473752975464, -1.3871973752975464, -1.3090723752975464, -3.699697494506836]",0
+236,"One of the most common reasons for stoma formation is:
+A. irritable bowel syndrome.
+B. haemorrhoids.
+C. carcinoma.
+D. bladder instability.
+Answer:","[-1.6299642324447632, -0.5362142324447632, -3.3487143516540527, -1.7080892324447632]",2
+237,"A surgical support can be used for:
+A. prolapsed stomas.
+B. high output stomas.
+C. herniation around the stoma.
+D. retraction of the stoma.
+Answer:","[-1.9773802757263184, -1.7742552757263184, -0.6180052757263184, -1.9148802757263184]",2
+238,"What size of catheter bag may be used at night?
+A. 350ml.
+B. 500ml.
+C. 1L.
+D. 2L.
+Answer:","[-1.5798485279083252, -1.0017235279083252, -1.2673485279083252, -1.9704735279083252]",3
+239,"Anaerobic metabolism refers to the generation of ATP:
+A. without the involvement of ADP.
+B. without the use of glycogen.
+C. without the use of oxygen.
+D. in the absence of available oxygen.
+Answer:","[-3.889385938644409, -4.014386177062988, -1.0456359386444092, -0.4987609386444092]",2
+240,"Approximately how many kJ of energy are expended if an athlete's steady-rate oxygen uptake averages 3.0 l/min for 5 minutes of exercise?
+A. 60 kJ
+B. 150 kJ
+C. 300 kJ
+D. 500 kJ
+Answer:","[-2.476330280303955, -0.6482052206993103, -1.163830280303955, -2.616955280303955]",2
+241,"A patient has been on the operating table for four hours. How long may it take for any pressure damage to be visible?
+A. 12 hours.
+B. 72 hours.
+C. 24 hours.
+D. 5 days.
+Answer:","[-1.4423062801361084, -0.8173063397407532, -1.3485562801361084, -2.8954312801361084]",1
+242,"Eccrine and apocrine glands are both types of:
+A. sweat glands.
+B. salivary glands.
+C. chemoreceptors.
+D. tear ducts.
+Answer:","[-0.0498834066092968, -3.5342583656311035, -4.7686333656311035, -4.6436333656311035]",0
+243,"Which of the following is true of the assessment of power in the arms?
+A. Grade 3/5 (MRC scale) represents movement of the arm only when gravity is eliminated
+B. Flexion at the elbow is produced by the triceps muscle
+C. The root value of shoulder abduction is C5
+D. Grade 1/5 power represents no movement or muscle contraction
+Answer:","[-0.9233399629592896, -1.1264649629592896, -2.47021484375, -1.6577149629592896]",2
+244,"Two of the following are evident - pain at IV site, erythema, and swelling. What stage on the phlebitis scale is this and what should you do?
+A. Stage 1 - observe cannula.
+B. Stage 2 - re-site cannula.
+C. Stage 3 - re-site cannula and consider treatment.
+D. Stage 0 - do nothing.
+Answer:","[-2.4305176734924316, -0.7117677330970764, -0.9305177330970764, -3.9773926734924316]",1
+245,"Which hormone is primarily responsible for fluid regulation?
+A. Antidiuretic hormone.
+B. Insulin.
+C. Adrenaline.
+D. Testosterone.
+Answer:","[-0.052181147038936615, -3.5521812438964844, -4.380306243896484, -4.833431243896484]",0
+246,"The low intake of carbohydrate in the diet:
+A. does not influence exercise performance in events lasting less than 10 minutes.
+B. affects the resting muscle pH.
+C. may impair high intensity exercise performance.
+D. results in greater reliance on muscle glycogen during exercise.
+Answer:","[-2.2438886165618896, -1.4626386165618896, -0.7751386761665344, -1.6188886165618896]",2
+247,"Phophocreatine resynthesis during recovery from exercise is inhibited by:
+A. an excess of creatine.
+B. hyperventilation.
+C. an excess of oxygen.
+D. a lack of oxygen.
+Answer:","[-1.2542048692703247, -1.6448298692703247, -2.472954750061035, -0.8323298692703247]",3
+248,"The transcription of DNA to a molecule of messenger RNA occurs:
+A. on the ribosomes.
+B. in the cytosol.
+C. in the nucleus.
+D. only during cell division.
+Answer:","[-3.484445810317993, -4.062570571899414, -0.06257080286741257, -4.531320571899414]",2
+249,"Oedema is the presence of:
+A. excessive intravascular fluid.
+B. excessive extravascular fluid.
+C. excessive intracranial fluid.
+D. excessive necrotic cells.
+Answer:","[-0.9840208888053894, -0.4996458888053894, -4.671520709991455, -4.780895709991455]",1
+250,"Why should the short-acting bronchodilator be taken first?
+A. It works to dilate the airways quickly, allowing better deposition of other medications.
+B. They are colour-coded.
+C. It is warmer than the others.
+D. It is less moist than the others.
+Answer:","[-0.05623933672904968, -3.712489366531372, -4.071864128112793, -4.462489128112793]",0
+251,"Which of the following is true about an intention tremor?
+A. It is worse at rest
+B. It is caused by Parkinson's Disease
+C. It is indicative of a cerebellar lesion
+D. Dyscalculia is a common association
+Answer:","[-0.782852828502655, -1.7828528881072998, -1.1891028881072998, -2.8141028881073]",2
+252,"Glucose is transported into the muscle cell:
+A. via protein transporters called GLUT4.
+B. only in the presence of insulin.
+C. via hexokinase.
+D. via monocarbylic acid transporters.
+Answer:","[-0.24323885142803192, -2.258863925933838, -3.290113925933838, -2.633863925933838]",0
+253,"Oxygen is used:
+A. in glycolysis.
+B. in the conversion of fatty acids to acetyl CoA.
+C. in the tricarboxylic acid cycle (Krebs' cycle).
+D. in glycogenolysis.
+Answer:","[-2.2331416606903076, -1.3581416606903076, -0.9050166010856628, -1.4831416606903076]",1
+254,"Measuring the blood pressure in an arm that is above the level of the heart will:
+A. accurately estimate the blood pressure.
+B. overestimate the blood pressure.
+C. cause an auscultatory gap.
+D. underestimate the blood pressure.
+Answer:","[-2.0435187816619873, -0.3872688114643097, -2.6060187816619873, -2.1685187816619873]",3
+255,"When you are taking a musculoskeletal history which of the following is true?
+A. Drugs may be implicated in the causation of gout
+B. A history of diarrhoea is not relevant
+C. Difficulty rising from a chair is diagnostic of polymyalgic rheumatica
+D. Joint stiffness of 5 minutes duration suggests an arthropathy
+Answer:","[-0.4477843940258026, -3.307159423828125, -3.166534423828125, -1.275909423828125]",0
+256,"Why are male patients advised to take their own electric razor to hospital?
+A. For patient comfort.
+B. To make hospital as familiar as possible.
+C. To minimize risk of cross-infection.
+D. To allow shaving at a time convenient to the patient.
+Answer:","[-3.868840217590332, -3.134465217590332, -0.08759018033742905, -4.103215217590332]",2
+257,"Which organ secretes insulin?
+A. The gastric parietal cells.
+B. The pancreas.
+C. The walls of the large intestine.
+D. The autonomic nervous system.
+Answer:","[-4.278520584106445, -0.028520651161670685, -4.637895584106445, -5.762895584106445]",1
+258,"When teaching a patient inhaler technique, how will you ensure that a large proportion of the drug reaches the lower airways?
+A. Ask them to take lots of small, quick breaths in before using the inhaler.
+B. Ask them to breathe normally when using the inhaler.
+C. Ask them to perform the procedure as quickly as they can.
+D. Ask them to hold their breath at the end of the inspiration on using the inhaler.
+Answer:","[-0.7454028725624084, -1.2141528129577637, -2.0110278129577637, -2.3860278129577637]",3
+259,"Why should a patient stand or sit as upright as possible when recording a peak flow rate?
+A. To ensure best lung expansion and accuracy and consistency of readings.
+B. This is the most comfortable position to perform any breathing test.
+C. The counter on the meter will not move if the patient is lying down.
+D. To ensure that their technique can be observed easily.
+Answer:","[-0.05509611964225769, -3.58634614944458, -4.00822114944458, -5.08634614944458]",0
+260,"Why might a patient need a tracheostomy?
+A. To repair vocal cords after paralysis.
+B. To aid swallowing.
+C. As an aid to weaning patients from a ventilator.
+D. Prior to neck surgery.
+Answer:","[-3.192469596862793, -1.911219596862793, -0.39559465646743774, -2.004969596862793]",2
+261,"In general, the higher the intensity of exercise, the greater the proportional contribution of:
+A. aerobic energy production.
+B. anaerobic energy production.
+C. the TCA cycle (Krebs' cycle) to the production of ATP.
+D. the electron transfer chain to the production of ATP.
+Answer:","[-2.2346599102020264, -0.18778491020202637, -3.5159099102020264, -3.4534099102020264]",1
+262,"What is the second commonest hospital acquired infection?
+A. Urinary infection.
+B. Wound infection.
+C. Upper respiratory tract infection.
+D. Ventilator-associated pneumonia.
+Answer:","[-2.044821262359619, -1.5760712623596191, -2.810446262359619, -0.5135712027549744]",3
+263,"Phosphocreatine in the muscle cell is found in:
+A. the mitochondria.
+B. all subcellular compartments.
+C. the sarcolemma.
+D. the cytoplasm.
+Answer:","[-2.2336769104003906, -1.905551791191101, -0.9836767911911011, -0.9993017911911011]",3
+264,"The patient's self-report of pain is important because health care staff:
+A. can overestimate the intensity of the patient's pain.
+B. underestimate the intensity of the patient's pain.
+C. do not possess an objective way of assessing pain.
+D. can use the information to prescribe and administer the least possible amount of pain relief.
+Answer:","[-1.9962849617004395, -2.1369099617004395, -0.5900349020957947, -1.6681599617004395]",2

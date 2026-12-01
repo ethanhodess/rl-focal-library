@@ -1,0 +1,1297 @@
+idx,question,prediction,label
+0,"The weight of an aspirin tablet is 300 milligrams according to the bottle label. An FDA investigator weighs a simple random sample of seven tablets, obtains weights of 299, 300, 305, 302, 299, 301, and 303, and runs a hypothesis test of the manufacturer's claim. Which of the following gives the P-value of this test?
+A. P(t > 1.54) with df = 6
+B. 2P(t > 1.54) with df = 6
+C. P(t > 1.54) with df = 7
+D. 2P(t > 1.54) with df = 7
+Answer:","[-1.2292249202728271, -0.8542249202728271, -2.104224920272827, -1.8542249202728271]",B
+1,"The waiting times for a new roller coaster ride are normally distributed with a mean of 35 minutes and a standard deviation of 10 minutes. If there are 150,000 riders the first summer, which of the following is the shortest time interval associated with 100,000 riders?
+A. 0 to 31.7 minutes
+B. 31.7 to 39.3 minutes
+C. 25.3 to 44.7 minutes
+D. 25.3 to 35 minutes
+Answer:","[-1.9469555616378784, -0.8219555616378784, -1.5719555616378784, -1.5719555616378784]",C
+2,"All of the following statements are true for all discrete random variables except for which one?
+A. The possible outcomes must all be numerical.
+B. The possible outcomes must be mutually exclusive.
+C. The mean (expected value) always equals the sum of the products obtained by multiplying each value by its corresponding probability.
+D. Approximately 95% of the outcomes will be within two standard deviations of the mean.
+Answer:","[-3.7952945232391357, -4.545294761657715, -4.670294761657715, -0.045294590294361115]",D
+3,"Which of the following is a true statement about hypothesis testing?
+A. If there is sufficient evidence to reject a null hypothesis at the 10% level, then there is sufficient evidence to reject it at the 5% level.
+B. Whether to use a one- or a two-sided test is typically decided after the data are gathered.
+C. If a hypothesis test is conducted at the 1% level, there is a 1% chance of rejecting the null hypothesis.
+D. The power of a test concerns its ability to detect an alternative hypothesis.
+Answer:","[-4.403610706329346, -4.778610706329346, -5.153610706329346, -0.02861078456044197]",D
+4,"An outlier is an observation that
+A. is seen more frequently than the other observations in the data set
+B. is seen less frequently than the other observations in the data set
+C. is always smaller than the other observations in the data set
+D. is significantly different from the other observations in the data set
+Answer:","[-5.389327526092529, -5.514327526092529, -5.764327526092529, -0.014327628538012505]",D
+5,"The principal of a school is interested in estimating the average income per family of her students. She selects a random sample of students and collects information about their family income. A 95 percent confidence interval computed from this data for the mean income per family is ($35,095, $45,005). Which of the following provides the best interpretation of this confidence interval?
+A. 95 percent of the students in her school are from families whose income is between $35,095 and $45,005.
+B. There is a 95% probability that the families of all the students in this school have an income of between $35,095 and $45,005.
+C. If we were to take another sample of the same size and compute a 95 percent confidence interval, we would have a 95% chance of getting the interval ($35,095, $45,005).
+D. There is a 95% probability that the mean income per family in the school is between $35,095 and $45,005.
+Answer:","[-5.766487121582031, -5.766487121582031, -4.891487121582031, -0.016487307846546173]",D
+6,"Researchers are conducting an experiment using a significance level of 0.05. The null hypothesis is, in fact, false. If they modify their experiment to use twice as many experimental units for each treatment, which of the following would be true?
+A. The probability of a Type I error and the probability of a Type II error would both decrease.
+B. The probability of a Type I error and the power would both increase.
+C. The probability of a Type II error and the power would both increase.
+D. The probability of a Type I error would stay the same and the power would increase.
+Answer:","[-5.178418159484863, -4.428418159484863, -3.4284181594848633, -0.053418222814798355]",D
+7,"The mean height of adult men is 70 inches, with a standard deviation of four inches. The mean height of adult women is 66 inches, with a standard deviation of three inches. Between a man with a height of 74 inches and a woman with a height of 70 inches, who is more unusually tall within his or her respective sex?
+A. It cannot be determined, because the mean heights for the two groups are different.
+B. It cannot be determined, because the standard deviations of the heights for the two groups are different.
+C. The man, because he is 74 inches tall and the woman is only 70 inches tall.
+D. The woman, because her height is 1.33 standard deviations above the mean height of all women, whereas the man’s height is only one standard deviation above the mean height of all men.
+Answer:","[-4.546670913696289, -4.046670913696289, -4.171670913696289, -0.0466710589826107]",D
+8,"Which of the following is not true about t-distributions?
+A. There are different t-distributions for different values of df (degrees of freedom).
+B. t-distributions are bell-shaped and symmetric.
+C. t-distributions always have mean 0 and standard deviation 1.
+D. t-distributions are more spread out than the normal distribution.
+Answer:","[-4.3032941818237305, -4.3032941818237305, -0.5532941818237305, -0.9282941818237305]",C
+9,"To study the effect of alcohol on reaction time, subjects were randomly selected and given three beers to consume. Their reaction time to a simple stimulus was measured before and after drinking the alcohol. Which of the following is a correct statement?
+A. This study was an observational study.
+B. Lack of blocking makes this a poorly designed study.
+C. The placebo effect is irrelevant in this type of study.
+D. This study was an experiment in which the subjects were used as their own controls.
+Answer:","[-5.651561260223389, -4.901561260223389, -4.276561260223389, -0.026561323553323746]",D
+10,"Which of these statements correctly explains bias?
+A. It describes a process that creates estimates that are too high on average or too low on average.
+B. It describes a process that results in a sample that does not represent the population.
+C. It describes a lack of randomization in the sampling process.
+D. It describes a sample that is not representative of the population.
+Answer:","[-0.032992810010910034, -5.157992839813232, -6.157992839813232, -3.7829928398132324]",A
+11,"A company that produces facial tissues continually monitors tissue strength. If the mean strength from sample data drops below a specified level, the production process is halted and the machinery inspected. Which of the following would result from a Type I error?
+A. Halting the production process when sufficient customer complaints are received.
+B. Halting the production process when the tissue strength is below specifications.
+C. Halting the production process when the tissue strength is within specifications.
+D. Allowing the production process to continue when the tissue strength is below specifications.
+Answer:","[-6.884337902069092, -5.884337902069092, -0.009338035248219967, -5.509337902069092]",C
+12,"The longevity of people living in a certain locality has a standard deviation of 14 years. What is the mean longevity if 30% of the people live longer than 75 years? Assume a normal distribution for life spans.
+A. 75 - 0.30(14)
+B. 75 + 0.30(14)
+C. 75 - 0.4756(14)
+D. 75 - 0.5244(14)
+Answer:","[-1.9845311641693115, -1.8595311641693115, -1.1095311641693115, -0.9845311641693115]",D
+13,"Changing from a 90% confidence interval estimate for a population proportion to a 99% confidence interval estimate, with all other things being equal,
+A. increases the interval size by 9%.
+B. decreases the interval size by 9%.
+C. increases the interval size by 57%.
+D. decreases the interval size by 57%.
+Answer:","[-4.400143623352051, -5.525143623352051, -0.025143854320049286, -5.025143623352051]",C
+14,"Which of the following is a binomial random variable?
+A. The number of tosses before a ""5"" appears when tossing a fair die.
+B. The number of points a hockey team receives in 10 games, where two points are awarded for wins, one point for ties, and no points for losses.
+C. The number of hearts out of five cards randomly drawn from a deck of 52 cards, without replacement.
+D. The number of motorists not wearing seat belts in a random sample of five drivers.
+Answer:","[-5.899147033691406, -5.649147033691406, -4.149147033691406, -0.02414698526263237]",D
+15,"If all the other variables remain constant, which of the following will increase the power of a hypothesis test? I.Increasing the sample size. II.Increasing the significance level. III.Increasing the probability of a Type II error.
+A. I only
+B. II only
+C. III only
+D. I and II
+Answer:","[-0.45344895124435425, -4.20344877243042, -5.45344877243042, -1.078449010848999]",D
+16,"Which of the following statements is (are) true? I. In order to use a χ2 procedure, the expected value for each cell of a one- or two-way table must be at least 5. II. In order to use χ2 procedures, you must have at least 2 degrees of freedom. III. In a 4 × 2 two-way table, the number of degrees of freedom is 3.
+A. I only
+B. I and III only
+C. I and II only
+D. III only
+Answer:","[-2.918170213699341, -1.6681702136993408, -0.9181702136993408, -1.0431702136993408]",B
+17,"Suppose two events, E and F, have nonzero probabilities p and q, respectively. Which of the following is impossible?
+A. p + q > 1
+B. p - q < 0
+C. p /q > 1
+D. E and F are both independent and mutually exclusive.
+Answer:","[-2.364034414291382, -5.739034175872803, -4.864034175872803, -0.11403433233499527]",D
+18,"The probability that there will be an accident on Highway 48 each day depends on the weather. If the weather is dry that day, there is a 0.2% chance of an accident on Highway 48; if the weather is wet that day, there is a 1.0% chance of an accident. Today, the weather station announced that there is a 20% chance of the weather being wet. What is the probability that there will be an accident on Highway 48 today?
+A. 0.0004
+B. 0.0016
+C. 0.002
+D. 0.0036
+Answer:","[-3.17557430267334, -0.4255741834640503, -2.42557430267334, -1.5505741834640503]",D
+19,"The binomial distribution is an appropriate model for which of the following?
+A. The number of minutes in an hour for which the Dow-Jones average is above its beginning average for the day.
+B. The number of cities among the 10 largest in New York State for which the weather is cloudy for most of a given day.
+C. The number of drivers wearing seat belts if 10 consecutive drivers are stopped at a police roadblock.
+D. None of the above.
+Answer:","[-4.446047306060791, -2.571047306060791, -0.19604739546775818, -2.446047306060791]",D
+20,"Data were collected on two variables X and Y and a least squares regression line was fitted to the data. The estimated equation for this data is y = –2.29 + 1.70x. One point has x = 5, y = 6. What is the residual for this point?
+A. 7.91
+B. 6.21
+C. 0.21
+D. –0.21
+Answer:","[-3.6418466567993164, -3.3918466567993164, -1.7668465375900269, -0.26684653759002686]",D
+21,"Which of these explains why t should be used instead of z for inference procedures for means.
+A. The Central Limit Theorem applies to proportions but not means.
+B. We use z for proportions because proportions are approximately normal. Means are not.
+C. We use z for proportions because the sampling distribution of sample proportions is approximately normal, but that is not the case for the sampling distribution of sample means.
+D. When using the sample standard deviation to estimate the population standard deviation, more variability is introduced into the sampling distribution of the statistic.
+Answer:","[-5.786325931549072, -4.911325931549072, -3.786325693130493, -0.03632577881217003]",D
+22,"Which of the following is least likely to reduce bias in a sample survey?
+A. Following up with those who did not respond to the survey the first time
+B. Asking questions in a neutral manner to avoid influencing the responses
+C. Using stratified random sampling rather than simple random sampling
+D. Selecting samples randomly
+Answer:","[-2.7476868629455566, -3.7476868629455566, -0.12268686294555664, -3.6226868629455566]",C
+23,"For their first exam, students in an AP Statistics class studied an average of 4 hours with a standard deviation of 1 hour. Almost everyone did poorly on the exam, and so for the second exam every student studied 10 hours. What is the correlation between the numbers of hours students studied for each exam?
+A. -1
+B. 0
+C. 0.4
+D. 1
+Answer:","[-1.4020565748214722, -0.7770565748214722, -2.7770566940307617, -1.5270565748214722]",B
+24,"The appraised values of houses in a city have a mean of $125,000 with a standard deviation of $23,000. Because of a new teachers' contract, the school district needs an extra 10% in funds compared to the previous year. To raise this additional money, the city instructs the assessment office to raise all appraised house values by $5,000. What will be the new standard deviation of the appraised values of houses in the city?
+A. $23,000
+B. $25,300
+C. $28,000
+D. $30,300
+Answer:","[-0.05947854742407799, -3.684478521347046, -4.309478759765625, -4.059478759765625]",A
+25,"A large company has offices in two locations, one in New Jersey and one in Utah. The mean salary of office assistants in the New Jersey office is $28,500. The mean salary of office assistants in the Utah office is $22,500. The New Jersey office has 128 office assistants and the Utah office has 32 office assistants. What is the mean salary paid to the office assistants in this company?
+A. $22,500 
+B. $23,700 
+C. $25,500 
+D. $27,300 
+Answer:","[-2.391866683959961, -0.7668665647506714, -1.2668665647506714, -1.8918665647506714]",D
+26,"Which of the following is a false statement about simple random samples?
+A. A sample must be reasonably large to be properly considered a simple random sample.
+B. Inspection of a sample will give no indication of whether or not it is a simple random sample.
+C. Attributes of a simple random sample may be very different from attributes of the population.
+D. Every element of the population has an equal chance of being picked.
+Answer:","[-0.2961846590042114, -2.546184539794922, -1.9211846590042114, -3.546184539794922]",A
+27,"A telephone executive instructs an associate to contact 104 customers using their service to obtain their opinions in regard to an idea for a new pricing package. The associate notes the number of customers whose names begin with A and uses a random number table to pick four of these names. She then proceeds to use the same procedure for each letter of the alphabet and combines the 4 × 26 = 104 results into a group to be contacted. Which of the following is a correct conclusion?
+A. Her procedure makes use of chance.
+B. Her procedure results in a simple random sample.
+C. Each customer has an equal probability of being included in the survey.
+D. Her procedure introduces bias through sampling error.
+Answer:","[-0.33826181292533875, -2.838261842727661, -1.7132618427276611, -3.088261842727661]",A
+28,"A company has a choice of three investment schemes. Option I gives a sure $25,000 return on investment. Option II gives a 50% chance of returning $50,000 and a 50% chance of returning $10,000. Option III gives a 5% chance of returning $100,000 and a 95% chance of returning nothing. Which option should the company choose?
+A. Option II if it wants to maximize expected return
+B. Option I if it needs at least $20,000 to pay off an overdue loan
+C. Option III if it needs at least $80,000 to pay off an overdue loan
+D. All of the above answers are correct.
+Answer:","[-3.912874937057495, -5.037875175476074, -4.912875175476074, -0.03787500038743019]",D
+29,"A one-sided test of a hypothesis about a population mean, based on a sample of size 14, yields a P-value of 0.075. Which of the following best describes the range of tvalues that would have given this P-value?
+A. 1.345 < t< 1.761
+B. 1.356 < t< 1.782
+C. 1.771 < t< 2.160
+D. 1.350 < t< 1.771
+Answer:","[-1.7171038389205933, -1.3421038389205933, -2.092103958129883, -0.8421038389205933]",D
+30,"The president of an online music streaming service whose customers pay a fee wants to gather additional information about customers who have joined in the past 12 months. The company plans to send out an e-mail survey to a sample of current customers with a link that gives participants a month of streaming service for free once the survey has been completed. They know that musical tastes vary by geographical region. Which of the following sample plans would produce the most representative sample of its customers?
+A. Choose all of the customers who joined in the last month.
+B. Make a list of all the customers who joined in the last 12 months and choose a random sample of customers on this list.
+C. From the list of all customers who joined in the last 12 months, classify customers by the state in which they live, then choose 10 customers from each state.
+D. From the list of all customers who joined in the last 12 months, classify customers by the state in which they live, then choose 3% of the customers from each state.
+Answer:","[-5.243222713470459, -0.618222713470459, -2.493222713470459, -0.993222713470459]",D
+31,"You need to construct a 94% confidence interval for a population proportion. What is the upper critical value of z to be used in constructing this interval?
+A. 0.9699
+B. 1.96
+C. 1.555
+D. 1.88
+Answer:","[-3.1939444541931152, -2.1939444541931152, -0.69394451379776, -1.0689444541931152]",D
+32,"A local school has seven math teachers and seven English teachers. When comparing their mean salaries, which of the following is most appropriate?
+A. A two-sample z-test of population means
+B. A two-sample t-test of population means
+C. A one-sample z-test on a set of differences
+D. None of the above are appropriate.
+Answer:","[-2.125737190246582, -0.8757370710372925, -2.000737190246582, -1.1257370710372925]",D
+33,"A small kiosk at the Atlanta airport carries souvenirs in the price range of $3.99 to $29.99, with a mean price of $14.75. The airport authorities decide to increase the rent charged for a kiosk by 5 percent. To make up for the increased rent, the kiosk owner decides to increase the prices of all items by 50 cents. As a result, which of the following will happen?
+A. The mean price and the range of prices will increase by 50 cents.
+B. The mean price will remain the same, but the range of prices will increase by 50 cents.
+C. The mean price and the standard deviation of prices will increase by 50 cents.
+D. The mean price will increase by 50 cents, but the standard deviation of prices will remain the same.
+Answer:","[-0.9660999774932861, -2.841099977493286, -1.3410999774932861, -1.2160999774932861]",D
+34,"The director of a local food bank asks for data on all donations given during the month of November. Of the 100 checks received, the average donation is $155 with a standard deviation of $32. Which of the following is the most appropriate statement?
+A. This November, the average donation is $155.
+B. 50% of all donations this November are more than $155.
+C. We are 95% confident that the average donation in November is between about $91 and $219.
+D. We are 95% confident that the average donation in November is between about $149 and $161.
+Answer:","[-0.2044939547777176, -4.579493999481201, -3.079493999481201, -2.079493999481201]",A
+35,"Which of the following describe/s the central limit theorem? I. The mean of the sampling distribution of x-is the same as the mean of the population. II. The standard deviation of the sampling distribution of x-is the same as the standard deviation of x- divided by the square root of the sample size. III. If the sample size is large, the shape of the sampling distribution of x- is approximately normal.
+A. I only
+B. I & II only
+C. II only
+D. III only
+Answer:","[-1.9818480014801025, -2.1068480014801025, -3.4818480014801025, -0.35684794187545776]",D
+36,"A large city was interested in annexing part of the surrounding county. In a survey conducted by the local newspaper, 58 percent of respondents said they were against the annexation. During the actual vote, not all eligible voters voted, but 56 percent of the respondents voted against the annexation. Which of the following best describes the difference in the percentages obtained from the newspaper poll and the vote itself?
+A. It is an example of nonresponse bias, the systematic tendency of individuals with particular characteristics to refuse to answer a survey question.
+B. It is the systematic difference between a statistic and parameter caused by the nonrandom selection of surveyed persons.
+C. It is the difference between the same statistics computed from two different samples.
+D. It is the difference between the statistic and the truth due to use of a random sample.
+Answer:","[-1.352071762084961, -1.852071762084961, -0.6020717024803162, -3.352071762084961]",C
+37,"After receiving several complaints from his customers about the store being closed on Sundays, a storekeeper decided to conduct a survey. He randomly selected 100 female customers and 120 male customers, and asked them, ""Are you interested in shopping at this store on Sundays?"" He counted the number of customers answering ""yes"" and constructed a 95 percent confidence interval for the difference by subtracting the proportions of female from the proportion of male customers in favor of shopping on Sundays. The resulting interval was (–0.23, –0.18). Which of the following is a correct interpretation of the interval?
+A. We are 95 percent confident that the proportion of women interested in shopping on Sundays exceeds the proportion of men interested in shopping on Sundays.
+B. We are 95 percent confident that the proportion of men interested in shopping on Sundays exceeds the proportion of women interested in shopping on Sundays.
+C. We are 95 percent confident that the proportion of women interested in shopping on Sundays is equal to the proportion of men interested in shopping on Sundays.
+D. Because the interval contains negative values, it is invalid and should not be interpreted.
+Answer:","[-2.4974918365478516, -0.12249176949262619, -4.247491836547852, -4.122491836547852]",A
+38,"Which of the following is the primary difference between an experiment and an observational study?
+A. Experiments are only conducted on human subjects; observational studies can be conducted on nonhuman subjects.
+B. In an experiment, the researcher manipulates some variable to observe its effect on a response variable; in an observational study, he or she simply observes and records the observations.
+C. Experiments must use randomized treatment and control groups; observational studies also use treatment and control groups, but they do not need to be randomized.
+D. Experiments must be double-blind; observational studies do not need to be.
+Answer:","[-7.010115146636963, -0.010115312412381172, -5.135115146636963, -6.385115146636963]",A
+39,"Random variable X is normally distributed, with a mean of 25 and a standard deviation of 4. Which of the following is the approximate interquartile range for this distribution?
+A. 25.00 – 22.30 = 2.70
+B. 27.70 – 22.30 = 5.40
+C. 27.70 ÷ 22.30 = 1.24
+D. 2.00(4.00) = 8.00
+Answer:","[-4.33308219909668, -0.20808233320713043, -4.45808219909668, -1.8330823183059692]",B
+40,"Which of the following statements about any two events A and B is true?
+A. P(A ∪ B) implies events A and B are independent.
+B. P(A ∪ B) = 1 implies events A and B are mutually exclusive.
+C. P(A ∩ B) = 0 implies events A and B are independent.
+D. P(A ∩ B) = 0 implies events A and B are mutually exclusive.
+Answer:","[-6.4298176765441895, -3.4298174381256104, -4.0548176765441895, -0.05481753125786781]",D
+41,"A company has 400 employees. Their mean income is $20,500, and the standard deviation of their incomes is $3,750. The distribution of incomes is normally distributed. How many of the 400 employees do you expect to have an income of between $13,000 and $28,000?
+A. 50
+B. 100
+C. 200
+D. 390
+Answer:","[-3.8658862113952637, -2.2408862113952637, -0.6158863306045532, -1.1158863306045532]",D
+42,"As reported on CNN, in a May 1999 national poll 43% of high school students expressed fear about going to school. Which of the following best describes what is meant by the poll having a margin of error of 5%?
+A. It is likely that the true proportion of high school students afraid to go to school is between 38% and 48%.
+B. Five percent of the students refused to participate in the poll.
+C. Between 38% and 48% of those surveyed expressed fear about going to school.
+D. There is a 0.05 probability that the 43% result is in error.
+Answer:","[-0.05120408535003662, -4.676204204559326, -3.676204204559326, -4.301204204559326]",A
+43,"Suppose you wish to compare the AP Statistics exam results for the male and female students taking AP Statistics at your high school. Which is the most appropriate technique for gathering the needed data?
+A. Census
+B. Sample survey
+C. Experiment
+D. Observational study
+Answer:","[-0.09314225614070892, -3.21814227104187, -4.468142032623291, -3.34314227104187]",A
+44,"In one study half of a class were instructed to watch exactly 1 hour of television per day, the other half were told to watch 5 hours per day, and then their class grades were compared. In a second study students in a class responded to a questionnaire asking about their television usage and their class grades.
+A. The first study was an experiment without a control group, while the second was an observational study.
+B. The first study was an observational study, while the second was a controlled experiment.
+C. Both studies were controlled experiments.
+D. Both studies were observational studies.
+Answer:","[-1.2370764017105103, -0.9870764017105103, -3.1120762825012207, -1.2370764017105103]",A
+45,"In a high school of 1650 students, 132 have personal investments in the stock market. To estimate the total stock investment by students in this school, two plans are proposed. Plan I would sample 30 students at random, find a confidence interval estimate of their average investment, and then multiply both ends of this interval by 1650 to get an interval estimate of the total investment. Plan II would sample 30 students at random from among the 132 who have investments in the market, find a confidence interval estimate of their average investment, and then multiply both ends of this interval by 132 to get an interval estimate of the total investment. Which is the better plan for estimating the total stock market investment by students in this school?
+A. Plan I
+B. Plan II
+C. Both plans use random samples and so will produce equivalent results.
+D. Neither plan will give an accurate estimate.
+Answer:","[-0.7039699554443359, -0.8289699554443359, -4.078969955444336, -3.078969955444336]",B
+46,"Sampling error occurs
+A. when interviewers make mistakes resulting in bias.
+B. because a sample statistic is used to estimate a population parameter.
+C. when interviewers use judgment instead of random choice in picking the sample.
+D. when samples are too small.
+Answer:","[-4.920040130615234, -0.04503992199897766, -4.295040130615234, -3.9200398921966553]",B
+47,"The regression analysis of question 20 indicated that ""R-sq = 98.1%."" Which of the following is (are) true? I. There is a strong positive linear relationship between the explanatory and response variables. II. There is a strong negative linear relationship between the explanatory and response variables. III. About 98% of the variation in the response variable can be explained by the regression on the explanatory variable.
+A. I and III only
+B. I or II only
+C. I or II (but not both) and III
+D. II and III only
+Answer:","[-0.9029620885848999, -4.1529622077941895, -0.6529620885848999, -2.9029622077941895]",C
+48,"In a clinic, 50 patients with sleep disorders are randomly assigned to one of two different groups. Patients in one group are given medication before bedtime. Patients in the other group are given blindfolds and played soft music at bedtime. Each patient is attached to a machine that records breathing patterns. From the patterns, it is possible to determine if the patient is awake or asleep. The data will be used to decide which method is more effective in helping patients with sleep disorders. Which of the following statements is correct in the context of this experiment?
+A. It is not possible for this experiment to be single-blind or double-blind, because human subjects are involved.
+B. This is only a single-blind experiment because the experimenters did not include a control group that received neither medication nor a blindfold and soft music.
+C. This is only a single-blind experiment because patients will know which treatment they are receiving, although the examining doctor might not.
+D. This is a double-blind experiment because the experimenters could prevent both groups of patients from knowing what sort of treatment the other group is receiving.
+Answer:","[-3.358447790145874, -4.108447551727295, -0.48344773054122925, -1.108447790145874]",C
+49,"A study was conducted to test a new style of keyboard in preventing repetitive stress disorders. Volunteers who have had problems with such injuries were randomly assigned to use either a traditional keyboard or the new design. A significance test was conducted with the alternative hypothesis that a smaller proportion of those using the new keyboard will suffer injuries than those using the traditional keyboard. The resulting P-value was 0.07. Which is a correct interpretation of this P-value?
+A. The null hypothesis should be rejected.
+B. The null hypothesis should be accepted.
+C. There is a 7% chance that the null hypothesis is correct.
+D. There is a 7% chance of getting a difference between the two groups at least as large as the observed difference if the new keyboard is really no better at preventing injuries.
+Answer:","[-6.140685081481934, -5.140685081481934, -5.140685081481934, -0.01568528078496456]",D
+50,"A college admissions officer is interested in comparing the SAT math scores of high school applicants who have and have not taken AP Statistics. She randomly pulls the files of five applicants who took AP Statistics and five applicants who did not, and proceeds to run a t-test to compare the mean SAT math scores of the two groups. Which of the following is a necessary assumption?
+A. The population variances from each group are known.
+B. The population variances from each group are unknown.
+C. The population variances from the two groups are equal.
+D. The population of SAT scores from each group is normally distributed.
+Answer:","[-4.455816745758057, -3.2058167457580566, -0.5808168649673462, -0.9558168649673462]",D
+51,"Given that P(E) = 0.32, P(F) = 0.15, and P(E ∩ F) = 0.048, which of the following is a correct conclusion?
+A. The events E and F are both independent and mutually exclusive.
+B. The events E and F are neither independent nor mutually exclusive.
+C. The events E and F are mutually exclusive but not independent.
+D. The events E and F are independent but not mutually exclusive.
+Answer:","[-5.772594451904297, -2.1475942134857178, -4.147594451904297, -0.14759431779384613]",D
+52,"A medical research team tests for tumor reduction in a sample of patients using three different dosages of an experimental cancer drug. Which of the following is true?
+A. There are three explanatory variables and one response variable.
+B. There is one explanatory variable with three levels of response.
+C. Tumor reduction is the only explanatory variable, but there are three response variables corresponding to the different dosages.
+D. There are three levels of a single explanatory variable.
+Answer:","[-4.004452705383301, -2.379452705383301, -4.754452705383301, -0.12945282459259033]",D
+53,"A department store at a large mall claims that over 60 percent of the mall’s visitors shop at that store. Let p = the proportion of the mall’s visitors who shop at the store. Which of the following pairs of hypotheses should be used to support this claim?
+A. H0: p ≤ 0.60 and Ha: p > 0.60
+B. H0: p = 0.60 and Ha: p 0.60
+C. H0: p = 0.60 and Ha: p < 0.60
+D. H0: p > 0.60 and Ha: p 0.60
+Answer:","[-0.4424334168434143, -1.5674333572387695, -2.4424333572387695, -2.8174333572387695]",A
+54,"Which of the following can affect the value of the correlation r?
+A. A change in measurement units
+B. A change in which variable is called x and which is called y
+C. Adding the same constant to all values of the x-variable
+D. None of the above can affect the r value.
+Answer:","[-1.7158602476119995, -0.5908602476119995, -2.965860366821289, -1.5908602476119995]",D
+55,"In general, how does tripling the sample size change the confidence interval size?
+A. It triples the interval size.
+B. It divides the interval size by 3.
+C. It multiples the interval size by 1.732.
+D. It divides the interval size by 1.732.
+Answer:","[-5.98045539855957, -0.8554551601409912, -3.730455160140991, -0.6054551601409912]",D
+56,"Suppose the correlation between two variables is r = 0.19. What is the new correlation if 0.23 is added to all values of the x-variable, every value of the y-variable is doubled, and the two variables are interchanged?
+A. 0.19
+B. 0.42
+C. 0.84
+D. -0.19
+Answer:","[-1.298754334449768, -2.0487542152404785, -2.5487542152404785, -0.6737543344497681]",A
+57,"Students in AP Statistics class were timed in seconds while solving a series of mathematical brainteasers. One student's time had a standardized score of z = 2.40. If the times are all changed to minutes, what will then be the student's standardized score?
+A. z = 0.04
+B. z = 0.4
+C. z = 1.80
+D. z = 2.40
+Answer:","[-1.541013240814209, -2.041013240814209, -2.666013240814209, -0.541013240814209]",D
+58,"An experiment was designed to test the effects of three different types of paint on the durability of wooden toys. Because boys and girls tend to play differently with toys, a randomly selected group of children was divided into two groups by sex. Which of the following statements about this experiment is true?
+A. There are three types of paint and two sex groups, giving a total of six treatment combinations in this experiment.
+B. Type of paint is a blocking factor.
+C. Sex is a blocking factor.
+D. This is a completely randomized design.
+Answer:","[-3.984868049621582, -3.109868049621582, -0.10986808687448502, -3.234868049621582]",C
+59,"Suppose there is a correlation of r = 0.9 between number of hours per day students study and GPAs. Which of the following is a reasonable conclusion?
+A. 90% of students who study receive high grades.
+B. 90% of students who receive high grades study a lot.
+C. 90% of the variation in GPAs can be explained by variation in number of study hours per day.
+D. 81% of the variation in GPAs can be explained by variation in number of study hours per day.
+Answer:","[-5.04888916015625, -4.92388916015625, -1.423889398574829, -0.2988893389701843]",D
+60,"Estrella wants to become a paramedic and takes a screening exam. Scores on the exam have been approximately normally distributed over the years it has been given. The exam is normed with a mean of 80 and a standard deviation of 9. Only those who score in the top 15% on the test are invited back for further evaluation. Estrella received a 90 on the test. What was her percentile rank on the test, and did she qualify for further evaluation?
+A. 13.35; she didn't qualify.
+B. 54.38; she didn't qualify.
+C. 86.65; she qualified.
+D. 84.38; she didn't qualify.
+Answer:","[-2.6616597175598145, -2.7866597175598145, -0.286659836769104, -2.1616597175598145]",C
+61,"To test whether extensive exercise lowers the resting heart rate, a study is performed by randomly selecting half of a group of volunteers to exercise 1 hour each morning, while the rest are instructed to perform no exercise. Is this study an experiment or an observational study?
+A. An experiment with a control group and blinding
+B. An experiment with blocking
+C. An observational study with comparison and randomization
+D. None of the above
+Answer:","[-0.37429165840148926, -2.8742916584014893, -2.8742916584014893, -1.6242916584014893]",D
+62,"Both over-the-counter niacin and the prescription drug Lipitor are known to lower blood cholesterol levels. In one double-blind study Lipitor outperformed niacin. The 95% confidence interval estimate of the difference in mean cholesterol level lowering was (18, 41). Which of the following is a reasonable conclusion?
+A. Niacin lowers cholesterol an average of 18 points, while Lipitor lowers cholesterol an average of 41 points.
+B. There is a 0.95 probability that Lipitor will outperform niacin in lowering the cholesterol level of any given individual.
+C. There is a 0.95 probability that Lipitor will outperform niacin by at least 23 points in lowering the cholesterol level of any given individual.
+D. None of the above.
+Answer:","[-4.9165358543396, -5.0415358543396, -4.6665358543396, -0.041535813361406326]",D
+63,"Fifty oranges of one variety were selected at random and weighed. A 95 percent confidence interval computed from the sample weights to estimate the mean weight of oranges of this variety is (7.58, 8.72) ounces. Which of the following statements is true with respect to the confidence level used?
+A. In repeated samplings of the same size, 95 percent of the intervals constructed will contain the true mean weight of the oranges of this variety.
+B. In repeated samplings of the same size, 95 percent of the intervals constructed will contain the sampled mean weight of the oranges.
+C. Ninety-five percent of the oranges in this sample weigh between 7.58 and 8.72 ounces.
+D. Ninety-five percent of the oranges of this variety weigh between 7.58 and 8.72 ounces.
+Answer:","[-0.025542277842760086, -4.650542259216309, -5.400542259216309, -4.650542259216309]",A
+64,"There are two games involving flipping a fair coin. In the first game you win a prize if you can throw between 45% and 55% heads. In the second game you win if you can throw more than 80% heads. For each game would you rather flip the coin 30 times or 300 times?
+A. 30 times for each game
+B. 300 times for each game
+C. 30 times for the first game and 300 times for the second
+D. 300 times for the first game and 30 times for the second
+Answer:","[-2.993872880935669, -2.868872880935669, -0.24387294054031372, -2.243872880935669]",D
+65,"A company is interested in comparing the mean sales revenue per salesperson at two different locations. The manager takes a random sample of 10 salespeople from each location independently and records the sales revenue generated by each person during the last four weeks. He decides to use a t-test to compare the mean sales revenue at the two locations. Which of the following assumptions is necessary for the validity of the t-test?
+A. The population standard deviations at both locations are equal.
+B. The population standard deviations at both locations are not equal.
+C. The population standard deviations at both locations are known.
+D. The population of the sales records at each location is normally distributed.
+Answer:","[-0.7141499519348145, -3.3391499519348145, -3.2141499519348145, -0.8391499519348145]",D
+66,"Suppose you did 10 independent tests of the form H0: μ = 25 versus Ha: μ < 25, each at the α = 0.05 significance level. What is the probability of committing a Type I error and incorrectly rejecting a true H0 with at least one of the 10 tests?
+A. 0.05
+B. 0.40
+C. 0.50
+D. 0.60
+Answer:","[-3.2807345390319824, -0.5307345986366272, -2.4057345390319824, -1.2807345390319824]",B
+67,"Suppose that 60% of a particular electronic part last over 3 years, while 70% last less than 6 years. Assuming a normal distribution, what are the mean and standard deviation with regard to length of life of these parts?
+A. μ = 3.677, σ = 3.561
+B. μ = 3.977, σ = 3.861
+C. μ = 4.177, σ = 3.561
+D. μ = 4.377, σ = 3.261
+Answer:","[-1.5935076475143433, -1.5935076475143433, -0.8435076475143433, -1.8435076475143433]",B
+68,"A psychologist believes that positive rewards for proper behavior are more effective than punishment for bad behavior in promoting good behavior in children. A scale of ""proper behavior"" is developed. μ1= the ""proper behavior"" rating for children receiving positive rewards, and μ2= the ""proper behavior"" rating for children receiving punishment. If H0: μ1− μ2= 0, which of the following is the proper statement of HA?
+A. HA: μ1− μ2> 0
+B. HA: μ1− μ2< 0
+C. HA: μ1− μ2≠ 0
+D. Any of the above is an acceptable alternative to the given null.
+Answer:","[-3.279369354248047, -4.529369354248047, -1.6543693542480469, -0.2793693542480469]",A
+69,"A confidence interval estimate is determined from the monthly grocery expenditures in a random sample of n families. Which of the following will result in a smaller margin of error? I. A smaller confidence level. II. A smaller sample standard deviation. III. A smaller sample size
+A. II only
+B. I and II
+C. I and III
+D. II and III
+Answer:","[-3.6026484966278076, -3.2276484966278076, -3.7276484966278076, -0.10264860838651657]",B
+70,"Which of the following is not important in the design of experiments?
+A. Control of confounding variables
+B. Randomization in assigning subjects to different treatments
+C. Use of a confounding variable to control the placebo effect
+D. Replication of the experiment using sufficient numbers of subjects
+Answer:","[-5.63723087310791, -5.76223087310791, -0.012230636551976204, -5.51223087310791]",C
+71,"Which of the following is a correct statement?
+A. The probability of a Type II error does not depend on the probability of a Type I error.
+B. In conducting a hypothesis test, it is possible to simultaneously make both a Type I and a Type II error.
+C. A Type II error will result if one incorrectly assumes the data are normally distributed.
+D. When you choose a significance level α, you're setting the probability of a Type I error to exactly α.
+Answer:","[-0.1508764773607254, -4.275876522064209, -5.025876522064209, -2.150876522064209]",D
+72,"Define a new measurement as the difference between the 60th and 40th percentile scores in a population. This measurement will give information concerning
+A. central tendency.
+B. variability.
+C. symmetry.
+D. skewness.
+Answer:","[-3.7746241092681885, -0.14962418377399445, -3.1496241092681885, -2.6496241092681885]",B
+73,"Which of the following is notrequired in a binomial setting?
+A. Each trial is considered either a success or a failure.
+B. Each trial is independent.
+C. The value of the random variable of interest is the number of trials until the first success occurs.
+D. There is a fixed number of trials.
+Answer:","[-6.633846759796143, -6.883846759796143, -0.008846613578498363, -5.508846759796143]",C
+74,"A publisher used standard boxes for shipping books. The mean weight of books packed per box is 25 pounds, with a standard deviation of two pounds. The mean weight of the boxes is one pound, with a standard deviation of 0.15 pounds. The mean weight of the packing material used per box is two pounds, with a standard deviation of 0.25 pounds. What is the standard deviation of the weights of the packed boxes?
+A. 28.000 pounds
+B. 5.290 pounds
+C. 4.085 pounds
+D. 2.021 pounds
+Answer:","[-2.8743181228637695, -1.624318242073059, -0.8743182420730591, -1.124318242073059]",D
+75,"A group of scientists wanted to estimate the proportion of geese returning to the same site for the next breeding season. Suppose they decided to increase the sample size from 200 to 2,000. How will this affect the distribution of the sample proportion?
+A. The distribution of the sample proportion will be more spread out.
+B. The distribution of the sample proportion will be less spread out.
+C. The spread of the distribution of the sample proportion will remain unaffected.
+D. The distribution of the sample proportion will more closely resemble the binomial distribution.
+Answer:","[-5.024784088134766, -0.02478388138115406, -4.399784088134766, -5.649784088134766]",B
+76,"A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?
+A. 2.4%
+B. 8.0%
+C. 64.0%
+D. 90.4%
+Answer:","[-1.4383883476257324, -0.9383883476257324, -2.8133883476257324, -1.1883883476257324]",D
+77,"Players in the National Football League weigh, on average, about 248 pounds with a standard deviation of about 47 pounds. If four players are to be selected at random, the expected value of the random variable W, the total combined weight of the four players, is 992 pounds. The standard deviation of Wis approximately
+A. 47 pounds
+B. 67 pounds
+C. 94 pounds
+D. 141 pounds
+Answer:","[-3.7424468994140625, -1.117447018623352, -0.867447018623352, -1.492447018623352]",C
+78,"""A hypothesis test yields a P-value of 0.20."" Which of the following best describes what is meant by this statement?
+A. The probability of getting a finding at least as extreme as that obtained by chance alone if the null hypothesis is true is 0.20.
+B. The probability of getting a finding as extreme as that obtained by chance alone from repeated random sampling is 0.20.
+C. The probability is 0.20 that our finding is significant.
+D. The probability of getting this finding is 0.20.
+Answer:","[-0.05485228821635246, -3.679852247238159, -4.804852485656738, -4.054852485656738]",A
+79,"Which of the following is not true with regard to contingency tables for chi-square tests for independence?
+A. The categories are not numerical for either variable.
+B. Observed frequencies should be whole numbers.
+C. Expected frequencies should be whole numbers.
+D. Expected frequencies in each cell should be at least 5, and to achieve this, one sometimes combines categories for one or the other or both of the variables.
+Answer:","[-6.163475036621094, -4.288475036621094, -0.038474880158901215, -3.9134747982025146]",C
+80,"The observed times (in minutes) it takes a runner to complete a marathon are normally distributed. The z-score for his running time this week is –2. Which one of the following statements is a correct interpretation of his z-score?
+A. This week his time was two minutes lower than his time last week.
+B. This week his time was two minutes lower than his best time ever.
+C. This week his time was two minutes lower than his average time.
+D. This week his time was two standard deviations lower than his average time.
+Answer:","[-6.149288177490234, -6.149288177490234, -4.024288177490234, -0.024288242682814598]",D
+81,"The mean Law School Aptitude Test (LSAT) score for applicants to a particular law school is 650 with a standard deviation of 45. Suppose that only applicants with scores above 700 are considered. What percentage of the applicants considered have scores below 740? (Assume the scores are normally distributed.)
+A. 13.3%
+B. 17.1%
+C. 82.9%
+D. 86.7%
+Answer:","[-1.6875076293945312, -0.9375076293945312, -1.5625076293945312, -1.5625076293945312]",C
+82,"On the same test, Mary and Pam scored at the 64th and 56th percentiles, respectively. Which of the following is a true statement?
+A. Mary scored eight more points than Pam.
+B. Mary's score is 8% higher than Pam's.
+C. Eight percent of those who took the test scored between Pam and Mary.
+D. Thirty-six people scored higher than both Mary and Pam.
+Answer:","[-4.193976402282715, -3.693976402282715, -0.19397635757923126, -2.068976402282715]",C
+83,"A study looked at medical records of about 23,000 patients, mostly in Asia. They found that patients who drank at least three cups of green tea per day had a much lower incidence of depression. In an American newspaper article about this study, which of the following statements should not be made?
+A. It is possible that people who drink green tea also tend to have healthier lifestyles than those who don't.
+B. It is possible that people who drink green tea also tend to have a more positive outlook on life than those who don't.
+C. Because this is observational data, the association between drinking green tea and a lower incidence of depression is not an indication of a causal relationship.
+D. People who want to avoid depression should consider drinking green tea on a daily basis.
+Answer:","[-5.636775016784668, -5.511775016784668, -6.011775016784668, -0.011775036342442036]",D
+84,"A researcher planning a survey of school principals in a particular state has lists of the school principals employed in each of the 125 school districts. The procedure is to obtain a random sample of principals from each of the districts rather than grouping all the lists together and obtaining a sample from the entire group. Which of the following is a correct conclusion?
+A. This is a simple random sample obtained in an easier and less costly manner than procedures involving sampling from the entire population of principals.
+B. This is a cluster sample in which the population was divided into heterogeneous groups called clusters.
+C. This is an example of systematic sampling, which gives a reasonable sample as long as the original order of the list is not related to the variables under consideration.
+D. This is a stratified sample, which may give comparative information that a simple random sample wouldn't give.
+Answer:","[-4.862848281860352, -2.3628480434417725, -5.737848281860352, -0.11284811794757843]",D
+85,"In an experiment, the control group should receive
+A. treatment opposite that given the experimental group.
+B. the same treatment given the experimental group without knowing they are receiving the treatment.
+C. a procedure identical to that given the experimental group except for receiving the treatment under examination.
+D. a procedure identical to that given the experimental group except for a random decision on receiving the treatment under examination.
+Answer:","[-4.839087963104248, -4.214087963104248, -0.33908817172050476, -1.3390882015228271]",C
+86,"Tina’s science fair project was to estimate the mean amount of chemicals in her city’s water supply. At first, she had decided to use a random sample of 15 observations. But her teacher asked her to take 35 observations. The mean and standard deviation from 35 observations turned out to be approximately the same as those from 15 observations. Is there any advantage in using 35 observations instead of 15 observations?
+A. There is no advantage. Because the mean and the standard deviation are about the same, the confidence interval computed using 35 observations should be approximately the same as that computed using 15 observations.
+B. There is no advantage. In fact, the 20 extra observations will increase the likelihood of error.
+C. There is no advantage. Because she took 35 observations instead of 15 observations, the confidence interval using 35 observations will be wider than that using 15 observations.
+D. There is some advantage. Because she took 35 observations instead of 15 observations, the confidence interval using 35 observations will be narrower than that using 15 observations.
+Answer:","[-6.507574081420898, -6.882574081420898, -5.757574081420898, -0.007574055343866348]",D
+87,"The total cholesterol level in a large population of people is strongly skewed right with a mean of 210 mg/dL and a standard deviation of 15 mg/dL. If random samples of size 16 are repeatedly drawn from this population, which of the following appropriately describes the sampling distribution of these sample means?
+A. The shape is unknown with a mean of 210 and a standard deviation of 15.
+B. The shape is somewhat skewed right with a mean of 210 and a standard deviation of 3.75.
+C. The shape is approximately normal with a mean of 210 and a standard deviation of 15.
+D. The shape is approximately normal with a mean of 210 and a standard deviation of 3.75.
+Answer:","[-5.800606727600098, -3.3006067276000977, -4.925606727600098, -0.05060669407248497]",B
+88,"An experiment is conducted in which the response variable is the average gain in participants' performance in the long jump. A two-sample t-test with a 5% level of significance will be used to analyze the results. If all else is kept the same, which of the following descriptions of a possible change in procedure is true?
+A. Change from equal size treatment groups to very different size treatment groups would increase the power of the test.
+B. Change from a 5% significance level to a 1% significance level would increase the power of the test.
+C. Taking more careful measurements to reduce variability in the response would increase the power of the test.
+D. Increasing the sample size would reduce the probability of a Type I error.
+Answer:","[-5.539702892303467, -3.789702892303467, -0.03970278427004814, -4.539702892303467]",C
+89,"An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: μ = 1.25 and the alternative hypothesis Ha: μ ≠ 1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?
+A. A warranted halt in production to adjust the machinery
+B. An unnecessary stoppage of the production process
+C. Continued production of wrong size ball bearings
+D. Continued production of proper size ball bearings
+Answer:","[-3.9988794326782227, -1.3738794326782227, -0.49887949228286743, -2.1238794326782227]",C
+90,"We are interested in the proportion p of people who are unemployed in a large city. Eight percent of a simple random sample of 500 people are unemployed. What is the midpoint for a 95% confidence interval estimate of p?
+A. 0.012
+B. 0.025
+C. 0.475
+D. None of the above.
+Answer:","[-2.8753790855407715, -1.125378966331482, -1.125378966331482, -1.250378966331482]",D
+91,"An insurance company wishes to study the number of years drivers in a large city go between automobile accidents. They plan to obtain and analyze the data from a sample of drivers. Which of the following is a true statement?
+A. A reasonable time-and-cost-saving procedure would be to use systematic sampling on an available list of all AAA (Automobile Association of America) members in the city.
+B. A reasonable time-and-cost-saving procedure would be to randomly choose families and include all drivers in each of these families in the sample.
+C. To determine the mean number of years between accidents, randomness in choosing a sample of drivers is not important as long as the sample size is very large.
+D. None of the above are true statements.
+Answer:","[-2.3966684341430664, -1.521668553352356, -4.271668434143066, -0.39666855335235596]",D
+92,"Which of the following is the central limit theorem?
+A. No matter how the population is distributed, as the sample size increases, the mean of the sample means becomes closer to the mean of the population.
+B. No matter how the population is distributed, as the sample size increases, the standard deviation of the sample means becomes closer to the standard deviation of the population divided by the square root of the sample size.
+C. If the population is normally distributed, then as the sample size increases, the sampling distribution of the sample mean becomes closer to a normal distribution.
+D. The central limit theorem refers to something else.
+Answer:","[-1.2006304264068604, -0.9506304264068604, -2.0756304264068604, -1.7006304264068604]",D
+93,"A manufacturer of ready-bake cake mixes is interested in designing an experiment to test the effects of four different temperature levels (300, 325, 350, and 375F), two different types of pans (glass and metal), and three different types of ovens (gas, electric, and microwave) on the texture of its cakes, in all combinations. Which of the following below is the best description of the design of the necessary experiment?
+A. A completely randomized design with nine treatment groups
+B. A completely randomized design with 24 treatment groups
+C. A randomized block design, blocked on temperature, with six treatment groups
+D. A randomized block design, blocked on type of pan, with 12 treatment groups
+Answer:","[-0.8247966766357422, -0.9497966766357422, -3.074796676635742, -2.074796676635742]",B
+94,"A study is made to determine whether more hours of academic studying leads to higher point scoring by basketball players. In surveying 50 basketball players, it is noted that the 25 who claim to study the most hours have a higher point average than the 25 who study less. Based on this study, the coach begins requiring the players to spend more time studying. Which of the following is a correct statement?
+A. While this study may have its faults, it still does prove causation.
+B. There could well be a confounding variable responsible for the seeming relationship.
+C. While this is a controlled experiment, the conclusion of the coach is not justified.
+D. To get the athletes to study more, it would be more meaningful to have them put in more practice time on the court to boost their point averages, as higher point averages seem to be associated with more study time.
+Answer:","[-4.810031414031982, -0.060031261295080185, -3.5600311756134033, -3.9350311756134033]",B
+95,"Biologists around the world have increased efforts at conservation. Monitoring wildlife populations is important so that appropriate management efforts can be implemented, but such monitoring is often difficult. One study found a cheap and easy way to estimate the number of nesting sites of terns (a type of seabird) by monitoring the number of calls heard per minute. More calls happen when there are more birds, as one would expect. In fact, it turned out that the number of calls explained 71% of the variation in the abundance of nests between breeding sites. Which of the following statements is correct about the correlation between the number of calls and the abundance of nests?
+A. The correlation coefficient is -0.71.
+B. The correlation coefficient is 0.71.
+C. The correlation coefficient is -0.84.
+D. The correlation coefficient is 0.84.
+Answer:","[-4.66660737991333, -0.4166075885295868, -2.916607618331909, -1.2916076183319092]",D
+96,"A company has 1000 employees evenly distributed throughout five assembly plants. A sample of 30 employees is to be chosen as follows. Each of the five managers will be asked to place the 200 time cards of their respective employees in a bag, shake them up, and randomly draw out six names. The six names from each plant will be put together to make up the sample. Will this method result in a simple random sample of the 1000 employees?
+A. Yes, because every employee has the same chance of being selected.
+B. Yes, because every plant is equally represented.
+C. Yes, because this is an example of stratified sampling, which is a special case of simple random sampling.
+D. No, because not every group of 30 employees has the same chance of being selected.
+Answer:","[-3.2338175773620605, -3.6088175773620605, -3.3588175773620605, -0.10881752520799637]",D
+97,"A doctor hopes that a new surgery technique will shorten the recovery time compared to the standard technique. To test this, he designed an experiment in which patients who required this type of surgery were randomly assigned to the standard technique or the new technique. Then the mean recovery time for each treatment group was compared. Assuming conditions for inference were met, which analysis should be used?
+A. A t-test for a mean.
+B. A t-test for a difference in means.
+C. A z-test for a mean.
+D. A z-test for a difference in means.
+Answer:","[-3.694568634033203, -0.06956856697797775, -4.444568634033203, -3.569568634033203]",B
+98,"A researcher plans a study to examine long-term confidence in the U.S. economy among the adult population. She obtains a simple random sample of 30 adults as they leave a Wall Street office building one weekday afternoon. All but two of the adults agree to participate in the survey. Which of the following conclusions is correct?
+A. Proper use of chance as evidenced by the simple random sample makes this a well-designed survey.
+B. The high response rate makes this a well-designed survey.
+C. Selection bias makes this a poorly designed survey.
+D. A voluntary response study like this gives too much emphasis to persons with strong opinions.
+Answer:","[-4.918406963348389, -4.793406963348389, -0.04340692237019539, -3.6684069633483887]",C
+99,"To study the effect of music on piecework output at a clothing manufacturer, two experimental treatments are planned: day-long classical music for one group versus day-long light rock music for another. Which one of the following groups would serve best as a control for this study?
+A. A third group for which no music is played
+B. A third group that randomly hears either classical or light rock music each day
+C. A third group that hears day-long R & B music
+D. A third group that hears classical music every morning and light rock every afternoon
+Answer:","[-0.03741118684411049, -4.162411212921143, -5.162411212921143, -4.287411212921143]",A
+100,"During the years 1886 through 2000 there were an average of 8.7 tropical cyclones per year, of which an average of 5.1 became hurricanes. Assuming that the probability of any cyclone becoming a hurricane is independent of what happens to any other cyclone, if there are five cyclones in one year, what is the probability that at least three become hurricanes?
+A. 0.313
+B. 0.345
+C. 0.586
+D. 0.658
+Answer:","[-0.9688883423805237, -1.218888282775879, -1.718888282775879, -1.968888282775879]",D
+101,"A chi-squared test of independence is to be performed on a 3 × 4 contingency table. How many degrees of freedom does this test have?
+A. 6
+B. 8
+C. 10
+D. 11
+Answer:","[-2.29672908782959, -1.1717290878295898, -0.9217291474342346, -1.6717290878295898]",A
+102,"At a large hospital, the durations of emergency room visits, from check-in to discharge, are approximately normally distributed with a mean of 167 minutes and a standard deviation of 76 minutes. Which interval, to the nearest minute, contains the middle 80% of durations?
+A. 15 minutes to 319 minutes
+B. 53 minutes to 281 minutes
+C. 70 minutes to 264 minutes
+D. 91 minutes to 243 minutes
+Answer:","[-3.464327812194824, -1.2143278121948242, -0.7143278121948242, -1.7143278121948242]",C
+103,"The relation between studying time (in hours) and grade on a final exam (0-100) in a random sample of students in math class was found to be Grade = 50.25 + 10.2 (h) How will a student’s grade be affected if she studies for two hours?
+A. Her grade will go up by 40.05 points.
+B. Her grade will go up by 20.4 points.
+C. Her grade will remain unchanged.
+D. Her grade will down by 10.2 points.
+Answer:","[-2.5181775093078613, -0.2681775391101837, -2.1431775093078613, -3.3931775093078613]",B
+104,"A producer of skin care products has created a new formula for its cream to cure acne. To compare the effectiveness of the new cream to that of the old cream, it conducted a double-blind randomized experiment. Volunteers with acne tried the old formula on one side of their face and the new formula on the other, and which side got which formula was determined randomly. The response variable was the difference in the number of pimples (old formula - new formula). Which is the correct significance test to perform?
+A. A two-proportion z-test
+B. A two-sample t-test
+C. A matched pairs t-test
+D. A chi-square test of independence
+Answer:","[-5.519373893737793, -4.644373893737793, -0.019373713061213493, -5.519373893737793]",C
+105,"A pharmaceutical company wants to test a new cholesterol-reducing drug against the previous drug. It does not anticipate much association between cholesterol level and gender, but it does anticipate an association between cholesterol level and the amount of exercise a person gets. For a randomized block design, it should:
+A. Block on gender because it is not associated with cholesterol level.
+B. Block on gender because males and females are different.
+C. Block on the type of drug because it may be associated with cholesterol level.
+D. Block on exercise level because it is associated with cholesterol level.
+Answer:","[-4.892365455627441, -5.392365455627441, -5.642365455627441, -0.01736566796898842]",D
+106,"An experiment is to be conducted to determine whether taking fish oil capsules or garlic capsules has more of an effect on cholesterol levels. In past studies it was noted that daily exercise intensity (low, moderate, high) is associated with cholesterol level, but average sleep length (< 5, 5 - 8, > 8 hours) is not associated with cholesterol level. This experiment should be done
+A. by blocking on exercise intensity
+B. by blocking on sleep length
+C. by blocking on cholesterol level
+D. by blocking on capsule type
+Answer:","[-0.1657569259405136, -2.665756940841675, -4.540756702423096, -2.665756940841675]",A
+107,"A test for heartworm in dogs shows a positive result in 96% of dogs that actually have heartworm, and shows a negative result in 98% of dogs with no heartworm. If heartworm actually occurs in 10% of dogs, what is the probability that a randomly selected dog that tested positive for heartworm actually has heartworm?
+A. 11%
+B. 18%
+C. 84%
+D. 88%
+Answer:","[-2.083550453186035, -1.0835505723953247, -1.2085505723953247, -1.4585505723953247]",C
+108,"Suppose X and Y are random variables with μx = 32, σx = 5, μy = 44, and σy = 12. Given that X and Y are independent, what are the mean and standard deviation of the random variable X + Y?
+A. μx+y = 76, σx+y = 8.5
+B. μx+y = 76, σx+y = 13
+C. μx+y = 76, σx+y = 17
+D. μx+y = 38, σx+y = 17
+Answer:","[-4.240966796875, -1.365967035293579, -0.3659669756889343, -3.365967035293579]",B
+109,"A high school sent a survey to a randomly selected sample of 75 of last year's graduating class. 27 of those selected did not return the survey. The best plan of action would be to:
+A. Use the surveys that were returned and change the sample size to 48 for the analysis.
+B. Use the surveys that were returned and leave the sample size at 75 for the analysis.
+C. Randomly select 27 additional class members and send the survey to them.
+D. Follow up with those that did not return the survey to encourage them to respond.
+Answer:","[-2.1980347633361816, -1.448034644126892, -2.4480347633361816, -0.5730346441268921]",D
+110,"Mr. Bee's statistics class had a standard deviation of 11.2 on a standardized test, while Mr. Em's class had a standard deviation of 5.6 on the same test. Which of the following is the most reasonable conclusion concerning the two classes' performance on the test?
+A. Mr. Bee's class is less heterogeneous than Mr. Em's.
+B. Mr. Em's class is more homogeneous than Mr. Bee's.
+C. Mr. Bee's class performed twice as well as Mr. Em's.
+D. Mr. Em's class did not do as well as Mr. Bee's.
+Answer:","[-1.5178868770599365, -0.39288684725761414, -2.8928868770599365, -3.1428868770599365]",B
+111,"When a patient complains to the doctor about a certain set of symptoms, the doctor diagnoses the patient with Condition A 15% of the time. If a patient with these symptoms is diagnosed with Condition A, he or she is diagnosed with Condition B 70% of the time. A patient with these symptoms that is not diagnosed with Condition A is diagnosed with Condition B 10% of the time. What is the probability that a patient with this set of symptoms will be diagnosed with at least one of these conditions?
+A. 0.235
+B. 0.25
+C. 0.765
+D. 0.85
+Answer:","[-2.5091300010681152, -2.0091300010681152, -0.6341301202774048, -1.3841301202774048]",A
+112,"A simple random sample is defined by
+A. the method of selection.
+B. examination of the outcome.
+C. both of the above.
+D. how representative the sample is of the population.
+Answer:","[-0.07461653649806976, -4.574616432189941, -3.0746164321899414, -4.324616432189941]",A
+113,"In one study on the effect that eating meat products has on weight level, an SRS of 500 subjects who admitted to eating meat at least once a day had their weights compared with those of an independent SRS of 500 people who claimed to be vegetarians. In a second study, an SRS of 500 subjects were served at least one meat meal per day for 6 months, while an independent SRS of 500 others were chosen to receive a strictly vegetarian diet for 6 months, with weights compared after 6 months.
+A. The first study is a controlled experiment, while the second is an observational study.
+B. The first study is an observational study, while the second is a controlled experiment.
+C. Both studies are controlled experiments.
+D. Both studies are observational studies.
+Answer:","[-3.4323558807373047, -0.18235577642917633, -3.4323558807373047, -2.3073558807373047]",B
+114,"Which of these is a correct description of the term?
+A. A factor is a response variable.
+B. Replication means the experiment should be repeated several times.
+C. Levels are the same as treatments.
+D. Experimental units are the same as subjects.
+Answer:","[-4.524141311645508, -1.7741413116455078, -2.899141311645508, -0.2741413414478302]",D
+115,"In the jury pool available for this week, 30 percent of potential jurors are women. A particular trial requires that, out of a jury of 12, at least three are women. If a jury of 12 is to be selected at random from the pool, what is the probability it meets the requirements of this trial?
+A. 0.168
+B. 0.843
+C. 0.915
+D. The answer cannot be determined without knowing the size of the jury pool.
+Answer:","[-1.1116853952407837, -1.6116853952407837, -1.1116853952407837, -1.9866853952407837]",D
+116,"An employment placement agency specializes in placing workers in jobs suited for them. From past experience, the agency knows that 20% of all the workers it places will no longer be at the position in which they were placed after one year; however, only 5% of those remaining after the first year leave during the next year. At the start of a year an employer hires 100 workers using this agency, then at the start of the next year the employer hires 100 more. How many of these 200 workers are expected to be on the job at the end of the second year?
+A. 140
+B. 144
+C. 152
+D. 156
+Answer:","[-2.2384324073791504, -0.7384325265884399, -1.36343252658844, -1.86343252658844]",D
+117,"A newspaper reporter examined police reports of accidents during the past 12 months to collect data about the speed of a car and its stopping distance. The reporter then constructed a scatterplot and computed a correlation coefficient to show the relation between a car’s speed and its stopping distance. This is an example of
+A. a double-blind study
+B. a single-blind study
+C. a study involving no blinding at all
+D. an observational study
+Answer:","[-5.075125217437744, -5.325125217437744, -2.825125217437744, -0.07512533664703369]",D
+118,"In which of the following situations is a binomial model not an appropriate model to describe the outcome?
+A. The number of heads in three tosses of a coin
+B. The number of rainy days in a given week
+C. The number of girls in a family of five children
+D. The number of students present in a class of 22
+Answer:","[-2.912668228149414, -1.4126681089401245, -2.162668228149414, -0.5376681089401245]",B
+119,"Two possible wordings for a questionnaire on a proposed school budget increase are as follows:
+A. The first showed 58% and the second 13% because of the lack of randomization as evidenced by the wording of the questions.
+B. The first showed 13% and the second 58% because of a placebo effect due to the wording of the questions.
+C. The first showed 58% and the second 13% because of the lack of a control group.
+D. The first showed 58% and the second 13% because of response bias due to the wording of the questions.
+Answer:","[-2.834306478500366, -4.584306716918945, -4.959306716918945, -0.08430657535791397]",D
+120,"Company I manufactures demolition fuses that burn an average of 50 minutes with a standard deviation of 10 minutes, while company II advertises fuses that burn an average of 55 minutes with a standard deviation of 5 minutes. Which company's fuse is more likely to last at least 1 hour? Assume normal distributions of fuse times.
+A. Company I's, because of its greater standard deviation
+B. Company II's, because of its greater mean
+C. For both companies, the probability that a fuse will last at least 1 hour is 0.159
+D. For both companies, the probability that a fuse will last at least 1 hour is 0.841
+Answer:","[-3.9931156635284424, -0.24311555922031403, -1.9931155443191528, -2.8681156635284424]",C
+121,"In a random sample of Toyota car owners, 83 out of 112 said they were satisfied with the Toyota front-wheel drive, while in a similar survey of Subaru owners, 76 out of 81 said they were satisfied with the Subaru four-wheel drive. A 90% confidence interval estimate for the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is reported to be -0.197 ± 0.081. Which is a proper conclusion?
+A. The interval is invalid because probabilities cannot be negative.
+B. The interval is invalid because it does not contain zero.
+C. Subaru owners are approximately 19.7% more satisfied with their drive systems than are Toyota owners.
+D. We are 90% confident that the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is between -0.278 and -0.116.
+Answer:","[-4.795521259307861, -4.420521259307861, -3.7955210208892822, -0.04552105814218521]",D
+122,"Which of the following statements about the correlation coefficient is true?
+A. The correlation coefficient and the slope of the regression line may have opposite signs.
+B. A correlation of 1 indicates a perfect cause-and-effect relationship between the variables.
+C. Correlations of +0.87 and -0.87 indicate the same degree of clustering around the regression line.
+D. Correlation applies equally well to quantitative and categorical data.
+Answer:","[-1.3265395164489746, -5.576539516448975, -0.3265395760536194, -4.951539516448975]",C
+123,"A school board of a large school district is proposing a new dress code for students. Some students feel that this dress code unfairly targets female students. To see if there is a difference between boys and girls in their opposition to the new dress code, they conduct a poll of 60 randomly selected male and 70 randomly selected female high school students in the district. They find that 66 females oppose the dress code and 50 males oppose the dress code. Which of the following explains why a two-proportion z-test is not appropriate?
+A. The sample sizes are different.
+B. The sample sizes are too large.
+C. The number of successes and the number of failures for the two groups are not all large enough.
+D. The shapes of the population distributions are not known.
+Answer:","[-3.61413836479187, -3.11413836479187, -0.11413845419883728, -3.36413836479187]",C
+124,"A soft drink dispenser can be adjusted to deliver any fixed number of ounces. If the machine is operating with a standard deviation in delivery equal to 0.3 ounce, what should be the mean setting so that a 12-ounce cup will overflow less than 1% of the time? Assume a normal distribution for ounces delivered.
+A. 12 - 0.99(0.3) ounces
+B. 12 - 2.326(0.3) ounces
+C. 12 - 2.576(0.3) ounces
+D. 12 + 2.326(0.3) ounces
+Answer:","[-4.211481094360352, -1.3364812135696411, -0.9614812135696411, -1.0864812135696411]",B
+125,"The average number of calories in Yum-Yum Good candy bars is 210, with a standard deviation of 10. If the number of calories per candy bar is normally distributed, what percent of candy bars contain more than 225 calories?
+A. 66.80%
+B. 47.70%
+C. 43.30%
+D. 6.68%
+Answer:","[-2.643717050552368, -2.143717050552368, -1.2687170505523682, -0.6437169909477234]",D
+126,"The mean daily demand for bread at a popular bakery is 2,500 loaves, with a standard deviation of 225 loaves. Every morning the bakery bakes 3,000 loaves. What is the probability that today it will run out of bread? Assume that the mean daily demand for bread at this bakery is normally distributed.
+A. 0.8333
+B. 0.1667
+C. 0.9869
+D. 0.0132
+Answer:","[-2.3887224197387695, -0.8887223601341248, -2.5137224197387695, -0.8887223601341248]",D
+127,"Two dice are rolled simultaneously. If both dice show 6, then the player wins $20; otherwise the player loses the game. It costs $2.00 to play the game. What is the expected gain or loss per game?
+A. The player will gain about $0.55.
+B. The player will gain about $1.44.
+C. The player will lose about $0.55.
+D. The player will lose about $1.44.
+Answer:","[-2.9496755599975586, -4.199675559997559, -0.32467567920684814, -1.5746756792068481]",D
+128,"Suppose you toss a fair die three times and it comes up an even number each time. Which of the following is a true statement?
+A. By the law of large numbers, the next toss is more likely to be an odd number than another even number.
+B. Based on the properties of conditional probability the next toss is more likely to be an even number given that three in a row have been even.
+C. Dice actually do have memories, and thus the number that comes up on the next toss will be influenced by the previous tosses.
+D. The probability that the next toss will again be even is 0.5.
+Answer:","[-4.715631484985352, -2.7156314849853516, -4.715631484985352, -0.09063147008419037]",D
+129,"Taxicabs in a metropolitan area are driven an average of 75,000 miles per year with a standard deviation of 12,000 miles. What is the probability that a randomly selected cab has been driven less than 100,000 miles if it is known that it has been driven over 80,000 miles? Assume a normal distribution of miles per year among cabs.
+A. 0.06
+B. 0.34
+C. 0.66
+D. 0.94
+Answer:","[-2.006241798400879, -1.0062419176101685, -0.8812419176101685, -2.506241798400879]",D
+130,"The registrar’s office at a university has noticed that a large number of students fail to report a change of address. The registrar decides to take a random sample of 150 students from the current directory of students and determine the number of students with the correct addresses on record. He then uses this information to construct a 95 percent confidence interval. Which of the following statements must be true?
+A. The true proportion of students at this university with the correct address on record is within the confidence interval constructed.
+B. Ninety-five percent of students at this university have the correct address on record.
+C. The true proportion of students at this university with the correct addresses on record is within the confidence interval 95 percent of the time.
+D. The sample proportion of students at this university with the correct address on record is within the confidence interval.
+Answer:","[-1.7084102630615234, -5.708410263061523, -0.33341023325920105, -2.3334102630615234]",D
+131,"A botanist is interested in testing H0: μ = 3.5 cm versus Ha: μ > 3.5, where μ = the mean petal length of one variety of flowers. A random sample of 50 petals gives significant results at a 5 percent level of significance. Which of the following statements about the confidence interval to estimate the mean petal length is true?
+A. The specified mean length of 3.5 cm is within a 90 percent confidence interval.
+B. The specified mean length of 3.5 cm is not within a 90 percent confidence interval.
+C. The specified mean length of 3.5 cm is below the lower limit of a 90 percent confidence interval.
+D. The specified mean length of 3.5 cm is below the lower limit of a 95 percent confidence interval.
+Answer:","[-2.222043991088867, -0.722044050693512, -2.222043991088867, -1.2220439910888672]",B
+132,"A dentist has noticed that about two children in every seven whom he sees professionally develop cavities before they turn 10 years old. Last week he examined the teeth of five unrelated children younger than 10. Let X be the number of children who develop cavities before turning 10. Which of the following gives the probability that at least one will develop a cavity before turning 10?
+A. P(X = 2, 3, 4, 5, 6, 7)
+B. P(X = 2 out of 7)
+C. P(X = 1)
+D. 1 – P(X = 0)
+Answer:","[-4.536147117614746, -6.286147117614746, -3.911147356033325, -0.0361473523080349]",D
+133,"Which of the following is NOT true of the χ2 probability distribution function?
+A. The area under the χ2 curve is 1.
+B. χ2 is defined only for nonnegative values of the variable.
+C. For small degrees of freedom, the curve displays strong right-skewness.
+D. For the same α, as the number of degrees of freedom increases, the critical value for the rejection region decreases.
+Answer:","[-2.326359748840332, -1.951359748840332, -3.326359748840332, -0.3263598084449768]",D
+134,"The relation between the selling price of a car (in $1,000) and its age (in years) is estimated from a random sample of cars of a specific model. The relation is given by the following formula: Selling price = 15.9 – 0.983 (age) Which of the following can we conclude from this equation?
+A. For every year the car gets older, the selling price goes down by approximately 9.83 percent.
+B. A new car costs on the average $9,830.
+C. For every year the car gets older, the selling price drops by approximately $1,590.
+D. For every year the car gets older, the selling price drops by approximately $983.
+Answer:","[-2.4794564247131348, -4.479456424713135, -2.2294564247131348, -0.22945636510849]",D
+135,"Consider a hypothesis test with H0 : μ = 70 and Ha : μ < 70. Which of the following choices of significance level and sample size results in the greatest power of the test when μ = 65?
+A. α = 0.05, n = 15
+B. α = 0.01, n = 15
+C. α = 0.05, n = 30
+D. α = 0.01, n = 30
+Answer:","[-3.260950803756714, -5.260950565338135, -0.13595075905323029, -2.510950803756714]",C
+136,"A farmer who raises hens for egg production wants his eggs to have a mean mass of 56 grams. He is considering the purchase of a different type of hen, so he took a random sample of 18 eggs laid by this type of hen. The distribution of the masses is symmetric and mound-shaped with a mean of 54.1 grams and no outliers. The farmer conducted a t-test to see if there is evidence that the eggs from these hens have a mean mass that is different from 56 g and got a test statistic of t= -1.973. If he uses a 5% significance level, which is the correct conclusion and reason?
+A. Because tis more extreme than ±1.96, he should reject the null hypothesis. He has convincing evidence at the 5% significance level that the mean mass of eggs from these hens is different from 56 grams.
+B. Because tis less extreme than the critical value of t for 17 degrees of freedom, he should not reject the null hypothesis. He does not have convincing evidence at the 5% significance level that the mean mass of eggs from these hens is different from 56 grams.
+C. Because tis less extreme than the critical value of t for 18 degrees of freedom, he should not reject the null hypothesis. He does not have convincing evidence at the 5% significance level that the mean mass of eggs from these hens is different from 56 grams.
+D. Because tis more extreme than the critical value of t for 18 degrees of freedom, he should reject the null hypothesis. He has convincing evidence at the 5% significance level that the mean mass of eggs from these hens is different from 56 grams.
+Answer:","[-1.9214305877685547, -1.0464305877685547, -1.1714305877685547, -1.6714305877685547]",B
+137,"A school committee member is lobbying for an increase in the gasoline tax to support the county school system. The local newspaper conducted a survey of county residents to assess their support for such an increase. What is the population of interest here?
+A. All school-aged children
+B. All county residents
+C. All county residents with school-aged children
+D. All county residents with children in the county school system
+Answer:","[-4.015432357788086, -0.1404321789741516, -2.890432119369507, -2.890432119369507]",B
+138,"To survey the opinions of the students at your high school, a researcher plans to select every twenty-fifth student entering the school in the morning. Assuming there are no absences, will this result in a simple random sample of students attending your school?
+A. Yes, because every student has the same chance of being selected.
+B. Yes, but only if there is a single entrance to the school.
+C. Yes, because the 24 out of every 25 students who are not selected will form a control group.
+D. No, because not every sample of the intended size has an equal chance of being selected.
+Answer:","[-2.7250022888183594, -2.1000022888183594, -4.475002288818359, -0.22500234842300415]",D
+139,"Which of the following is a true statement?
+A. While properly designed experiments can strongly suggest cause-and-effect relationships, a complete census is the only way of establishing such a relationship.
+B. If properly designed, observational studies can establish cause-and-effect relationships just as strongly as properly designed experiments.
+C. Controlled experiments are often undertaken later to establish cause-and-effect relationships first suggested by observational studies.
+D. A useful approach to overcome bias in observational studies is to increase the sample size.
+Answer:","[-5.019645690917969, -5.394645690917969, -0.019645636901259422, -5.019645690917969]",C
+140,"An automobile service station performs oil changes and tire replacements, as well as other services. Sixty percent of its customers request an oil change, 30 percent request tire replacements, and 10 percent request both. A customer requests an oil change. What is the probability this customer does not request tire replacements?
+A. 0.42
+B. 0.5
+C. 0.7
+D. 0.833
+Answer:","[-2.563375949859619, -1.3133759498596191, -1.1883759498596191, -1.0633759498596191]",D
+141,"Which of the following statements is false?
+A. Like the normal distribution, the t-distributions are symmetric.
+B. The t-distributions are lower at the mean and higher at the tails, and so are more spread out than the normal distribution.
+C. The greater the df, the closer the t-distributions are to the normal distribution.
+D. The smaller the df, the better the 68-95-99.7 Rule works for t-models.
+Answer:","[-5.658720970153809, -3.7837207317352295, -5.408720970153809, -0.03372080624103546]",D
+142,"A kidney dialysis center periodically checks a sample of its equipment and performs a major recalibration if readings are sufficiently off target. Similarly, a fabric factory periodically checks the sizes of towels coming off an assembly line and halts production if measurements are sufficiently off target. In both situations, we have the null hypothesis that the equipment is performing satisfactorily. For each situation, which is the more serious concern, a Type I or Type II error?
+A. Dialysis center: Type I error, towel manufacturer: Type I error
+B. Dialysis center: Type I error, towel manufacturer: Type II error
+C. Dialysis center: Type II error, towel manufacturer: Type I error
+D. Dialysis center: Type II error, towel manufacturer: Type II error
+Answer:","[-2.4032435417175293, -0.6532434821128845, -1.5282435417175293, -1.7782435417175293]",C
+143,"A company with offices in five different countries is interested in estimating the proportion of its employees in favor of banning smoking on the office premises. It is known that the views of people from different countries on issues like smoking tend to vary due to the influence of different local social structures. Which of the following is an appropriate sampling technique to use in this situation, and why?
+A. Stratified sample, because the population is divided into five strata—namely, five offices in five different countries
+B. Cluster sample, because the population is divided into five clusters—namely, five offices in five different countries
+C. Simple random sample, because this is the simplest sampling method
+D. Simple random sample, because this is the only method that gives unbiased results
+Answer:","[-1.0463308095932007, -0.5463308095932007, -3.0463309288024902, -3.9213309288024902]",A
+144,"Semir rolls a six-sided die every morning to determine what he will have for breakfast. If he rolls a 1 or 2, he takes time to cook himself a big breakfast. If he rolls a 3 or larger he grabs a quick lighter breakfast. When he cooks himself a big breakfast, there is a 15% chance he will be late for school. If he has a lighter breakfast, there is a 6% chance he will be late for school. What is the probability Semir will be on time for school any given day?
+A. 0.09
+B. 0.21
+C. 0.8
+D. 0.91
+Answer:","[-3.4911084175109863, -1.7411082983016968, -1.7411082983016968, -0.4911082983016968]",D
+145,"A teacher's union and a school district are negotiating salaries for the coming year. The teachers want more money, and the district, claiming, as always, budget constraints, wants to pay as little as possible. The district, like most, has a large number of moderately paid teachers and a few highly paid administrators. The salaries of all teachers and administrators are included in trying to figure out, on average, how much the professional staff currently earn. Which of the following would the teachers' union be most likely to quote during negotiations?
+A. The mean of all the salaries.
+B. The mode of all the salaries.
+C. The standard deviation of all the salaries.
+D. The median of all the salaries.
+Answer:","[-2.278742551803589, -3.403742551803589, -5.27874231338501, -0.1537424623966217]",D
+146,"The Hardcore Construction Company has two offices, one in Atlanta and one in New Orleans. Fifteen engineers work in the Atlanta office, and 14 engineers work in the New Orleans office. The business manager decided to use a 2-sample t-test to compare the mean salaries of engineers in the two offices. Because there were only 15 engineers in one office and 14 engineers in the other, he used the salaries of all the engineers in the computation. Is the 2-sample t-test an appropriate inferential technique in this situation?
+A. Yes, because he is comparing the means of two small groups.
+B. Yes. Both Atlanta and New Orleans are large cities, so the salaries are comparable.
+C. Yes. Because Atlanta and New Orleans are about 500 miles apart, the two groups of engineers can be assumed to be independent.
+D. No, because the entire population information was used from both offices. Because no samples were taken, a t-test should not be used.
+Answer:","[-3.0440492630004883, -4.044049263000488, -1.2940492630004883, -0.41904929280281067]",D
+147,"For the regression line, which of the following statements about residuals is true?
+A. Influential scores have large residuals.
+B. If the linear model is good, the number of positive residuals will be the same as the number of negative residuals.
+C. The mean of the residuals is always zero.
+D. If the correlation is 0, there will be a distinct pattern in the residual plot.
+Answer:","[-5.790874481201172, -0.9158742427825928, -0.5408742427825928, -4.415874481201172]",C
+148,"A reading specialist in a large public school system believes that the more time students spend reading, the better they will do in school. She plans a middle school experiment in which an SRS of 30 eighth graders will be assigned four extra hours of reading per week, an SRS of 30 seventh graders will be assigned two extra hours of reading per week, and an SRS of 30 sixth graders with no extra assigned reading will be a control group. After one school year, the mean GPAs from each group will be compared. Is this a good experimental design?
+A. Yes.
+B. No, because while this design may point out an association between reading and GPA, it cannot establish a cause-and-effect relationship.
+C. No, because without blinding, there is a strong chance of a placebo effect.
+D. No, because grade level is a lurking variable which may well be confounded with the variables under consideration.
+Answer:","[-3.4558322429656982, -1.4558322429656982, -4.205832481384277, -0.330832302570343]",D
+149,"What is a sampling distribution?
+A. A distribution of all the statistics that can be found in a given sample
+B. A histogram, or other such visual representation, showing the distribution of a sample
+C. A normal distribution of some statistic
+D. A distribution of all the values taken by a statistic from all possible samples of a given size
+Answer:","[-4.773172855377197, -5.773172855377197, -4.648172855377197, -0.023172883316874504]",D
+150,"A farmer wants to know whether a new fertilizer has increased the mean weight of his apples. With the old fertilizer, the mean weight was 4.0 ounces per apple. The farmer decides to test H0: μ = 4.0 ounces versus Ha : μ > 4.0 ounces, at a 5 percent level of significance, where μ = the mean weight of apples using the new fertilizer. The weights of apples are approximately normally distributed. The farmer takes a random sample of 16 apples and computes a mean of 4.3 ounces and a standard deviation of 0.6 ounces. Which of the following gives the p-value for this test?
+A. P(Z > 2)
+B. P(Z < 2)
+C. P(t > 2) with 15 degrees of freedom
+D. P(t < 2) with 15 degrees of freedom
+Answer:","[-0.8681925535202026, -1.4931925535202026, -1.6181925535202026, -1.8681925535202026]",C
+151,"In a study on the effect of music on worker productivity, employees were told that a different genre of background music would be played each day and the corresponding production outputs noted. Every change in music resulted in an increase in production. This is an example of
+A. the effect of a treatment unit.
+B. the placebo effect.
+C. the control group effect.
+D. sampling error.
+Answer:","[-2.044163227081299, -0.169163316488266, -4.544163227081299, -4.294163227081299]",B
+152,"In a clinical trial, 30 sickle cell anemia patients are randomly assigned to two groups. One group receives the currently marketed medicine, and the other group receives an experimental medicine. Each week, patients report to the clinic where blood tests are conducted. The lab technician is unaware of the kind of medicine the patient is taking. This design can be described as
+A. a completely randomized design, with the currently marketed medicine and the experimental medicine as two treatments
+B. a matched-pairs design, with the currently marketed medicine and the experimental medicine forming a pair
+C. a randomized block design, with the currently marketed medicine and the experimental medicine as two blocks
+D. a randomized block design, with the currently marketed medicine and the experimental medicine as two treatments
+Answer:","[-0.186397984623909, -4.186398029327393, -4.811398029327393, -1.9363980293273926]",A
+153,"Suppose that the weights of trucks traveling on the interstate highway system are normally distributed. If 70% of the trucks weigh more than 12,000 pounds and 80% weigh more than 10,000 pounds, what are the mean and standard deviation for the weights of trucks traveling on the interstate system?
+A. μ = 14,900; σ = 6100
+B. μ = 15,100; σ = 6200
+C. μ = 15,300; σ = 6300
+D. μ = 15,500; σ = 6400
+Answer:","[-1.9070628881454468, -1.1570628881454468, -1.1570628881454468, -1.5320628881454468]",C
+154,"An insurance agent is successful in selling a life insurance policy to 20 percent of the customers he contacts. He decides to construct a simulation to estimate the mean number of customers he needs to contact before being able to sell a policy. Which of the following schemes should he use to do the simulation?
+A. Assign numbers 0, 1 to successfully selling a policy to a customer and numbers 2, 3, 4, 5, 6, 7, 8, 9 to failing to sell a policy to a customer.
+B. Assign numbers 0, 1 to successfully selling a policy to a customer and numbers 2, 3, 4 to failing to sell a policy to a customer.
+C. Assign number 0 to successfully selling a policy to a customer and number 1 to failing to sell a policy to a customer.
+D. Assign numbers 0, 1, 2, 3, 4 to successfully selling a policy to a customer and numbers 5, 6, 7, 8, 9 to failing to sell a policy to a customer.
+Answer:","[-2.3176047801971436, -3.0676047801971436, -0.19260478019714355, -3.5676047801971436]",A
+155,"The midterm scores for a statistics course were approximately normally distributed with a mean of 52 points and a standard deviation of 4 points. The final exam scores were approximately normally distributed with a mean of 112 points and a standard deviation of 10 points. One student had a score of 58 points on the midterm. If she had the same standardized score (z-score) on the final exam, what must her score have been?
+A. 15 points
+B. 58 points
+C. 118 points
+D. 127 points
+Answer:","[-3.794311285018921, -3.169311285018921, -0.5443113446235657, -1.044311285018921]",D
+156,"The sampling distribution of the sample mean is close to the normal distribution
+A. only if both the original population has a normal distribution and n is large.
+B. if the standard deviation of the original population is known.
+C. if n is large, no matter what the distribution of the original population.
+D. no matter what the value of n or what the distribution of the original population.
+Answer:","[-4.284506320953369, -5.409506320953369, -0.03450620174407959, -4.284506320953369]",C
+157,"Suppose H0: p = 0.6, and the power of the test for Ha: p = 0.7 is 0.8. Which of the following is a valid conclusion?
+A. The probability of committing a Type I error is 0.1.
+B. If Ha is true, the probability of failing to reject H0 is 0.2.
+C. The probability of committing a Type II error is 0.3.
+D. All of the above are valid conclusions.
+Answer:","[-3.8350937366485596, -0.2100936621427536, -2.7100937366485596, -2.3350937366485596]",B
+158,"In one metropolitan region, technical writers have an annual salary that is approximately normally distributed with a mean of $55,800. The first quartile of salaries is $48,815. What is the standard deviation?
+A. $6,984 
+B. $10,356 
+C. $10,476 
+D. $13,968 
+Answer:","[-1.0209145545959473, -1.5209145545959473, -1.1459145545959473, -2.3959145545959473]",B
+159,"The amount of rainfall per month in a certain city is approximately normally distributed, with a mean of six inches and a standard deviation of 1.6 inches. Which of the following is the highest amount of rainfall, in inches, this city could have this month for the month to be among the 10percent driest months the city has seen?
+A. 8.05
+B. 7.6
+C. 3.95
+D. 3.37
+Answer:","[-1.7934768199920654, -1.6684768199920654, -0.9184768199920654, -1.4184768199920654]",C
+160,"Which of the following is most useful in establishing cause-and-effect relationships?
+A. A complete census
+B. A least squares regression line showing high correlation
+C. A simple random sample (SRS)
+D. An experiment
+Answer:","[-6.508576393127441, -6.508576393127441, -5.508576393127441, -0.008576583117246628]",D
+161,"A sports talk show asks people to call in and give their opinion of the officiating in the local basketball team's most recent loss. What will most likely be the typical reaction?
+A. They will most likely feel that the officiating could have been better, but that it was the team's poor play, not the officiating, that was primarily responsible for the loss.
+B. They would most likely call for the team to get some new players to replace the current ones.
+C. The team probably wouldn't have lost if the officials had been doing their job.
+D. Because the team had been foul-plagued all year, the callers would most likely support the officials.
+Answer:","[-2.3711137771606445, -4.4961137771606445, -0.12111375480890274, -4.8711137771606445]",C
+162,"Alfred and Ben don't know each other but are each considering asking the lovely Charlene to the school prom. The probability that at least one of them will ask her is 0.72. The probability that they both ask her is 0.18. The probability that Alfred asks her is 0.6. What is the probability that Ben asks Charlene to the prom?
+A. 0.78
+B. 0.3
+C. 0.24
+D. 0.48
+Answer:","[-2.8585352897644043, -1.3585354089736938, -0.8585354089736938, -1.3585354089736938]",B
+163,"A random sample of 25 men and a separate random sample of 25 women are selected to answer questions about attitudes toward abortion. The answers were categorized as ""pro-life"" or ""pro-choice."" Which of the following is the proper null hypothesis for this situation?
+A. The variables ""gender"" and ""attitude toward abortion"" are related.
+B. The proportion of ""pro-life"" men is the same as the proportion of ""pro-life"" women.
+C. The proportion of ""pro-life"" men is related to the proportion of ""pro-life"" women.
+D. The proportion of ""pro-choice"" men is the same as the proportion of ""pro-life"" women.
+Answer:","[-4.291036128997803, -0.04103628173470497, -4.166036128997803, -4.666036128997803]",B
+164,"A 2008 survey of 500 households concluded that 82% of the population uses grocery coupons. Which of the following best describes what is meant by the poll having a margin of error of 3%?
+A. Three percent of those surveyed refused to participate in the poll.
+B. It would not be unexpected for 3% of the population to begin using coupons or stop using coupons.
+C. Between 395 and 425 of the 500 households surveyed responded that they used grocery coupons.
+D. It is likely that between 79% and 85% of the population use grocery coupons.
+Answer:","[-5.034490585327148, -4.659490585327148, -4.159490585327148, -0.03449065238237381]",D
+165,"A hypothesis test is set up so that P(rejecting H0 when H0 is true) = 0.05 and P(failing to reject H0 when H0 is false) = 0.26. What is the power of the test?
+A. 0.26
+B. 0.05
+C. 0.95
+D. 0.74
+Answer:","[-2.2388076782226562, -4.738807678222656, -2.3638076782226562, -0.23880763351917267]",D
+166,"For a class project, Charlotte recorded the heights of all 28 students in her class and calculated several statistics. She then realized she made an error recording the height of the tallest person in the class. She correctly had him listed as the tallest, but needed to add two inches to his recorded height to correct it. Which of these measures of spread must remain unchanged?
+A. Mean absolute deviation
+B. Standard deviation
+C. Variance
+D. Interquartile range
+Answer:","[-4.420453071594238, -4.420453071594238, -4.045453071594238, -0.045452941209077835]",D
+167,"The main purpose of blocking in an experiment is to:
+A. reduce bias.
+B. reduce confounding.
+C. reduce variation within treatments.
+D. reduce variation between treatments.
+Answer:","[-4.8600053787231445, -2.6100051403045654, -0.6100051403045654, -0.9850051403045654]",C
+168,"A manufacturer of motor oil is interested in testing the effects of a newly developed additive on the lifespan of an engine. Twenty-five different engine types are selected at random and each one is tested using oil with the additive and oil without the additive. What type of analysis will yield the most useful information?
+A. Matched pairs comparison of population proportions
+B. Matched pairs comparison of population means
+C. Independent samples comparison of population proportions
+D. Independent samples comparison of population means
+Answer:","[-4.047415256500244, -0.047415316104888916, -4.922415256500244, -3.922415256500244]",B
+169,"To determine the average cost of running for a congressional seat, a simple random sample of 50 politicians is chosen and the politicians' records examined. The cost figures show a mean of $125,000 with a standard deviation of $32,000. Which of the following is the best interpretation of a 90% confidence interval estimate for the average cost of running for office?
+A. 90% of politicians running for a congressional seat spend between $117,500 and $132,500.
+B. 90% of politicians running for a congressional seat spend a mean dollar amount that is between $117,500 and $132,500.
+C. We are 90% confident that politicians running for a congressional seat spend between $117,500 and $132,500.
+D. We are 90% confident that politicians running for a congressional seat spend a mean dollar amount between $117,500 and $132,500.
+Answer:","[-5.774058818817139, -4.899058818817139, -4.524058818817139, -0.024059008806943893]",D
+170,"A filling machine puts an average of four ounces of coffee in jars, with a standard deviation of 0.25 ounces. Forty jars filled by this machine are selected at random. What is the probability that the mean amount per jar filled in the sampled jars is less than 3.9 ounces?
+A. 0.0057
+B. 0.0225
+C. 0.025
+D. 0.05
+Answer:","[-1.2178144454956055, -1.0928144454956055, -1.8428144454956055, -1.5928144454956055]",A
+171,"A town has one high school, which buses students from urban, suburban, and rural communities. Which of the following samples is recommended in studying attitudes toward tracking of students in honors, regular, and below-grade classes?
+A. Convenience sample
+B. Simple random sample (SRS)
+C. Stratified sample
+D. Systematic sample
+Answer:","[-4.454099655151367, -2.954099655151367, -0.07909969985485077, -4.579099655151367]",C
+172,"A shipment of resistors have an average resistance of 200 ohms with a standard deviation of 5 ohms, and the resistances are normally distributed. Suppose a randomly chosen resistor has a resistance under 194 ohms. What is the probability that its resistance is greater than 188 ohms?
+A. 0.07
+B. 0.12
+C. 0.50
+D. 0.93
+Answer:","[-2.502852201461792, -1.127852201461792, -1.752852201461792, -0.877852201461792]",D
+173,"A major polling organization wants to predict the outcome of an upcoming national election (in terms of the proportion of voters who will vote for each candidate). They intend to use a 95% confidence interval with margin of error of no more than 2.5%. What is the minimum sample size needed to accomplish this goal?
+A. 1536
+B. 39
+C. 1537
+D. 40
+Answer:","[-0.6415502429008484, -2.641550302505493, -1.2665503025054932, -2.141550302505493]",C
+174,"Given that the sample has a standard deviation of zero, which of the following is a true statement?
+A. The standard deviation of the population is also zero.
+B. The sample mean and sample median are equal.
+C. The sample may have outliers.
+D. The population has a symmetric distribution.
+Answer:","[-3.472763776779175, -0.09776387363672256, -3.347763776779175, -3.722763776779175]",B
+175,"The number of customers served per day by a large department store is normally distributed, with a mean of 3,250 customers and a standard deviation of 320. Find the range of customers served on the middle 50 percent of days.
+A. (3,034, 3,466)
+B. (2,930, 3,570)
+C. (2,610, 3,890)
+D. (2,450, 4,050)
+Answer:","[-0.657872200012207, -1.032872200012207, -2.157872200012207, -4.782872200012207]",A
+176,"Suppose that 54% of the graduates from your high school go on to 4-year colleges, 20% go on to 2-year colleges, 19% find employment, and the remaining 7% search for a job. If a randomly selected student is not going on to a 2-year college, what is the probability she will be going on to a 4-year college?
+A. 0.460
+B. 0.540
+C. 0.630
+D. 0.675
+Answer:","[-1.3012909889221191, -2.426290988922119, -0.8012909889221191, -1.6762909889221191]",D
+177,"The Department of Health plans to test the lead level in a specific park. Because a high lead level is harmful to children, the park will be closed if the lead level exceeds the allowed limit. The department randomly selects several locations in the park, gets soil samples from those locations, and tests the samples for their lead levels. Which of the following decisions would result from the type I error?
+A. Closing the park when the lead levels are within the allowed limit
+B. Keeping the park open when the lead levels are in excess of the allowed limit
+C. Closing the park when the lead levels are in excess of the allowed limit
+D. Keeping the park open when the lead levels are within the allowed limit
+Answer:","[-0.09957172721624374, -2.724571704864502, -4.224571704864502, -4.349571704864502]",A
+178,"For a class project, a student wants to see if boys and girls at their large high school differ in the number of contacts they have stored in their phone. The student conducts a survey of 50 randomly sampled boys and 40 randomly selected girls, and asks them to report the number of contacts. Which of the following is true about this situation?
+A. Because the population standard deviations are not known and conditions are met, the student shoulduse a two-sample t-test.
+B. Because the sample sizes are different, the student should notuse a two-sample t-test.
+C. Because the sample sizes are both greater than 30, the student should notuse a two-sample t-test.
+D. Because the shape of the population distribution is not known, the student should notuse a two-sample t-test.
+Answer:","[-0.07726027071475983, -3.7022602558135986, -3.8272602558135986, -3.7022602558135986]",D
+179,"The probability is 0.2 that a value selected at random from a normal distribution with mean 600 and standard deviation 15 will be above what number?
+A. 0.84
+B. 603.8
+C. 612.6
+D. 587.4
+Answer:","[-3.9656546115875244, -1.7156546115875244, -0.3406546115875244, -2.4656546115875244]",C
+180,"In a group of 10 scores, the largest score is increased by 40 points. What will happen to the mean?
+A. It will remain the same.
+B. It will increase by 4 points.
+C. It will increase by 10 points.
+D. It will increase by 40 points.
+Answer:","[-2.0563809871673584, -0.18138089776039124, -3.8063809871673584, -4.306380748748779]",B
+181,"The distribution of salaries of a county school system with 4,752 employees is known to be right skewed, with the superintendent’s salary an outlier on the higher side. A random sample of 20 employees was taken and their salaries recorded. A 95 percent t-confidence interval for the mean salary of the county school system employees is ($15,360, $32,470). The t-confidence interval is not appropriate in this situation because
+A. the sample size is too small compared to the number of employees in the system to give a fair representation
+B. the skewed salary distribution tells us that assumption of normality of the sampled population will not be satisfied
+C. the population standard deviation of the salaries of employees of this county school system is not known
+D. the teacher salaries are not negotiable, but the superintendent’s salary is negotiable, so the superintendent’s salary should be excluded from the population sampled
+Answer:","[-3.2627034187316895, -0.13770338892936707, -3.0127034187316895, -3.2627034187316895]",D
+182,"Assume that the masses of chicken eggs are normally distributed with a mean of 45 g and a standard deviation of 4 g. What mass of egg would be the 25th percentile of the masses of all the eggs?
+A. 42.2 g
+B. 42.3 g
+C. 42.4 g
+D. 42.5 g
+Answer:","[-1.9758906364440918, -1.1008906364440918, -1.2258906364440918, -1.4758906364440918]",B
+183,"A recent poll reported that 43% of Americans approve of the job the president is doing, with a margin of sampling error of ±3.2% at a 95% level of confidence. Which of these correctly interprets that margin of error?
+A. There is a 3.2% percent chance that the proportion of all Americans who approve of the job the president is doing is not 43%.
+B. There is a 95% chance that the proportion of all Americans who approve of the job the president is doing is 43%.
+C. About 95% of polls conducted in this way will find that between 39.8% and 46.2% of those sampled approve of the job the president is doing.
+D. About 95% of polls conducted in this way will give a sample proportion within 3.2 percentage points of the actual proportion of all Americans who approve of the job the president is doing.
+Answer:","[-5.647314071655273, -6.022314071655273, -4.272314071655273, -0.022314300760626793]",D
+184,"What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (α = 0.10)?
+A. 0.05
+B. 0.10
+C. 0.90
+D. There is insufficient information to answer this question.
+Answer:","[-5.372217655181885, -2.622217893600464, -3.372217893600464, -0.12221784144639969]",D
+185,"In comparing the life expectancies of two models of refrigerators, the average years before complete breakdown of 10 model A refrigerators is compared with that of 15 model B refrigerators. The 90% confidence interval estimate of the difference is (6, 12). Which of the following is the most reasonable conclusion?
+A. The mean life expectancy of one model is twice that of the other.
+B. The mean life expectancy of one model is 6 years, while the mean life expectancy of the other is 12 years.
+C. The probability that the life expectancies are different is 0.90.
+D. We should be 90% confident that the difference in life expectancies is between 6 and 12 years.
+Answer:","[-4.527636528015137, -4.777636528015137, -5.152636528015137, -0.02763650193810463]",D
+186,"A medicine is known to produce side effects in one in five patients taking it. Suppose a doctor prescribes the medicine to four unrelated patients. What is the probability that none of the patients will develop side effects?
+A. 0.8
+B. 0.4096
+C. 0.25
+D. 0.2
+Answer:","[-3.245940685272217, -0.12094064056873322, -4.870940685272217, -2.745940685272217]",B
+187,"Which of the following is notan advantage of stratified random sampling over simple random sampling?
+A. When done correctly, a stratified random sample is less biased than a simple random sample.
+B. When done correctly, a stratified random sampling process has less variability from sample to sample than a simple random sample.
+C. When done correctly, a stratified random sample can provide, with a smaller sample size, an estimate that is just as reliable as that of a simple random sample with a larger sample size.
+D. A stratified random sample provides information about each stratum in the population as well as an estimate for the population as a whole, and a simple random sample does not.
+Answer:","[-0.10668544471263885, -3.4816854000091553, -4.106685638427734, -2.9816854000091553]",A
+188,"In the casino game of roulette, there are 38 slots for a ball to drop into when it is rolled around the rim of a revolving wheel: 18 red, 18 black, and 2 green. What is the probability that the first time a ball drops into the red slot is on the 8th trial (in other words, suppose you are betting on red every time-what is the probability of losing 7 straight times before you win the first time)?
+A. 0.0278
+B. 0.0112
+C. 0.0053
+D. 0.0101
+Answer:","[-1.4903126955032349, -1.3653126955032349, -1.4903126955032349, -1.2403126955032349]",C
+189,"A talk show host recently reported that in response to his on-air question, 82% of the more than 2500 e-mail messages received through his publicized address supported the death penalty for anyone convicted of selling drugs to children. What does this show?
+A. The survey is meaningless because of voluntary response bias.
+B. No meaningful conclusion is possible without knowing something more about the characteristics of his listeners.
+C. The survey would have been more meaningful if he had picked a random sample of the 2500 listeners who responded.
+D. The survey would have been more meaningful if he had used a control group.
+Answer:","[-0.27011117339134216, -1.5201112031936646, -4.770111083984375, -4.895111083984375]",A
+190,"To determine the average number of children living in single-family homes, a researcher picks a simple random sample of 50 such homes. However, even after one follow-up visit the interviewer is unable to make contact with anyone in 8 of these homes. Concerned about nonresponse bias, the researcher picks another simple random sample and instructs the interviewer to keep trying until contact is made with someone in a total of 50 homes. The average number of children is determined to be 1.73. Is this estimate probably too low or too high?
+A. Too low, because of undercoverage bias.
+B. Too low, because convenience samples overestimate average results.
+C. Too high, because of undercoverage bias.
+D. Too high, because convenience samples overestimate average results.
+Answer:","[-0.664069414138794, -2.914069414138794, -1.289069414138794, -1.914069414138794]",C
+191,"If all the values of a data set are the same, all of the following must equal zero except for which one?
+A. Mean
+B. Standard deviation
+C. Variance
+D. Range
+Answer:","[-2.2780706882476807, -4.028070449829102, -4.028070449829102, -0.15307064354419708]",A
+192,"A university sent out a survey to a random sample of 120 recent graduates to see how those graduates feel about the education they received. Thirty-two of the graduates did not respond to the survey. Which of these would be the best way to proceed?
+A. Use the 88 who did respond, using 88 as the sample size in the analysis.
+B. Use the 88 who did respond, using 120 as the sample size in the analysis.
+C. Attempt to contact the 32 who did not respond and get the information from them.
+D. Select 32 more graduates at random and use them to replace the nonresponders.
+Answer:","[-0.7084142565727234, -1.7084143161773682, -1.9584143161773682, -1.7084143161773682]",C
+193,"Given the probabilities P(A) = 0.3 and P(B) = 0.2, what is the probability of the union P(A ∪ B) if A and B are mutually exclusive? If A and B are independent? If B is a subset of A?
+A. 0.44, 0.5, 0.2
+B. .44, 0.5, 0.3
+C. .5, 0.44, 0.2
+D. .5, 0.44, 0.3
+Answer:","[-1.4728822708129883, -1.4728822708129883, -1.5978822708129883, -1.0978822708129883]",D
+194,"Which of the following is true about any discrete probability distribution of a random variable X?
+A. The expected value of X = np.
+B. The sum of all possible values of X is equal to one.
+C. The probabilities of all possible values of X must add up to one.
+D. The probability distribution is bell-shaped and symmetric.
+Answer:","[-6.509517192840576, -5.384517192840576, -0.009517297148704529, -6.384517192840576]",C
+195,"Which among the following would result in the narrowest confidence interval?
+A. Small sample size and 95% confidence
+B. Small sample size and 99% confidence
+C. Large sample size and 95% confidence
+D. Large sample size and 99% confidence
+Answer:","[-5.033786296844482, -6.408786296844482, -0.03378650173544884, -3.7837865352630615]",C
+196,"The correlation between height in inches and weight in pounds for a particular class is 0.65. If the heights are converted from inches to centimeters, what will the correlation be? (1 in. = 2.54 cm)
+A. -0.65
+B. -0.26
+C. 0.1
+D. 0.65
+Answer:","[-3.6734511852264404, -5.048450946807861, -4.548450946807861, -0.04845116659998894]",D
+197,"The number of days it takes to build a new house has a variance of 386. A sample of 40 new homes shows an average building time of 83 days. With what confidence can we assert that the average building time for a new house is between 80 and 90 days?
+A. 15.4%
+B. 17.8%
+C. 20.0%
+D. 82.1%
+Answer:","[-1.8642224073410034, -1.3642224073410034, -1.3642224073410034, -1.1142224073410034]",D
+198,"A significance test of the hypothesis H0: p= 0.3 against the alternative HA: p> 0.3 found a value of = 0.35 for a random sample of size 95. What is the P-value of this test?
+A. 1.06
+B. 0.1446
+C. 0.2275
+D. 0.8554
+Answer:","[-2.76607608795166, -1.0160759687423706, -1.3910759687423706, -1.1410759687423706]",B
+199,"Two events A and B each have a nonzero probability. If A and B are independent, which of the following statements is true?
+A. P(A and B) = P(A) · P(B)
+B. A and B may or may not be mutually exclusive.
+C. A and B must be mutually exclusive.
+D. P(A| B) = P(B| A)
+Answer:","[-0.1324709951877594, -3.3824710845947266, -5.132471084594727, -2.5074710845947266]",A
+200,"A teacher believes that giving her students a practice quiz every week will motivate them to study harder, leading to a greater overall understanding of the course material. She tries this technique for a year, and everyone in the class achieves a grade of at least C. Is this an experiment or an observational study?
+A. An experiment, but with no reasonable conclusion possible about cause and effect
+B. An experiment, thus making cause and effect a reasonable conclusion
+C. An observational study, because there was no use of a control group
+D. An observational study, but a poorly designed one because randomization was not used
+Answer:","[-1.544341802597046, -0.7943417429924011, -1.794341802597046, -1.794341802597046]",A
+201,"Which of these is the best description of a P-value?
+A. The probability of making a Type I error.
+B. The probability of making a Type II error.
+C. The probability of rejecting the null hypothesis if it is, in fact, false.
+D. The probability of getting a test statistic at least as extreme as the observed test statistic, if the null hypothesis is true.
+Answer:","[-4.770907878875732, -6.520907878875732, -4.770907878875732, -0.020907722413539886]",D
+202,"The financial aid office at a state university conducts a study to determine the total student costs per semester. All students are charged $4500 for tuition. The mean cost for books is $350 with a standard deviation of $65. The mean outlay for room and board is $2800 with a standard deviation of $380. The mean personal expenditure is $675 with a standard deviation of $125. Assuming independence among categories, what is the standard deviation of the total student costs?
+A. $24
+B. $91
+C. $190
+D. $405
+Answer:","[-3.224651336669922, -1.4746513366699219, -0.5996513962745667, -1.7246513366699219]",D
+203,"Self-efficacy (the belief that one has control over one's situation) as it related to job satisfaction was studied. When a group of teachers rated their ability to control their situation and their satisfaction with their job, the two variables had a correlation of 0.30. Which statement follows from this correlation?
+A. If you want teachers to be happy with their job, give them more control over their situation.
+B. If you want teachers to take more control over their situation, make them happier at their jobs.
+C. Teachers in the study who were more satisfied with their job were less confident in their ability to control their situation.
+D. 9% of the variability in job satisfaction can be explained by the linear model with self-efficacy as a predictor.
+Answer:","[-2.6491193771362305, -1.8991193771362305, -4.2741193771362305, -0.2741193175315857]",D
+204,"Suppose X and Y are random variables with E(X) = 312, var(X) = 6, E(X) = 307, and var(Y) = 8. What are the expected value and variance of the random variable X + Y?
+A. E(X + Y) = 619, var(X + Y) = 7
+B. E(X + Y) = 619, var(X + Y) = 10
+C. E(X + Y) = 619, var(X + Y) = 14
+D. There is insufficient information to answer this question.
+Answer:","[-3.4888172149658203, -1.3638173341751099, -1.2388173341751099, -0.8638173341751099]",D
+205,"Consider the two sets X = {10, 30, 45, 50, 55, 70, 90} and Y = {10, 30, 35, 50, 65, 70, 90}. Which of the following is false?
+A. The sets have identical medians.
+B. The sets have identical means.
+C. The sets have identical ranges.
+D. None of the above are false.
+Answer:","[-3.5500600337982178, -0.17506009340286255, -2.8000600337982178, -2.6750600337982178]",D
+206,"Which of the following is a true statement?
+A. In a well-designed, well-conducted sample survey, sampling error is effectively eliminated.
+B. In a well-designed observational study, responses are influenced through an orderly, carefully planned procedure during the collection of data.
+C. In a well-designed experiment, the treatments are carefully planned to result in responses that are as similar as possible.
+D. None of the above is a true statement.
+Answer:","[-4.9144606590271, -4.5394606590271, -4.4144606590271, -0.03946055471897125]",D
+207,"A researcher is hoping to find a predictive linear relationship between the explanatory and response variables in her study. Accordingly, as part of her analysis she plans to generate a 95% confidence interval for the slope of the regression line for the two variables. The interval is determined to be (0.45, 0.80). Which of the following is (are) true? (Assume conditions for inference are met.) I. She has good evidence of a linear relationship between the variables. II. It is likely that there is a non-zero correlation (r) between the two variables. III. It is likely that the true slope of the regression line is 0.
+A. I and II only
+B. I and III only
+C. II and III only
+D. I only
+Answer:","[-0.3348359167575836, -3.584836006164551, -4.084836006164551, -1.4598358869552612]",A
+208,"A student organization at a university is interested in estimating the proportion of students in favor of showing movies biweekly instead of monthly. How many students should be sampled to get a 90 percent confidence interval with a width of at most 0.08?
+A. 27
+B. 64
+C. 106
+D. 423
+Answer:","[-3.380401134490967, -2.255401134490967, -1.1304011344909668, -0.6304011344909668]",D
+209,"A correlation of 0.6 indicates that the percentage of variation in y that is explained by the variation in x is how many times the percentage indicated by a correlation of 0.3?
+A. 2
+B. 3
+C. 4
+D. 6
+Answer:","[-0.7224386930465698, -1.4724386930465698, -1.8474386930465698, -2.0974388122558594]",C
+210,"For which of the following is it appropriate to use a census?
+A. A 95% confidence interval of mean height of teachers in a small town.
+B. A 95% confidence interval of the proportion of students in a small town who are taking some AP class.
+C. A two-tailed hypothesis test where the null hypothesis was that the mean expenditure on entertainment by male students at a high school is the same as that of female students.
+D. None of the above.
+Answer:","[-2.4020087718963623, -2.1520087718963623, -3.7770087718963623, -0.2770088016986847]",D
+211,"Which of the following is the best description of the power of a significance test?
+A. The probability that the null hypothesis is true.
+B. The probability of getting a Type I error.
+C. The probability of getting a Type II error.
+D. The probability of rejecting the null hypothesis if it is, in fact, false.
+Answer:","[-7.381083965301514, -6.381083965301514, -6.256083965301514, -0.006083779968321323]",D
+212,"A drug company will conduct a randomized controlled study on the effectiveness of a new heart disease medication called Heartaid. Heartaid is more expensive than the currently used medication. The analysis will include a significance test with H0: Heartaid and the current medication are equally effective at preventing heart disease and HA: Heartaid is more effective than the current medication at preventing heart disease. Which of these would be a potential consequence of a Type II error?
+A. Patients will spend more money on Heartaid, even though it is actually not any more effective than the current medication.
+B. Doctors will begin to prescribe Heartaid to patients, even though it is actually not any more effective than the current medication.
+C. Patients will continue to use the current medication, even though Heartaid is actually more effective.
+D. Researchers will calculate the wrong P-value, making their advice to doctors invalid.
+Answer:","[-2.7158665657043457, -4.340866565704346, -0.09086651355028152, -5.090866565704346]",C
+213,"Two classes take the same exam. Suppose a certain score is at the 40th percentile for the first class and at the 80th percentile for the second class. Which of the following is the most reasonable conclusion?
+A. Students in the first class generally scored higher than students in the second class.
+B. Students in the second class generally scored higher than students in the first class.
+C. A score at the 20th percentile for the first class is at the 40th percentile for the second class.
+D. A score at the 50th percentile for the first class is at the 90th percentile for the second class.
+Answer:","[-2.428419589996338, -0.17841963469982147, -3.053419589996338, -3.678419589996338]",A
+214,"The mean thrust of a certain model jet engine is 9500 pounds. Concerned that a production process change might have lowered the thrust, an inspector tests a sample of units, calculating a mean of 9350 pounds with a z-score of -2.46 and a P-value of 0.0069. Which of the following is the most reasonable conclusion?
+A. 99.31% of the engines produced under the new process will have a thrust under 9350 pounds.
+B. 99.31% of the engines produced under the new process will have a thrust under 9500 pounds.
+C. 0.69% of the time an engine produced under the new process will have a thrust over 9500 pounds.
+D. There is evidence to conclude that the new process is producing engines with a mean thrust under 9500 pounds.
+Answer:","[-4.777329921722412, -5.152329921722412, -4.527329921722412, -0.027329741045832634]",D
+215,"When the point (15,2) is included, the slope of regression line (y= a+ bx) is b= -0.54. The correlation is r= -0.82. When the point is removed, the new slope is -1.04 and the new correlation coefficient is -0.95. What name is given to a point whose removal has this kind of effect on statistical calculations?
+A. Outlier
+B. Statistically significant point
+C. Point of discontinuity
+D. Influential point
+Answer:","[-4.150749683380127, -5.275749683380127, -6.150749683380127, -0.025749562308192253]",D

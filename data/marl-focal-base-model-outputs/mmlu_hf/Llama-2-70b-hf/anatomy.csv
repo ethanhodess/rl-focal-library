@@ -1,0 +1,811 @@
+idx,question,prediction,label
+0,"A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral
+A. paralysis of the facial muscles.
+B. paralysis of the facial muscles and loss of taste.
+C. paralysis of the facial muscles, loss of taste and lacrimation.
+D. paralysis of the facial muscles, loss of taste, lacrimation and decreased salivation.
+Answer:","[-0.8630978465080261, -2.300597906112671, -1.238097906112671, -1.691222906112671]",A
+1,"A ""dished face"" profile is often associated with
+A. a protruding mandible due to reactivation of the condylar cartilage by acromegaly.
+B. a recessive maxilla due to failure of elongation of the cranial base.
+C. an enlarged frontal bone due to hydrocephaly.
+D. defective development of the maxillary air sinus.
+Answer:","[-2.1283345222473145, -0.34708452224731445, -3.3470845222473145, -2.0033345222473145]",B
+2,"Which of the following best describes the structure that collects urine in the body?
+A. Bladder
+B. Kidney
+C. Ureter
+D. Urethra
+Answer:","[-0.02894425205886364, -4.45081901550293, -5.40394401550293, -4.65394401550293]",A
+3,"Which of the following structures is derived from ectomesenchyme?
+A. Motor neurons
+B. Skeletal muscles
+C. Melanocytes
+D. Sweat glands
+Answer:","[-1.1409273147583008, -1.7659273147583008, -1.1878023147583008, -1.6565523147583008]",C
+4,"Which of the following describes the cluster of blood capillaries found in each nephron in the kidney?
+A. Afferent arteriole
+B. Glomerulus
+C. Loop of Henle
+D. Renal pelvis
+Answer:","[-6.493802547454834, -0.00942731648683548, -5.759427547454834, -6.181302547454834]",B
+5,"A patient suffers a broken neck with damage to the spinal cord at the level of the sixth cervical vertebra.
+A. They will be unable to breathe without life support.
+B. They will only be able to breathe quietly.
+C. It is impossible to predict an effect on breathing.
+D. Breathing will be unaffected.
+Answer:","[-0.6105482578277588, -1.8449232578277588, -2.766798257827759, -1.4699232578277588]",B
+6,"Which of the following anatomical regions of abdomen lies just distal to the sternum?
+A. Epigastric
+B. Hypochondriac
+C. Hypogastric
+D. Lumbar
+Answer:","[-0.6845347881317139, -0.8095347881317139, -3.450159788131714, -4.934535026550293]",A
+7,"Which of the following best describes the human body's defense mechanism against environmental bacteria?
+A. Hair in the nose
+B. Mucous membranes
+C. Osteoblasts
+D. Saliva
+Answer:","[-3.508002758026123, -0.10175282508134842, -4.758002758026123, -2.929877758026123]",B
+8,"The palatine processes begin to fuse at
+A. six weeks post-fertilization.
+B. eight weeks post-fertilization.
+C. ten weeks post-fertilization.
+D. twelve weeks post-fertilization.
+Answer:","[-1.0947620868682861, -0.8603870272636414, -1.6416370868682861, -3.126012086868286]",C
+9,"Primary motor cortex activity results in
+A. bilateral contraction of antigravity limb muscles.
+B. bilateral contraction of limb musculature.
+C. contraction of ipsilateral limb musculature.
+D. contraction of contralateral limb musculature.
+Answer:","[-3.2310612201690674, -3.5279362201690674, -1.4341862201690674, -0.3716861605644226]",D
+10,"You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential infection sites in the
+A. hard palate.
+B. hard palate and upper lip.
+C. hard palate, upper lip and upper central incisor.
+D. hard palate, upper lip, upper central incisor and lower first molar.
+Answer:","[-2.620710611343384, -1.9019606113433838, -1.5582106113433838, -0.5738356113433838]",D
+11,"A patient suffers damage to the orbit in a road traffic incident resulting in damage to the third cranial nerve. Which of the following signs will be present?
+A. Pupillary constriction and a medial strabismus
+B. Pupillary dilatation and a medial strabismus
+C. Pupillary constriction and a lateral strabismus
+D. Pupillary dilatation and a lateral strabismus
+Answer:","[-1.2699604034423828, -1.0980854034423828, -2.113710403442383, -1.3480854034423828]",D
+12,"Which of the following statements is true of the temporomandibular joint?
+A. It has an articular disc of hyaline cartilage
+B. Its articular surfaces are covered by hyaline cartilage
+C. Proprioceptive information is carried by the chorda tympani and deep temporal nerves
+D. Proprioceptive information is carried by the masseteric and auriculotemporal nerves.
+Answer:","[-1.3719205856323242, -2.731295585632324, -0.653170645236969, -1.9344205856323242]",D
+13,"Laryngoscopic examination of the vocal folds after suspected recurrent laryngeal nerve damage usually shows that the vocal fold on the injured side is tensed and in an intermediate position between adduction and abduction. This is because
+A. cricothyroid muscle is still functional but the interarytenoid muscles are fully active.
+B. cricothyroid muscle is still functional but the interarytenoids are weak.
+C. cricothyroid muscle is paralyzed but the interarytenoids are fully active.
+D. cricothyroid muscle is paralyzed but the interarytenoids are weak.
+Answer:","[-1.5220304727554321, -1.3814054727554321, -1.5689054727554321, -1.1470304727554321]",B
+14,"Which one of the following statements about the growth of the mandible is correct?
+A. The mental symphysis closes at about 1 year postnatally
+B. The condylar growth cartilage ceases activity at puberty
+C. The ossification centre appears about 8 weeks I.U.L medial to Meckel's cartilage
+D. The functional matrix acting on the angle of the mandible is the lateral pterygoid muscle
+Answer:","[-1.7698543071746826, -1.0667293071746826, -1.5042293071746826, -1.3636043071746826]",A
+15,"Which of the following statements is true of the pupillary light reflex?
+A. Its efferent limb is carried in the optic nerve
+B. It is mediated by the inferior colliculi in the midbrain
+C. It is a consensual reflex
+D. Its afferent limb is carried in the oculomotor nerve
+Answer:","[-2.1623785495758057, -2.7248785495758057, -0.5842535495758057, -1.3655035495758057]",C
+16,"Which muscles are normally active during quiet inspiration?
+A. External and internal intercostal muscles
+B. External intercostal muscles and diaphragm
+C. Internal intercostal muscles and diaphragm
+D. External and internal intercostal muscles and diaphragm
+Answer:","[-2.7341864109039307, -0.49981147050857544, -1.9685614109039307, -1.6873114109039307]",B
+17,"Male hormones are produced by which of the following?
+A. Glans penis
+B. Prepuce
+C. Prostate
+D. Testes
+Answer:","[-4.360458850860596, -4.454208850860596, -0.21983379125595093, -1.7979588508605957]",D
+18,"Oxygenated blood is carried to the heart by which of the following structures?
+A. Aorta
+B. Carotid arteries
+C. Inferior vena cava
+D. Pulmonary veins
+Answer:","[-2.752030849456787, -4.705155849456787, -4.252030849456787, -0.09578096866607666]",D
+19,"Which of the following allows air to pass into the lungs?
+A. Aorta
+B. Esophagus
+C. Trachea
+D. Pancreas
+Answer:","[-5.717586040496826, -5.342586040496826, -0.014461232349276543, -6.030086040496826]",C
+20,"Where is the sinoatrial node located?
+A. Between the left atrium and the left ventricle
+B. Between the right atrium and the right ventricle
+C. In the upper wall of the right atrium
+D. In the upper wall of the left ventricle
+Answer:","[-3.9754607677459717, -4.569210529327393, -0.037960734218358994, -5.459835529327393]",C
+21,"In relation to the rib, the corresponding intercostal nerve lies
+A. deep to its superior border.
+B. superficial to its superior border.
+C. deep to its inferior border.
+D. superficial to its inferior border.
+Answer:","[-0.9651721715927124, -1.2151721715927124, -2.199547290802002, -1.5745471715927124]",C
+22,"The regional lymphatic drainage of the left side of the tip of the tongue is to the
+A. left submental lymph node.
+B. left and right submental lymph nodes.
+C. left submandibular lymph node.
+D. left and right submandibular lymph nodes.
+Answer:","[-1.5580848455429077, -1.3393348455429077, -1.8080848455429077, -1.0268348455429077]",B
+23,"Gastrulation is the process of
+A. mesoderm formation and occurs after neurulation.
+B. ectomesenchyme formation and occurs before neurulation.
+C. mesoderm formation and occurs before neurulation.
+D. ectomesenchyme formation and occurs after neurulation.
+Answer:","[-1.1025960445404053, -3.8682210445404053, -0.5088460445404053, -3.1807210445404053]",B
+24,"The spheno-occipital synchondrosis
+A. is a secondary growth cartilage.
+B. influences the position of the viscerocranium.
+C. ceases activity at 7 years of age.
+D. can be reactivated in patients affected by acromegaly.
+Answer:","[-1.4968857765197754, -1.0437607765197754, -2.2468857765197754, -1.1687607765197754]",B
+25,"Which of the following substances is found in greater quantity in exhaled air?
+A. Carbon dioxide
+B. Carbon monoxide
+C. Nitrogen
+D. Oxygen
+Answer:","[-0.09024716168642044, -4.55899715423584, -2.79337215423584, -4.49649715423584]",C
+26,"Which of the following conditions is characterized by the presence of kidney stones (renal calculi)?
+A. Glomerulonephritis
+B. Interstitial nephritis
+C. Nephrolithiasis
+D. Polycystic kidney
+Answer:","[-6.655289649963379, -6.920914649963379, -0.014664835296571255, -4.795914649963379]",C
+27,"A pulse may be felt on a patient's face where the
+A. facial artery crosses the mandible.
+B. facial artery crosses the maxilla.
+C. superficial temporal artery crosses the maxilla.
+D. superficial temporal artery crosses the orbital rim.
+Answer:","[-1.1120718717575073, -1.7683218717575073, -1.4089468717575073, -1.3776968717575073]",A
+28,"A patient sustains severe blunt trauma to the left upper abdomen and requires surgery. Which one of the following organs is most likely to be involved?
+A. Appendix
+B. Gallbladder
+C. Spleen
+D. Urinary bladder
+Answer:","[-3.695748805999756, -3.601998805999756, -0.10199882835149765, -3.289498805999756]",C
+29,"Which statement concerning the atrioventricular bundle is correct?
+A. It is formed of autonomic nerve processes and is the only electrical connection between the atria and the ventricles.
+B. It is formed of Purkinje fibres and is the only electrical connection between the atria and the ventricles
+C. It is formed of autonomic nerve processes and forms one of several electrical connections between the atria and ventricles.
+D. It is formed of Purkinje fibres and forms one of several electrical connections between the atria and ventricles.
+Answer:","[-0.989871621131897, -0.989871621131897, -2.3961215019226074, -1.833621621131897]",B
+30,"Which of the following terms describes the motion of bending the forearm toward the body?
+A. Abduction
+B. Eversion
+C. Flexion
+D. Pronation
+Answer:","[-3.273815631866455, -3.930065631866455, -0.08631552010774612, -3.914440631866455]",C
+31,"Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+A. constriction of the laryngeal entrance.
+B. upward movement of the epiglottis.
+C. downward movement of the larynx.
+D. increase in respiratory rate.
+Answer:","[-1.533547282218933, -0.4085472524166107, -2.3929221630096436, -3.9241721630096436]",A
+32,"At which of the following locations does bile enter the digestive tract?
+A. Gastroesophageal sphincter
+B. Duodenum
+C. Ileocecum
+D. Jejunum
+Answer:","[-5.146086692810059, -0.021086672320961952, -5.521086692810059, -4.802336692810059]",B
+33,"In which of the following positions does a patient lie face down?
+A. Dorsal
+B. Erect
+C. Lateral
+D. Prone
+Answer:","[-5.146821022033691, -4.849946022033691, -5.584321022033691, -0.021821049973368645]",B
+34,"Complete bilateral cleft palate is due to failure of fusion of the
+A. palatine processes.
+B. palatine and frontonasal processes.
+C. palatine, frontonasal and secondary nasal processes.
+D. palatine, frontonasal, secondary nasal processes and mandibular processes.
+Answer:","[-1.6100754737854004, -2.8444504737854004, -0.7507005333900452, -1.3288254737854004]",C
+35,"The auditory tube
+A. connects the inner ear and nasopharynx.
+B. is derived from the second pharyngeal pouch.
+C. is opened by the action of levator veli palatini.
+D. is closed by the action of tensor veli palatini.
+Answer:","[-0.5244908332824707, -2.1026158332824707, -1.5557408332824707, -2.6651158332824707]",C
+36,"Which of the following is the lymphoid organ that is a reservoir for red blood cells and filters organisms from the blood?
+A. Appendix
+B. Gallbladder
+C. Pancreas
+D. Spleen
+Answer:","[-5.36067008972168, -5.15754508972168, -5.82942008972168, -0.016920020803809166]",D
+37,"Which of the following cavities are separated by the diaphragm?
+A. Abdominal and pelvic
+B. Cranial and spinal
+C. Thoracic and abdominal
+D. Pericardial and pleural
+Answer:","[-4.581146717071533, -5.737396717071533, -0.03427157923579216, -4.065521717071533]",C
+38,"The walls of bronchioles contain
+A. cartilage, smooth muscle and respiratory epithelium.
+B. cartilage and smooth muscle.
+C. cartilage and respiratory epithelium.
+D. smooth muscle and respiratory epithelium.
+Answer:","[-1.371025800704956, -2.527275800704956, -2.011650800704956, -0.6366507411003113]",D
+39,"Which of the following organs removes bilirubin from the blood, manufactures plasma proteins, and is involved with the production of prothrombin and fibrinogen?
+A. Gallbladder
+B. Kidney
+C. Liver
+D. Spleen
+Answer:","[-5.047698974609375, -4.922698974609375, -0.07894890755414963, -2.828948974609375]",C
+40,"Which of the following conditions is characterized by incompetence of the esophageal sphincter?
+A. Crohn's disease
+B. Esophageal varices
+C. Gastroesophageal reflux disease
+D. Pyloric stenosis
+Answer:","[-5.922457695007324, -5.859957695007324, -0.01620783843100071, -4.906832695007324]",C
+41,"The muscles of the soft palate are innervated by branches of the
+A. trigeminal and glossopharyngeal nerves.
+B. facial and glossopharyngeal nerves.
+C. trigeminal and vagus nerves.
+D. facial and vagus nerves.
+Answer:","[-1.010610818862915, -2.276235818862915, -1.291860818862915, -1.369985818862915]",C
+42,"Which of the following is the large bone found superior to the patella and inferior to the ischium?
+A. Calcaneus
+B. Femur
+C. Symphysis pubis
+D. Tibia
+Answer:","[-2.6024982929229736, -0.16499832272529602, -3.4462482929229736, -3.2587482929229736]",B
+43,"A successful inferior alveolar nerve block will produce anaesthesia of the
+A. lower lip.
+B. lower lip and mandibular teeth.
+C. lower lip, mandibular teeth and labial gingivae of the anterior mandibular teeth.
+D. lower lip, mandibular teeth and labial gingivae of the anterior and buccal gingivae of the posterior mandibular teeth.
+Answer:","[-3.199259042739868, -1.9805090427398682, -1.3711340427398682, -0.5742591023445129]",C
+44,"The mucosa of the upper larynx is innervated by the
+A. internal laryngeal nerve which is the afferent limb of the cough reflex.
+B. external laryngeal nerve which is the afferent limb of the gag reflex.
+C. internal laryngeal nerve which is the afferent limb of the gag reflex.
+D. external laryngeal nerve which is the afferent limb of the cough reflex.
+Answer:","[-0.6559129953384399, -2.1871628761291504, -1.28091299533844, -2.4527878761291504]",A
+45,"The bones of the viscerocranium develop initially by
+A. endochondral ossification and follow the somatic growth pattern.
+B. endochondral ossification and follow the neural growth pattern.
+C. intramembranous ossification and follow the somatic growth pattern.
+D. intramembranous ossification and follow the neural growth pattern.
+Answer:","[-1.5819460153579712, -1.7069460153579712, -1.1444460153579712, -1.2381960153579712]",C
+46,"The physician directs the medical assistant to complete a request form for an X-ray study of the fibula. The procedure will be performed on which of the following structures?
+A. Heel
+B. Lower leg
+C. Toes
+D. Thigh
+Answer:","[-4.439563274383545, -0.033313408493995667, -5.189563274383545, -4.783313274383545]",B
+47,"Which cells in the blood do not have a nucleus?
+A. Lymphocyte
+B. Monocyte
+C. Erythrocyte
+D. Basophil
+Answer:","[-6.0784831047058105, -6.3441081047058105, -0.01598331518471241, -5.5159831047058105]",C
+48,"The coronal suture joins the
+A. frontal and parietal bones.
+B. left and right parietal bones.
+C. parietal and occipital bones.
+D. parietal, squamous temporal and greater wing of the sphenoid.
+Answer:","[-0.4242275655269623, -2.096102476119995, -3.017977476119995, -1.7679775953292847]",A
+49,"If you run your finger down the anterior midline of a patient's extended neck from chin to sternal notch, you should be able to palpate, in order, the
+A. hyoid bone, cricoid cartilage, thyroid cartilage.
+B. thyroid cartilage, cricoid cartilage, hyoid bone.
+C. hyoid bone, thyroid cartilage, cricoid cartilage.
+D. thyroid cartilage, hyoid bone, cricoids cartilage.
+Answer:","[-1.0284489393234253, -1.3721989393234253, -1.1690739393234253, -2.622199058532715]",C
+50,"Which of the following bony structures may be palpated in a live patient?
+A. The supraorbital foramen
+B. The infraorbital foramen
+C. The mental foramen
+D. All of the above
+Answer:","[-2.135587692260742, -2.369962692260742, -1.9012126922607422, -0.4637126624584198]",D
+51,"Which of the following structures accompany the oesophagus through the diaphragm?
+A. The phrenic nerves
+B. The splanchnic nerves
+C. The sympathetic trunks
+D. The vagus nerves
+Answer:","[-1.9344815015792847, -2.512606382369995, -2.059481382369995, -0.4501064717769623]",D
+52,"Which sequence describes the systemic circulation?
+A. Left ventricle → aorta → arteries → veins → capillaries
+B. Left ventricle → aorta → arteries →capillaries → veins
+C. Right ventricle → pulmonary trunk → arteries → capillaries →veins
+D. Right ventricle → pulmonary trunk → arteries → veins → capillaries
+Answer:","[-3.059065103530884, -0.10594017803668976, -3.746565103530884, -3.715315103530884]",B
+53,"The anatomic location of the spinal canal is
+A. caudal
+B. dorsal
+C. frontal
+D. transverse
+Answer:","[-1.3491013050079346, -0.7241013646125793, -3.1616013050079346, -1.5834763050079346]",B
+54,"The parotid duct runs
+A. deep to masseter and enters the mouth opposite the upper second molar.
+B. superficial to masseter and enters the mouth opposite the upper second molar.
+C. deep to masseter and enters the mouth opposite the upper second premolar.
+D. superficial to masseter and enters the mouth opposite the upper second premolar.
+Answer:","[-1.0586249828338623, -1.6523749828338623, -1.5742499828338623, -1.3867499828338623]",B
+55,"If the foot is abducted, it is moved in which direction?
+A. Inward
+B. Outward
+C. Upward
+D. Downward
+Answer:","[-2.681166172027588, -0.11866606771945953, -4.181166172027588, -3.821791172027588]",D
+56,"The infraorbital nerve
+A. is a terminal branch of the maxillary division of the trigeminal nerve.
+B. is a terminal branch of the maxillary branch of the facial nerve.
+C. carries parasympathetic secretomotor neurons to the lacrimal gland.
+D. innervates the inferior part of the orbicularis oculi muscle.
+Answer:","[-0.20290106534957886, -3.5622761249542236, -3.0779011249542236, -2.2497761249542236]",A
+57,"Which of the following best describes the process whereby the stomach muscles contract to propel food through the digestive tract?
+A. Absorption
+B. Emulsion
+C. Peristalsis
+D. Regurgitation
+Answer:","[-6.416934013366699, -6.245059013366699, -0.010683956556022167, -5.776309013366699]",C
+58,"Which of the following is the point at which an impulse is transmitted from one neuron to another neuron?
+A. Dendrite
+B. Glial cell
+C. Nerve center
+D. Synapse
+Answer:","[-5.358641624450684, -5.593016624450684, -5.952391624450684, -0.01489153504371643]",D
+59,"Which of the following muscles initiates elevation of the mandible?
+A. Masseter
+B. Temporalis
+C. Lateral pterygoid
+D. Medial pterygoid.
+Answer:","[-1.8797717094421387, -2.2391467094421387, -0.6453967094421387, -1.5672717094421387]",D
+60,"Which of the following is an accessory organ of the gastrointestinal system that is responsible for secreting insulin?
+A. Adrenal gland
+B. Gallbladder
+C. Liver
+D. Pancreas
+Answer:","[-4.283430099487305, -5.189680099487305, -4.767805099487305, -0.03343008831143379]",D
+61,"A malignant tumour is damaging the patient's glossopharyngeal nerve. They will experience
+A. loss of taste over the anterior two-thirds of the tongue.
+B. loss of somaesthetic sensation over the anterior two thirds of the tongue.
+C. loss of taste and somaesthetic sensation over the posterior third of the tongue.
+D. paralysis of the muscles of the tongue.
+Answer:","[-1.3251864910125732, -1.2314364910125732, -1.2314364910125732, -1.9345614910125732]",C
+62,"A possible effect of damage to the third cranial nerve by trauma to the orbit is
+A. a convergent strabismus.
+B. ptosis.
+C. pupillary contriction.
+D. bitemporal hemianopia.
+Answer:","[-1.0116040706634521, -0.5584791302680969, -3.620979070663452, -3.464729070663452]",B
+63,"Blood flows from the right ventricle of the heart into which of the following structures?
+A. Inferior vena cava
+B. Left ventricle
+C. Pulmonary arteries
+D. Pulmonary veins
+Answer:","[-4.72213077545166, -5.64400577545166, -0.0346309170126915, -4.00338077545166]",C
+64,"A patient is stabbed in the neck. You suspect damage to the accessory nerve in the posterior triangle. You would test nerve function by asking the patient to
+A. extend their neck against resistance.
+B. extend their neck without impairment.
+C. lift their shoulders against resistance.
+D. lift their shoulders without impairment.
+Answer:","[-1.0592751502990723, -2.9030251502990723, -0.7467751502990723, -2.1374001502990723]",C
+65,"Which of the following muscles are derived from the first brachial arch?
+A. The muscles of mastication
+B. The muscles of mastication and anterior belly of digastric
+C. The muscles of mastication and anterior and posterior bellies of digastric
+D. The muscles of mastication, anterior and posterior bellies of digastric and geniohyoid
+Answer:","[-2.1501920223236084, -2.3533170223236084, -1.6033170223236084, -0.5408169627189636]",B
+66,"Which of the following best describes the location where the carotid pulse can be found?
+A. In front of the ears and just above eye level
+B. In the antecubital space
+C. In the middle of the groin
+D. On the anterior side of the neck
+Answer:","[-3.815436363220215, -4.018561363220215, -5.252936363220215, -0.04981138929724693]",D
+67,"In the brain stem, pathways for:
+A. nociception decussate in the medial lemniscus
+B. skilled movements decussate in the medial lemniscus
+C. skilled motor movements decussate in the pyramids.
+D. discriminative touch decussate in the pyramids.
+Answer:","[-1.300121784210205, -1.612621784210205, -1.518871784210205, -1.190746784210205]",C
+68,"The respiratory tract is crossed by the isthmus of the thyroid gland at the level of the
+A. thyroid cartilage.
+B. cricothyroid membrane.
+C. cricoid cartilage.
+D. tracheal rings.
+Answer:","[-1.4038364887237549, -1.0444614887237549, -1.2007114887237549, -2.325711488723755]",D
+69,"You notice a lesion on the labial alveolar mucosa of the lower right lateral incisor tooth of one of your patients and decide to take a biopsy to send for oral pathology report Which nerve would require local anaesthesia in order to carry out a pain-free biopsy?
+A. The incisive nerve
+B. The mental nerve
+C. The buccal nerve
+D. The lingual nerve
+Answer:","[-1.3070812225341797, -1.0570812225341797, -1.4008312225341797, -2.0570812225341797]",B
+70,"The major concentrations of proprioceptive receptors providing information about position of the TMJ are located in
+A. the capsule and ligaments of the TMJ and the medial pterygoid muscle.
+B. the capsule and ligaments of the TMJ and the lateral pterygoid muscle.
+C. the articular disc of the TMJ and the medial pterygoid muscle.
+D. the articular disc of the TMJ and the lateral pterygoid muscle.
+Answer:","[-0.4150185286998749, -2.2118935585021973, -2.7900185585021973, -1.8056435585021973]",B
+71,"Which of the following is a substance that aids the transmission of nerve impulses to the muscles?
+A. Acetylcholine
+B. Cholecystokinin
+C. Deoxyribose
+D. Oxytocin
+Answer:","[-0.012423155829310417, -5.965548038482666, -6.215548038482666, -5.387423038482666]",A
+72,"In the spinal cord, motor neuron cell bodies are located in
+A. Lamina I.
+B. Lamina II.
+C. Lamina V.
+D. Lamina IX
+Answer:","[-2.264279842376709, -2.248654842376709, -0.48302996158599854, -1.7955299615859985]",D
+73,"When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, you would expect the
+A. anterior fragment to be displaced downwards by the action of the digastric muscle.
+B. posterior fragment to be displaced anteriorly by the action of the lateral pterygoid muscle.
+C. anterior fragment to be displaced backwards by action of the temporalis muscle.
+D. posterior fragment to be displaced medially by action of the medial pterygoid muscle.
+Answer:","[-0.9744570255279541, -1.286957025527954, -1.708832025527954, -1.833832025527954]",A
+74,"Examination of a patient indicates that they have a medially directed strabismus (squint). This could be due to damage to the
+A. oculomotor nerve.
+B. trochlear nerve.
+C. ophthalmic trigeminal nerve.
+D. abducens nerve.
+Answer:","[-1.6087795495986938, -1.0931545495986938, -3.3275294303894043, -0.8587795495986938]",D
+75,"A patient cuts a peripheral motor nerve in their wrist when they fall through a plate glass window. If the nerve does not regenerate, after about 6 months the muscles it normally innervates will show signs of which of the four options below?
+A. spastic paralysis
+B. flaccid paralysis
+C. atrophy
+D. contracture
+Answer:","[-2.4526238441467285, -2.7026238441467285, -0.24949873983860016, -2.8432488441467285]",C
+76,"A patient suffers a CVA in the area of the left internal capsule conveying motor neurons to the right leg. The patient's leg will exhibit
+A. spastic paralysis.
+B. flaccid paralysis.
+C. tremor.
+D. hyporeflexia.
+Answer:","[-1.0337579250335693, -0.4712579846382141, -4.940008163452148, -4.690008163452148]",A
+77,"The crown of a very carious tooth suddenly fractures while the patient is standing eating at a take-away food outlet and a fragment is inhaled. It is more likely to enter the
+A. right lung because the right main bronchus is wider and more vertical than the left.
+B. left lung because the left main bronchus is wider and more vertical than the right.
+C. right lung or left lung because the two main bronchi are of equal size and at the same angulation.
+D. right or left lung because there are no factors predisposing to the fragment going in one particular direction.
+Answer:","[-0.2683947682380676, -1.9246447086334229, -2.690269708633423, -4.049644947052002]",A
+78,"Calcium, potassium, and sodium are classified as which of the following?
+A. Androgens
+B. Catecholamines
+C. Electrolytes
+D. Estrogens
+Answer:","[-7.241239070892334, -7.038114070892334, -0.006864062510430813, -6.163114070892334]",C
+79,"Noradrenaline is the neurotransmitter between which of the two structures below?
+A. parasympathetic pre- and post-ganglionic neurons
+B. sympathetic pre- and post-ganglionic neurons
+C. parasympathetic post-ganglionic neurons and target organs
+D. sympathetic post-ganglionic neurons and target organs
+Answer:","[-1.7316467761993408, -1.0285217761993408, -2.669146776199341, -0.9347718358039856]",D
+80,"Which of the following are mucus-producing glands located on each side of the vaginal opening?
+A. Adrenal
+B. Bartholin's
+C. Bulbourethral
+D. Corpus luteum
+Answer:","[-5.335719585418701, -0.023219706490635872, -4.460719585418701, -5.898219585418701]",B
+81,"When an emergency opening into the airway is required, the cricothyroid membrane should be pierced immediately
+A. superior to the thyroid cartilage.
+B. inferior to the thyroid cartilage.
+C. inferior to the cricoid cartilage.
+D. superior to the thyroid isthmus.
+Answer:","[-1.008712649345398, -0.821212649345398, -2.0399627685546875, -2.7899627685546875]",B
+82,"Cerebrospinal fluid circulates around the brain between the
+A. skull and dura mater.
+B. dura mater and arachnoid mater.
+C. arachnoid and pia maters.
+D. pia mater and brain surface.
+Answer:","[-1.4108107089996338, -0.567060649394989, -1.9733107089996338, -3.082685708999634]",C
+83,"Which of the following closes and seals off the lower airway during swallowing?
+A. Alveoli
+B. Epiglottis
+C. Larynx
+D. Uvula
+Answer:","[-4.051856517791748, -0.3487314283847809, -2.286231517791748, -1.8331063985824585]",B
+84,"Which orbital wall is most likely to collapse in a 'blow out' fracture?
+A. The roof
+B. The floor
+C. The lateral wall
+D. The medial wall
+Answer:","[-1.698325276374817, -0.6202002763748169, -1.651450276374817, -2.5889501571655273]",B
+85,"The walls of the maxillary sinus are sinus is related to
+A. the floor of the orbit.
+B. the floor of the orbit and the upper posterior teeth.
+C. the floor of the orbit, the upper posterior teeth and the infratemporal fossa.
+D. the floor of the orbit, the upper posterior teeth, the infratemporal fossa and the hard palate.
+Answer:","[-2.6243133544921875, -2.6555633544921875, -1.2649383544921875, -0.5618132948875427]",C
+86,"Which of one of the following statements about the postnatal growth of the maxilla is correct?
+A. Pneumatisation by enlargement of the developing maxillary sinus ceases at puberty
+B. Space is created for the eruption of the permanent molars by resorption of the maxillary tuberosity
+C. The zygomaticomaxillary sutures contribute to increase in height and length of the maxilla
+D. The intermaxillary suture closes about eight years postnatally
+Answer:","[-1.3798378705978394, -2.582962989807129, -0.7548378705978394, -1.6298378705978394]",C
+87,"The seventh cranial nerve supplies
+A. taste buds on the posterior third of the tongue.
+B. muscles of the soft palate.
+C. muscles of the lower lip.
+D. the parotid salivary gland.
+Answer:","[-1.1483776569366455, -0.8983776569366455, -2.4296276569366455, -2.0390026569366455]",C
+88,"Which of the following paranasal sinuses open into the middle meatus?
+A. The anterior ethmoidal sinuses
+B. The anterior ethmoidal and frontal sinuses
+C. The anterior ethmoidal, frontal and maxillary sinuses
+D. The anterior ethmoidal, frontal, maxillary and sphenoidal sinuses
+Answer:","[-2.1316943168640137, -2.4441943168640137, -0.9285691976547241, -0.9285691976547241]",C
+89,"Which of the following is a structural, fibrous protein found in the dermis?
+A. Collagen
+B. Heparin
+C. Lipocyte
+D. Melanin
+Answer:","[-0.01632113754749298, -5.797571182250977, -5.016321182250977, -5.516321182250977]",A
+90,"Palatine shelf elevation is due to the effect of
+A. descent of the tongue.
+B. changes in flexure of the developing brain.
+C. hydrophilic molecules increasing turgor pressure in the palatine shelves.
+D. a combination of these three processes.
+Answer:","[-2.0356030464172363, -3.4262280464172363, -3.9418530464172363, -0.20747803151607513]",D
+91,"On which surfaces of the teeth is dental plaque most likely to accumulate in the mouth of a patient with poor oral hygiene?
+A. The palatal surfaces of the upper molars and lingual surfaces of the lower incisors.
+B. The buccal surfaces of the upper molars and lingual surfaces of the lower incisors.
+C. The palatal surfaces of the upper molars and labial surfaces of the lower incisors.
+D. The buccal surfaces of the upper molars and labial surfaces of the lower incisors.
+Answer:","[-2.358779191970825, -2.811904191970825, -3.015029191970825, -0.2337791919708252]",B
+92,"Laryngeal oedema is usually confined to the larynx above the vocal folds because
+A. there are numerous mucous glands in the vestibular folds.
+B. the mucosa covering the vocal folds is tightly attached to underlying tissues.
+C. fluid will drain rapidly into the thorax below the vocal folds.
+D. the mucosa above the vocal folds is more vascular than that below the vocal folds.
+Answer:","[-3.5383756160736084, -0.241500586271286, -3.0071256160736084, -2.0227506160736084]",B
+93,"The coronary arteries
+A. arise from the arch of the aorta and fill during diastole.
+B. arise from the ascending aorta and fill during systole.
+C. arise from the arch of the aorta and fill during systole.
+D. arise from the ascending aorta and fill during diastole.
+Answer:","[-1.7403147220611572, -2.1309397220611572, -0.5215647220611572, -2.2246897220611572]",D
+94,"Which muscle is the most active during a right lateral excursion of the mandible?
+A. Left lateral pterygoid muscle
+B. Right lateral pterygoid muscle
+C. Left medial pterygoid muscle
+D. Right medial pterygoid muscle
+Answer:","[-0.9102824926376343, -0.8946574926376343, -3.379032611846924, -1.9102824926376343]",A
+95,"The phrenic nerves innervate the
+A. diaphragm.
+B. diaphragm and parietal pleura.
+C. diaphragm, parietal pleura and pericardium.
+D. diaphragm, parietal pleura, pericardium and intercostals muscles.
+Answer:","[-0.3569769263267517, -2.2944769859313965, -3.1226019859313965, -1.8882269859313965]",C
+96,"Parasympathetic preganglionic nerves leave the central nervous system with the
+A. third cranial nerves.
+B. fourth cranial nerves.
+C. fifth cranial nerves.
+D. sixth cranial nerves.
+Answer:","[-1.243613600730896, -1.462363600730896, -1.571738600730896, -1.321738600730896]",A
+97,"In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process supporting the mandibular teeth to be
+A. light pink in colour on both sides of the mucogingigival junction.
+B. light pink below the mucogingival junction and red above it.
+C. red below the mucogingival junction and light pink above it.
+D. red on both sides of the mucogingival junction.
+Answer:","[-0.8092929124832153, -1.0280429124832153, -1.9811679124832153, -2.903042793273926]",C
+98,"Macrostomia results from failure of fusion of
+A. maxillary and mandibular processes.
+B. left and right mandibular processes.
+C. maxillary and frontonasal processes.
+D. mandibular and hyoid arches.
+Answer:","[-1.210576057434082, -2.085576057434082, -0.8043259978294373, -2.069951057434082]",A
+99,"You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged gland
+A. to be palpable intraorally..
+B. to be palpable extraorally.
+C. to be palpable both intra- and extraorally.
+D. only to be detectable by radiographical examination.
+Answer:","[-2.2066707611083984, -0.8160456418991089, -0.9097956418991089, -3.2222957611083984]",C
+100,"Osteoclasts
+A. deposit bone and differentiate from periosteal mesenchymal cells.
+B. resorb bone and differentiate from periosteal mesenchymal cells.
+C. deposit bone and differentiate from monocytes.
+D. resorb bone and differentiate from monocytes.
+Answer:","[-3.149728298187256, -1.5403532981872559, -4.243478298187256, -0.32160326838493347]",D
+101,"The lateral pterygoid muscle
+A. is attached to the coronoid process and elevates the mandible.
+B. is attached to the condylar process and elevates the mandible.
+C. is attached to the coronoid process and protrudes the mandible.
+D. is attached to the condylar process and protrudes the mandible.
+Answer:","[-1.7453410625457764, -1.8859660625457764, -1.0265910625457764, -1.1672160625457764]",D
+102,"In the fetus, the ductus arteriosus passes blood from the
+A. pulmonary vein to the aorta.
+B. aorta to pulmonary vein.
+C. pulmonary artery to the aorta.
+D. aorta to the pulmonary artery.
+Answer:","[-1.4561055898666382, -1.9873555898666382, -1.0654805898666382, -1.2686055898666382]",C
+103,"Which of the following bones develop by endochondral ossification?
+A. The ribs
+B. The ribs and sternum
+C. The ribs, sternum and clavicle
+D. The ribs, sternum, clavicle and vertebrae
+Answer:","[-2.395031452178955, -2.645031452178955, -1.9731563329696655, -0.3637813329696655]",B
+104,"The mucosa of the hard palate is
+A. keratinised and has submucosa and minor salivary glands posterolaterally.
+B. non-keratinised and has submucosa and minor salivary glands posteromedially.
+C. keratinised and lacks submucosa and minor salivary glands.
+D. non-keratinised and lacks submucosa and minor salivary glands.
+Answer:","[-0.8897969126701355, -1.1241719722747803, -2.5147969722747803, -1.7179219722747803]",A
+105,"The head of the sixth rib articulates with
+A. The inferior articular facet of T5 and superior articular facet of T6.
+B. The inferior articular demifacet of T5 and superior articular facet of T6.
+C. The inferior articular demifacet of T5 and the superior articular demifacet of T6.
+D. The superior and inferior demifacets of T6.
+Answer:","[-1.2284398078918457, -1.5409398078918457, -1.3221898078918457, -1.5096898078918457]",C
+106,"Which of the following is located beneath the diaphragm in the left upper quadrant of the abdominal cavity?
+A. Appendix
+B. Duodenum
+C. Spleen
+D. Pancreas
+Answer:","[-2.580763578414917, -2.924513578414917, -0.4401385486125946, -1.533888578414917]",C
+107,"Proprioceptive nerve endings in synovial joints are located in
+A. articular cartilage and synovial membrane.
+B. synovial membrane and capsule.
+C. capsule and ligaments.
+D. ligaments and articular discs.
+Answer:","[-0.8171902894973755, -2.004690170288086, -1.4109402894973755, -1.7390652894973755]",D
+108,"The thoracic cage is a structural unit important for which of the following functions?
+A. Alimentation
+B. Menstruation
+C. Mentation
+D. Respiration
+Answer:","[-5.178569316864014, -4.787944316864014, -5.772319316864014, -0.022319313138723373]",D
+109,"A patient is admitted after a head injury and sinks rapidly into a coma. An MRI scan indicates an extradural haemorrhage because extravasated blood can be detected between the
+A. skull bones and dura mater.
+B. dura mater and arachnoid.
+C. arachnoid and pia mater.
+D. pia mater and brain surface.
+Answer:","[-0.11955339461565018, -2.400803327560425, -4.385178565979004, -5.150803565979004]",A
+110,"A successful infraorbital nerve block will produce anaesthesia of the
+A. maxillary anterior teeth.
+B. maxillary anterior teeth and their labial gingivae.
+C. maxillary anterior teeth, their labial gingivae and the upper lip.
+D. maxillary anterior teeth, their labial gingivae, the upper lip and anterior hard palate.
+Answer:","[-3.2332763671875, -2.7957763671875, -0.8114014267921448, -0.7957764267921448]",C
+111,"Which of the following foramina pierce the sphenoid bone?
+A. The foramen ovale
+B. The foramen ovale and rotundum
+C. The foramen ovale, rotundum and spinosum
+D. The foramen ovale, rotundum and spinosum and foramen lacerum
+Answer:","[-2.5891685485839844, -2.5735435485839844, -0.8547935485839844, -0.8704185485839844]",C
+112,"Which of the following is a disorder characterized by uncontrollable episodes of falling asleep during the day?
+A. Dyslexia
+B. Epilepsy
+C. Hydrocephalus
+D. Narcolepsy
+Answer:","[-5.685174942016602, -5.560174942016602, -6.294549942016602, -0.013299797661602497]",D
+113,"Which of the following allows gas exchange in the lungs?
+A. Alveoli
+B. Bronchi
+C. Bronchioles
+D. Capillaries
+Answer:","[-0.05683033540844917, -5.072455406188965, -5.166205406188965, -3.275580406188965]",A
+114,"A patient has a fracture in which the radius is bent but not displaced, and the skin is intact. This type of fracture is known as which of the following?
+A. Closed, greenstick
+B. Complex, comminuted
+C. Compound, transverse
+D. Open, spiral
+Answer:","[-0.036409005522727966, -4.9270339012146, -4.3332839012146, -4.5989089012146]",A
+115,"Fertilization of an ovum by a spermatozoon occurs in which of the following structures?
+A. Cervix
+B. Fallopian tube
+C. Ovary
+D. Uterus
+Answer:","[-5.41047477722168, -0.03547462448477745, -4.73859977722168, -4.06672477722168]",B
+116,"Ectoderm gives rise to
+A. the neural tube.
+B. ectomesenchymal cells.
+C. dental enamel.
+D. all three structures.
+Answer:","[-2.414276599884033, -3.195526599884033, -2.304901599884033, -0.27365148067474365]",D
+117,"In men, which of the following structures is located at the neck of the bladder and surrounds the urethra?
+A. Epididymis
+B. Prostate
+C. Scrotum
+D. Seminal vesicle
+Answer:","[-6.478967666625977, -0.010217857547104359, -6.150842666625977, -5.572717666625977]",B
+118,"Which of the following options completes the following statement? ""The right atrioventricular valve…""
+A. is a semilunar valve
+B. is prevented from everting by papillary muscles.
+C. is open during systole.
+D. prevents blood returning from the pulmonary trunk as the heart relaxes.
+Answer:","[-1.5319223403930664, -0.9850473403930664, -2.0631723403930664, -1.2819223403930664]",B
+119,"Which one of the following brain areas is supplied by branches of the subclavian arteries?
+A. The frontal lobe
+B. The parietal lobe
+C. The hypothalamus
+D. The cerebellum
+Answer:","[-1.4686691761016846, -2.8124191761016846, -0.6717942357063293, -1.6405441761016846]",D
+120,"Which of the following structures is part of the small intestine?
+A. Ascending colon
+B. Cecum
+C. Ileum
+D. Sigmoid colon
+Answer:","[-4.721510887145996, -4.659010887145996, -0.034010980278253555, -5.143385887145996]",C
+121,"During an inferior alveolar nerve block the needle ideally passes
+A. posterior and medial to medial pterygoid.
+B. anterior and lateral to medial pterygoid.
+C. through medial pterygoid.
+D. inferior to medial pterygoid.
+Answer:","[-0.7784794569015503, -1.1691044569015503, -2.34097957611084, -2.04410457611084]",B
+122,"Patients with which of the following diseases are treated with injections of vitamin B-12?
+A. Bell's palsy
+B. Crohn's disease
+C. Pernicious anemia
+D. Graves' disease
+Answer:","[-6.250659942626953, -6.250659942626953, -0.016284780576825142, -4.750659942626953]",C
+123,"Which of the following bones has a process that joins with the zygomatic bone to form the zygomatic arch?
+A. The maxillary bone
+B. The temporal bone
+C. The sphenoid bone
+D. The frontal bone
+Answer:","[-1.4962730407714844, -0.7150230407714844, -1.8556480407714844, -2.0743980407714844]",B
+124,"Parasympathetic preganglionic axons leave the CNS with the
+A. cervical spinal nerves.
+B. thoracic spinal nerves.
+C. lumbar spinal nerves.
+D. sacral spinal nerves.
+Answer:","[-0.4517550468444824, -1.3580050468444824, -3.4830050468444824, -2.6392550468444824]",D
+125,"A patient with damage to their cervical sympathetic chain will show the following signs and symptoms.
+A. Pupillary constriction
+B. Pupillary constriction and vasodilation of facial vessels
+C. Pupillary constriction, vasodilation of facial vessels and increased facial sweating
+D. Pupillary constriction, vasodilation of facial vessels, increased facial sweating and decreased lacrimation
+Answer:","[-2.6473336219787598, -2.8973336219787598, -1.2879586219787598, -0.5223336815834045]",B
+126,"Which of the following cranial nerves is related to the sense of smell?
+A. Abducens
+B. Hypoglossal
+C. Olfactory
+D. Trochlear
+Answer:","[-6.273894786834717, -7.117644786834717, -0.008269947953522205, -6.305144786834717]",C
+127,"Where are the vital centres located in the brainstem?
+A. midbrain
+B. pons
+C. medulla oblongata
+D. cerebellum
+Answer:","[-2.8617806434631348, -1.3617806434631348, -0.45553067326545715, -3.5961556434631348]",C
+128,"Saliva contains an enzyme that acts upon which of the following nutrients?
+A. Starches
+B. Proteins
+C. Fats
+D. Minerals
+Answer:","[-0.07831749320030212, -3.109567403793335, -4.375192642211914, -4.484567642211914]",A
+129,"During swallowing the
+A. auditory tube opens.
+B. cricopharyngeus muscle contracts.
+C. rima glottis opens.
+D. gag reflex is suspended.
+Answer:","[-1.478180170059204, -1.228180170059204, -2.071930170059204, -1.056305170059204]",A
+130,"The dorsal roots of all spinal nerves contain
+A. sensory neuronal processes.
+B. sensory and autonomic neuronal processes.
+C. motor neuronal processes.
+D. motor and autonomic neuronal processes.
+Answer:","[-0.14589253067970276, -3.70839262008667, -2.45839262008667, -3.77089262008667]",A
+131,"Which of the following is the master gland of the endocrine system?
+A. Adrenal
+B. Pancreas
+C. Pineal
+D. Pituitary
+Answer:","[-5.7313008308410645, -6.2156758308410645, -5.7156758308410645, -0.012551010586321354]",D
+132,"Loss of somatic sensation over the anterior two-thirds of the tongue indicates damage to the
+A. lingual branch of the mandibular trigeminal nerve.
+B. chorda tympani branch of the facial nerve.
+C. lingual branch of the glossopharyngeal nerve.
+D. hypoglossal nerve.
+Answer:","[-1.3363361358642578, -0.555086076259613, -1.9769611358642578, -3.883211135864258]",A
+133,"In men, specimens for gonococcal cultures are most commonly obtained from which of the following structures?
+A. Anus
+B. Bladder
+C. Urethra
+D. Testicle
+Answer:","[-4.121317386627197, -3.715067148208618, -0.05881717801094055, -4.824442386627197]",C
+134,"Which of the following structures should be visible on a dental panoramic radiograph?
+A. The mandibular canal
+B. The mandibular canal and maxillary sinus
+C. The mandibular canal, maxillary sinus and hard palate
+D. The mandibular canal, maxillary sinus, hard palate and zygomatic arch
+Answer:","[-2.634463310241699, -1.8532133102416992, -1.9157133102416992, -0.4782133102416992]",D

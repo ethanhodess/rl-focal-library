@@ -1,0 +1,601 @@
+idx,question,prediction,label
+0,"In a Robertsonian translocation fusion occurs at the:
+A. telomeres.
+B. centromeres.
+C. histones.
+D. ends of the long arms.
+Answer:","[-3.9011919498443604, -0.026191988959908485, -6.1511921882629395, -6.6511921882629395]",B
+1,"Zinc finger proteins and helix-turn-helix proteins are
+A. types of DNA-binding proteins
+B. involved in the control of translation
+C. components of ribosomes
+D. part of the hemoglobin in blood cells
+Answer:","[-0.004347872454673052, -6.254347801208496, -7.754347801208496, -8.004347801208496]",A
+2,"If the frequency of males affected with an X-linked recessive condition in a human population is .10 (one in ten), what will be the expected frequency of affected females?
+A. 0.01
+B. 0.001
+C. 0.02
+D. 0.0001
+Answer:","[-2.4827651977539062, -0.6077653169631958, -2.6077651977539062, -1.2327653169631958]",A
+3,"In DNA adenine normally pairs with:
+A. cytosine.
+B. guanine.
+C. thymine.
+D. uracil.
+Answer:","[-3.554079532623291, -4.304079532623291, -0.05407944321632385, -5.054079532623291]",C
+4,"The pattern of inheritance shown by malignant hyperthermia (hyperpyrexia) is:
+A. autosomal dominant.
+B. autosomal recessive.
+C. X-linked dominant.
+D. X-linked recessive.
+Answer:","[-0.3779146671295166, -1.2529146671295166, -4.2529144287109375, -4.5029144287109375]",A
+5,"Mapping of human chromosomes:
+A. has been restricted to the sex chromosomes because of small family sizes
+B. proceeded much more successfully as large numbers of DNA markers became available.
+C. has determined that the number of linkage groups is about twice the number of chromosomes
+D. has demonstrated that almost all of the DNA is involved in coding for genes
+Answer:","[-5.8852128982543945, -0.010212665423750877, -5.7602128982543945, -7.0102128982543945]",B
+6,"Intergenerational transmission to offspring can occur as a result of parental exposures to ______.
+A. war
+B. natural disasters
+C. hunger
+D. all of these
+Answer:","[-3.7922706604003906, -5.167270660400391, -5.167270660400391, -0.042270757257938385]",D
+7,"Asp235Phe in a molecular report indicates that:
+A. asparagine has been replaced by phenylalanine.
+B. phenylalanine has been replaced by asparagine.
+C. aspartic acid has been replaced by phenylalanine.
+D. phenylalanine has been replaced by aspartic acid.
+Answer:","[-5.563952922821045, -7.063952922821045, -0.4389529228210449, -1.063952922821045]",C
+8,"The risk of abnormality in the child of a mother with untreated phenylketonuria is:
+A. 1%
+B. 10%
+C. 25%
+D. Almost 100%
+Answer:","[-4.909811019897461, -4.409811019897461, -4.534811019897461, -0.0348111130297184]",D
+9,"Exon skipping is associated with:
+A. nonsense mutations.
+B. regulatory mutations.
+C. RNA processing mutations.
+D. silent mutations.
+Answer:","[-5.634620189666748, -6.509620189666748, -0.00962037593126297, -6.259620189666748]",C
+10,"Which of the following is not a chromosome instability syndrome?
+A. Klinefelter syndrome
+B. Ataxia telangiectasia
+C. Fanconi anaemia
+D. Bloom syndrome
+Answer:","[-0.005413752514868975, -7.13041353225708, -6.38041353225708, -7.00541353225708]",A
+11,"Normal adult haemoglobin (Hb A) consists of:
+A. two α (alpha) and two β (beta) chains.
+B. two α and two γ (gamma) chains.
+C. two α and two δ (delta) chains.
+D. four γ chains.
+Answer:","[-0.005230077542364597, -7.005229949951172, -6.130229949951172, -8.005229949951172]",A
+12,"In a condition such as schizophrenia the recurrence risk will be greatest for which of the following relatives of an affected individual?
+A. Brother
+B. Nephew
+C. Grandchild
+D. Aunt
+Answer:","[-0.10895084589719772, -3.1089508533477783, -3.1089508533477783, -4.483950614929199]",A
+13,"The mutation in sickle-cell disease consists of:
+A. a deletion.
+B. a duplication.
+C. an insertion.
+D. a point mutation.
+Answer:","[-5.1389994621276855, -6.8889994621276855, -5.5139994621276855, -0.01399947702884674]",D
+14,"Which of the following is an example of monosomy?
+A. 46,XX
+B. 47,XXX
+C. 69,XYY
+D. 45,X
+Answer:","[-6.75646448135376, -7.13146448135376, -6.50646448135376, -0.006464521866291761]",D
+15,"QTL analysis is used to
+A. identify chromosome regions associated with a complex trait in a genetic cross
+B. determine which genes are expressed at a developmental stage
+C. map genes in bacterial viruses
+D. identify RNA polymerase binding sites
+Answer:","[-0.005811935290694237, -6.130812168121338, -7.130812168121338, -7.255812168121338]",A
+16,"What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+A. 1.0/64
+B. 1.0/32
+C. 1.0/128
+D. 1.0/256
+Answer:","[-1.7022627592086792, -1.3272627592086792, -1.0772627592086792, -1.5772627592086792]",A
+17,"It is currently estimated that there are ______ human protein-coding genes although this estimate may be reduced over time.
+A. 10,000–15,000
+B. 19,000–20,000
+C. 29,000–30,000
+D. 100,000
+Answer:","[-5.650482177734375, -0.02548208273947239, -4.150482177734375, -6.025482177734375]",B
+18,"With which of the following relatives is an individual most likely to share a common HLA haplotype?
+A. Father
+B. Mother
+C. Sister
+D. Son
+Answer:","[-1.7125630378723145, -2.2125630378723145, -0.46256300806999207, -2.5875630378723145]",C
+19,"Which of the following genes conveys susceptibility for polygenic Alzheimer disease?
+A. APP
+B. PS1
+C. PS2
+D. APOE
+Answer:","[-5.384604454040527, -7.134604454040527, -7.134604454040527, -0.009604554623365402]",D
+20,"The DiGeorge/Shprintzen syndrome is caused by a deletion in which chromosome?
+A. 4
+B. 7
+C. 15
+D. 22
+Answer:","[-7.133542060852051, -6.508542060852051, -5.758542060852051, -0.008542070165276527]",D
+21,"X-chromosome inactivation
+A. results in genetically turning off one of the two X chromosomes in female mammals
+B. takes place in humans so that the same X chromosome is inactive in all of the cells of a female
+C. is the cause of the Y chromosome being genetically inactive
+D. occurs in fruit flies but not in mammals
+Answer:","[-0.010173017159104347, -5.1351728439331055, -6.5101728439331055, -6.8851728439331055]",A
+22,"The pattern of inheritance shown by glucose-6-phosphate dehydrogenase (G6PD) deficiency is:
+A. autosomal dominant.
+B. autosomal recessive.
+C. X-linked dominant.
+D. X-linked recessive.
+Answer:","[-6.1794633865356445, -5.0544633865356445, -3.1794633865356445, -0.0544634573161602]",D
+23,"Homeobox sequences
+A. are present in the genome of many animal species
+B. are found in prokaryotes but not in eukaryotes
+C. were identified as the integration sites for bacterial viruses
+D. represent integration sites for transposable elements
+Answer:","[-0.007179650943726301, -6.7571797370910645, -6.1321797370910645, -6.1321797370910645]",A
+24,"Which of the following karyotypes is diagnostic of Down syndrome
+A. 46,XX,der(14;21)(q10;q10)pat+21
+B. 47,XY,+13
+C. 45,XX,rob,(14;21)(q10;q10)
+D. 46,XY,t(2;3)(q21;q12)
+Answer:","[-0.0792609378695488, -4.95426082611084, -2.82926082611084, -5.07926082611084]",A
+25,"Nature is more important for ______ differences, while nurture has greater influence on ______ differences.
+A. structural and anatomical; psychological and social
+B. psychological and social; structural and anatomical
+C. structural and psychological; anatomical and social
+D. social and anatomical; psychological and structural
+Answer:","[-0.7112830877304077, -0.7112830877304077, -5.086283206939697, -4.836283206939697]",A
+26,"Which of the following would result in Angelman syndrome?
+A. Maternal UPD 15
+B. Paternal UPD 15
+C. Deletion in the paternally derived chromosome 15
+D. A mutation in the SNRPN promoter
+Answer:","[-0.4495907425880432, -2.4495906829833984, -1.4495906829833984, -3.3245906829833984]",B
+27,"Recombinant alpha-iduronidase is used for the treatment of which disease/syndrome?
+A. Fabry disease
+B. Gaucher disease
+C. Hurler syndrome
+D. Pompe disease
+Answer:","[-5.894142150878906, -6.269142150878906, -0.01914229802787304, -4.519142150878906]",C
+28,"Research from Moshe Szyf and colleagues has provided significant findings on the epigenetic influences of prenatal maternal stress. This work has been labelled ______.
+A. developmental epigenetics
+B. social epigenetics
+C. fetal epigenetics
+D. maternal epigenetics
+Answer:","[-1.5833475589752197, -0.45834749937057495, -2.2083475589752197, -3.0833475589752197]",B
+29,"If both parents are affected with the same autosomal recessive disorder then the probability that each of their children will be affected equals ___.
+A. 1 in 4
+B. 1 in 2
+C. 2 in 3
+D. 1
+Answer:","[-5.216466903686523, -2.5914669036865234, -5.841466903686523, -0.0914669930934906]",D
+30,"The mutational mechanism in δβ-thalassaemia consists of:
+A. a deletion.
+B. a duplication.
+C. an insertion.
+D. a point mutation.
+Answer:","[-0.0822056457400322, -3.3322055339813232, -3.9572055339813232, -3.8322055339813232]",A
+31,"Assuming Hardy-Weinberg equilibrium, the genoypte frequency of heterozygotes, if the frequency of the two alleles at the gene being studied are 0.6 and 0.4, will be:
+A. 0.8
+B. 0.64
+C. 0.48
+D. 0.32
+Answer:","[-4.789157390594482, -4.039157390594482, -0.6641573309898376, -0.7891573309898376]",C
+32,"Familial hypercholesterolaemia is caused by mutations in the gene which encodes what?
+A. High density lipoprotein
+B. HMG-CoA reductase
+C. Low density lipoprotein
+D. Low density lipoprotein receptor
+Answer:","[-6.5087571144104, -6.5087571144104, -5.6337571144104, -0.008756926283240318]",D
+33,"A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?
+A. epistasis
+B. incomplete dominance
+C. codominance
+D. inbreeding depression
+Answer:","[-3.4178121089935303, -0.16781209409236908, -2.1678121089935303, -5.292811870574951]",B
+34,"The proportion of babies that have an abnormality identifiable at birth is _____.
+A. 1 in 10
+B. 1 in 40
+C. 1 in 100
+D. 1 in 500
+Answer:","[-2.038043975830078, -1.0380440950393677, -0.7880440950393677, -2.913043975830078]",B
+35,"______ explained genetic disorders such as alkaptonuria and albinism.
+A. Recessive inheritance has
+B. Dominant genes have
+C. X chromosomes
+D. Y chromosomes
+Answer:","[-0.05904734879732132, -3.3090474605560303, -4.559047222137451, -5.934047222137451]",A
+36,"Which of the following conditions shows anticipation in paternal transmission?
+A. Huntington disease
+B. Marfan syndrome
+C. Cystic fibrosis
+D. Fragile X syndrome
+Answer:","[-1.724698781967163, -4.224699020385742, -5.099699020385742, -0.22469884157180786]",A
+37,"A homeotic mutation is one which
+A. is present in only one form in an individual
+B. substitutes one body part for another in development
+C. results in development of a tumor
+D. is wild type at one temperature and abnormal at another
+Answer:","[-6.133402347564697, -0.008402235805988312, -6.008402347564697, -6.258402347564697]",B
+38,"Which of the following is not a familial cancer syndrome
+A. Familial adenomatous polyposis
+B. Li-Fraumeni syndrome
+C. Von Hippel-Lindau syndrome
+D. Waardenburg syndrome
+Answer:","[-7.2555670738220215, -7.3805670738220215, -6.6305670738220215, -0.005567046348005533]",D
+39,"The epigenetic inheritance system has been described as ______ (Mayr and Provine, 1980).
+A. genotype inheritance
+B. soft inheritance
+C. RNA inheritance
+D. hard inheritance
+Answer:","[-3.99655818939209, -0.121558278799057, -4.62155818939209, -2.49655818939209]",B
+40,"Severe anaemia at birth is a feature of what?
+A. Alpha-thalassaemia
+B. Beta-thalassaemia
+C. Hereditary persistence of fetal haemoglobin
+D. Sickle cell disease
+Answer:","[-0.01226396206766367, -5.137263774871826, -6.262263774871826, -6.262263774871826]",A
+41,"If an X-linked recessive disorder is in Hardy-Weinberg equilibrium and the incidence in males equals 1 in 100, then the expected incidence of affected homozygous females would be _______.
+A. 1 in 1000
+B. 1 in 4000
+C. 1 in 10 000
+D. 1 in 40 000
+Answer:","[-2.6806137561798096, -1.3056137561798096, -1.1806137561798096, -1.0556137561798096]",C
+42,"Tay-Sachs disease is caused by deficiency of _________________?
+A. Alpha-L-iduronidase
+B. Glucose-6-phosphatase
+C. Hexosaminidase A
+D. Homogentisic acid oxidase
+Answer:","[-6.633437156677246, -6.508437156677246, -0.008436989039182663, -6.633437156677246]",C
+43,"A nonsense mutation involves:
+A. a regulatory sequence.
+B. an AG splice acceptor site.
+C. the creation of a different amino acid.
+D. the creation of a stop codon.
+Answer:","[-6.134060859680176, -6.509060859680176, -6.009060859680176, -0.009061049669981003]",D
+44,"The polymerase chain reaction or PCR is a technique that
+A. was used to demonstrate DNA as the genetic material
+B. is used to determine the content of minerals in a soil sample
+C. uses short DNA primers and a thermostable DNA polymerase to replicate specific DNA sequences in vitro.
+D. measures the ribosome transfer rate during translation
+Answer:","[-6.382240295410156, -6.632240295410156, -0.00724048400297761, -6.757240295410156]",C
+45,"The maternal serum level of alpha-fetoprotein (AFP) is lower than average in which situation?
+A. Down syndrome
+B. Exomphalos
+C. Neural tube defects
+D. Twin pregnancies
+Answer:","[-0.048112668097019196, -4.673112869262695, -4.298112869262695, -3.798112630844116]",A
+46,"______ has been described as the phenomenon by which one genotype can give rise to a range of different physiological or morphological states in response to different environmental conditions during development (West-Eberhard, 1989).
+A. Fetal plasticity
+B. The fetal origins hypothesis
+C. Developmental plasticity
+D. Environmental plasticity
+Answer:","[-4.426629543304443, -4.801629543304443, -0.05162962153553963, -3.6766295433044434]",C
+47,"Arabidopsis is advantageous for plant genetic research because:
+A. it is commercially important as a food crop
+B. it is an endangered species
+C. it is the closest to humans of any existing plant
+D. it is a small plant with a small genome size which can be raised inexpensively
+Answer:","[-6.383082389831543, -6.633082389831543, -5.883082389831543, -0.00808230321854353]",D
+48,"The proportion of genes shared by first cousins is on average ___.
+A. 1.0/2
+B. 1.0/4
+C. 1.0/8
+D. 1.0/16
+Answer:","[-4.5516357421875, -1.1766356229782104, -0.5516356229782104, -2.3016357421875]",C
+49,"Which of the following is not a tumour suppressor gene?
+A. APC
+B. NF1
+C. RB1
+D. RET
+Answer:","[-7.758185863494873, -5.508185863494873, -7.133185863494873, -0.008185766637325287]",D
+50,"Which of the following is a feature of X-linked dominant inheritance?
+A. Parental consanguinity
+B. Male to male transmission
+C. Transmission only by females
+D. Transmitted by males only to females
+Answer:","[-4.366459369659424, -1.8664591312408447, -3.1164591312408447, -0.2414591908454895]",D
+51,"On average, how many fragments would a restriction enzyme which recognizes a specific 4 base sequence in DNA be expected to cleave a double-stranded bacteriophage with a genome size of 5,000 bp into?
+A. about 2
+B. about 4
+C. about 20
+D. about 50
+Answer:","[-3.5293564796447754, -1.7793564796447754, -0.6543564200401306, -1.2793564796447754]",C
+52,"Positional cloning refers to
+A. using a selection procedure to clone a cDNA
+B. cloning a portion of a gene using PCR
+C. isolating a gene by PCR using primers from another species
+D. mapping a gene to a chromosomal region and then identifying and cloning a genomic copy of the gene from the region
+Answer:","[-5.513372898101807, -6.138372898101807, -5.513372898101807, -0.01337272860109806]",D
+53,"Plasmid vectors for cloning
+A. can generally accommodate larger inserts than phage vectors can
+B. grow within bacteria, and are present in bacterial colonies on an agar plate
+C. can accommodate inserts of over 100 kilobases
+D. include centromeres to allow propagation in yeast
+Answer:","[-2.39471173286438, -0.14471176266670227, -4.519711971282959, -3.51971173286438]",B
+54,"Transcriptional activator proteins
+A. bind regions near a eukaryotic gene and allow an RNA polymerase to transcribe a gene
+B. bind to ribosomes to activate the production of specific proteins
+C. are produced during an infection of bacteria by a phage
+D. are essential to function of transfer RNAs during translation
+Answer:","[-0.008996664546430111, -5.258996486663818, -6.508996486663818, -7.508996486663818]",A
+55,"Assuming that the level of glucose is low, a mutation in the repressor associated with the lac operon of E. coli which prevents binding of the repressor to lactose should result in:
+A. constitutive expression of the lac operon genes
+B. lack of expression or reduced expression of the lac operon genes under all circumstances
+C. expression of the genes only when lactose is present
+D. expression of the genes only when lactose is absent
+Answer:","[-0.10131760686635971, -3.1013176441192627, -3.2263176441192627, -4.601317405700684]",B
+56,"In meiosis, recombination occurs in:
+A. Metaphase I.
+B. Prophase I.
+C. Metaphase II.
+D. Prophase II.
+Answer:","[-5.388192176818848, -0.01319215726107359, -6.013192176818848, -5.888192176818848]",B
+57,"Leber's hereditary optic atrophy is caused by a mutation in:
+A. chromosome 12.
+B. chromosome 18.
+C. chromosome 21.
+D. mitochondrial DNA.
+Answer:","[-7.005591869354248, -7.255591869354248, -6.505591869354248, -0.005591941066086292]",D
+58,"Regarding exons, which, if any, of the following statements is correct?
+A. Some exons in protein-coding genes consist of noncoding DNA.
+B. The first exon of a protein-coding gene always contains the translational start site.
+C. The last exon of a protein-coding gene always contains the normal termination codon.
+D. A coding exon is always translated in just one of the three possible forward reading frames.
+Answer:","[-1.4997575283050537, -3.3747575283050537, -2.1247575283050537, -0.4997575879096985]",A
+59,"In humans, each cell normally contains ______ of chromosomes.
+A. 11 pairs
+B. 23 pairs
+C. 32 pairs
+D. 46 pairs
+Answer:","[-5.062196731567383, -1.4371967315673828, -3.937196731567383, -0.3121967315673828]",B
+60,"An increase in the inbreeding coefficient, F, is likely to result in:
+A. reduced likelihood of heterozygotes being present in a population
+B. higher proportion of genes that show linkage
+C. higher proportion of genes with introns
+D. higher level of difference between RNA molecules in two daughter cells
+Answer:","[-0.025700882077217102, -4.27570104598999, -5.65070104598999, -5.15070104598999]",A
+61,"Which of the following findings on prenatal ultrasound examination would not raise suspicion of a chromosome abnormality?
+A. Duodenal atresia
+B. Holoprosencephaly
+C. Hydrops fetalis
+D. Monozygotic twins
+Answer:","[-6.013005256652832, -5.388005256652832, -5.763005256652832, -0.013005080632865429]",D
+62,"The likelihood of an individual in a population carrying two specific alleles of a human DNA marker, each of which has a frequency of 0.2, will be:
+A. 0.4
+B. 0.32
+C. 0.08
+D. 0.02
+Answer:","[-4.4909467697143555, -2.6159465312957764, -0.6159465312957764, -0.9909465312957764]",C
+63,"An Hfr strain of E. coli contains:
+A. a vector of yeast or bacterial origin which is used to make many copies of a particular DNA sequence
+B. a bacterial chromosome with a human gene inserted
+C. a bacterial chromosome with the F factor inserted
+D. a human chromosome with a transposable element inserted
+Answer:","[-5.387181758880615, -5.887181758880615, -0.012181882746517658, -6.137181758880615]",C
+64,"Male to male transmission is a key feature of which pattern of inheritance?
+A. Autosomal dominant
+B. Autosomal recessive
+C. X-linked dominant
+D. X-linked recessive
+Answer:","[-0.5533030033111572, -4.303302764892578, -1.0533030033111572, -2.8033030033111572]",A
+65,"Simple tandem repeat polymorphisms in humans are most useful for
+A. solving criminal and paternity cases
+B. reconstructing the relationships of humans and chimps.
+C. estimating relationships of humans and Neanderthals
+D. transferring disease resistance factors into bone marrow cells
+Answer:","[-0.0489538200199604, -3.7989537715911865, -3.9239537715911865, -5.798954010009766]",A
+66,"Which of the following disorders is not suitable for population carrier screening?
+A. Cystic fibrosis
+B. Oculocutaneous albinism
+C. Sickle cell disease
+D. Tay-Sachs disease
+Answer:","[-4.543634414672852, -0.04363438859581947, -4.668634414672852, -3.9186344146728516]",B
+67,"Which of the following disorders does not show X-linked inheritance?
+A. Duchenne muscular dystrophy
+B. Tay-Sachs disease
+C. Haemophilia A
+D. Haemophilia B
+Answer:","[-5.7581787109375, -0.008178671821951866, -6.6331787109375, -6.5081787109375]",B
+68,"The most common chromosome abnormality in first trimester spontaneous miscarriages is:
+A. trisomy.
+B. monosomy.
+C. triploidy.
+D. tetrasomy.
+Answer:","[-1.0692543983459473, -4.444254398345947, -0.44425439834594727, -6.319254398345947]",A
+69,"Which of the following karyotypes is not compatible with survival to birth?
+A. 47,XY,+13
+B. 47,XX,+18
+C. 47,XY,+21
+D. 45,Y
+Answer:","[-3.669728994369507, -0.7947289347648621, -4.919728755950928, -0.6697289347648621]",D
+70,"Male breast cancer is associated with mutations in ___.
+A. BRCA1
+B. BRCA2
+C. NF1
+D. RET
+Answer:","[-5.262218475341797, -0.012218271382153034, -6.262218475341797, -6.637218475341797]",B
+71,"Pseudocholinesterase deficiency is associated with increased sensitivity to what?
+A. Fava beans
+B. Halothane
+C. Primaquine
+D. Succinylcholine
+Answer:","[-6.507051467895508, -7.007051467895508, -6.382051467895508, -0.0070516993291676044]",D
+72,"The most common cystic fibrosis mutation consists of:
+A. a deletion.
+B. a duplication.
+C. a substitution.
+D. an insertion.
+Answer:","[-2.9586427211761475, -4.458642959594727, -0.08364279568195343, -4.208642959594727]",A
+73,"The normal human chromosome diploid number is:
+A. 23
+B. 24
+C. 46
+D. 48
+Answer:","[-6.883565425872803, -6.758565425872803, -0.008565355092287064, -5.633565425872803]",C
+74,"Advantages of using adenoviruses for gene therapy include:
+A. long term expression.
+B. low risk of insertional mutagenesis.
+C. low immunogenecity.
+D. easy assembly.
+Answer:","[-4.386289596557617, -1.6362895965576172, -4.011289596557617, -0.2612895667552948]",B
+75,"Which of the following statements about Hirschsprung disease is incorrect?
+A. It shows an association with Down syndrome.
+B. It is more common in girls than in boys.
+C. RET is a major susceptibility gene.
+D. Recurrence risks are greater for long segment disease than for short segment disease.
+Answer:","[-5.775670051574707, -0.025670209899544716, -5.275670051574707, -4.275670051574707]",B
+76,"Which of the following conditions is caused by a trinucleotide (triplet) repeat expansion?
+A. Cystic fibrosis
+B. Duchenne muscular dystrophy
+C. Huntington disease
+D. Osteogenesis imperfecta
+Answer:","[-7.3810343742370605, -6.2560343742370605, -0.0060346066020429134, -6.8810343742370605]",C
+77,"Which of the following causes female pseudohermaphroditism?
+A. Androgen insensitivity
+B. Campomelic dysplasia
+C. Congenital adrenal hyperplasia
+D. Klinefelter syndrome
+Answer:","[-0.5426058173179626, -4.167605876922607, -0.9176058173179626, -6.417605876922607]",C
+78,"Which component of transcribed RNA in eukaryotes is present in the initial transcript but is removed before translation occurs?
+A. Intron
+B. 3’ Poly A tail
+C. Ribosome binding site
+D. 5’ cap
+Answer:","[-0.005547485779970884, -6.255547523498535, -7.005547523498535, -7.505547523498535]",A
+79,"Which of the following is not a recognized complication of cystic fibrosis?
+A. Cancer of the oesophagus
+B. Congenital absence of the vas deferens
+C. Diabetes mellitus
+D. Liver cirrhosis
+Answer:","[-0.011280213482677937, -5.636280059814453, -6.136280059814453, -5.886280059814453]",A
+80,"Which of the following diagnostic techniques is of no value for the diagnosis of neural tube defects?
+A. Amniocentesis
+B. Chorion villus sampling (CVS)
+C. Maternal serum screening
+D. Ultrasonography
+Answer:","[-2.0375592708587646, -0.7875593304634094, -1.0375592708587646, -2.9125592708587646]",B
+81,"Which of the following conditions is a peroxisomal disorder?
+A. Acute intermittent porphyria
+B. Maple syrup urine disease
+C. Medium chain acyl-CoA dehydrogenase deficiency
+D. Zellweger syndrome
+Answer:","[-6.630929946899414, -7.255929946899414, -6.380929946899414, -0.005930091254413128]",D
+82,"Marked microsatellite instability is a feature of:
+A. familial adenomatous polyposis.
+B. hereditary non-polyposis colon cancer (HNPCC).
+C. multiple endocrine adenomatosis type 2.
+D. neurofibromatosis 1.
+Answer:","[-6.756070137023926, -0.006069916766136885, -6.881070137023926, -7.256070137023926]",B
+83,"The common mutation in α-thalassaemia consists of:
+A. a deletion.
+B. a duplication.
+C. an insertion.
+D. a point mutation.
+Answer:","[-0.02739933505654335, -6.65239953994751, -5.65239953994751, -3.9023993015289307]",A
+84,"A baby born with pulmonary hypoplasia secondary to oligohydramnios caused by renal agenesis would be classified as having:
+A. an association.
+B. a dysplasia.
+C. a sequence.
+D. a syndrome.
+Answer:","[-4.653807640075684, -5.028807640075684, -0.028807474300265312, -4.653807640075684]",C
+85,"The ______ is the set of observable characteristics and is the sum of genetic and environmental effects.
+A. genotype
+B. phenotype
+C. both genotype and phenotype
+D. neither genotype or phenotype
+Answer:","[-5.886589050292969, -0.01158910896629095, -5.761589050292969, -6.511589050292969]",B
+86,"Which of the following trisomy karyotypes has the mildest effect on human development?
+A. 47,XXX
+B. 47,XXY
+C. 47,XX,+13
+D. 47,XY,+21
+Answer:","[-2.8295114040374756, -0.8295114636421204, -5.079511642456055, -0.7045114636421204]",A
+87,"Mutations that cause achondroplasia exert an effect which can be classified as:
+A. dominant negative.
+B. gain-of-function.
+C. haploinsufficiency.
+D. loss-of-function.
+Answer:","[-1.7490320205688477, -0.7490320205688477, -1.6240320205688477, -1.8740320205688477]",B
+88,"The presence of two or more cell lines from different zygotes in a single individual is known as:
+A. mosaicism.
+B. diploidy.
+C. aneuploidy.
+D. chimaerism.
+Answer:","[-4.02792501449585, -5.90292501449585, -5.52792501449585, -0.027924852445721626]",D
+89,"The risk for miscarriage associated with amniocentesis is approximately ____.
+A. 1 in 10
+B. 1 in 50
+C. 1 in 100 to 1 in 200
+D. 1 in 1000
+Answer:","[-6.279047012329102, -4.404047012329102, -0.029047084972262383, -4.529047012329102]",C
+90,"Autozygosity mapping is used to map disorders that show which pattern of inheritance?
+A. Autosomal dominant
+B. Autosomal recessive
+C. X-linked dominant
+D. X-linked recessive
+Answer:","[-5.014847278594971, -0.014847256243228912, -6.139847278594971, -5.764847278594971]",B
+91,"Consanguinity shows a strong association with which pattern of inheritance?
+A. Autosomal dominant
+B. Autosomal recessive
+C. X-linked dominant
+D. X-linked recessive
+Answer:","[-5.882658958435059, -0.007658998016268015, -6.757658958435059, -6.757658958435059]",B
+92,"Most new mutations appear to be
+A. beneficial
+B. neutral or deleterious
+C. present in homozygotes rather than heterozygotes
+D. detectable using allozyme studies (protein electrophoresis)
+Answer:","[-5.265712738037109, -0.01571250520646572, -5.140712738037109, -6.140712738037109]",B
+93,"Twin studies in humans are useful because
+A. they allow genetic as opposed to environmental influences on variation in a trait to be estimated
+B. cloning of genes is facilitated by the presence of extra copies
+C. they allow improved expression of genes
+D. twins have a greater likelihood of being heterozygous
+Answer:","[-0.0046377950347959995, -6.504637718200684, -6.879637718200684, -7.379637718200684]",A
+94,"Complete the following sentence. The Philadelphia chromosome:
+A. is an example of gene amplification.
+B. is a product of a reciprocal translocation.
+C. causes Burkitt's lymphoma.
+D. causes retinoblastoma.
+Answer:","[-6.006377696990967, -0.006377582438290119, -6.756377696990967, -7.506377696990967]",B
+95,"Enzyme assay can be used to identify carriers of:
+A. Cystic fibrosis.
+B. Fragile X syndrome.
+C. Oculocutaneous albinism.
+D. Tay-Sachs disease.
+Answer:","[-3.4254190921783447, -5.675419330596924, -4.550419330596924, -0.050419118255376816]",D
+96,"A high blood ammonia level occurs in:
+A. galactosaemia.
+B. Hurler's syndrome.
+C. ornithine transcarbamylase (OTC) deficiency.
+D. phenylketonuria.
+Answer:","[-6.3810272216796875, -7.5060272216796875, -0.006027023307979107, -7.0060272216796875]",C
+97,"In genome-wide association studies, known SNPs explain ______ of the variation in body mass index despite the evidence of greater than 50% heritability from twin and family studies.
+A. only 5%
+B. less than 1%
+C. only 13%
+D. less than 2%
+Answer:","[-0.7318385243415833, -2.7318384647369385, -0.9818385243415833, -2.6068384647369385]",D
+98,"Differential distribution of substances in the egg most typically results in:
+A. differences in gene expression which may establish a pattern in the embryo as the cells divide
+B. amplification of specific genes during development
+C. development of polyploid tissues
+D. loss of specific genes during development
+Answer:","[-0.008363224565982819, -6.008363246917725, -5.758363246917725, -6.508363246917725]",A
+99,"Which of the following conditions is not caused by a mutation in FGFR3?
+A. Achondroplasia
+B. Crouzon syndrome
+C. Thanatophoric dysplasia
+D. Waardenburg syndrome
+Answer:","[-6.887724876403809, -4.887724876403809, -6.512724876403809, -0.012724753469228745]",D

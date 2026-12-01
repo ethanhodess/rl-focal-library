@@ -1,0 +1,983 @@
+idx,question,prediction,label
+0,"A valid disjunctive syllogism has a major premise that:
+A. includes two or more alternatives
+B. classifies subjects
+C. affirms the antecedent or denies the consequent
+D. leads to a valid conclusion
+Answer:","[-0.04386454075574875, -4.262614727020264, -4.090739727020264, -4.918864727020264]",A
+1,"Which of the following best describes the fallacy of style over substance?
+A. Changing the meaning of a word or phrase from one part of the argument to another.
+B. Confusing figurative language with literal language.
+C. Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.
+D. Using emotionally charged language to create an impression about the subject of a claim, without making an argument that the language fits the subject.
+Answer:","[-4.942416191101074, -3.395541191101074, -0.4111661911010742, -1.2236661911010742]",C
+2,"Which of the following fallacies is a way of suppressing evidence that eliminates a source of evidence from consideration by claiming the source is flawed, when there is no true relationship between the alleged flaw and the reliability of the source?
+A. significance
+B. snob appeal
+C. poisoning the well
+D. appeal to anonymous authority
+Answer:","[-5.020675182342529, -4.036300182342529, -0.03630014508962631, -4.692550182342529]",C
+3,"The false analogy fallacy is
+A. a specific type of false cause fallacy that argues that since two event happened at the same time one event must have caused the other
+B. arguing that an event that preceded another event necessarily is the cause of the second event
+C. arguing that since something is new it is necessarily good
+D. drawing a conclusion based on a comparison when the items being compared are not similar enough to support the conclusion.
+Answer:","[-7.054816246032715, -6.664191246032715, -5.757941246032715, -0.007941457442939281]",D
+4,"The _ad nauseam_ fallacy is
+A. arguing that something should be done because that's the way it's been done in the past.
+B. arguing that an act should be carried out because it will not have any significant consequences, when there is no evidence of the effects
+C. reasoning that a conclusion is true because it's been claimed so often
+D. reasoning that a claim is true because so many people believe it is true
+Answer:","[-5.442154884338379, -5.301529884338379, -0.02027968317270279, -4.848404884338379]",C
+5,"Arguing that what is true of an entire object is also true of each part of that object is the fallacy of
+A. false criteria
+B. hasty generalization
+C. ad crumenam
+D. division
+Answer:","[-3.406221866607666, -2.499971866607666, -4.281221866607666, -0.14059686660766602]",D
+6,"Which of the following describes the horse laugh fallacy?
+A. responding to an argument with an expression of derision instead of a counter argument
+B. attempts to gain agreement based solely the feelings aroused by the message
+C. characterizing an opponent's position in such way to make it or its consequences appear to be ridiculous
+D. arguing actions should be taken to avoid negative results, when those results are exaggerated, unlikely, or irrelevant
+Answer:","[-0.023806210607290268, -5.148806095123291, -4.680056095123291, -5.211306095123291]",A
+7,"Arguing that a lack of evidence proves something is the fallacy of...
+A. Appeal to ignorance
+B. Double negative
+C. Equivocation
+D. Burden of proof
+Answer:","[-0.010190363973379135, -5.760190486907959, -6.838315486907959, -5.572690486907959]",A
+8,"The argument against the person consists of
+A. ignoring another person's arguments and attacking her character instead
+B. asserting an opposing arguer has taken an easily defeated position, which she has not really taken
+C. causing confusion during an argument by a lack of ability to engage in refutation
+D. using threats of harm instead of reasoning to gain agreement
+Answer:","[-0.021613650023937225, -5.209113597869873, -5.130988597869873, -5.037238597869873]",A
+9,"Which of the following fallacies happens when someone concludes that someone must be honest because the people he hangs around with are honest?
+A. Laudatory personality
+B. Guilt by association
+C. Reprehensible personality
+D. Circular reasoning
+Answer:","[-4.078461647033691, -0.10971149802207947, -3.8597114086151123, -2.7503364086151123]",B
+10,"Asking a question that includes an unproven assumption may lead to which of the following fallacies?
+A. Appeal to ignorance
+B. Extension
+C. a priori
+D. Complex question
+Answer:","[-5.131468772888184, -3.7252187728881836, -5.584593772888184, -0.037718772888183594]",D
+11,"Polonius in William Shakespeare's Hamlet: ""Your noble son is mad: Mad call I it, for to define true madness, What is't but to be nothing else but mad?""
+A. Attacking the Person (ad hominem)
+B. Equivocation
+C. Begging the Question
+D. Appeal to Pity
+Answer:","[-2.154097557067871, -0.8103476762771606, -0.9197226762771606, -3.513472557067871]",C
+12,"Notice from the Hyatt Regency Hotel in New Orleans: We are pleased to confirm your reservation. It will be held on a space-available basis.
+A. Equivocation
+B. Affirming the Consequent
+C. Gambler's Fallacy
+D. Inconsistency
+Answer:","[-0.8648443222045898, -1.5679693222045898, -1.3023443222045898, -2.50546932220459]",D
+13,"The natural law fallacy is
+A. arguing that something is necessarily bad because it doesn't cost very much
+B. substituting individual stories for a larger sample when supporting a generalization
+C. arguing that what is true in nature must be true about humans
+D. the same thing as the  post hoc  fallacy
+Answer:","[-6.266817092895508, -5.266817092895508, -0.01681722328066826, -5.563692092895508]",C
+14,"If someone uses an emotionally charged restatement of a claim in place of support for the claim, that person may have committed which of the following fallacies?
+A. Style over substance
+B. Question begging epithets
+C. Hypostatization
+D. Amphiboly
+Answer:","[-3.88962984085083, -0.030254807323217392, -5.99900484085083, -5.34275484085083]",B
+15,"Arguing that a claim must be true merely because a substantial number of people believe it is called the fallacy of...
+A. Tu quoque
+B. Composition
+C. Appeal to the masses
+D. Appeal to reason
+Answer:","[-6.542296409606934, -5.229796409606934, -0.011046445928514004, -6.089171409606934]",C
+16,"_Ad populum_. is another name for which fallacy?
+A. poisoning the well
+B. suppressed evidence
+C. appeal to pride
+D. appeal to the people
+Answer:","[-5.876043319702148, -5.360418319702148, -5.126043319702148, -0.01666845753788948]",D
+17,"In a valid disjunctive syllogism the minor premise must
+A. accept one choice
+B. reject all but one choice
+C. either A or B
+D. none of the above
+Answer:","[-3.2961902618408203, -0.7805652022361755, -0.7336902022361755, -3.9211902618408203]",C
+18,"Which of the following describes the fallacy of appeal to spite?
+A. responding to an argument with an expression of derision instead of a counter argument
+B. arguing against a position based only on negative personal feelings toward the position
+C. arguing someone should do something only because that person dislikes someone else
+D. saying someone shouldn't do something because if he or she does it people won't like him or her
+Answer:","[-4.636940956115723, -0.6525657176971436, -1.0119407176971436, -2.2775657176971436]",C
+19,"_Ad hominem_ is another name for the fallacy of
+A. appeal to loyalty
+B. reducing to an absurdity
+C. ignorance of refutation
+D. argument against the person
+Answer:","[-7.234164714813232, -5.171664714813232, -5.077914714813232, -0.01541474275290966]",D
+20,"The fallacy of appeal to the person is rejecting a claim by...
+A. Using rhetoric
+B. Making false statements
+C. Ignoring the person
+D. Criticizing the person who makes it
+Answer:","[-5.461184024810791, -4.929934024810791, -4.742434024810791, -0.023683860898017883]",D
+21,"Another name for hasty conclusion is
+A. hasty generalization
+B. post hoc ergo prompter hoc
+C. jumping to a conclusion
+D. ad novitatem
+Answer:","[-0.16492868959903717, -2.821178674697876, -2.493053674697876, -5.071178913116455]",C
+22,"John S. Knight, Detroit Free Press (3 July 1970): ...Capitalism is the economic system in which the means of production and distribution are privately owned and operated for profit. The alternative system is called socialism, the theory of the ownership and operation of the means of production by society, with all members sharing in the work and the products.
+A. Begging the Question
+B. False Dilemma
+C. Straw Man
+D. Appeal to Gallery (Provicialism)
+Answer:","[-2.320282459259033, -0.5859073996543884, -1.3984074592590332, -2.445282459259033]",B
+23,"The fallacy of composition is
+A. attributing the cause of an event to a simple cause when the cause is more complex
+B. arguing that what is true of part of an object must be true of the entire object
+C. drawing a conclusion without enough evidence to support that conclusion
+D. drawing a conclusion based on sign reasoning when there is not really a direct relationship between the alleged sign and the subject of the conclusion
+Answer:","[-4.856521129608154, -0.028396328911185265, -4.934646129608154, -4.544021129608154]",B
+24,""" _Ad crumenam_ "" is a specific kind of
+A. False analogy
+B. Hasty Generalization
+C. False sign
+D. Hasty Conclusion
+Answer:","[-0.7427642941474915, -1.9458892345428467, -1.2427642345428467, -2.4615142345428467]",C
+25,"Which of the following fallacies happens when someone draws a conclusion that is simply a restatement of one of the premises?
+A. Laudatory personality
+B. Guilt by association
+C. Accident
+D. Begging the question
+Answer:","[-5.968021869659424, -5.702396869659424, -4.983646869659424, -0.014896819368004799]",D
+26,"I don't know what the answer is to number 8. But Heather hasn't made the third option into the correct answer for a while, and even then only once, so I'm guessing that this is the fallacy of Composition!
+A. Gambler's Fallacy
+B. Equivocation
+C. Fallacy of Composition
+D. Appeal to Pity
+Answer:","[-3.432267904281616, -3.338517904281616, -0.24476779997348785, -3.651017904281616]",A
+27,"When someone argues that making a change will have no significant effect, but there is no evidence that the effect will not be significant, that person has committed which of the following fallacies?
+A. poisoning the well
+B. solid slope
+C. appeal to tradition
+D. argument from authority
+Answer:","[-3.2474963665008545, -0.20062142610549927, -2.4349963665008545, -2.9349963665008545]",B
+28,"Which of the following best describes the fallacy of question begging epithets?
+A. Treating something that exists in the mind as if it was a real object.
+B. A form of loaded language that uses an emotionally charged restatement of the claim, often in the form of name calling, in place of support for the claim.
+C. Changing the meaning of a word or phrase from one part of the argument to another.
+D. Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.
+Answer:","[-6.49292516708374, -0.008550225757062435, -5.99292516708374, -5.97730016708374]",B
+29,"Which of the following describes he fallacy of appeal to pride?
+A. arguing a claim should be accepted based only on evidence that unidentified authorities accept it.
+B. arguing someone should accept a claim based only on the evidence that he or she has the favorable characteristics to understand the truth of the claim.
+C. arguing something should be done based only on evidence that it's been done that way in the past, or should be believed only because it's been believed for a long time.
+D. arguing that an act or series of acts should be carried out because they will have no significant consequences, when there is no evidence for the lack of significant effects.
+Answer:","[-5.836018085479736, -0.023517949506640434, -4.601643085479736, -4.836018085479736]",B
+30,"A syllogism that is formally invalid
+A. cannot be materially true
+B. might be materially true
+C. might be materially untrue
+D. both B and C
+Answer:","[-5.944460868835449, -2.241335868835449, -3.725710868835449, -0.14758598804473877]",D
+31,"Another name for the fallacy of false dilemma is
+A. Guilt by association
+B. Circular reasoning
+C. Laudatory personality
+D. False dichotomy
+Answer:","[-7.073298454284668, -5.354548454284668, -5.901423454284668, -0.010798590257763863]",D
+32,"When someone responds to your argument with a sarcastic statement such as, ""Yeah, right. Like that's ever going to happen,"" that person may have committed which fallacy?
+A. appeal to indignation
+B. appeal to spite
+C. horse laugh
+D. tu quoque
+Answer:","[-5.912197113037109, -4.818447113037109, -0.02157200127840042, -4.865322113037109]",C
+33,"The _post hoc_ fallacy is
+A. arguing that a single event caused another when the cause is really several events
+B. arguing that since two things happened at the same time one must have caused the other
+C. drawing a conclusion about a causal relationship when there is no evidence of a causal relationship
+D. arguing that since one event preceded another event the first event must have caused the second event
+Answer:","[-4.706380844116211, -2.08138108253479, -3.75325608253479, -0.17513103783130646]",D
+34,"The fallacy of reprehensible personality is a specific type of
+A. the fallacy of accident
+B. False dilemma
+C. Begging the question
+D. Circular reasoning
+Answer:","[-0.332732617855072, -2.738982677459717, -1.9264826774597168, -2.707732677459717]",A
+35,"_A priori_ is a fallacy that involves
+A. asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.
+B. arguing something is inferior just because it doesn't do something it was never intended to do.
+C. arguing that a claim must be true because there is no evidence that it is false.
+D. reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion.
+Answer:","[-3.8026070594787598, -3.6932320594787598, -0.068231962621212, -4.14635705947876]",D
+36,"If you say an opposing arguer has taken a position that you can easily defeat, when he or she has not taken that position, then you go on to defeat that position and claim to have done significant damage to that arguer's overall argument, you are probably guilty of which of the following fallacies?
+A. genetic fallacy
+B. appeal to emotions
+C. straw person
+D. ignorance of refutation
+Answer:","[-5.639258861541748, -5.608008861541748, -0.01425864640623331, -5.373633861541748]",C
+37,"""The minor premise must affirm the antecedent or deny the consequent"" is a way to determine the validity of which type of argument?
+A. Categorical syllogism
+B. Disjunctive syllogism
+C. Hypothetical syllogism
+D. Toulmin model
+Answer:","[-1.9681150913238525, -0.8587401509284973, -0.8743651509284973, -4.093115329742432]",C
+38,"Arguing that someone couldn't have done something good because he is incapable of doing good commits the fallacy of
+A. Begging the question
+B. False dilemma
+C. Accident
+D. False dichotomy
+Answer:","[-3.911611318588257, -3.849111318588257, -0.06786122173070908, -3.833486318588257]",A
+39,"The complex proposition fallacy involves
+A. including more than one claim in the proposition and treating proof for one claim as proof for all the claims.
+B. asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.
+C. arguing that a claim must be true because there is no evidence that it is false.
+D. arguing something is inferior just because it doesn't do something it was never intended to do.
+Answer:","[-0.037956371903419495, -3.803581476211548, -4.897331237792969, -5.444206237792969]",A
+40,"Anecdotal evidence is a specific kind of
+A. False sign
+B. False criteria
+C. False cause
+D. Hasty Generalization
+Answer:","[-1.4437081813812256, -2.1624581813812256, -1.0218331813812256, -1.2562081813812256]",D
+41,"Fallacies can be psychologically persuasive even though they are...
+A. Psychologically impotent
+B. Logically flawed
+C. Deductively valid
+D. Inductively valid
+Answer:","[-3.3145523071289062, -0.0958021953701973, -5.423927307128906, -3.0645523071289062]",B
+42,"Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms describes which of the following fallacies?
+A. Ambiguity
+B. Special pleading
+C. Reification
+D. Hypostatization
+Answer:","[-4.7838053703308105, -0.11193051934242249, -3.0494306087493896, -3.0338056087493896]",B
+43,"Which of the following explanations best fits the fallacy of ignorance of refutation?
+A. asserting an argumentative opponent has taken an easily defeated position, which the opponent has not really taken, defeating the position, and acting as if you've done significant damage to that person's overall argument.
+B. causing confusion during refutation because of a real or feigned lack of the ability to engage in refutation
+C. characterizing an opposing argument in such a way to make it or its consequences appear to be ridiculous
+D. arguing an action should be taken based only on the need to be loyal to someone or to a group
+Answer:","[-0.4990115761756897, -1.092761516571045, -3.280261516571045, -4.108386516571045]",B
+44,"Another name for the fallacy of reducing to an absurdity is
+A. tu quoque
+B. ad baculum
+C. ad hominem
+D. reductio ad absurdum
+Answer:","[-5.5314106941223145, -4.1720356941223145, -4.7189106941223145, -0.0314108207821846]",D
+45,"Another name for the fallacy of complex question is
+A. Fallacy of interrogation
+B. Compound proposition
+C. Appeal to ignorance
+D. Extension
+Answer:","[-0.01634998805820942, -5.266349792480469, -6.297599792480469, -5.031974792480469]",A
+46,"The appeal to joy fallacy involves
+A. arguing that someone should do something based only on the assertion that it will make him or her feel happier
+B. causing confusion during refutation because of a lack of ability to engage in refutation
+C. arguing for a conclusion based only on feeling sorry for someone when that feeling is irrelevant to the conclusion
+D. arguing someone should do something only because other people will like him or her for doing it
+Answer:","[-0.023243000730872154, -5.257617950439453, -4.570117950439453, -5.288867950439453]",A
+47,"Another name for the fallacy of accident is
+A. Sweeping generalization
+B. Black-or-white fallacy
+C. Petitio principii
+D. False dichotomy
+Answer:","[-0.4536898136138916, -2.1255648136138916, -1.6411898136138916, -3.0318148136138916]",A
+48,"Which of the following describes the fallacy of evading the issue?
+A. arguing that someone should do something only because of ill will towards someone else
+B. characterizing an opponent's position in a way that makes it seem ridiculous
+C. supporting a claim with evidence or reasoning that is not relevant to the proposition, or responding to another's argument by changing the subject
+D. attempting to gain agreement based only on the feelings aroused in the message
+Answer:","[-6.636807918548584, -5.589932918548584, -0.011807788163423538, -5.371182918548584]",C
+49,"Including more than one claim in a proposition may lead to which of the following fallacies?
+A. Complex question
+B. Appeal to ignorance
+C. Compound proposition
+D. Extension
+Answer:","[-0.1274915188550949, -4.221241474151611, -2.4243664741516113, -4.377491474151611]",C
+50,"Which of the following fallacies happens when someone concludes that someone couldn't have done something bad because he or she has good qualities?
+A. Laudatory personality
+B. Guilt by association
+C. Reprehensible personality
+D. Circular reasoning
+Answer:","[-1.2566511631011963, -2.0222761631011963, -0.6472761034965515, -2.8816511631011963]",A
+51,"Which of the following describes the fallacy of appeal to popularity?
+A. saying someone should do something because he or she dislikes someone else
+B. saying someone should do something to be better liked by others
+C. saying someone should do something because it will make him or her feel good
+D. saying someone should accept an idea because of the source of the idea
+Answer:","[-2.841465473175049, -0.9039653539657593, -3.825840473175049, -0.6695903539657593]",B
+52,"Which fallacy happens because of a failure to recognize the alternatives presented are not mutually exclusive?
+A. Begging the Question
+B. Accident
+C. Circular reasoning
+D. False dilemma
+Answer:","[-6.402645111083984, -5.183895111083984, -6.074520111083984, -0.012019941583275795]",D
+53,"In a conditional syllogism, when the minor premise denies the antecedent
+A. no valid conclusion can be drawn
+B. the conclusion must affirm the consequent
+C. the conclusion must deny the consequent
+D. the conclusion must affirm the antecedent
+Answer:","[-0.2974359691143036, -3.922435998916626, -1.516185998916626, -4.438060760498047]",A
+54,"The Dean was showing a visitor around the campus. The visitor asked, ""About how many students do you have here?"" After a moment of reflection the Dean replied, ""Oh, I'd guess about one in a hundred.""
+A. Equivocation
+B. Fallacy of Division
+C. Appeal to Authority
+D. Denying the Antecedent
+Answer:","[-0.4499392509460449, -1.496814250946045, -3.324939250946045, -2.371814250946045]",A
+55,"The appeal to anonymous authority fallacy consists of
+A. reasoning that an act or series of acts should be carried out because they will have no significant consequences, when there is no evidence there will be no consequences.
+B. arguing that a claim should be accepted based on the evidence that a large number of people accept it
+C. arguing that something should be done because it has been done in the past
+D. arguing a claim should be accepted based only on the assertion that unidentified authorities accept it
+Answer:","[-6.0176544189453125, -4.9082794189453125, -5.1895294189453125, -0.017654184252023697]",D
+56,"A hasty generalization is a fallacy of...
+A. Acceptable premises
+B. Unacceptable premises
+C. Deduction
+D. Acceptable but untrue premises
+Answer:","[-2.899364709854126, -0.14936478435993195, -4.227489948272705, -2.727489709854126]",B
+57,"Which of the following best describes the fallacy of figure of speech?
+A. Using emotionally charged language to create an impression about the subject of a claim, without making an argument that the language fits the subject.
+B. Treating something that exists in the mind as if it was a real object.
+C. Confusing figurative language with literal language.
+D. A form of loaded language that uses an emotionally charged restatement of the claim in place of support for the claim.
+Answer:","[-0.9021809697151184, -3.1990559101104736, -0.6990559697151184, -2.9334309101104736]",C
+58,"The fallacy of extension consists of
+A. asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.
+B. arguing something is flawed because it doesn't do what it was never intended to do.
+C. arguing about something when you don't know what you're talking about
+D. including more than one claim in the proposition and treating proof for one claim as proof for all the claims.
+Answer:","[-0.7477519512176514, -1.5915019512176514, -1.7633769512176514, -1.9040019512176514]",B
+59,"Arguing that a claim must be true because there is no evidence that it is false is which of the following fallacies?
+A. a priori
+B. Extension
+C. Appeal to ignorance
+D. plurium interrogationum
+Answer:","[-6.979107856750488, -5.416607856750488, -0.010357792489230633, -6.072857856750488]",C
+60,"Which of the following describes the fallacy of appeal to common practice?
+A. eliminating a source of evidence from consideration by claiming the source is flawed, when there is no true relationship between the alleged flaw and the reliability of the source
+B. reasoning that an act or series of acts should be carried out because they will have no significant consequences, when there is no evidence there will be no consequences
+C. drawing a conclusion after purposely leaving out evidence or ignoring known evidence that might contradict a claim
+D. arguing that something is the right thing to do based only on evidence that other people are already doing it.
+Answer:","[-6.743365287780762, -5.977740287780762, -5.727740287780762, -0.008990521542727947]",D
+61,"Which of the following is another name for evading the issue?
+A. ""you too"" fallacy
+B. irrelevant conclusion
+C. appeal to fear
+D. argument against the person
+Answer:","[-3.2586209774017334, -0.07112091034650803, -5.430495738983154, -3.7898709774017334]",B
+62,"I don't understand why everyone thinks they belong in college. After all, everyone knows that when you are intelligent you'll succeed. But so many people that elect to attend college don't have even the most basic intelligence. How do they expect to get anywhere here?
+A. Attacking the Person (ad hominem)
+B. Straw Man
+C. Denying the Antecedent
+D. Begging the Question
+Answer:","[-0.15966618061065674, -2.706541061401367, -3.706541061401367, -3.300291061401367]",C
+63,"When someone treats an imaginary concept as if it was something tangible that person might commit the fallacy of
+A. Question begging epithets
+B. Misusing ambiguity
+C. Hypostatization
+D. Amphiboly
+Answer:","[-6.245591640472412, -5.511216640472412, -0.011216560378670692, -5.964341640472412]",C
+64,"Another name for hasty generalization is
+A. false criteria
+B. secundum quid
+C. anecdotal evidence
+D. ad crumenam
+Answer:","[-3.686542510986328, -0.12404250353574753, -2.577167510986328, -4.405292510986328]",B
+65,"An arguer who threatens another to gain agreement commits the fallacy of
+A. appeal to force
+B. tu quoque
+C. ignorance of refutation
+D. straw person
+Answer:","[-0.008013124577701092, -6.5080132484436035, -6.3048882484436035, -5.9455132484436035]",A
+66,"Which type of syllogism's major premise takes the form, ""All A's are B""?
+A. categorical
+B. disjunctive
+C. conditional
+D. hypothetical
+Answer:","[-0.017079060897231102, -5.532703876495361, -5.032703876495361, -6.704578876495361]",A
+67,"Which of the following fallacies happens when someone argues that a choice must be made among a certain set of alternatives, when there are really other alternatives to choose from?
+A. Laudatory personality
+B. Accident
+C. False dilemma
+D. Circular reasoning
+Answer:","[-7.010312080383301, -5.197812080383301, -0.010311896912753582, -6.244687080383301]",C
+68,"If you think that someone's argument is strong based on their compelling use of language and confident delivery, you've probably committed which fallacy?
+A. Amphiboly
+B. Equivocation
+C. Special pleading
+D. Style over substance
+Answer:","[-5.972439765930176, -4.581814765930176, -5.925564765930176, -0.019314782693982124]",D
+69,"Which of the following describes the fallacy of appeal to indignation?
+A. attacking the character or background of someone making an argument instead of his or her evidence and reasoning
+B. responding to charges of wrongdoing by saying other people do the same thing
+C. arguing against a position only based on personal feelings toward the position
+D. responding to an argument with an expression of derision instead of a counter argument
+Answer:","[-2.006420135498047, -1.8032951354980469, -0.7720450758934021, -1.4439201354980469]",C
+70,"Evading burden of proof is another name for the fallacy of
+A. Extension
+B. Appeal to ignorance
+C. Complex question
+D. Complex proposition
+Answer:","[-4.675555229187012, -0.0349302664399147, -4.534930229187012, -4.378680229187012]",B
+71,"In a hypothetical syllogism, when the minor premise affirms the antecedent
+A. no valid conclusion can be drawn
+B. the conclusion must affirm the consequent
+C. the conclusion must deny the consequent
+D. the conclusion must deny the antecedent
+Answer:","[-3.4408676624298096, -0.5658676624298096, -1.0502426624298096, -3.0658676624298096]",B
+72,"Moses Maimonides, ""The Guide of the Perplexed"": God, may He be exalted ... existed alone, and nothing else. ...Afterwards, through His will and His volition, He brought into existence out of nothing all the beings as they are, time itself being one of the created things. For time is consequent upon motion, and motion is an accident of what is moved. Furthermore, what is moved...is itself created in time ....
+A. Equivocation
+B. Appeal to Authority
+C. Inconsisteny
+D. Slippery Slope
+Answer:","[-0.6312660574913025, -2.2250161170959473, -1.1937661170959473, -3.3187661170959473]",C
+73,"John Stuart Mill: Each person's happiness is a good to that person, and the general happiness, therefore, a good to the aggregate of all persons.
+A. Fallacy of Composition
+B. Fallacy of Division
+C. Gambler's Fallacy
+D. Equivocation
+Answer:","[-0.3925090730190277, -1.33000910282135, -3.4237589836120605, -4.2518839836120605]",A
+74,"_Circulus in probando_ is another name for
+A. The fallacy of accident
+B. False dilemma
+C. Begging the question
+D. Guilt by association
+Answer:","[-6.772832870483398, -6.085332870483398, -0.0072077009826898575, -6.819707870483398]",C
+75,"Arguing that an idea should be accepted or rejected only because of the source of the idea commits which of the following fallacies?
+A. genetic fallacy
+B. appeal to popularity
+C. scare tactics
+D. appeal to emotions
+Answer:","[-0.009972392581403255, -5.94747257232666, -6.10372257232666, -5.99434757232666]",A
+76,"At the end of the course, Professor Jones told us that we were the best class he had ever had. That's why I'm sure that the 0.0 the appeared on my grade report is a mistake. Surely, if we were as good a class as Professor Jones said we were, none of us deserved to fail.
+A. Fallacy of Composition
+B. Fallacy of Division
+C. Questionable Cause
+D. Appeal to Gallery (Provicialism)
+Answer:","[-1.845818281173706, -1.486443281173706, -0.7208183407783508, -2.127068281173706]",B
+77,"Which of the following best describes the fallacy of equivocation?
+A. A form of loaded language that uses an emotionally charged restatement of the claim in place of support for the claim.
+B. Changing the meaning of a word or phrase from one part of the argument to another.
+C. Confusing figurative language with literal language.
+D. Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms.
+Answer:","[-6.89801025390625, -0.007385333068668842, -6.22613525390625, -6.00738525390625]",B
+78,"The fallacy of appeal to emotions consists of
+A. trying to make an opponent's argument seem ridiculous
+B. defending wrongdoing by claiming the opposing arguer does the same thing
+C. arguing that an argument should be rejected because the source of the argument
+D. trying to get someone else to agree to a claim only by arousing that person's feelings about the subject
+Answer:","[-7.471009731292725, -6.549134731292725, -4.330384731292725, -0.01788465678691864]",D
+79,"""To be valid, the minor premise must either agree with the antecedent, or disagree with the consequent"" is a requirement for
+A. a disjunctive syllogism
+B. a categorical syllogism
+C. a conditional syllogism
+D. disjunctive enthymeme
+Answer:","[-2.807447910308838, -0.7293229103088379, -0.8855729103088379, -3.213697910308838]",C
+80,"Which of the following fallacies happens when someone concludes that someone couldn't have done something good because he or she has negative qualities?
+A. Laudatory personality
+B. Guilt by association
+C. Reprehensible personality
+D. Circular reasoning
+Answer:","[-4.25238561630249, -1.9086354970932007, -0.20551054179668427, -3.8461356163024902]",C
+81,"Another name for the bandwagon appeal is
+A. appeal to beliefs
+B. appeal to authority
+C. appeal to the people
+D. common man appeal
+Answer:","[-4.512166976928711, -3.91841721534729, -0.38716715574264526, -1.24654221534729]",C
+82,"A valid disjunctive syllogism has which of the following characteristics?
+A. The minor premise must either affirm the antecedent or deny the consequent
+B. The minor premise must either accept an alternative or reject an alternative
+C. One of the premises is missing
+D. It reaches a truthful conclusion
+Answer:","[-0.5085130333900452, -1.0397629737854004, -5.2272629737854, -3.5085129737854004]",B
+83,"Appeal to beliefs is another name for which of the following fallacies?
+A. ad nauseam
+B. appeal to tradition
+C. solid slope
+D. self evident truths
+Answer:","[-4.080505847930908, -0.2055058777332306, -2.533630847930908, -2.439880847930908]",D
+84,"When a claim is supported only by asserting that unidentified experts accept the claim the arguer has committed which of the following fallacies?
+A. appeal to tradition
+B. ad vericundiam
+C. appeal to anonymous authority
+D. snob appeal
+Answer:","[-6.463537693023682, -1.119787573814392, -0.4166625440120697, -4.666662693023682]",C
+85,"The black-or-white fallacy is another name for
+A. The fallacy of accident
+B. False dilemma
+C. Begging the question
+D. Circular reasoning
+Answer:","[-5.917235374450684, -0.010985254310071468, -6.682860374450684, -5.432860374450684]",B
+86,"The false sign fallacy is
+A. arguing that what is true of part of an object is necessarily true of the entire object
+B. arguing that two things are similar enough that what is true of one is true of the other
+C. arguing that since something is inexpensive it is necessarily of low quality
+D. reasoning by sign when there is really not a direct relationship between the alleged sign and the subject of the argument
+Answer:","[-2.9504034519195557, -3.9972784519195557, -3.5754034519195557, -0.10665340721607208]",D
+87,""" _Ad novitatem_ "" is
+A. arguing that what is true of a few members of a class is true of all members of the class
+B. drawing a conclusion by applying irrelevant criteria to a subject
+C. substituting individual stories for a larger sample as support for a claim
+D. arguing that something must be good because it is new, or must be bad because it is old
+Answer:","[-6.048399448394775, -5.439024448394775, -4.939024448394775, -0.017149606719613075]",D
+88,"When someone tries to support a proposition with information that really has nothing to do with the claim being made, that person has probably committed which of the following fallacies?
+A. straw person
+B. genetic fallacy
+C. irrelevant conclusion
+D. ignoratio elenchi
+Answer:","[-5.679048538208008, -1.2415482997894287, -1.9290482997894287, -0.5852982997894287]",C
+89,"Applying irrelevant standards to the subject of the argument is the fallacy of
+A. ad crumenam
+B. ad antiquitatem
+C. false criteria
+D. hasty generalization
+Answer:","[-6.218441963195801, -4.999691963195801, -0.015317190438508987, -5.468441963195801]",C
+90,"If you argued something is flawed because it fails to do something, when it was never intended to do that, you may have committed which of the following fallacies?
+A. ad ignorantium
+B. Many questions
+C. Extension
+D. Compound proposition
+Answer:","[-2.676537275314331, -1.379662275314331, -0.47341227531433105, -2.942162275314331]",C
+91,""" _Ad antiquitatem_ "" is
+A. a specific type of false cause fallacy that argues that since two event happened at the same time one event must have caused the other
+B. a specific type of false sign fallacy that reasons something is necessarily better because it is old, or is worse because it is new
+C. a specific type of false sign fallacy that reasons something is necessarily better because it is new, or is worse because it is old
+D. arguing that what is true of an individual part of an object must be true of the entire object
+Answer:","[-6.090056896209717, -0.4338068962097168, -1.0744318962097168, -5.215056896209717]",B
+92,""" _Ad crumenam_ "" is
+A. basing a conclusion on an analogy when the items being compared are not similar enough to sustain the analogy
+B. a specific type of false sign fallacy that reasons someone is necessarily better because he or she is wealthy, or is worse because he or she is poor
+C. drawing a firm conclusion without enough evidence to support that conclusion
+D. a specific type of false cause that involves mistakenly attributing the cause of an event to a simple cause when the cause is more complex
+Answer:","[-5.673958778381348, -0.033333584666252136, -4.111458778381348, -4.627083778381348]",B
+93,"The fallacy of laudatory personality is a specific type of
+A. The fallacy of accident
+B. False dilemma
+C. Begging the question
+D. Circular reasoning
+Answer:","[-0.3989245295524597, -2.2895495891571045, -1.9770495891571045, -2.4770495891571045]",A
+94,"Appeal to ignorance is a fallacy that involves
+A. determining the conclusion one wants first, then accepting only evidence supporting that conclusion, or interpreting all evidence as support for that conclusion.
+B. arguing something is inferior just because it doesn't do something it was never intended to do.
+C. arguing that a claim must be true because there is no evidence that it is false.
+D. arguing about something when you are ignorant about the subject
+Answer:","[-5.425562858581543, -5.081812858581543, -0.019312795251607895, -5.144312858581543]",C
+95,"Which of the following statements is **not** true?
+A. A formally valid syllogism may be materially untrue
+B. A formally valid syllogism must be materially true
+C. A materially true conclusion may arise from a formally valid syllogism
+D. The formal validity of a syllogism does not guarantee it is materially true
+Answer:","[-3.502540349960327, -0.15879026055335999, -3.736915349960327, -2.424415349960327]",B
+96,"""The minor premise must affirm the antecedent or deny the consequent"" is a validity requirement of which type of argument?
+A. Toulmin
+B. Categorical
+C. Disjunctive
+D. Conditional (or hypothetical)
+Answer:","[-5.094378471374512, -1.5787537097930908, -3.500628709793091, -0.2818787097930908]",D
+97,"Which of the following describes the fallacy of appeal to loyalty?
+A. arguing that someone should do something because it will make him or her better liked by others
+B. responding to an argument with an expression of derision
+C. arguing that an idea should be accepted only because of who originated the idea
+D. arguing that someone should do something to be loyal to a person or a group
+Answer:","[-5.209587097167969, -5.584587097167969, -4.522087097167969, -0.022087061777710915]",D
+98,"Arguing in favor of a claim based only on the evidence that some regular people believe the claim is one way to commit which of the following fallacies?
+A. poisoning the well
+B. common person appeal
+C. ad numerum
+D. suppressed evidence
+Answer:","[-4.36423397064209, -0.06735873222351074, -3.4267337322235107, -4.03610897064209]",B
+99,"The appeal to fear involves
+A. arguing something should be done only because it will make the person doing it feel good
+B. arguing someone should do something only because of ill will towards someone else
+C. arguing actions should be taken to avoid exaggerated, unlikely, or irrelevant negative results
+D. characterizing an opponents position in a way that makes it seem silly
+Answer:","[-6.311054229736328, -5.326679229736328, -0.014179198071360588, -5.232929229736328]",C
+100,"It's silly to pass laws against discrimination, since it is obvious that we can't live without it. We discriminate between pleasant and unpleasant tastes in selecting our food, between pleasant and unpleasant sounds in selecting our music, between harmonious and unharmonious colors in decorating our homes, between interesting and uninteresting people in choosing our friends, and so on. We can't live without discriminating.
+A. Prejudicial Language
+B. Equivocation
+C. Inconsistency
+D. Straw Man
+Answer:","[-1.458139181137085, -1.692514181137085, -1.380014181137085, -1.130014181137085]",B
+101,"The fallacy of guilt by association is a specific type of
+A. Fallacy of accident
+B. Laudatory personality
+C. Begging the question
+D. Circular reasoning
+Answer:","[-0.22919762134552002, -2.4166975021362305, -2.8541975021362305, -2.9166975021362305]",A
+102,"Appeal to compassion is
+A. an appeal to emotion that argues against a position based only on negative personal feelings toward the position
+B. an appeal to emotion that argues a conclusion should be made based only on feeling sorry for someone
+C. an appeal to emotion that argues an action should be taken based only on the need to be loyal to someone
+D. arguing that an idea should be accepted based only on who originated the idea
+Answer:","[-6.092289924621582, -0.01416497677564621, -6.014164924621582, -4.920414924621582]",B
+103,"When someone uses highly emotionally charged terms during an argument, without giving any reasons why those terms fit the subject, that person may have committed which of the following fallacies?
+A. Special pleading
+B. Amphiboly
+C. Equivocation
+D. Loaded language
+Answer:","[-7.479777812957764, -5.964152812957764, -5.229777812957764, -0.011027935892343521]",D
+104,"Arguing that someone couldn't have done something good because she holds a particular position commits the fallacy of
+A. Guilt by association
+B. False dilemma
+C. Reprehensible personality
+D. False dichotomy
+Answer:","[-0.2686595320701599, -2.9405345916748047, -1.8311595916748047, -3.9874095916748047]",C
+105,""" _Ad antiquitatem_ "" is a specific kind of
+A. False cause
+B. False sign
+C. False analogy
+D. Hasty Generalization
+Answer:","[-0.36371785402297974, -2.051217794418335, -1.910592794418335, -3.957467794418335]",B
+106,"The hasty conclusion fallacy is
+A. arguing that a single event caused another when the cause is really several events
+B. making an argument without enough evidence to support the conclusion
+C. substituting individual stories for a larger sample in support of a claim
+D. reasoning that applies irrelevant criteria to the subject of the argument.
+Answer:","[-5.679406642913818, -0.023156460374593735, -4.757531642913818, -4.913781642913818]",B
+107,""" _Ad lazarum_ "" is
+A. a specific type of false sign that argues there is necessarily an inverse relationship between cost and quality, so something is necessarily a better value because it costs less
+B. arguing that what is true of an entire object must also be true of every individual part of that object
+C. a specific type of false analogy that reasons what is true about nature must be true about humans
+D. drawing a conclusion without enough evidence to support that conclusion
+Answer:","[-0.29228052496910095, -3.495405435562134, -2.682905435562134, -1.9016555547714233]",A
+108,"All things that are spoiled are inedible. Timothy is spoiled. So, Timothy is inedible.
+A. Equivocation
+B. Attacking the Person (ad hominem)
+C. Fallacy of Division
+D. Questionable Cause
+Answer:","[-0.6014740467071533, -2.7889740467071533, -1.5702240467071533, -1.7420990467071533]",A
+109,"Which of the statements below is correct about the following argument?
+
+""If the sky is blue there won't be rain. The sky is blue today. Therefore, there won't be rain.""
+A. It is a formally valid categorical syllogism
+B. It is a formally invalid disjunctive syllogism
+C. It is a formally valid conditional syllogism
+D. It is a formally invalid conditional syllogism
+Answer:","[-3.3127212524414062, -1.5002212524414062, -0.8908462524414062, -1.1252212524414062]",C
+110,"Which of the following best describes the snob appeal fallacy?
+A. reasoning that a claim is true based only on the evidence that it has been made so often.
+B. arguing someone should accept a claim based only on the evidence that he or she has the favorable characteristics to understand the truth of the claim.
+C. arguing a claim should be accepted based only on evidence that unidentified authorities accept it.
+D. arguing that someone should accept an idea or product based only on evidence that prestigious people accept it, or that non-prestigious people reject it.
+Answer:","[-5.429421424865723, -2.7106716632843018, -4.741921424865723, -0.0856715589761734]",D
+111,"""Each term must be used twice, no more and no less,"" is a test of validity for which type of syllogism?
+A. Enthymeme
+B. Categorical
+C. Disjunctive
+D. Conditional
+Answer:","[-4.245683193206787, -0.05818337947130203, -3.792558431625366, -4.042558193206787]",B
+112,"The universe, like a watch, must have a maker.
+A. Fallacy of Accident
+B. Questionable Analogy
+C. Questionable Cause
+D. Fallacy of Composition
+Answer:","[-4.760219573974609, -1.6352193355560303, -0.26021936535835266, -4.025844573974609]",B
+113,"The natural law fallacy is a specific type of
+A. false analogy
+B. false cause
+C. false criteria
+D. false sign
+Answer:","[-0.8677065372467041, -0.7427065372467041, -2.711456537246704, -3.367706537246704]",A
+114,"Given the following major premise, which of the following minor premises could lead to a valid conclusion?
+
+""Either I'm going to do well on this test or I'm going to be mad.""
+A. ""I won't do well on the test""
+B. ""I won't take the test""
+C. ""My birthday is today""
+D. both A and B
+Answer:","[-1.498301386833191, -2.7170515060424805, -3.9983015060424805, -0.4045513868331909]",A
+115,"Men are better drivers than women are. The proof of this is that men are more capable than women of managing cars on the road.
+A. Begging the question
+B. Ad hominem (Attacking the Person)
+C. False Dilemma
+D. Appeal to Pity
+Answer:","[-0.057262491434812546, -3.494762420654297, -4.510387420654297, -4.979137420654297]",A
+116,"In a faulty analogy, the things being compared are...
+A. Sufficiently similar
+B. Sufficiently similar in irrelevant ways
+C. Complete opposites
+D. Not sufficiently similar in relevant ways
+Answer:","[-3.8853838443756104, -0.9635088443756104, -4.416633605957031, -0.5416338443756104]",D
+117,"Which of the following describes the _tu quoque_ fallacy?
+A. summarizing an opponent's position in a way that makes it seem silly
+B. attempting to gain agreement based only on the feelings aroused in the argument
+C. responding to charges of wrongdoing by saying the accuser does the same thing
+D. arguing against a position based only on negative personal feelings toward the position
+Answer:","[-5.902626037597656, -5.746376037597656, -0.012000859715044498, -5.668251037597656]",C
+118,"Responding to charges of wrongdoing by saying the accuser or others do the same thing describes which of the following fallacies?
+A. ignoratio elenchi
+B. ad baculum
+C. ad misericordiam
+D. tu quoque
+Answer:","[-6.586939811706543, -5.961939811706543, -6.149439811706543, -0.008814710192382336]",D
+119,"The fallacy that involves reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion is known as
+A. ad ignorantium
+B. a priori
+C. plurium interrogationum
+D. Extension
+Answer:","[-4.7238874435424805, -1.1145122051239014, -1.3645122051239014, -0.9113872051239014]",B
+120,"The genetic fallacy consists of
+A. arguing that a conclusion should be made based on feeling sorry for someone when that feeling is irrelevant to the conclusion
+B. responding to charges of wrongdoing by saying the accuser does something just as bad
+C. arguing that an idea should be accepted or rejected based only on who originated the idea.
+D. causing confusion during refutation because of a real or feigned lack of ability to engage in refutation
+Answer:","[-6.9605183601379395, -6.1636433601379395, -0.007393497973680496, -6.0542683601379395]",C
+121,"Another name for the fallacy of begging the question is
+A. Dito simpliciter
+B. Bifurcation
+C. Reprehensible personality
+D. Circular reasoning
+Answer:","[-4.723586559295654, -5.176711559295654, -5.848586559295654, -0.020461665466427803]",D
+122,"The fallacy of _ignoratio elenchi_ is also known as
+A. argument against the person
+B. appeal to compassion
+C. ignorance of refutation
+D. the ""you too"" fallacy
+Answer:","[-0.7473064661026001, -3.9348063468933105, -3.3098063468933105, -0.7785564661026001]",C
+123,"William Safire in American Heritage Magazine (December 1987): ...The greatness of Lincoln was his purposefulness. He saw something that few others saw: that the democratic experiment centered on the Union and that majority rule was everything. The minute you allowed secession, you made democracy an absurdity---because what would happen would be continued subdivision.
+A. Slippery Slope
+B. Questionable Analogy
+C. Appeal to Authority
+D. Straw Man
+Answer:","[-0.5889365673065186, -1.0108115673065186, -3.4639365673065186, -3.4639365673065186]",A
+124,"So, how long have you been beating your wife?
+A. Attacking the Person (ad hominem)
+B. False Dilemma
+C. Prejudicial Language
+D. Appeal to Force
+Answer:","[-0.7631735801696777, -1.7475485801696777, -1.8412985801696777, -1.7006735801696777]",C
+125,"""Misuse of statistics,"" ""questionable statistics,"" and ""questionable use of statistics"" are all other names for the fallacy of
+A. appeal to a pride
+B. significance
+C. poisoning the well
+D. slippery slope
+Answer:","[-3.7568278312683105, -0.11620282381772995, -3.2568278312683105, -3.0849528312683105]",B
+126,"E.F. Schumacher, famous economist, in an article in the Atlantic (April 1979): Fifteen months [after I had advised that rural India should have a technology intermediate between the hoe and the tractor,] an all-India conference on intermediate technology was arranged. (They still didn't like the term [intermediate], so they called it appropriate technology. That's all right: when I come to India and somebody says, ""Oh, Mr. Schumacher, I don't believe in appropriate technology"", I just look him straight in the face and say, ""Oh, that's splendid. Do you believe in inappropriate technology?"")
+A. Equivocation
+B. Inconsistency
+C. Appeal to Authority
+D. Prejudicial Language
+Answer:","[-0.9600630402565002, -2.2881879806518555, -3.1631879806518555, -0.7725630402565002]",A
+127,"We must assume that he is a Communist, because he says that he is not, and we know that Communists are taught always to deny party membership.
+A. Argument from Ignorance
+B. Affirming the Consequent
+C. Denying the Antecedent
+D. Begging the Question
+Answer:","[-1.0999062061309814, -1.3967812061309814, -3.1780312061309814, -0.9905312657356262]",B
+128,"If someone argues that something should be done in a certain way because that's the way it's always been done, that person has committed which of the following fallacies?
+A. slippery slope
+B. appeal to tradition
+C. argument from authority
+D. ad nauseam
+Answer:","[-7.193357467651367, -0.005857445299625397, -6.599607467651367, -6.490232467651367]",B
+129,"False analogy is another name for which fallacy?
+A. Over generalization
+B. Composition
+C. Concomitant variation
+D. Imperfect analogy
+Answer:","[-5.161722183227539, -3.036722183227539, -3.739847183227539, -0.08359729498624802]",D
+130,"Which of the following fallacies happen if someone argues that you are a reasonable and intelligent person, so of course you understand his claim is true?
+A. significance
+B. argument from authority
+C. appeal to pride
+D. slippery slope
+Answer:","[-4.489221572875977, -1.8642218112945557, -0.1923467516899109, -5.051721572875977]",C
+131,"Which fallacy happens when someone argues in favor of a two part proposition, only supports one part of the proposition, then asserts that the entire proposition has been supported.
+A. a priori
+B. Complex proposition
+C. Extension
+D. Appeal to ignorance
+Answer:","[-4.088621139526367, -1.1354961395263672, -0.5104960799217224, -2.854246139526367]",B
+132,"Which of the following is a test of the validity of a conditional syllogism?
+A. Every term must be used twice--no more and no less
+B. If one premise is negative, the conclusion must be negative
+C. The minor premise must affirm the antecedent or deny the consequent
+D. The alternatives presented must be mutually exclusive
+Answer:","[-2.7961313724517822, -2.5930063724517822, -0.18675637245178223, -3.5148813724517822]",C
+133,"Which of the following fallacies happens when someone attributes the cause of an event to a simple cause when the cause is actually more complicated?
+A. complex cause
+B. hasty generalization
+C. post hoc
+D. division
+Answer:","[-0.6532778739929199, -2.27827787399292, -1.04390287399292, -3.79390287399292]",A
+134,"Which of the following is another name for the fallacy of amphiboly?
+A. Misusing ambiguity
+B. Reification
+C. Figure of speech
+D. Special pleading
+Answer:","[-0.046918828040361404, -3.6250438690185547, -5.546918869018555, -4.375043869018555]",A
+135,"Tan ah Tiat, forty-nine years old, a native of Kuala Lumpar, Malaysia, was charged with possession of opium. Arguing for acquittal, he told the judge that his opium habit did no harm, as he was too old to work anyway. Asked how he lived, he replied that he lived on the earnings of his grandmother.
+A. Straw Man
+B. False Dilemma
+C. Inconsistency
+D. Appeal to Authority
+Answer:","[-2.3479456901550293, -2.7541956901550293, -0.23857064545154572, -3.1291956901550293]",C
+136,"Which of the following best describes the fallacy of self-evident truths?
+A. arguing that a claim is true based only on evidence that an authority figure accepts the claim.
+B. arguing a claim should be accepted based only on evidence that unidentified authorities accept it.
+C. arguing that a claim should be accepted based on evidence that is not presented, but is asserted to be well known or obvious.
+D. arguing someone should accept a claim based only on the evidence that he or she has the favorable characteristics to understand the truth of the claim.
+Answer:","[-4.574920177459717, -4.574920177459717, -0.04366999492049217, -3.9186699390411377]",C
+137,""" _Ad lazarum_ "" is a specific kind of
+A. Anecdotal evidence
+B. Complex cause
+C. False criteria
+D. False sign
+Answer:","[-1.5201689004898071, -1.8014189004898071, -1.5045439004898071, -0.9420439004898071]",D
+138,"We're perfectly entitled to believe there is a God. After all, every effort by atheists to prove otherwise has failed.
+A. Appeal to Authority
+B. Denying the Antecedent
+C. Attacking the Person (ad hominem)
+D. Argument from Ignorance
+Answer:","[-4.062159538269043, -3.327784538269043, -3.530909538269043, -0.09340950101613998]",D
+139,"When someone makes an argument, and the only evidence he or she uses to support the claim is the testimony that an authority figure believes the claim, the arguer has committed which fallacy?
+A. Questionable use of statistics
+B. Apple polishing
+C. Self evident truths
+D. Argument from authority
+Answer:","[-7.506723403930664, -6.334848403930664, -6.428598403930664, -0.006723282393068075]",D
+140,"When someone changes the meaning of a word or phrase from one part of the argument to another that person may have committed which of the following fallacies?
+A. Special pleading
+B. Hypostatization
+C. Question begging epithets
+D. Equivocation
+Answer:","[-7.0651726722717285, -5.5182976722717285, -4.5807976722717285, -0.01829780451953411]",D
+141,"Another name for the fallacy of accident is
+A. Laudatory personality
+B. Guilt by association
+C. Either-or fallacy
+D. Dicto simpliciter
+Answer:","[-6.188305377960205, -4.844555377960205, -5.797680377960205, -0.0164302010089159]",D
+142,"""Each term must be used twice, no more and no less"" is a requirement for
+A. valid categorical syllogism
+B. a valid disjunctive syllogism
+C. a valid conditional syllogism
+D. a materially true hypothetical syllogism
+Answer:","[-0.1303892284631729, -2.9428892135620117, -3.2397642135620117, -3.6772642135620117]",A
+143,"The false cause fallacy is
+A. arguing that since someone is poor she must have high moral character
+B. arguing that two things are causally related without evidence of a causal relationship
+C. arguing that since something is new it is necessarily bad
+D. substituting individual stories for a larger sample in support of a claim
+Answer:","[-6.5286102294921875, -0.012985429726541042, -5.7942352294921875, -5.0911102294921875]",B
+144,"Arguing that someone should do something because other people are doing it is a description of which of the following fallacies?
+A. appeal to common practice
+B. snob appeal
+C. argument by consensus
+D. appeal to tradition
+Answer:","[-0.5645914077758789, -2.955216407775879, -1.095841407775879, -3.173966407775879]",A
+145,"Which of the following describes the fallacy of false consolation?
+A. arguing against a position based only on negative personal feelings toward the position
+B. responding to charges of wrongdoing by saying others do things as bad or worse
+C. arguing that someone is not really harmed because things could be worse or by pointing out what they have to be thankful for
+D. using threats of harm instead of reasoning to get agreement
+Answer:","[-5.27533483505249, -4.32220983505249, -0.02533460222184658, -5.36908483505249]",C
+146,"Which of the following fallacies happens when someone concludes that a legitimate generalization necessarily applies to a particular case?
+A. False dilemma
+B. Circular reasoning
+C. Accident
+D. Bifurcation
+Answer:","[-6.1259379386901855, -5.3134379386901855, -0.016562821343541145, -4.8915629386901855]",C
+147,"Which of the following best describes the fallacy of poisoning the well?
+A. a way of suppressing evidence that eliminates a source of evidence from consideration by claiming the source is flawed, when there is no true relationship between the alleged flaw and the reliability of the source
+B. arguing that a claim should be accepted based on evidence that is not presented, but asserted to be well known or obvious.
+C. arguing something should be done based only on evidence that it's been done that way in the past, or should be believed only because it's been believed for a long time.
+D. reasoning that a claim is true based only on the evidence that it has been made so often.
+Answer:","[-0.03341902047395706, -4.783419132232666, -4.955294132232666, -4.345919132232666]",A
+148,"Which of the following describes the straw person fallacy?
+A. arguing someone should do something only because it will make him or her better liked
+B. saying an opposing arguer has taken a position that you can easily defeat, when he or she has not taken that position, then going on to defeat that position and claim to have done significant damage to that arguer's overall argument
+C. attacking the character or background of an opposing arguer instead of responding to that person's arguments with good evidence and sound reasoni
+D. responding to an argument with an expression of derision instead of a counter argument
+Answer:","[-6.401745796203613, -0.011120719835162163, -5.886120796203613, -5.651745796203613]",B
+149,"Which of the following is another name for appeal to the people?
+A. argument by consensus
+B. appeal to beliefs
+C. no true Scotsman
+D. overlooked evidence
+Answer:","[-0.09478597342967987, -2.8447859287261963, -4.157286167144775, -4.251036167144775]",A
+150,"Which of the following describes the fallacy of appeal to tradition?
+A. reasoning that a claim must be true because it's been made so often
+B. reasoning that a claim must be true because a regular person believes it
+C. reasoning that a claim must be true because it's been believed in the past
+D. reasoning that a claim must be true because a lot of people believe it
+Answer:","[-5.320590019226074, -4.945590019226074, -0.02371494472026825, -4.633090019226074]",C
+151,"Which of the following is the best explanation of the fallacy of loaded language?
+A. Using emotionally charged language to create an impression about the subject of a claim, without making an argument that the language fits the subject.
+B. Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms.
+C. Using language and punctuation in a way that a statement can have multiple interpretations, so it's not really clear what is meant.
+D. Confusing figurative language with literal language
+Answer:","[-0.09056810289621353, -2.5593180656433105, -6.1686930656433105, -5.6061930656433105]",A
+152,"Automatically rejecting a claim just because it's traditional is...
+A. Not reasonable
+B. An appeal to tradition
+C. An appeal to the masses
+D. Reasonable
+Answer:","[-3.3762826919555664, -0.04815765470266342, -6.110657691955566, -5.001282691955566]",A
+153,"A slippery-slope pattern of argument is fallacious when...
+A. It is hypothetical
+B. There is good reason to think that doing one action will inevitably lead to another undesirable action
+C. There are only two possible results
+D. There is no good reason to think that doing one action will inevitably lead to another undesirable action
+Answer:","[-4.426427841186523, -3.8795526027679443, -4.192052841186523, -0.051427632570266724]",D
+154,"Which of the following best describes the fallacy of special pleading?
+A. Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.
+B. Using language and punctuation in a way that a statement can have multiple interpretations, so it's not really clear what is meant.
+C. Confusing figurative language with literal language.
+D. Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms
+Answer:","[-5.870649814605713, -5.589399814605713, -5.964399814605713, -0.011274791322648525]",D
+155,"Whether someone is hypocritical regarding her claims is...
+A. Irrelevant to her character
+B. Evidence that the claims are false
+C. Irrelevant to the truth of the claims
+D. Relevant only in court
+Answer:","[-3.4327478408813477, -2.9639978408813477, -0.10462290048599243, -4.370247840881348]",C
+156,"If someone says if you do something it will lead to extreme consequences, but doesn't provide you with any evidence of a cause and effect relationship between your act and those consequences, that person has probably committed which of the following fallacies?
+A. ad nauseam
+B. self evident truths
+C. slippery slope
+D. suppressed evidence
+Answer:","[-7.038593769073486, -5.866718769073486, -0.007343797944486141, -6.538593769073486]",C
+157,"The concomitant variation fallacy is
+A. attributing the cause of an event to a single cause when the cause is more complicated
+B. arguing that since two events happened at the same time, one event must have caused the other
+C. arguing that since one event preceded another event it must have caused the second event
+D. drawing a conclusion based on sign reasoning when there is not really a direct relationship between the alleged sign and the subject of the conclusion
+Answer:","[-0.6474130153656006, -1.6005380153656006, -2.5849130153656006, -1.6317880153656006]",B
+158,""" _Ad novitatem_ "" is a specific kind of fallacy of
+A. Division
+B. False sign
+C. False cause
+D. Hasty Generalization
+Answer:","[-3.6601932048797607, -1.7070682048797607, -0.2695682644844055, -3.6445682048797607]",B
+159,"Rejecting a claim by criticizing the person who makes it rather than the claim itself is known as the fallacy of...
+A. Division
+B. Appeal to emotion
+C. Composition
+D. Appeal to the person
+Answer:","[-7.008767127990723, -5.883767127990723, -5.883767127990723, -0.008767207153141499]",D
+160,"Which of the following best describes the fallacy of amphiboly?
+A. Using emotionally charged languages to create an impression about the subject of a claim, without making an argument that the language fits the subject.
+B. Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms.
+C. Using grammar and punctuation in a way that a statement may have multiple interpretations, so it's not really clear what is meant.
+D. Changing the meaning of a word or phrase from one part of the argument to another.
+Answer:","[-5.731791973114014, -4.888041973114014, -0.028666969388723373, -4.184916973114014]",C
+161,"When someone uses grammar or punctuation in a way that makes a statement have more than one possible interpretation, that person may have committed which of the following fallacies?
+A. Amphiboly
+B. Hypostatization
+C. Question begging epithets
+D. Style over substance
+Answer:","[-0.011631293222308159, -5.464756488800049, -6.011631488800049, -6.058506488800049]",A
+162,"Telling people that they haven't been harmed because there is something they should be thankful for commits which of the following fallacies?
+A. genetic fallacy
+B. horse laugh
+C. false consolation
+D. appeal to joy
+Answer:","[-4.807129859924316, -4.604004859924316, -0.02588002197444439, -5.244629859924316]",C

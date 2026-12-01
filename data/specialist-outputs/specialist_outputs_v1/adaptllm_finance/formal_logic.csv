@@ -1,0 +1,914 @@
+idx,question,prediction,label
+0,"Identify the conclusion of the following argument. It is hard not to verify in our peers the same weakened intelligence due to emotions that we observe in our everyday patients. The arrogance of our consciousness, which in general, belongs to the strongest defense mechanisms, blocks the unconscious complexes. Because of this, it is difficult to convince people of the unconscious, and in turn to teach them what their conscious knowledge contradicts. (Sigmund Freud, The Origin and Development of Psychoanalysis)
+A. It is hard not to verify in our peers the same weakened intelligence due to emotions that we observe in our everyday patients.
+B. The arrogance of our consciousness, which in general, belongs to the strongest defense mechanisms, blocks the unconscious complexes.
+C. Because of this, it is difficult to convince people of the unconscious, and in turn to teach them what their conscious knowledge contradicts.
+D. It is difficult to convince people of the unconscious, and in turn to teach them what their conscious knowledge contradicts.
+Answer:","[-1.722631573677063, -1.535131573677063, -1.191381573677063, -1.222631573677063]",3
+1,"Select the best translation into predicate logic. David teaches Chris. (c: Chris; d: David; Txy: x teaches y)
+A. Tdc
+B. Tcd
+C. Tcc
+D. dTc
+Answer:","[-1.4820843935012817, -1.9352093935012817, -1.0758343935012817, -1.3570843935012817]",0
+2,"Select the best English interpretation of the given proposition, using the following translation key: Ax: x is an apartment Hx: x is a house Lx: x is large Bxy: x is bigger than y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)]
+A. Some large houses are bigger than some apartments.
+B. Some houses are bigger than all large apartments.
+C. Some large apartments are bigger than some houses.
+D. Some houses are bigger thatn some large apartments.
+Answer:","[-0.7939794063568115, -1.5752294063568115, -1.7783544063568115, -1.7939794063568115]",2
+3,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~G ⊃ H
+~H / G
+A. Valid
+B. Invalid. Counterexample when G and H are true
+C. Invalid. Counterexample when G is true and H is false
+D. Invalid. Counterexample when H is true and G is false
+Answer:","[-2.758580207824707, -1.149205207824707, -0.8835802674293518, -1.696080207824707]",0
+4,"Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+(~B • E) ⊃ D
+A. If it's not the case that both Izzy plays Minecraft and Ashleigh stops by then Russell makes dinner.
+B. If it's both not the case that Izzy plays Minecraft and Ashleigh stops by then Russell makes dinner.
+C. Izzy playing Minecraft and Ashleigh stopping by entails that Russell makes dinner.
+D. Russell's making dinner is a sufficient condition for Izzy not playing Minecraft and Ashleigh stopping by.
+Answer:","[-1.3176274299621582, -1.7707524299621582, -0.8957524299621582, -2.098877429962158]",1
+5,"Select the best English interpretation of the given proposition, using the following translation key: Ax: x is an apartment Hx: x is a house Lx: x is large Bxy: x is bigger than y (∃x)[Hx • (∀y)(Ay ⊃ Bxy)]
+A. Some houses are smaller than all apartments.
+B. Every house is bigger than every apartment.
+C. Some apartment is smaller than every house.
+D. Some houses are bigger than every apartment.
+Answer:","[-1.4178675413131714, -1.3397425413131714, -1.6209925413131714, -1.2303675413131714]",3
+6,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~K ≡ L / (K · L) ∨ (K · ~L)
+A. Valid
+B. Invalid. Counterexample when K and L are true
+C. Invalid. Counterexample when K is true and L is false
+D. Invalid. Counterexample when L is true and K is false
+Answer:","[-2.8489747047424316, -0.8958495855331421, -1.098974585533142, -1.708349585533142]",3
+7,"Identify the antecedent of the following conditional proposition: If the university does not increase financial aid, either the president fails to approve it or the board of trustees prevents it.
+A. The university increases financial aid.
+B. The university does not increase financial aid.
+C. The board of trustees prevents it.
+D. The president fails to approve it.
+Answer:","[-2.2186789512634277, -0.7030540704727173, -1.6093040704727173, -1.6874290704727173]",1
+8,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+~E ⊃ ~F
+G ⊃ F
+H ∨ ~E
+H ⊃ I
+~I
+A. E ⊃ F
+B. F ⊃ G
+C. H ⊃ ~E
+D. ~H
+Answer:","[-1.5756568908691406, -2.3569068908691406, -0.8100318908691406, -1.7944068908691406]",3
+9,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Everybody loves Raymond, or not.
+A. L
+B. ~L
+C. L • ~L
+D. L ∨ ~L
+Answer:","[-2.0631611347198486, -1.5631611347198486, -0.8444110751152039, -1.5631611347198486]",3
+10,"Select the best translation into predicate logic. All kings are luckier than all paupers. (Kx: x is a king; Px: x is a pauper; Lxy: x is luckier than y)
+A. (∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)]
+B. (∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)]
+C. (∀x)(∀y)[(Kx • Py) ⊃ Lyx]
+D. (∀x)[(Kx • (∀y)(Py)) ⊃ Lxy]
+Answer:","[-1.1241612434387207, -2.0616612434387207, -1.0460362434387207, -1.6397862434387207]",0
+11,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+(~M ⊃ ~N) ∨ (O ≡ N) and (~M · N) · [(~O ∨ ~N) · (O ∨ N)]
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-2.3802144527435303, -1.3177144527435303, -1.0208394527435303, -1.3177144527435303]",1
+12,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+E ⊃ ~F
+~F ⊃ G
+~G
+A. E ⊃ F
+B. F ⊃ G
+C. G ⊃ E
+D. ~~F
+Answer:","[-1.0255208015441895, -1.6661458015441895, -1.4317708015441895, -1.9786458015441895]",3
+13,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)
+A. Valid
+B. Invalid. Counterexample when E, F, and G are true
+C. Invalid. Counterexample when E and F are true and G is false
+D. Invalid. Counterexample when E, F, and G are false
+Answer:","[-2.9758880138397217, -1.1633880138397217, -0.8508880138397217, -1.6790130138397217]",2
+14,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I
+A. Valid
+B. Invalid. Counterexample when H, I, and J are false
+C. Invalid. Counterexample when H and I are true and J is false
+D. Invalid. Counterexample when I is true and H and J are false
+Answer:","[-2.8746466636657715, -0.7652717232704163, -1.1558966636657715, -1.9371466636657715]",3
+15,"Select the best translation into predicate logic. Some firefighters rescue victims from danger. (Dx: x is danger; Fx: x is a firefighter; Vx: x is a victim; Rxyz: x rescues y from z)
+A. (∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]}
+B. (∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]}
+C. (∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]}
+D. (∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]}
+Answer:","[-1.1030504703521729, -1.8843004703521729, -1.3999254703521729, -1.3218004703521729]",1
+16,"Identify the antecedent of the following conditional proposition: The university raises tuition if, and only if, both the governor approves of it and the board of trustees recommends it.
+A. The university raises tuition.
+B. The governor approves of it.
+C. The board of trustees recommends it.
+D. None of the above
+Answer:","[-1.818598747253418, -1.537348747253418, -1.365473747253418, -1.084223747253418]",3
+17,"Select the best translation into predicate logic. All planets are smaller than Jupiter. (j: Jupiter; Px: x is a planet; Sxy: x is smaller than y)
+A. (∃x)(Px • Sxj)
+B. (∀x)(Px • Sxj)
+C. (∀x)(Px ⊃ Sjx)
+D. (∀x)(Px ⊃ Sxj)
+Answer:","[-1.2882804870605469, -2.038280487060547, -0.8195304870605469, -1.8976554870605469]",3
+18,"Select the best translation into predicate logic. José introduces Wilma to Kevin. (j: José; k: Kevin; w: Wilma; Ixyz: x introduces y to z)
+A. Iwkj
+B. Ijwk
+C. Iwjk
+D. Ijkw
+Answer:","[-1.0729438066482544, -1.9791938066482544, -1.1354438066482544, -1.8541938066482544]",1
+19,"Select the best translation into predicate logic: No artifacts are people.
+A. ~Pa
+B. (∀x)(Ax ⊃ ~Px)
+C. ~Ap
+D. (∀x)(Ax • ~Px)
+Answer:","[-1.8206288814544678, -0.8518789410591125, -1.2581288814544678, -2.1175038814544678]",1
+20,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+P ⊃ Q
+Q · R / ~P · R
+A. Valid
+B. Invalid. Counterexample when P, R, and Q are true
+C. Invalid. Counterexample when P and Q are true and R is false
+D. Invalid. Counterexample when R and Q are true and P is false
+Answer:","[-2.8737235069274902, -1.2018485069274902, -0.8737235069274902, -1.5924735069274902]",1
+21,"Select the best translation into predicate logic. Marco moves from Italy to Spain. (i: Italy; m: Marco; s: Spain; Mxyz: x moves to y from z)
+A. Msim
+B. Mmis
+C. Mims
+D. Mmsi
+Answer:","[-1.0487349033355713, -1.9706099033355713, -1.2987349033355713, -1.6581099033355713]",3
+22,"Select the best English interpretation of the given proposition, using the following translation key: Ax: x is an apartment Hx: x is a house Lx: x is large Bxy: x is bigger than y (∀x){Ax ⊃ (∀y)[(Hy • Ly) ⊃ ∼Bxy]}
+A. All apartments are not bigger than some large house.
+B. No apartment is bigger than any large house.
+C. All large houses are not bigger than some apartment.
+D. No large house is bigger than all apartments.
+Answer:","[-0.9105579853057861, -1.5199329853057861, -1.7543079853057861, -1.6136829853057861]",1
+23,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+J ≡ ~K
+J ∨ L
+~K / L
+A. Valid
+B. Invalid. Counterexample when J and K are true and L is false
+C. Invalid. Counterexample when J is true and K and L are false
+D. Invalid. Counterexample when K is true and J and L are false
+Answer:","[-2.6234233379364014, -0.9671733379364014, -1.0452983379364014, -1.7640483379364014]",2
+24,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Pablo will go to the store if, and only if, his brother drives him and pays for gas.
+A. (P ≡ D) ≡ G
+B. (D • G) ⊃ P
+C. P ⊃ (D • G)
+D. P ≡ (D • G)
+Answer:","[-2.193659782409668, -1.6936599016189575, -0.5530349016189575, -2.084284782409668]",3
+25,"Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)
+D ≡ E
+F ∨ D
+~E · ~F
+A. Inconsistent
+B. Consistent. Consistent valuation when D, E, and F are true
+C. Consistent. Consistent valuation when D and E are true and F is false
+D. Consistent. Consistent valuation when D and F are true and E is false
+Answer:","[-2.110405206680298, -1.0635302066802979, -1.1104052066802979, -1.8291552066802979]",0
+26,"Which of the given formulas of PL is the best symbolization of the following sentence?
+The restaurant serves pie or cheesecake or ice cream for dessert.
+A. P ∨ (C ∨ I)
+B. (P ∨ C) ∨ I
+C. P ∨ C ∨ I
+D. Options A and B
+Answer:","[-1.835149884223938, -1.725774884223938, -1.178899884223938, -1.241399884223938]",3
+27,"Which of the given formulas of PL is the best symbolization of the following sentence?
+If Beth rides her bike, she gets to work earlier.
+A. B ⊃ W
+B. W ⊃ B
+C. B ≡ W
+D. Both A and B
+Answer:","[-1.841789960861206, -1.123039960861206, -1.513664960861206, -1.388664960861206]",0
+28,"Select the best translation into predicate logic: Either Taylor or Eric is a latte boy.
+A. Lt ∨ Le
+B. Lx ∨ Ly
+C. tL ∨ eL
+D. Tl ⊃ El
+Answer:","[-1.5813990831375122, -1.8157740831375122, -1.0188990831375122, -1.3782740831375122]",0
+29,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E
+A. Valid
+B. Invalid. Counterexample when E, F, and G are true
+C. Invalid. Counterexample when E and G are true and F is false
+D. Invalid. Counterexample when F and G are true and E is false
+Answer:","[-3.0768299102783203, -1.1393299102783203, -0.8737049102783203, -1.6549549102783203]",0
+30,"Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)
+A. Inconsistent
+B. Consistent. Consistent valuation when A and D are true and B and C are false
+C. Consistent. Consistent valuation when A, B, and D are true and C is false
+D. Consistent. Consistent valuation when C and D are true and A and B are false
+Answer:","[-1.1873141527175903, -1.8123141527175903, -1.5466891527175903, -1.4060641527175903]",1
+31,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+M ∨ N
+~M · O / N
+A. Valid
+B. Invalid. Counterexample when M and O are true and N is false
+C. Invalid. Counterexample when M is true and O and N are false
+D. Invalid. Counterexample when O is true and M and N are false
+Answer:","[-2.718987464904785, -0.9689875841140747, -1.0158625841140747, -1.7658625841140747]",0
+32,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z
+A. U ⊃ Z
+B. U ∨ W
+C. ~W
+D. ~(X ≡ ~Y)
+Answer:","[-0.7368792295455933, -2.080629348754883, -1.8618792295455933, -1.5181292295455933]",3
+33,"Identify the antecedent of the following conditional proposition: If the Bees don't win their first game, then both the Aardvarks and the Chipmunks win their first games.
+A. The Aardvarks win their first game.
+B. The Bees don't win their first game.
+C. The Chipmunks win their first game.
+D. Both the Aardvarks and the Chipmunks win their first games.
+Answer:","[-1.754028081893921, -0.7540281414985657, -2.004028081893921, -1.550903081893921]",1
+34,"Select the best translation into predicate logic. Holly loves Frances. (f: Frances; h: Holly; Lxy: x loves y)
+A. hLf
+B. fLh
+C. Lfh
+D. Lhf
+Answer:","[-1.5920312404632568, -2.107656240463257, -0.7639061808586121, -1.6232812404632568]",3
+35,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P
+A. Valid
+B. Invalid. Counterexample when P, Q, R, and S are true
+C. Invalid. Counterexample when P and Q are true and R and S are false
+D. Invalid. Counterexample when P, R, and S are true and Q is false
+Answer:","[-2.9254446029663086, -1.1285697221755981, -0.9566947221755981, -1.5348197221755981]",2
+36,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+T ∨ U
+W · T / U
+A. Valid
+B. Invalid. Counterexample when T and W are true and U is false
+C. Invalid. Counterexample when T is true and W and U are false
+D. Invalid. Counterexample when W is true and T and U are false
+Answer:","[-2.7255606651306152, -1.0693105459213257, -0.9599355459213257, -1.6943105459213257]",1
+37,"Identify the antecedent of the following conditional proposition: The university raises tuition if both the governor approves of it and the board of trustees recommends it.
+A. The university raises tuition.
+B. The governor approves of it.
+C. The board of trustees recommends it.
+D. The governor approves of it and the board of trustees recommends it.
+Answer:","[-1.651617407798767, -1.745367407798767, -1.807867407798767, -0.8078674077987671]",3
+38,"Identify the antecedent of the following conditional proposition: The restaurant does not have peas, so instead they serve corn and potatoes.
+A. The restaurant has peas.
+B. The restaurant does not have peas.
+C. The restaurant serves corn.
+D. The restaurant serves potatoes.
+Answer:","[-1.4857573509216309, -0.4545072913169861, -2.595132350921631, -2.860757350921631]",1
+39,"Select the best translation into predicate logic. All jellybeans are sweeter than all fruit. (Fx: x is a fruit; Jx: x is a jellybean; Sxy: x is sweeter than y)
+A. (∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)]
+B. (∀x)(∀y)[(Fx • Jy) • Sxy]
+C. (∀x)(∀y)[Sxy ⊃ (Fy • Jx)]
+D. (∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)]
+Answer:","[-1.0113047361373901, -1.9019297361373901, -1.2613047361373901, -1.6050547361373901]",3
+40,"Identify the conclusion of the following argument. That the world is my idea is a truth valid for every living creature, though only man can contemplate it. In doing so, he attains philosophical wisdom. No truth is more absolutely certain than that all that exists for knowledge and therefore this world is only object in relation to subject, perception of a perceiver. The world is an idea. (Arthur Schopenhauer, The World as Will and Idea)
+A. The world is an idea.
+B. That the world is my idea is a truth valid for every living creature, though only man can contemplate it.
+C. In doing so, he attains philosophical wisdom.
+D. No truth is more absolutely certain than that all that exists for knowledge and therefore this world is only object in relation to subject, perception of a perceiver.
+Answer:","[-0.6912817358970642, -1.691281795501709, -2.175656795501709, -1.769406795501709]",0
+41,"Select the best translation into predicate logic. Leo is taller than Cathy. (c: Cathy; l: Leo; Txy: x is taller than y)
+A. Tlc
+B. Tcl
+C. lTc
+D. cTl
+Answer:","[-1.6105799674987793, -2.0480799674987793, -0.7043299078941345, -1.9230799674987793]",0
+42,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+C ⊃ (D ∨ C) and C · ~D
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-2.3297226428985596, -1.5640976428985596, -0.6578475832939148, -1.7984726428985596]",2
+43,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+~O ⊃ P and O ∨ P
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-2.6313414573669434, -0.9907163977622986, -1.2407164573669434, -1.3500914573669434]",0
+44,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U
+A. Valid
+B. Invalid. Counterexample when T, X, and Z are true and U and W are false
+C. Invalid. Counterexample when T and X are true and U, W, and Z are false
+D. Invalid. Counterexample when T, W, and Z are true and U and X are false
+Answer:","[-3.079663038253784, -0.5327879786491394, -1.4859130382537842, -2.110913038253784]",0
+45,"Select the best translation into predicate logic: Cecilia breaks my heart if, and only if, Maria is either a problem or a girl.
+A. Bc ≡ (Pm ∨ Gm)
+B. Bc ≡ (Pm • Gm)
+C. Bc ⊃ (Pm ∨ Gm)
+D. Cb ⊃ (Pm • Gm)
+Answer:","[-1.3480796813964844, -1.2699546813964844, -1.0043296813964844, -2.4105796813964844]",0
+46,"Select the best translation into predicate logic: If Delilah is in New York City, then Juana is in Bogota or Layla is in San Juan.
+A. Nd ⊃ (Bj • Sl)
+B. Dn ≡ (Bx • Ly)
+C. Nd ≡ (Bj • Sl)
+D. Nd ⊃ (Bj ∨ Sl)
+Answer:","[-1.4104180335998535, -2.0666680335998535, -0.8479180335998535, -1.6604180335998535]",3
+47,"Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+~(A ⊃ B) • (B ⊃ ~E)
+A. It's not the case that Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, but Izzy's playing Minecraft does entail that Ashleigh doesn't stop by.
+B. If Marina doesn't read a Percy Jackson book, then Izzy plays Minecraft, which entails that Ashleigh doesn't stop by.
+C. Marina's reading a Percy Jackson book does not entail that Izzy plays Minecraft, but Izzy plays Minecraft provided that Ashleigh doesn't stop by.
+D. It's not true that Marina reads a Percy Jackson book only when Izzy plays Minecraft, but Izzy plays Minecraft only when Ashleigh stops by.
+Answer:","[-0.7559366226196289, -2.115311622619629, -1.630936622619629, -2.052811622619629]",0
+48,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A
+A. Valid
+B. Invalid. Counterexample when B, C, and D are true and A is false
+C. Invalid. Counterexample when B and D are true and A and C are false
+D. Invalid. Counterexample when A, B, and C are false and D is true
+Answer:","[-2.8972136974334717, -0.7253386378288269, -1.3659636974334717, -1.8190886974334717]",3
+49,"Select the best English interpretation of the given arguments in predicate logic.
+Dh ⊃ ~Pt
+(∀x)Px ∨ (∀x)Mx
+~Mb	/ ~Dh
+A. If my headache is dualist state, then your tickle is a physical state. Either everything is physical or everything is mental. But my broken toe is not a mental state. So my headache is not a dualist state.
+B. If my headache is dualist state, then your tickle is not a physical state. Either everything is physical or everything is mental. But my broken toe is not a mental state. So my headache is not a dualist state.
+C. If my headache is dualist state, then your tickle is not a physical state. If everything is physical then everything is mental. But my broken toe is not a mental state. So my headache is not a dualist state.
+D. If my headache is dualist state, then your tickle is not a physical state. Everything is either physical or mental. But my broken toe is not a mental state. So my headache is not a dualist state.
+Answer:","[-1.1316865682601929, -1.0066865682601929, -1.6160615682601929, -2.2254366874694824]",1
+50,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)
+A. A
+B. ~A
+C. B
+D. ~B
+Answer:","[-1.0796115398406982, -1.9077365398406982, -1.2046115398406982, -1.8452365398406982]",1
+51,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P
+A. P
+B. N ⊃ ~O
+C. O ∨ Q
+D. ~P
+Answer:","[-1.4551053047180176, -1.8457303047180176, -0.8926052451133728, -1.8144803047180176]",0
+52,"Select the best translation into predicate logic. Earth isn't bigger than Jupiter. (e: Earth; j: Jupiter; Bxy: x is bigger than y)
+A. ~Bje
+B. Bej
+C. Bje~
+D. ~Bej
+Answer:","[-1.0217225551605225, -1.8029725551605225, -1.3498475551605225, -1.5685975551605225]",3
+53,"Identify the antecedent of the following conditional proposition: The Bees winning their first game is necessary for either the Aardvarks or the Chipmunks not winning their first game.
+A. The Aardvarks do not win their first game.
+B. The Bees win their first game.
+C. The Chipmunks do not win their first game.
+D. Either the Aardvarks or the Chipmunks do not win their first game.
+Answer:","[-1.4952445030212402, -0.698369562625885, -2.1983695030212402, -1.8546195030212402]",3
+54,"Identify the antecedent of the following conditional proposition: The Bees win their first game only if either the Aardvarks or the Chipmunks do not win their first games.
+A. The Aardvarks do not win their first game.
+B. The Bees win their first game.
+C. The Chipmunks do not win their first game.
+D. Either the Aardvarks or the Chipmunks do not win their first games.
+Answer:","[-1.3463809490203857, -1.2057559490203857, -1.8932559490203857, -1.2838809490203857]",1
+55,"Select the best translation into predicate logic: Some athletes don't get injured.
+A. ~Ia
+B. (∃x)(Ax • ~Ix)
+C. ~Ai
+D. (∃x)(Ix ∨ ~Ax)
+Answer:","[-2.307051658630371, -0.5570515394210815, -1.6976765394210815, -1.9789265394210815]",1
+56,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+I ≡ ~H and ~(~I ≡ H)
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-1.9746466875076294, -1.0996466875076294, -1.1777716875076294, -1.5527716875076294]",1
+57,"Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W
+A. Inconsistent
+B. Consistent. Consistent valuation when U, W, and X are true and T is false
+C. Consistent. Consistent valuation when W and X are true and T and U are false
+D. Consistent. Consistent valuation when T and U are true and W and X are false
+Answer:","[-2.242133378982544, -1.132758378982544, -1.101508378982544, -1.570258378982544]",1
+58,"Select the best translation into predicate logic: Caroline is sweet if, and only if, Janet is engaged to Brad.
+A. Cs ⊃ Ej
+B. Sc ≡ Ej
+C. sC ≡ eJ
+D. Sx ≡ Jy
+Answer:","[-1.453346848487854, -1.718971848487854, -0.922096848487854, -1.750221848487854]",1
+59,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's importing beef is a sufficient condition for France's subsidizing agriculture, or China doesn't promote human rights when and only when South Africa supplies diamonds.
+A. (E ⊃ F) ∨ (~C ⊃ S)
+B. (F ⊃ E) ∨ (S ⊃ ~C
+C. (E ⊃ F) ∨ ~(S ≡ C)
+D. (E ⊃ F) ∨ (~C ≡ S)
+Answer:","[-0.937171459197998, -2.062171459197998, -1.093421459197998, -1.999671459197998]",3
+60,"Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+(~A ∨ ~B) ⊃ C
+A. If neither Marina reads a Percy Jackson book nor Izzy plays Minecraft, then Emily stops working.
+B. If it's not the case that both Marina reads a Percy Jackson book and Izzy plays Minecraft, then Emily stops working.
+C. Either Marina not reading a Percy Jackson book or Izzy not playing Minecraft entails that Emily stops working.
+D. Emily stopping working is a sufficient condition for either Marina not reading a Percy Jackson book or Izzy not playing Minecraft.
+Answer:","[-1.0285241603851318, -1.3722741603851318, -1.4347741603851318, -2.278524160385132]",2
+61,"Identify the conclusion of the following argument. There are those who use predicate variables; the values of these variables are attributes. Predicates are wanted in all sentences regardless of whether there are attributes to refer to. The dummy predicate 'F' is wanted generally for expository purposes. If we are going to quantify over attributes and refer to them, then clarity is served by using recognizable variables and distinctive names for the purposes, and not mixing these up with the predicates. (Quine, Philosophy of Logic)
+A. There are those who use predicate variables; the values of these variables are attributes.
+B. Predicates are wanted in all sentences regardless of whether there are attributes to refer to.
+C. The dummy predicate 'F' is wanted generally for expository purposes.
+D. If we are going to quantify over attributes and refer to them, then clarity is served by using recognizable variables and distinctive names for the purposes, and not mixing these up with the predicates.
+Answer:","[-2.066100835800171, -1.956725835800171, -1.925475835800171, -0.5661008358001709]",3
+62,"Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+~C ∨ D
+A. If Emily doesn't stop working then Russell makes dinner.
+B. Emily stops working unless Russell makes dinner.
+C. Emily stops working unless Russell doesn't make dinner.
+D. Emily doesn't stop working unless Russell makes dinner.
+Answer:","[-1.297182321548462, -1.015932321548462, -1.547182321548462, -2.219057321548462]",3
+63,"Select the best translation into predicate logic: Abdul and Cleopatra are Egyptian.
+A. Ea • Ec
+B. Ea • c
+C. Ae ∨ Ce
+D. Ex • Ey
+Answer:","[-1.388594627380371, -2.060469627380371, -0.9198445677757263, -1.669844627380371]",0
+64,"Select the best translation into predicate logic: Sheena is a punk rocker.
+A. Sx
+B. xS
+C. sP
+D. Ps
+Answer:","[-1.554124116897583, -1.663499116897583, -1.054124116897583, -1.475999116897583]",3
+65,"Select the best translation into predicate logic. Kevin is introduced to José by Wilma. (j: José; k: Kevin; w: Wilma; Ixyz: x introduces y to z)
+A. Iwjk
+B. Ijkw
+C. Ikjw
+D. Iwkj
+Answer:","[-1.1319048404693604, -2.1162798404693604, -1.1787798404693604, -1.6944048404693604]",3
+66,"Select the best translation into predicate logic: If Eileen plays fiddle then Sherri sings.
+A. Fe ∨ Ss
+B. eF ⊃ Ss
+C. Fe ∨ Es
+D. Fe ⊃ Ss
+Answer:","[-1.589897871017456, -0.996147871017456, -1.543022871017456, -1.668022871017456]",3
+67,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~C ⊃ D
+D ⊃ C / C
+A. Valid
+B. Invalid. Counterexample when C and D are true
+C. Invalid. Counterexample when C is true and D is false
+D. Invalid. Counterexample when D is true and C is false
+Answer:","[-3.0236544609069824, -1.8049044609069824, -0.7424044609069824, -1.2736544609069824]",0
+68,"Select the best translation into predicate logic:: Some blue herons migrate.
+A. (∀x)[(Hx • Bx) • Mx]
+B. (∃x)[(Hx • Bx) ⊃ Mx]
+C. (∀x)[(Hx • Bx) ⊃ Mx]
+D. (∃x)[(Hx • Bx) • Mx]
+Answer:","[-1.3407821655273438, -1.4657821655273438, -0.9970321655273438, -2.0126571655273438]",3
+69,"Select the best English interpretation of the given arguments in predicate logic.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og
+A. Some cookies have oatmeal. If something's not being a cookie entails that it doesn't have chocolate chips, then this cookie doesn't have oatmeal. So this cookie doesn't have oatmeal.
+B. Some cookies have oatmeal. If something is not a cookie and does not have chocolate chips, it doesn't have oatmeal. So this cookie doesn't have oatmeal.
+C. Some cookies have oatmeal. If something doesn't have oatmeal, then it is not a cookie and it doesn't have chocolate chips. So this cookie doesn't have oatmeal.
+D. Some cookies have oatmeal. If something's not having chocolate chips entails that it is not a cookie, then it doesn't have oatmeal. So this cookie doesn't have oatmeal.
+Answer:","[-1.048387885093689, -1.314012885093689, -1.392137885093689, -2.0640130043029785]",0
+70,"Identify the conclusion of the following argument. All of psychology has gotten stuck in moral prejudices and fears. No one has come close to understanding it as the development of the will to power. However, if a person even begins to regard the effects of hatred, envy, covetousness, and the lust to rule as conditions of life and furthermore, as factors essential to the general economy of life, he will begin to get seasick. At this point, he begins to lose himself, and sail over morality. Thus, psychology becomes again the path to fundamental problems. (Friedrich Nietzsche, Beyond Good and Evil)
+A. All of psychology has gotten stuck in moral prejudices and fears.
+B. No one has come close to understanding it as the development of the will to power.
+C. If a person even begins to regard the effects of hatred, envy, covetousness, and the lust to rule as conditions of life and furthermore, as factors essential to the general economy of life, he will begin to get seasick.
+D. Psychology becomes again the path to fundamental problems.
+Answer:","[-0.9733386635780334, -2.3014636039733887, -1.4420886039733887, -1.3327136039733887]",3
+71,"Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q
+A. Inconsistent
+B. Consistent. Consistent valuation when N, O, and P are true and Q is false
+C. Consistent. Consistent valuation when N and O are true and P and Q are false
+D. Consistent. Consistent valuation when N and P are true and O and Q are false
+Answer:","[-2.193777561187744, -1.1312776803970337, -1.1000276803970337, -1.6469026803970337]",2
+72,"Which of the given formulas of PL is the best symbolization of the following sentence?
+A person is considered to have lived with you for all of the present year if the person was born or died in the present year and your home was this person's home for the entire time this person was alive.
+A. [(B ∨ D) • H] ⊃ L
+B. [L ⊃ (B ∨ D)] • H
+C. L ⊃ [(B ∨ D) • H]
+D. (B ∨ D • H) ⊃ L
+Answer:","[-1.9727563858032227, -0.7383813858032227, -1.2227563858032227, -2.4883813858032227]",0
+73,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+(O ≡ P) ∨ P / P ∨ ~O
+A. Valid
+B. Invalid. Counterexample when O and P are true
+C. Invalid. Counterexample when O is true and P is false
+D. Invalid. Counterexample when P is true and O is false
+Answer:","[-2.880596399307251, -0.943096399307251, -1.036846399307251, -1.693096399307251]",0
+74,"Select the best translation into predicate logic: Leroy is bad only if DJ Khaled shouts his name.
+A. Sk ≡ Bl
+B. Bl ≡ Sk
+C. Bx ⊃ Sy
+D. Bl ⊃ Sk
+Answer:","[-1.7447794675827026, -1.3854044675827026, -1.1041544675827026, -1.4479044675827026]",3
+75,"Which of the given formulas of PL is the best symbolization of the following sentence?
+If either George enrolls or Harry enrolls, then Ira does not enroll.
+A. (G ⊃ H) ∨ I
+B. (G ∨ H) ⊃ I
+C. (G ⊃ H) ∨ ~I
+D. (G ∨ H) ⊃ ~I
+Answer:","[-1.4569852352142334, -0.9413601756095886, -1.2382352352142334, -2.4882352352142334]",3
+76,"Select the best translation into predicate logic: Ms. Jackson lent me some sugar, but neither Janet nor Latoya did.
+A. Lm ∨ ~(Jl ∨ Ll)
+B. Lm • ~(Lj • Ll)
+C. Lm • ~(Lj ∨ Ll)
+D. Lm ∨ ~(Lj • Ll)
+Answer:","[-1.0891776084899902, -1.9641776084899902, -0.9798025488853455, -1.9485526084899902]",2
+77,"Select the best translation into predicate logic. Some animals are neglected by cruel people. (Ax: x is an animal; Cx: x is cruel; Px: x is a person; Nxy: x neglects y)
+A. (∃x)[(Ax • Cx) • (∃y)(Py • Nyx)]
+B. (∃x)[(Cx • Px) • (∃y)(Ay • Nxy)]
+C. (∃x)[(Ax • Px) • (∃y)(Cy • Nxy)]
+D. (∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]}
+Answer:","[-1.0612508058547974, -1.9987508058547974, -1.3425008058547974, -1.3737508058547974]",1
+78,"Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J
+A. Inconsistent
+B. Consistent. Consistent valuation when E is true and F, G, H, I, and J are false
+C. Consistent. Consistent valuation when E and H are true and F, G, I, and J are false
+D. Consistent. Consistent valuation when E and I are true and F, G, H, and J are false
+Answer:","[-2.142198085784912, -1.157823085784912, -1.079698085784912, -1.673448085784912]",1
+79,"Select the best translation into predicate logic: Some students work hard.
+A. (∃x)(Wx ∨ Sx)
+B. (∃x)(Sx ∨ Wx)
+C. (∃x)(Sx • Wx)
+D. (∃x)(Sx ⊃ Wx)
+Answer:","[-1.079801082611084, -1.548551082611084, -1.267301082611084, -1.814176082611084]",2
+80,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's importing beef is not a necessary condition for France's subsidizing agriculture, or China promotes human rights if South Africa supplies diamonds.
+A. (~F ⊃ E) ∨ (C ≡ ~S)
+B. (~E ⊃ F) ∨ (C ⊃ S)
+C. (~F ⊃ E) ∨ (C ≡ S)
+D. ~(F ⊃ E) ∨ (S ⊃ C)
+Answer:","[-1.427358865737915, -1.333608865737915, -1.114858865737915, -1.817983865737915]",3
+81,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~A · ~B
+(A ∨ C) ∨ B / C
+A. Valid
+B. Invalid. Counterexample when A and B are true and C is false
+C. Invalid. Counterexample when A is true and B and C are false
+D. Invalid. Counterexample when B is true and A and C are false
+Answer:","[-2.8242359161376953, -0.9023609161376953, -1.1523609161376953, -1.6523609161376953]",0
+82,"Select the best translation into predicate logic. All birds live in some nest. (Bx: x is a bird; Nx: x is a nest; Lxy: x lives in y)
+A. (∀x)(∀y)[(Bx • Ny) ⊃ Lxy]
+B. (∀x)[Bx ⊃ (∃y)(Ny • Lxy)]
+C. (∀x)[(∃y)(Ny • Bx) ⊃ Lxy]
+D. (∀x)(∃y)[(Bx • Ny) ⊃ Lxy]
+Answer:","[-0.9883280992507935, -1.8789530992507935, -1.5664530992507935, -1.3320780992507935]",1
+83,"Identify the conclusion of the following argument. Utilitarian theory is embarrassed by the possibility of utility monsters. A utility monster gets enormous gains in utility, greater than the utility lost by the sacrifices of others. The sacrifices of even large numbers of other people are outweighed by the gains of the utility monster. The theory seems to require that we all be sacrificed in the monste's maw in order to increase total utility. (Robert Nozick, Anarchy, State, and Utopia)
+A. Utilitarian theory is embarrassed by the possibility of utility monsters.
+B. A utility monster gets enormous gains in utility.
+C. A utility monster gets gains in utility greater than the utility lost by the sacrifices of others.
+D. The sacrifices of even large numbers of other people are outweighed by the gains of the utility monster.
+Answer:","[-0.649778425693512, -2.290403366088867, -1.9779033660888672, -1.4935283660888672]",0
+84,"Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+(A ∨ ~E) ≡ (D • ~B)
+A. Either Marina reading a Percy Jackson book or Ashleigh not stopping by is a necessary condition for both Russell making dinner and Izzy not playing Minecraft.
+B. Either Marina reading a Percy Jackson book or Ashleigh not stopping by is a necessary and sufficient condition for Russell making dinner and Izzy playing Minecraft.
+C. Marina reads a Percy Jackson book unless Ashleigh stops by if, and only if, both Russell makes dinner and Izzy doesn't play Minecraft.
+D. Either Marina reads a Percy Jackson book or Ashleigh does not stop by just in case both Russell makes dinner and Izzy doesn't play Minecraft.
+Answer:","[-0.9754157066345215, -1.8347907066345215, -1.1785407066345215, -2.5379157066345215]",3
+85,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Brittany likes fish and lizards, but not cats.
+A. F • L • ~C
+B. (F • L) • ~C
+C. (F • L) ∨ ~C
+D. C • (F • L)
+Answer:","[-1.988572120666504, -1.222947120666504, -0.7854470610618591, -2.254197120666504]",1
+86,"Which of the given formulas of PL is the best symbolization of the following sentence?
+If either Harry enrolls or George does not enroll, then Jim enrolls.
+A. H ∨ (~G ⊃ J)
+B. ~(H ∨ G) ⊃ J
+C. (H ∨ ~G) ⊃ J
+D. (H ⊃ ~G) ∨ J
+Answer:","[-1.129209041595459, -1.629209041595459, -1.019834041595459, -2.160459041595459]",2
+87,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X
+A. Valid
+B. Invalid. Counterexample when X, Y, and Z are true
+C. Invalid. Counterexample when Y and Z are true and Z is false
+D. Invalid. Counterexample when X is true and Y and Z are false
+Answer:","[-2.663142442703247, -1.272517442703247, -0.9600174427032471, -1.413142442703247]",3
+88,"S Select the best translation into predicate logic. Some kind people help some endangered species. (Ex: x is endangered; Kx: x is kind; Px: x is a person; Sx: x is a species; Hxy: x helps y)
+A. (∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]}
+B. (∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy}
+C. (∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx}
+D. (∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy}
+Answer:","[-1.104671835899353, -1.729671835899353, -1.573421835899353, -1.276546835899353]",0
+89,"Select the best English interpretation of the given proposition, using the following translation key: Ax: x is an apartment Hx: x is a house Lx: x is large Bxy: x is bigger than y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)]
+A. Every apartment is bigger than some house.
+B. Every house is bigger than all apartments.
+C. Every house is bigger than some apartment.
+D. Some house is bigger than every apartment.
+Answer:","[-1.0347421169281006, -1.3941171169281006, -1.4253671169281006, -1.8941171169281006]",0
+90,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+Q ≡ R
+~(S ∨ Q) / R
+A. Valid
+B. Invalid. Counterexample when Q and S are true and R is false
+C. Invalid. Counterexample when Q is true and S and R are false
+D. Invalid. Counterexample when Q, S, and R are false
+Answer:","[-2.7799739837646484, -1.014349102973938, -1.154974102973938, -1.436224102973938]",3
+91,"Identify the antecedent of the following conditional proposition: The university raises tuition only if both the governor approves of it and the board of trustees recommends it.
+A. The university raises tuition.
+B. The governor approves of it.
+C. The board of trustees recommends it.
+D. The governor approves of it and the board of trustees recommends it.
+Answer:","[-2.134544849395752, -1.6814199686050415, -1.7751699686050415, -0.6814199686050415]",0
+92,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C
+A. ~A ∨ ~B
+B. ~~C
+C. C ∨ D
+D. (A ∨ B) ⊃ D
+Answer:","[-2.020820140838623, -1.333320140838623, -0.880195140838623, -1.755195140838623]",2
+93,"Identify the antecedent of the following conditional proposition: When the university raises tuition, then either the governor approves of it or the board of trustees doesn't prevent it.
+A. The university raises tuition.
+B. The governor approves of it.
+C. The board of trustees prevents it.
+D. The board of trustees doesn't prevent it.
+Answer:","[-0.7540723085403442, -1.4571973085403442, -2.0196971893310547, -1.9103223085403442]",0
+94,"Select the best translation into predicate logic. Marco doesn't move from Spain to Italy. (i: Italy; m: Marco; s: Spain; Mxyz: x moves to y from z)
+A. ~Mmsi
+B. M~mis
+C. ~Mmis
+D. M~msi
+Answer:","[-0.8887801170349121, -1.873155117034912, -1.373155117034912, -1.748155117034912]",2
+95,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U
+A. Valid
+B. Invalid. Counterexample when S, T, and U are true
+C. Invalid. Counterexample when S and U are true and T is false
+D. Invalid. Counterexample when U is true and S and T are false
+Answer:","[-2.692664623260498, -1.317664623260498, -0.9270396828651428, -1.395789623260498]",3
+96,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Doctors are helpful unless their patients are rude.
+A. H ≡ R
+B. H • R
+C. H ∨ ~R
+D. H ∨ R
+Answer:","[-2.166046142578125, -1.0410460233688354, -0.9785460233688354, -2.025421142578125]",3
+97,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)
+A. Valid
+B. Invalid. Counterexample when L, M, O, Q, and R are true and N and P are false
+C. Invalid. Counterexample when L, N, O, Q, and R are true and M and P are false
+D. Invalid. Counterexample when L, N, and R are true and M, O, P, and Q are false
+Answer:","[-3.372509479522705, -0.6068844199180603, -1.403759479522705, -1.856884479522705]",3
+98,"Identify the conclusion of the following argument. The sense of a term is supposed to determine its reference. But reference can vary without any difference in thought. So, the senses of terms must be able to vary without variation in thought. So, our thoughts do not determine the meanings of our terms; meanings are not in the head. (Hilary Putnam)
+A. The sense of a term is supposed to determine its reference.
+B. But reference can vary without any difference in thought.
+C. Reference can vary without any difference in thought.
+D. Our thoughts do not determine the meanings of our terms; meanings are not in the head.
+Answer:","[-2.2421977519989014, -2.2109477519989014, -1.7421977519989014, -0.5078228116035461]",3
+99,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+(G ∨ ~H) ⊃ G and ~G ≡ (~H · G)
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-2.204535722732544, -1.267035722732544, -0.9701607823371887, -1.517035722732544]",2
+100,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's importing beef is a necessary condition for France's subsidizing agriculture or China's promoting human rights is not a sufficient condition for South Africa's supplying diamonds.
+A. (E ≡ F) ∨ ~(C ≡ S)
+B. (E ≡ F) ∨ (~C ⊃ S)
+C. (E ⊃ F) ∨ ~(C ⊃ S)
+D. (F ⊃ E) ∨ ~(C ⊃ S)
+Answer:","[-1.4272865056991577, -1.3335365056991577, -1.0366615056991577, -2.0054116249084473]",3
+101,"Select the best English interpretation of the given arguments in predicate logic.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx
+A. Either Nancy or Marvin are at work. All lawyers are not at work if they are out to dinner. Nancy is a lawyer and out to dinner. So not everything is not at work.
+B. Either Nancy or Marvin are at work. All lawyers are out to dinner if they are not at work. Nancy is a lawyer and out to dinner. So not everything is not at work.
+C. Either Nancy or Marvin are at work. All lawyers are out to dinner if they are not at work. Nancy is a lawyer and out to dinner. So not everything is at work.
+D. Either Nancy or Marvin are at work. All lawyers are not at work if they are out to dinner. Nancy is a lawyer and out to dinner. So not everything is at work.
+Answer:","[-0.8188583850860596, -1.2719833850860596, -1.7563583850860596, -2.3032333850860596]",0
+102,"Identify the conclusion of the following argument. Remember to remove any conclusion indicators. It is wrong for society to kill a murderer. This follows for the reason that if a murderer is wrong in killing his victim, then society is also wrong in killing the murderer. And a murderer is wrong in killing his victim.
+A. It is wrong for society to kill a murderer.
+B. This follows for the reason that if a murderer is wrong in killing his victim, then society is also wrong in killing the murderer.
+C. If a murderer is wrong in killing his victim, then society is also wrong in killing the murderer.
+D. And a murderer is wrong in killing his victim.
+Answer:","[-0.7070512175559998, -0.9258012175559998, -2.7851762771606445, -3.1601762771606445]",0
+103,"Which of the following propositions is not an immediate (one-step) consequence in PL of the given premises?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L
+A. ~L
+B. J ≡ K
+C. I ⊃ (L ∨ M)
+D. ~L ⊃ (J ≡ K)
+Answer:","[-1.82609224319458, -1.62296724319458, -0.8417173027992249, -1.73234224319458]",3
+104,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+I ≡ ~J
+I ∨ J / I
+A. Valid
+B. Invalid. Counterexample when I and J are true
+C. Invalid. Counterexample when I is true and J is false
+D. Invalid. Counterexample when J is true and I is false
+Answer:","[-2.6687493324279785, -1.074999213218689, -0.996874213218689, -1.637499213218689]",3
+105,"Select the best translation into predicate logic: Some folks are lucky.
+A. (∃x)(Fx • Lx)
+B. Fl
+C. Lf
+D. (∀x)(Fx • Lx)
+Answer:","[-1.2845343351364136, -2.034534454345703, -1.4095343351364136, -1.0814093351364136]",0
+106,"Select the best translation into predicate logic. Alexis is greeted by Ben. (a: Alexis; b: Ben; Gxy: x greets y)
+A. Gab
+B. ~Gba
+C. aGb
+D. Gba
+Answer:","[-1.5756754875183105, -1.9194254875183105, -0.8413005471229553, -1.6850504875183105]",3
+107,"Select the best translation into predicate logic: Not all lobsters are red.
+A. ~(∀x)(Lx ⊃ Rx)
+B. ~(∃x)(Lx ⊃ Rx)
+C. ~(∃x)(Lx • Rx)
+D. ~(∀x)(Lx • Rx)
+Answer:","[-1.2788007259368896, -1.3725507259368896, -1.0913007259368896, -2.0444257259368896]",0
+108,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J
+A. Valid
+B. Invalid. Counterexample when I, H, and K are true and J is false
+C. Invalid. Counterexample when I and H are true and J and K are false
+D. Invalid. Counterexample when K is true and I, H, and J are false
+Answer:","[-3.0541622638702393, -0.632287323474884, -1.2885372638702393, -2.0697872638702393]",0
+109,"Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.
+~(J ∨ K) · L and (L ⊃ J) · K
+A. Logically equivalent
+B. Contradictory
+C. Neither logically equivalent nor contradictory, but consistent
+D. Inconsistent
+Answer:","[-2.5014700889587402, -1.0170950889587402, -1.2045950889587402, -1.4077200889587402]",3
+110,"Select the best translation into predicate logic: All first-year students take a swim test.
+A. (∀x)(Sx ⊃ Fx)
+B. (∀x)(Fx ⊃ Sx)
+C. (∀x)(Fx ∨ Sx)
+D. (∀x)(Fx ≡ Sx)
+Answer:","[-0.7973414659500122, -1.7817164659500122, -1.2192164659500122, -2.5160913467407227]",1
+111,"Select the best translation into predicate logic: Johnny came late.
+A. jL
+B. Lj
+C. Cj ∨ Lj
+D. Lx
+Answer:","[-2.2006850242614746, -2.2006850242614746, -0.5600600838661194, -1.6694350242614746]",1
+112,"Select the best translation into predicate logic: No senior graduates without a major.
+A. (∀x)(Sx ⊃ ~Gx)
+B. ~(∀x)(Sx ⊃ Gx)
+C. (∀x)( ~Sx ⊃ ~Gx)
+D. (∀x) ~(Sx ⊃ ~Gx)
+Answer:","[-1.0056568384170532, -1.7087818384170532, -1.1150318384170532, -2.0994067192077637]",0
+113,"Identify the conclusion of the following argument. From a historical point of view, genetics is a young science. The principles that govern inheritance traits were described less than 150 years ago. Furthermore, around the turn of the twentieth century, the laws of inheritance were rediscovered. But even then, the importance of DNA was not really understood until the 1950s.
+A. But even then, the importance of DNA was not really understood until the 1950s.
+B. The importance of DNA was not really understood until the 1950s.
+C. From a historical point of view, genetics is a young science.
+D. The principles that govern inheritance traits were described less than 150 years ago.
+Answer:","[-1.5094574689865112, -1.3063324689865112, -1.0250824689865112, -1.9469574689865112]",2
+114,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's importing beef is a necessary condition for France's subsidizing agriculture or China promotes human rights given that South Africa doesn't supply diamonds.
+A. (E ⊃ F) ∨ (C ≡ ~S)
+B. (F ⊃ E) ∨ (~S ≡ C)
+C. (E ⊃ F) ∨ (S ⊃~C)
+D. (F ⊃ E) ∨ (~S ⊃ C)
+Answer:","[-1.3578503131866455, -1.2484753131866455, -1.1547253131866455, -2.0297253131866455]",3
+115,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's importing beef is a sufficient condition for France's subsidizing agriculture or China's promoting human rights is a necessary condition for South Africa's supplying diamonds.
+A. (E ⊃ F) ∨ (S ⊃ C)
+B. (F ⊃ E) ∨ (C ⊃ S)
+C. (E ⊃ F) ∨ (C ⊃ S)
+D. (F ⊃ E) ∨ (S ⊃ C)
+Answer:","[-1.4248450994491577, -1.8154700994491577, -0.8623450994491577, -1.7998450994491577]",0
+116,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Dylan likes neither math nor science.
+A. M ∨ S
+B. ~(M • S)
+C. ~(M ∨ S)
+D. ~M ∨ ~S
+Answer:","[-1.8350437879562378, -0.8350437879562378, -1.1319187879562378, -2.5537939071655273]",2
+117,"Select the best translation into predicate logic: All robots are artifacts.
+A. (∀x)(Ax ∨ Rx)
+B. (∀x)(Ax • Rx)
+C. (∀x)(Rx ⊃ Ax)
+D. (∀x)(Rx • Ax)
+Answer:","[-1.1024343967437744, -1.8211843967437744, -0.9461843967437744, -2.1649343967437744]",2
+118,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Since the university raised tuition, the president approved of it and the board didn't prevent it.
+A. (P • ~B) ⊃ U
+B. (U ⊃ P) • B
+C. U ⊃ (P • ~B)
+D. U ⊃ (P ∨ ~B)
+Answer:","[-1.4879493713378906, -1.5035743713378906, -0.8316993713378906, -2.2066993713378906]",2
+119,"Identify the conclusion of the following argument. We shouldn't abolish capital punishment. If we do, prisons will become more crowded. If prisons become more crowded, then we will have to build more prisons. And we don't want to build more prisons.
+A. We shouldn't abolish capital punishment.
+B. If we do, prisons will become more crowded.
+C. If prisons become more crowded, then we will have to build more prisons.
+D. We will have to build more prisons.
+Answer:","[-0.6223058700561523, -1.5910558700561523, -1.8254308700561523, -2.4035558700561523]",0
+120,"Which of the given formulas of PL is the best symbolization of the following sentence?
+Either England's not importing beef is a necessary condition for France's subsidizing agriculture, or China promotes human rights if and only if South Africa doesn't supply diamonds.
+A. (F ⊃ ~E) ∨ (C ≡ ~S)
+B. (~E ⊃ F) ∨ (C ⊃ ~S)
+C. ~(F ⊃ E) ∨ (~S ⊃ C)
+D. (F ⊃ E) ∨ (C ≡ ~S)
+Answer:","[-1.3814841508865356, -1.4752341508865356, -1.1002341508865356, -1.7096091508865356]",0
+121,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K
+A. Valid
+B. Invalid. Counterexample when L, M, and N are true and K is false
+C. Invalid. Counterexample when L and M are true and K and N are false
+D. Invalid. Counterexample when L and N are true and K and M are false
+Answer:","[-2.8734941482543945, -0.8734942078590393, -1.0609941482543945, -1.8578691482543945]",3
+122,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G
+A. Valid
+B. Invalid. Counterexample when H and I are true and G is false
+C. Invalid. Counterexample when H is true and I and G are false
+D. Invalid. Counterexample when H, I, and G are false
+Answer:","[-2.7876811027526855, -0.881430983543396, -1.225180983543396, -1.553305983543396]",3
+123,"Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+~(M ≡ ~N)
+M / N
+A. Valid
+B. Invalid. Counterexample when M and N are true
+C. Invalid. Counterexample when M is true and N is false
+D. Invalid. Counterexample when N is true and M is false
+Answer:","[-2.9057321548461914, -1.0776070356369019, -0.9369820356369019, -1.6557320356369019]",0
+124,"Select the best translation into predicate logic. Some CEO is wealthier than everyone. (Cx: x is a CEO; Px: x is a person; Wxy: x is wealthier than y)
+A. (∃x)[Cx • (∀y)(Py • Wxy)]
+B. (∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)]
+C. (∃x)[Cx • (∀y)(Py ⊃ Wxy)]
+D. (∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)]
+Answer:","[-0.6926077604293823, -2.098857879638672, -1.4738577604293823, -1.9269827604293823]",2
+125,"Select the best translation into predicate logic. All children go to some school. (Cx: x is a child; Sx: x is a school; Gxy: x goes to y)
+A. (∀x)(∃y)[(Cx • Sy) • Gxy)
+B. (∀x)[Sx ⊃ (∃y)(Cy • Gxy)]
+C. (∀x)[Cx ⊃ (∃y)(Sy • Gxy)]
+D. (∀x)[Sx • (∃y)(Cy • Gxy)]
+Answer:","[-0.8048909306526184, -1.8673908710479736, -1.4142658710479736, -1.8830158710479736]",2

@@ -1,0 +1,997 @@
+idx,question,prediction,label
+0,"How many human polyomaviruses are known at present?
+A. 100
+B. 1
+C. 10
+D. unknown
+Answer:","[-2.8830151557922363, -1.7580151557922363, -0.6330151557922363, -1.5080151557922363]",A
+1,"AIDS activism in the U.S. resulted in:
+A. Food and Drug Administration reforms
+B. Easier access to investigational drugs
+C. Changes in the way medicine was practiced in the U.S.
+D. All of the above
+Answer:","[-4.536396503448486, -5.411396503448486, -4.286396503448486, -0.03639658913016319]",D
+2,"Globally, the most deaths are caused by:
+A. Respiratory infections
+B. Diarrheal diseases
+C. Malaria
+D. Tuberculosis
+Answer:","[-1.0078346729278564, -1.2578346729278564, -1.7578346729278564, -1.7578346729278564]",B
+3,"What happens during the 'incubation period'?
+A. The virus is cleared from the body by the immune system
+B. Virus replication happens at an intracellular level
+C. This period commonly lasts for a few days
+D. This period commonly lasts for a few hours
+Answer:","[-3.338670253753662, -0.21367022395133972, -1.963670253753662, -4.338670253753662]",B
+4,"Newborn infants in countries with limited access to safe water and low levels of education should be:
+A. Exclusively formula fed for six months
+B. Exclusively breast fed for six months
+C. Should receive both breast milk and other foods as tolerated in the first 6
+D. months
+Answer:","[-3.0415542125701904, -0.29155412316322327, -2.0415542125701904, -2.6665542125701904]",B
+5,"Achieving effective change in a community is usually dependent on which of the following segments of society?
+A. Innovators
+B. Early adapters
+C. Middle adapters
+D. Late adapters
+Answer:","[-1.5468648672103882, -0.9218648672103882, -1.7968648672103882, -1.5468648672103882]",A
+6,"“Contingency management” is”:
+A. A strategy of last resort for reducing high-risk behaviors
+B. Paying drug users for negative urine specimens
+C. Paying sex workers to use condoms
+D. Paying drug users to use condoms
+Answer:","[-2.982069253921509, -0.3570692539215088, -1.9820692539215088, -2.232069253921509]",B
+7,"Typical clinical symptoms following infection with astroviruses include which of the following?
+A. Acute pneumonia
+B. Gastroenteritis in children
+C. Hepatitis
+D. rashes
+Answer:","[-4.5349555015563965, -0.03495536372065544, -4.2849555015563965, -5.1599555015563965]",B
+8,"Which of the following is the most special characteristic of the adaptive immune system?
+A. Antibodies
+B. T cells
+C. Memory T cells
+D. Clonal expansion of pre-existing antibodies and/or T cells
+Answer:","[-3.3327391147613525, -3.8327391147613525, -2.0827391147613525, -0.20773915946483612]",D
+9,"Chemotherapy is now an option for clinical care of patients. Typical drug regimens now include which of the following?
+A. Interferon and ribavirin
+B. Lamivudine and ribavirin
+C. Combinations of adefovir and entecavir and/or tenofovir (DAA)
+D. Interferons alone
+Answer:","[-2.780252695083618, -3.280252695083618, -0.15525265038013458, -3.280252695083618]",B
+10,"There were no new cases of Ebola virus in the United States from January 1, 1997 through January 1, 1998. Which of the following epidemiologic terms does this statement describe?
+A. Incidence
+B. Lifetime expectancy
+C. Lifetime prevalence
+D. Period prevalence
+Answer:","[-1.5001318454742432, -2.750131845474243, -1.7501318454742432, -0.6251318454742432]",C
+11,"How were retroviruses discovered?
+A. In chickens as Rous sarcoma
+B. In humans as HTLV-1
+C. In mice causing leukaemia
+D. In cats causing leukaemia
+Answer:","[-0.2562871277332306, -3.631287097930908, -1.8812870979309082, -3.256287097930908]",C
+12,"Most surveillance systems use which of the following study designs?
+A. Cohort
+B. Serial cross-sectional
+C. Mortality
+D. Syndromic
+Answer:","[-2.775364637374878, -0.4003646671772003, -2.400364637374878, -1.775364637374878]",B
+13,"Polio can be eradicated by which of the following?
+A. Attention to sewage control and hygiene
+B. Killed polio vaccine
+C. Live polio vaccine
+D. Combination of the killed and live vaccines.
+Answer:","[-3.174593210220337, -2.424593210220337, -0.6745932698249817, -1.049593210220337]",A
+14,"Public health ethics is:
+A. Patient-centered
+B. Population-centered
+C. Subject-centered
+D. Must respect the rights of individuals
+Answer:","[-3.5139381885528564, -0.13893820345401764, -3.3889381885528564, -2.7639381885528564]",B
+15,"How many people globally are currently infected with hepatitis B?
+A. 350 million
+B. 2 billion
+C. 100,000
+D. 1 million
+Answer:","[-0.2905181646347046, -1.5405181646347046, -3.790518283843994, -4.415518283843994]",A
+16,"In a study, a group of people are exposed to an environmental toxin but are not treated observed over time on a standard set of measures to ascertain the potential effects of the toxin. This type of study design is called
+A. Clinical trial
+B. Double-blind
+C. Longitudinal
+D. Prospective cohort
+Answer:","[-3.3128907680511475, -4.062891006469727, -2.1878907680511475, -0.18789081275463104]",D
+17,"Which disease do polyomaviruses predominantly cause?
+A. Tumours
+B. Brain pathology
+C. No disease at all
+D. Kidney infections
+Answer:","[-0.5450251698493958, -2.420025110244751, -1.295025110244751, -2.920025110244751]",C
+18,"How are antibody producing cells stimulated?
+A. Interacting with a virus short peptide
+B. Interacting with a T helper cell.
+C. Interacting with a plasma cell
+D. Interacting with a virus infected cell
+Answer:","[-2.637155294418335, -0.13715530931949615, -3.512155294418335, -3.762155294418335]",B
+19,"The single most important key to the success of the Multicenter AIDS Cohort (MACS) is:
+A. The brilliance of the principal investigator
+B. The commitment of the staff
+C. The commitment of the participants
+D. The quality of the laboratories
+Answer:","[-3.221508026123047, -3.471508026123047, -0.0965079739689827, -4.096508026123047]",C
+20,"Picornavirus replication as a positive strand RNA virus is particularly typified by which of the following?
+A. Virions carry RNA transcriptase enzyme into the cell
+B. The virion RNA is translated into a single large polyprotein
+C. The virion RNA acting as mRNA
+D. The virus exits by apoptosis of the cell
+Answer:","[-2.4391579627990723, -0.4391579329967499, -1.4391579627990723, -3.6891579627990723]",C
+21,"Why are members of the astrovirus family only recently recognised as significant enteric viruses for humans?
+A. The genome has been identified by the new method of deep sequencing
+B. A new vector has been discovered
+C. They infect a wide range of domestic animals and so contaminate meat
+D. Knowledge of their replication as positive sense ssRNA viruses is now complete
+Answer:","[-0.20603445172309875, -3.2060344219207764, -2.7060344219207764, -2.5810344219207764]",A
+22,"Which virus infection was not first identified by clinical observation?
+A. HIV
+B. Rubella teratogenicity
+C. Microcephaly and Zika
+D. Hepatitis C
+Answer:","[-1.7186713218688965, -2.2186713218688965, -1.5936713218688965, -0.7186713218688965]",D
+23,"The particular quality of the U.S. health care system is its:
+A. Systematic, democratic approach
+B. Fragmented, uncoordinated approach
+C. The result of rationale decisions by informed legislators
+D. a. and c. above
+Answer:","[-3.811253786087036, -0.06125373765826225, -4.936253547668457, -4.186253547668457]",B
+24,"The three key intervention strategies according to Professor Shoptaw are:
+A. Behavioral intervention, treatment and structural interventions
+B. Condoms, drug therapy and regulation of commercial sex establishments
+C. Drug replacement therapy, community intervention and needle exchange
+D. HIV testing, drug therapy and condom use
+Answer:","[-0.22411754727363586, -3.2241175174713135, -2.0991175174713135, -3.3491175174713135]",A
+25,"Measles has been controlled in many countries by which of the following?
+A. By hygiene
+B. By MMR vaccine
+C. By new molecular peptide vaccines
+D. By humanised monoclonal antibodies to F protein
+Answer:","[-4.174747467041016, -0.049747534096241, -3.9247474670410156, -4.674747467041016]",B
+26,"How can the spread of filoviruses be restricted?
+A. New antivirals
+B. New humanised monoclonal antibodies
+C. Hygiene and social distancing
+D. New vaccines
+Answer:","[-2.7918319702148438, -3.1668319702148438, -0.16683189570903778, -3.1668319702148438]",C
+27,"Most pandemics have arisen from influenza viruses from which of the following animals?
+A. Pigs
+B. Wild birds
+C. Bats
+D. Humans
+Answer:","[-2.6001861095428467, -0.2251860499382019, -2.2251861095428467, -4.225185871124268]",A
+28,"PreP is an effective strategy for reducing the incidence of HIV in:
+A. Women
+B. Drug users
+C. Pregnant women
+D. a. and b. above
+Answer:","[-3.0076942443847656, -4.007694244384766, -4.132694244384766, -0.1326943337917328]",B
+29,"The replication of hepatitis B includes which of the following stages?
+A. Movement of intact virus to the cellular cytoplasm for replication
+B. Conversion of relaxed circular viral DNA in to covalently closed circular (CCC) DNA in the nucleus
+C. Virions produced in the cytoplasm by cellular DNA polymerase
+D. Oncogenic activity to transform liver cells.
+Answer:","[-2.2400238513946533, -0.24002374708652496, -2.8650238513946533, -3.2400238513946533]",C
+30,"How does the papilloma family of viruses cause cancer?
+A. Replicate in dividing cells and encodes three oncogenic proteins E5, E6 and E7
+B. Integrates viral genome into cellular DNA
+C. Has an oncogene able to initiate cancer
+D. Acts as a co factor for a cellular oncogene
+Answer:","[-0.8731905817985535, -0.8731905817985535, -2.6231906414031982, -2.4981906414031982]",B
+31,"The noroviruses typically cause which of the following?
+A. Diarrhoea
+B. Rash
+C. Projectile vomiting and diarrhoea
+D. Disease of the central nervous system
+Answer:","[-2.840423822402954, -4.215423583984375, -0.0904238149523735, -4.590423583984375]",C
+32,"Deep nucleotide sequencing (NGS) is now cheap enough for general application. What will the technique mainly be useful for?
+A. Speedy vaccine development
+B. Identifying genetic variation
+C. Giving details on virus excretion in symptomless carriers
+D. Quickly identifying new viruses
+Answer:","[-3.40698504447937, -0.28198498487472534, -2.15698504447937, -2.40698504447937]",D
+33,"Determinants of acquiring an HIV infection from an infected person per sexual act include:
+A. Viral RNA level
+B. Presence of other infections
+C. Condom use
+D. All of the above
+Answer:","[-4.171763896942139, -4.921763896942139, -4.171763896942139, -0.046764008700847626]",D
+34,"How is next generation sequencing (NGS) most often used?
+A. To identify a newly discovered virus
+B. To search for drug resistant mutants
+C. To identify quasi species viruses
+D. Cannot be used
+Answer:","[-2.310791254043579, -1.185791254043579, -0.5607913136482239, -4.060791492462158]",D
+35,"Which of the following HPV viruses are known to cause cervical cancer?
+A. Viruses of all 5 clades
+B. Types 14, 16, 18, 31, 45
+C. None are oncogenic per se
+D. Types 1-180
+Answer:","[-2.8890323638916016, -0.1390323042869568, -3.1390323638916016, -3.6390323638916016]",C
+36,"Which member of the paramyxovirus family can cause very serious croup?
+A. Measles
+B. Meta pneumo virus
+C. Hendra
+D. Respiratory syncytial virus (RSV)
+Answer:","[-3.6567318439483643, -3.9067318439483643, -2.4067318439483643, -0.15673193335533142]",B
+37,"Which of the following is the cause of delay in HIV testing among the Latino population?
+A. Stigma attached to the disease
+B. Machismo
+C. Drug abuse
+D. All of the above
+Answer:","[-3.335050106048584, -3.960050106048584, -4.460050106048584, -0.085050068795681]",D
+38,"Describe the morphology of a togavirus.
+A. Enveloped spherical particles with an icosahedral structure
+B. Non-enveloped with an icosahedral structure
+C. Filamentous virus with protruding glycoproteins
+D. Small round viruses
+Answer:","[-0.850746750831604, -1.350746750831604, -1.600746750831604, -2.2257466316223145]",A
+39,"A good surveillance system should provide information about:
+A. Who is being infected
+B. Where the infected individuals are
+C. How rapidly infection is spreading
+D. All of the above
+Answer:","[-4.652554035186768, -5.652554035186768, -4.902554035186768, -0.027554165571928024]",D
+40,"What has so far prevented polio being eradicated from the world?
+A. Inability to vaccinate in some countries
+B. Poor quality (unsafe) vaccines
+C. Genetic variation
+D. Expense
+Answer:","[-0.384946346282959, -3.134946346282959, -1.384946346282959, -3.884946346282959]",A
+41,"The range of disease caused by the family is wide but identify the exception from the following:
+A. Aplastic crisis in anaemia patients
+B. Fifth disease at 'Slapped cheek' syndrome
+C. Foetal infection with teratogenicity
+D. Serious pneumonia
+Answer:","[-1.835279941558838, -2.335279941558838, -1.710279941558838, -0.5852799415588379]",A
+42,"Which of the following drugs inhibit herpes viruses?
+A. Amantadine
+B. Acyclovir
+C. Oseltamivir
+D. Azidothymidine
+Answer:","[-4.794424057006836, -0.04442423954606056, -4.419424057006836, -3.919424295425415]",D
+43,"The three countries with the most drug injectors are:
+A. Bolivia, Argentina, Thailand
+B. China, the U.S. and Russia
+C. Afghanistan, Iraq and Myanmar
+D. Lithuania, Estonia and Latvia
+Answer:","[-3.0264217853546143, -0.15142180025577545, -2.9014217853546143, -3.4014217853546143]",B
+44,"Officials at a large community hospital report an increased incidence of acute lymphocytic leukemia (ALL) among children aged 5 – 12. They point out that some households in the community are exposed to chemical waste from a nearby factory. They believe that chemical waste causes leukemia. If a study is designed to evaluate the hospital officials’ claim, which of the following subjects are most likely to comprise the control group?
+A. Children exposed to the chemical waste who do not suffer from ALL
+B. Children not exposed to the chemical waste who do not suffer from ALL
+C. Children from the hospital’s outpatient clinic who do not suffer from ALL
+D. Children not exposed to the chemical waste who suffer from ALL
+Answer:","[-2.851456880569458, -0.22645694017410278, -3.101456880569458, -2.351456880569458]",B
+45,"Lassa and Ebola are emergent viruses in W. Africa. What is their origin?
+A. Humans
+B. Primates
+C. Fruit bats
+D. Pigs
+Answer:","[-3.4976797103881836, -2.6226797103881836, -0.12267979979515076, -4.872679710388184]",B
+46,"Antivirals can be used prophylactically or therapeutically in persons in which of the following circumstances?
+A. If administered within 4 days of clinical signs
+B. If used within 48 hours of first clinical signs
+C. Used for the obese
+D. Used in children under the age of 2 years where high virus spread is noted
+Answer:","[-1.2813353538513184, -0.6563354134559631, -2.4063353538513184, -2.2813353538513184]",C
+47,"Papillomaviruses cause warts and cancer but how do they most often infect humans?
+A. Are water borne
+B. Are airborne
+C. Via scratches and breaks in the skin
+D. Are nosocomial and spread in hospitals
+Answer:","[-3.006516456604004, -3.006516456604004, -0.13151657581329346, -3.881516456604004]",C
+48,"There are 57 serotypes of adenovirus currently recognised. Which has the most important clinical impact?
+A. Diarrhoea
+B. Eye infections
+C. Respiratory tract infections
+D. Haemorrhagic cystitis
+Answer:","[-2.699557304382324, -2.074557304382324, -0.5745572447776794, -1.4495573043823242]",C
+49,"How are new polyomaviruses detailed
+A. Shot gun sequencing
+B. Cultivation in human neural cells
+C. Deep pyro sequencing (NGS)
+D. Monoclonal antibody techniques
+Answer:","[-2.4199905395507812, -2.0449905395507812, -0.419990599155426, -2.1699905395507812]",A
+50,"Describe the YF vaccine.
+A. Killed virus vaccine
+B. Live attenuated virus vaccine developed by Pasteurian passage
+C. Live attenuated vaccine produced by direct mutation of the virus genome
+D. Experimental vaccine only
+Answer:","[-2.466888189315796, -0.21688814461231232, -2.466888189315796, -3.841888189315796]",B
+51,"What is the biggest risk factor for infection with Ebola?
+A. Working in a category IV laboratory
+B. Attending a funeral of a victim outside
+C. Nursing a patient at home
+D. Attending football matches or large gatherings
+Answer:","[-2.033914566040039, -1.408914566040039, -0.6589145660400391, -2.283914566040039]",A
+52,"The influenza virus is mainly controlled in special ""risk"" sectors by:
+A. Hygiene
+B. Vaccination
+C. Antiviral drugs
+D. Humanised monoclonal antibodies
+Answer:","[-1.5751709938049316, -0.5751709342002869, -1.8251709938049316, -2.8251709938049316]",B
+53,"A case-control study is conducted to assess the association between alcohol consumption and lung cancer patients with lung cancer and 100 controls are asked about their past alcohol consumption. According to the study results, alcohol consumption is strongly associated with lung cancer (OR = 2.5). The researchers then divide the study subjects into two groups: smokers and non-smokers. Subsequent statistical analysis does not reveal any association between alcohol consumption and lung cancer within either group. The scenario described is an example of which of the following?
+A. Observer bias
+B. Confounding
+C. Placebo effect
+D. Nonresponse bias
+Answer:","[-3.7063632011413574, -0.08136322349309921, -3.4563632011413574, -3.9563632011413574]",B
+54,"How are arenaviruses spread?
+A. Sexual contact
+B. Blood
+C. Aerosols of urine from infected small mammals
+D. Mosquito bites
+Answer:","[-2.632874011993408, -3.257874011993408, -0.13287408649921417, -4.507874011993408]",A
+55,"Which areas of the world are rabies free?
+A. USA
+B. Norway
+C. EU
+D. Island nations, UK, NZ and Australia
+Answer:","[-3.2373552322387695, -3.9873552322387695, -3.3623552322387695, -0.11235527694225311]",D
+56,"The risk of perinatal transmission of HIV-1 infection during breast feeding is increased due to:
+A. Mixed feeding
+B. Very early introduction of solids
+C. Both a and b
+D. None of them
+Answer:","[-1.8807183504104614, -3.880718469619751, -0.2557183802127838, -3.130718469619751]",C
+57,"How is the parvovirus family targeted to reduce disease?
+A. Transfusion blood is screened
+B. Vaccine has been developed
+C. A range of new antivirals
+D. Social distancing
+Answer:","[-0.21830560266971588, -1.9683055877685547, -3.5933055877685547, -3.7183055877685547]",A
+58,"Who discovered the first virus?
+A. The microscopist Antonie van Leeuwenhoek
+B. The bacteriologist Charles Chamberland
+C. The botanist Dmitri Iwanowsky
+D. The virologist Jonas Salk
+Answer:","[-2.7084977626800537, -2.3334977626800537, -0.2084977775812149, -3.9584977626800537]",C
+59,"Structural interventions typically target:
+A. Policies
+B. The environment
+C. Availability
+D. All of the above
+Answer:","[-3.8062477111816406, -4.806247711181641, -4.181247711181641, -0.05624767765402794]",D
+60,"What is the main clinical picture of hepatitis A?
+A. Rash
+B. Limb paralysis
+C. Jaundice and abdominal discomfort
+D. Upper respiratory tract infection
+Answer:","[-3.921621561050415, -4.546621322631836, -0.046621453016996384, -4.421621322631836]",C
+61,"If the human norovirus cannot be cultured in cell cultures how can it best be studied?
+A. Animal models
+B. Volunteer studies
+C. In cells using replicon systems
+D. Deductions from the 3 human ORF's of the virus genome
+Answer:","[-2.180262327194214, -0.4302622377872467, -2.055262327194214, -2.305262327194214]",B
+62,"Any systematic error in the design, conduct, or analysis of a study that results in a mistaken estimate of an exposure’s effect on the risk of disease is called:
+A. Confounding
+B. Bias
+C. Interaction
+D. Stratification
+Answer:","[-3.8037827014923096, -0.05378272384405136, -4.178782939910889, -4.303782939910889]",C
+63,"Describe the coronavirus structure.
+A. Club shaped glycoprotein spikes protrude through a lipid bilayer
+B. An icosahedral structure with an envelope
+C. An icosahedral large pleomorphic virus
+D. Large regimented barrel shaped virus
+Answer:","[-0.2830498516559601, -1.9080498218536377, -2.9080498218536377, -3.2830498218536377]",C
+64,"SARS is described as a zoonotic virus - what does this mean?
+A. Such viruses are confined to animals
+B. They do not cause disease in humans
+C. They emerge from animals to cross the species barrier infrequently
+D. They cause pandemics
+Answer:","[-3.307407855987549, -4.807407855987549, -0.057407815009355545, -4.807407855987549]",A
+65,"Which of the following coronaviruses has caused thousands of deaths around the world as an 'emergent' virus?
+A. MERS
+B. SARS
+C. OC43
+D. HKU1
+Answer:","[-1.558508276939392, -0.3085082471370697, -3.4335081577301025, -4.183508396148682]",A
+66,"Clinical infection by an arenavirus is characterised by which one of the following?
+A. Pantropic infection
+B. Signs of malaria
+C. Short (2-3 days) incubation
+D. Hepatitis
+Answer:","[-1.6666975021362305, -1.2916975021362305, -0.7916974425315857, -2.5416975021362305]",A
+67,"How does rubella cause foetal abnormalities?
+A. By crossing the placenta early in pregnancy and infecting the foetus
+B. By only infecting the placenta
+C. By inducing cytokines and chemokines in the mother
+D. By raising the temperature of the mother and inducing an abnormal immune reaction to the foetus
+Answer:","[-0.18016734719276428, -3.9301674365997314, -2.4301674365997314, -2.9301674365997314]",A
+68,"Which of the following is an unusual feature of the replication cycle in coronaviruses?
+A. The RNAs all terminate in a common 3´ and produce nested set transcripts
+B. They take advantage of recombination with the long RNA genome
+C. They are not highly mutable
+D. They use capped cellular mRNA's
+Answer:","[-0.8938596248626709, -1.143859624862671, -2.143859624862671, -1.893859624862671]",B
+69,"Which replication strategy is paralleled by some other viruses?
+A. Cytoplasmic replication and 'snatched caps' are used as primers for RNA transcription
+B. Replicates in cytoplasmic tubules
+C. Extracellular replication
+D. Replicates in the nucleus
+Answer:","[-0.41518643498420715, -1.7901864051818848, -2.5401864051818848, -2.4151864051818848]",C
+70,"The characteristic of a generalized epidemic is:
+A. High rates in drug users
+B. High rates in MSM
+C. High rates in pregnant women
+D. High rate in STD clinic attendees
+Answer:","[-2.9948678016662598, -3.4948678016662598, -0.369867742061615, -1.4948678016662598]",C
+71,"An updated version of classification shows the parvovirus family as having how many genera?
+A. Having 5 genera
+B. A very large number of virus types
+C. Only a single virus
+D. Only three viruses
+Answer:","[-0.30572614073753357, -2.6807260513305664, -2.1807260513305664, -2.5557260513305664]",B
+72,"The largest Latino community in the U.S. is:
+A. Puerto Rican
+B. Mexican
+C. Cuban
+D. Brazilian
+Answer:","[-2.6476376056671143, -0.14763762056827545, -3.1476376056671143, -3.8976376056671143]",B
+73,"How can epidemics of astrovirus mainly be controlled?
+A. By vaccination
+B. Using passive antibody
+C. Basic knowledge of hand washing and food hygiene
+D. Quarantine
+Answer:","[-3.7972326278686523, -4.297232627868652, -0.047232601791620255, -5.047232627868652]",C
+74,"500 women aged 40 – 54 who present for routine check-ups are asked about their meat consumption the women turn out to be vegetarian. During the ensuing 5 years, 5 vegetarians and 43 non-vegetarians develop colorectal cancer. Which of the following best describes the study design?
+A. Case series report
+B. Cohort study
+C. Case-control study
+D. Cross-sectional study
+Answer:","[-2.975264072418213, -0.8502639532089233, -0.9752639532089233, -1.9752639532089233]",A
+75,"In the absence of treatment the risk of HIV transmission from an infected mother to her fetus/infant was highest in which of the following areas?
+A. Africa
+B. North America
+C. Europe
+D. Japan
+Answer:","[-0.30783385038375854, -2.3078339099884033, -2.4328339099884033, -2.6828339099884033]",A
+76,"Poliovirus can most easily become more virulent by which of the following processes?
+A. Mutation of the RNA genome at only a few positions
+B. Recombining with another enterovirus
+C. Altering its protein coat
+D. Multiple nucleotide deletions and substitutions
+Answer:","[-0.6011417508125305, -0.9761417508125305, -3.8511416912078857, -2.9761416912078857]",A
+77,"A virus such as influenza which emerges suddenly and spreads globally is called:
+A. Epidemic
+B. Endemic
+C. Pandemic
+D. Zoonotic
+Answer:","[-3.2050559520721436, -3.8300559520721436, -0.08005595207214355, -4.455056190490723]",B
+78,"Of the following factors, which are the most important factors for virus spread and infection?
+A. Age
+B. Sex
+C. Genetic factors
+D. Travel
+Answer:","[-1.1836106777191162, -1.8086106777191162, -1.5586106777191162, -1.3086106777191162]",D
+79,"How do viruses of the calcivirus family replicate?
+A. As negative strand RNA viruses
+B. As positive strand RNA viruses
+C. Retroviruses
+D. Using genetic reassortment
+Answer:","[-1.2120413780212402, -0.7120413780212402, -2.4620413780212402, -2.0870413780212402]",B
+80,"The parvoviruses have a rather unique genome; what form does it take?
+A. Circular ds DNA
+B. Small linear ss DNA
+C. ds DNA genome
+D. RNA genome with RT
+Answer:","[-4.356989860534668, -0.1069898009300232, -2.981989860534668, -3.356989860534668]",D
+81,"How can the morphology of filoviruses be described?
+A. Very large ball like structure
+B. Long filamentous threads
+C. Icosahedral virion
+D. Floppy membranes without defined morphology
+Answer:","[-4.104148864746094, -0.10414886474609375, -3.1041488647460938, -3.3541488647460938]",C
+82,"What is the usual direction of 'knowledge' in a cell?
+A. From protein to DNA
+B. From DNA to DNA
+C. From DNA to RNA to protein
+D. Random
+Answer:","[-3.4605231285095215, -4.0855231285095215, -0.08552306145429611, -3.5855231285095215]",C
+83,"Why are drug combinations essential for HIV?
+A. Single drugs are not completely inhibitory
+B. Mutations negate the effect of one drug
+C. Combinations of antibiotics are effective versus TB
+D. The virus cannot mutate vs a combination
+Answer:","[-1.6501985788345337, -0.2751985788345337, -4.150198459625244, -3.525198459625244]",C
+84,"Many virus infections result in immune pathology, this is caused predominantly by which of the following?
+A. A cytokine storm
+B. Antibody mediated reactions
+C. A response of killer T cells (CD-8)
+D. A decline in function of the immune system
+Answer:","[-0.31667789816856384, -1.6916779279708862, -2.6916778087615967, -4.191678047180176]",A
+85,"David Baltimore is a molecular biologist. What did he discover?
+A. The structure of DNA
+B. X-ray crystallographic techniques
+C. The enzyme reverse transcriptase
+D. The anti HIV drug zidovudine
+Answer:","[-4.041204452514648, -4.666204452514648, -0.04120422899723053, -4.541204452514648]",C
+86,"Identify the most commonly used diagnostic technique in the virus laboratory:
+A. Virus isolation in cell culture
+B. Deep sequencing (NGS)
+C. Reverse transcriptase (RT) PCR
+D. Immuno-serology
+Answer:","[-0.8773561716079712, -3.1273560523986816, -0.8773561716079712, -2.1273560523986816]",B
+87,"The major risk group for HIV infection among Latinos is:
+A. Heterosexual males
+B. Homosexual males
+C. Females
+D. Injection drug users
+Answer:","[-1.861602544784546, -1.986602544784546, -0.9866024851799011, -1.111602544784546]",B
+88,"In HIV-associated tuberculosis cases, treatment with antiretrovirals should begin:
+A. Before antiretroviral drugs are started
+B. After antiretroviral drugs are started
+C. Concurrently with antiretroviral drugs
+D. Doesn’t make any difference
+Answer:","[-1.7217408418655396, -1.8467408418655396, -0.5967408418655396, -2.22174072265625]",C
+89,"A “benefit” of research may accrue:
+A. To the participant
+B. To his/her family
+C. To society
+D. All of the above
+Answer:","[-3.4021174907684326, -4.5271172523498535, -2.6521174907684326, -0.15211746096611023]",D
+90,"What is the current best option for preventing future outbreaks of Ebola?
+A. Rebuild scientific, medical and nursing infrastructure and train staff
+B. Early and accurate diagnosis with molecular kits
+C. Develop effective vaccines
+D. Arrange rapid intervention into West Africa with EU and USA army teams
+Answer:","[-0.4602205753326416, -2.8352205753326416, -1.4602205753326416, -2.7102205753326416]",D
+91,"Where are arenaviruses predominately located in the world?
+A. SE Asia
+B. Russia
+C. Africa and S. America
+D. N. America
+Answer:","[-3.552208185195923, -4.427207946777344, -0.0522080734372139, -5.052207946777344]",A
+92,"The most important element of ethical research on human subjects is:
+A. Beneficence
+B. Justice
+C. A methodologically sound study design
+D. Informed consent
+Answer:","[-1.9942989349365234, -2.9942989349365234, -3.6192989349365234, -0.24429890513420105]",D
+93,"The characteristic of injecting drug users in Asia is/are:
+A. Strong family support
+B. Low failure rate for rehabilitation centers
+C. Remaining a member of the community
+D. Both a and c
+Answer:","[-2.398197650909424, -3.273197650909424, -2.398197650909424, -0.27319759130477905]",D
+94,"Viruses have encouraged us to change our world, as we have now:
+A. Eradicated smallpox
+B. Eradicated polio
+C. Increased hygiene
+D. A better understanding of how cellular genes aid virus replication and so become a target for new drugs
+Answer:","[-1.8135614395141602, -3.43856143951416, -1.3135614395141602, -0.6885614991188049]",A
+95,"What is the most important factor for virus classification?
+A. The geometry of the virus
+B. How many proteins the virus has
+C. The disease a virus causes
+D. Chemistry of the DNA and RNA
+Answer:","[-2.0726065635681152, -2.6976065635681152, -2.5726065635681152, -0.3226065933704376]",D
+96,"The major issue for HIV infection among the Latino population is:
+A. Late detection of HIV status
+B. Cultural beliefs
+C. Immigration
+D. All of the above
+Answer:","[-3.454596996307373, -4.704596996307373, -3.704596996307373, -0.0795968770980835]",D
+97,"Disease can most often be prevented by which of the following:
+A. Vaccines
+B. Antivirals
+C. Hygiene
+D. mosquito nets
+Answer:","[-1.7812161445617676, -3.2812161445617676, -0.28121617436408997, -3.5312161445617676]",A
+98,"Results of surveillance should be distributed to:
+A. Decision makers
+B. The public
+C. The data collectors
+D. All of the above
+Answer:","[-3.21090030670166, -4.21090030670166, -4.08590030670166, -0.08590022474527359]",D
+99,"Which is a major characteristic of the bunyavirus family?
+A. Amplify by persistent infection of midgets, mosquitoes, sand flies, ticks
+B. Predominantly mosquito borne
+C. Genetic recombination or reassortment
+D. Spread to humans via bites of mice and rats
+Answer:","[-1.521938443183899, -1.896938443183899, -0.6469384431838989, -2.2719383239746094]",A
+100,"The group that permits analysis of the entire natural history of HIV/AIDS is:
+A. Persistent seronegatives
+B. Long-term survivors
+C. Seroconverters
+D. Long-term survivors with low levels of CD4+ cells
+Answer:","[-2.977893114089966, -2.602893114089966, -0.2278931885957718, -2.602893114089966]",C
+101,"The chance of acquiring HIV infection from factor VIII in the United States in 2011 is 0% primarily because:
+A. All donors for factor VIII are screened
+B. Factor VIII is subject to detergent “washing” prior to release
+C. Factor VIII is made synthetically
+D. Factor VIII is important from countries with no reported HIV
+Answer:","[-2.4895553588867188, -1.8645553588867188, -0.36455538868904114, -2.7395553588867188]",C
+102,"The prevalence of HIV among Latino-Americans compared to other ethic groups in the U.S. is:
+A. Highest
+B. Higher than all other ethnic groups except African-Americans
+C. Higher than in all other ethnic groups except African-Americans and
+D. Native Americans
+Answer:","[-2.692641258239746, -0.44264116883277893, -1.5676411390304565, -2.567641258239746]",B
+103,"What is the rubella syndrome?
+A. A description of the 3 day rash of German measles
+B. The teratogenic lesions of cataracts, deafness, mental retardation and microcephaly in the foetus
+C. Combination of rash and post infection encephalitis
+D. Side effects of the MMR vaccine
+Answer:","[-3.6935131549835205, -0.06851307302713394, -3.6935131549835205, -4.318512916564941]",B
+104,"What is the most common way for a virus to kill a cell?
+A. Dissolves the cellular membrane
+B. Induces apoptosis via caspases
+C. Fragments cellular DNA
+D. Totally blocks cellular transcription
+Answer:","[-3.155158042907715, -0.15515804290771484, -2.905158042907715, -3.155158042907715]",B
+105,"The influenza virus has complicated genetics mainly characterised by which of the following?
+A. Genetic reassortment amongst 8 genes
+B. High levels of recombination
+C. Rapid adsorption and fusion from without via a hydrophobic peptide
+D. High fidelity RNA replicase enzyme
+Answer:","[-0.2589309811592102, -1.6339309215545654, -4.3839311599731445, -4.0089311599731445]",B
+106,"The highest risk of HIV infection among drug users in the U.S. is in:
+A. The east coast
+B. The central United States (Kansas, Missouri etc.)
+C. Southern California
+D. The Pacific Northwest (Washington, Oregon, Idaho)
+Answer:","[-1.4568191766738892, -1.8318191766738892, -1.0818191766738892, -1.3318191766738892]",A
+107,"A study is conducted to assess the relationship between race and end-stage renal disease pathologists independently study specimens from 1,000 kidney biopsies. The first group of pathologists is aware of the race of the patient from whom the biopsy came, while the second group is blinded as to the patient’s race. The first group reports ‘hypertensive nephropathy’ much more frequently for black patients than the second group. Which of the following types of bias is most likely present in this study?
+A. Confounding
+B. Nonresponse bias
+C. Recall bias
+D. Referral bias
+Answer:","[-0.7530467510223389, -2.253046751022339, -1.3780467510223389, -1.8780467510223389]",A
+108,"What is urban yellow fever (YF)?
+A. Part of a cycle of mosquitoes biting humans in cities
+B. Part of a cycle of mosquitoes biting humans and monkeys in forested areas
+C. A mutant of the YF virus
+D. A YF species that has adapted to new mosquitoes
+Answer:","[-0.624510645866394, -0.999510645866394, -3.4995107650756836, -2.7495107650756836]",A
+109,"The current testing policy of the Centers for Disease Control and the World Health Organization is:
+A. “Opt-in”
+B. “Opt-out”
+C. Mandatory testing of prisoners
+D. Mandatory testing of high-risk groups
+Answer:","[-1.674997091293335, -0.29999712109565735, -3.674997091293335, -3.174997091293335]",B
+110,"Common cold viruses are ubiquitous and invade by which route?
+A. Faecal oral route
+B. Respiratory and surface route
+C. Cuts in the skin
+D. Sexual transmission
+Answer:","[-4.302593231201172, -0.052593033760786057, -4.177593231201172, -3.9275929927825928]",B
+111,"Assembly is a vital late replication stage for a virus and is often accomplished by which of the following?
+A. Use of cellular scaffolding in the nucleus and cytoplasm
+B. Snatching cellular lipids and membranes
+C. Master plan embedded in the viral genome
+D. Random interactions between cellular and virus proteins
+Answer:","[-0.7241535782814026, -1.7241535186767578, -1.2241535186767578, -3.349153518676758]",A
+112,"The biggest single determinant of HIV transmission to the infant is:
+A. Mother’age
+B. Mother’s viral load
+C. Mother’s immune status
+D. Father’s viral load
+Answer:","[-4.326100826263428, -0.2011009156703949, -2.0761008262634277, -3.2011008262634277]",B
+113,"What does the reproductive number of a virus tell us?
+A. How virulent the infection will be
+B. How many people will die
+C. How many contacts will be infected from one case
+D. How long the 'incubation period' will be
+Answer:","[-3.923374652862549, -4.673374652862549, -0.048374731093645096, -4.173374652862549]",C
+114,"PreP is most effective for which group:
+A. Men with frequent unprotected sex
+B. Men with infrequent unprotected sex
+C. Women with frequent unprotected sex
+D. Women with infrequent unprotected sex
+Answer:","[-0.2678663432598114, -2.892866373062134, -2.267866373062134, -2.642866373062134]",A
+115,"A special feature of adaptive immunity is:
+A. Speed of response to a foreign protein
+B. Ability to distinguish self and non self
+C. Ability to distinguish viruses and bacteria
+D. Short memory
+Answer:","[-3.8250792026519775, -0.07507911324501038, -3.7000792026519775, -3.8250792026519775]",B
+116,"As regards the range of diseases caused by viruses:
+A. Each member of the 'family' causes the same disease.
+B. Members of many families can cause the same sort of disease.
+C. Most virus disease are now controlled by vaccines.
+D. Most viruses can cross placenta and be teratogenic.
+Answer:","[-3.1266226768493652, -0.1266227662563324, -3.0016226768493652, -4.001622676849365]",B
+117,"Which is the exception in the following range of disease symptoms caused by bunyaviruses?
+A. Pneumonias
+B. Haemorrhagic fever
+C. Hepatitis
+D. Impaired renal function
+Answer:","[-1.9681775569915771, -2.343177556991577, -0.5931775569915771, -1.5931775569915771]",D
+118,"There is no vaccine against HIV because of which of the following?
+A. The virus is so antigenically variable
+B. Such a vaccine would be too expensive
+C. The virus can be controlled by a change in sexual habits
+D. Latency can abrogate any vaccine effect
+Answer:","[-0.07601435482501984, -4.576014518737793, -4.326014518737793, -3.076014280319214]",B
+119,"The requirements for an effective surveillance system include:
+A. A diagnostic algorithm
+B. Staff members
+C. A sampling frame
+D. All of the above
+Answer:","[-3.8107898235321045, -5.185789585113525, -3.8107898235321045, -0.06078976020216942]",D
+120,"MERS has four special characteristics and here we have one exception - which is it?
+A. Spread by faecal oral route
+B. Aerosol droplet transmission
+C. Reservoir in bats
+D. A conduit to humans via camels
+Answer:","[-0.3307715952396393, -1.955771565437317, -2.7057716846466064, -2.7057716846466064]",C
+121,"The major beneficiary of Medicaid in the U.S. is:
+A. Single men
+B. The elderly
+C. Women and children
+D. Undocumented residents
+Answer:","[-3.5988287925720215, -2.9738287925720215, -0.09882880747318268, -4.3488287925720215]",C
+122,"Which of the following is the most important for controlling disease caused by norovirus?
+A. A norovirus vaccine
+B. Attention to handwashing and hygiene
+C. Quarantine
+D. New antiviral drugs
+Answer:","[-4.77972936630249, -0.029729241505265236, -4.65472936630249, -4.77972936630249]",B
+123,"Why do vigorous CD8 cell responses in chronically infected HIV-positive individuals fail to eliminate the virus?
+A. CTL exhaustion
+B. Epitope escape
+C. Suboptimal CTL
+D. Absence of dendritic cells
+Answer:","[-1.2589492797851562, -0.7589492797851562, -1.6339492797851562, -3.6339492797851562]",B
+124,"The most widespread and important retrovirus is HIV-1; which of the following is true?
+A. Infecting only gay people
+B. Infecting only males
+C. Infecting every country in the world
+D. Infecting only females
+Answer:","[-3.3137710094451904, -4.313770771026611, -0.06377094238996506, -4.688770771026611]",A
+125,"The first acquired immune cell to respond defensively to HIV infection is:
+A. CD4+
+B. CD8+
+C. CD57
+D. NK cells
+Answer:","[-2.610367774963379, -1.9853676557540894, -2.735367774963379, -0.36036765575408936]",B
+126,"Which of the following is a special feature of the rabies vaccine?
+A. The vaccine has not changed since the time of L. Pasteur
+B. The original air dried spinal cord of infected rabbits was a killed vaccine
+C. The vaccine still needs 16 doses given into the peritoneal cavity
+D. The modern rabies vaccine is grown in human diploid cells from an aborted embryo
+Answer:","[-1.1576430797576904, -1.2826430797576904, -2.4076430797576904, -1.1576430797576904]",B
+127,"Most viral vaccines are produced by which of the following techniques?
+A. Traditional cell culture
+B. Molecular biology
+C. Animal tissues in vitro
+D. VLPs (virus like particles)
+Answer:","[-0.4902442693710327, -1.6152442693710327, -2.6152443885803223, -2.2402443885803223]",B
+128,"The treatment of hepatitis C has been revolutionised most recently by which of the following?
+A. The use of interferon
+B. A new vaccine
+C. Monoclonal antibodies
+D. Direct-acting Antivirals such as daclatasvir and sofosbuvir
+Answer:","[-4.043668746948242, -5.293668746948242, -4.293668746948242, -0.0436689667403698]",A
+129,"Chikungunya has spread widely from Asia and Africa into the Caribbean in recent years. This has been mainly facilitated by:
+A. Mutation in the virus allowing replication in the mosquito Aedes albopictus
+B. Air Travel
+C. Climate change
+D. Poor mosquito control and the absence of DTT
+Answer:","[-0.35264214873313904, -1.7276421785354614, -2.727642059326172, -2.977642059326172]",A
+130,"The successful anti-cancer HPV vaccine consists of:
+A. Live virus attenuated by specific mutagenesis
+B. Whole virus chemically inactivated vaccine
+C. Self-assemble of virus L1 protein into VLP
+D. Sub unit chemically inactivated vaccine
+Answer:","[-3.5703721046447754, -4.195372104644775, -0.07037220150232315, -3.8203721046447754]",A
+131,"The rotavirus is an important cause of which of the following?
+A. Respiratory infection in adults
+B. Gastroenteritis in children
+C. Diarrhoea and vomiting in adults
+D. Cancer
+Answer:","[-5.525563716888428, -0.025563891977071762, -4.400563716888428, -5.025563716888428]",B
+132,"The surveillance testing strategy associated with the least selection bias is:
+A. Compulsory
+B. Unlinked anonymous
+C. Voluntary anonymous
+D. Voluntary confidential
+Answer:","[-2.0039377212524414, -0.503937840461731, -2.2539377212524414, -1.878937840461731]",A
+133,"In a medical class of 147 students, the distribution of scores on a biochemistry final examination has a mean equal to 67, a median equal to 76, a mode equal to 80, a standard deviation equal to 5.5, and a variance equal to 30.25. Three students were unable to take the test on the scheduled date and were given a different form of the exam 1 week later. Which parameter is most likely to be the least biased estimator of central tendency for this distribution of biochemistry test scores?
+A. Mean
+B. Median
+C. Mode
+D. Standard deviation
+Answer:","[-1.751345157623291, -0.876345157623291, -1.251345157623291, -2.251345157623291]",A
+134,"What disease do herpes viruses not cause?
+A. Infantile paralysis
+B. Encephalitis
+C. Sexually transmitted disease
+D. Cancer
+Answer:","[-0.13760262727737427, -3.3876025676727295, -3.3876025676727295, -2.8876025676727295]",A
+135,"The purpose of a double-blind or double-masked study is to:
+A. Achieve comparability of treated and untreated subjects
+B. Reduce the effects of sampling variation
+C. Avoid observer and subject bias
+D. Avoid observer bias and sampling variation
+Answer:","[-3.4726061820983887, -4.722606182098389, -0.09760624170303345, -2.9726061820983887]",B
+136,"Nipah is a zoonotic paramyxovirus; where did it originate?
+A. Originating in pigs
+B. Originating in bats
+C. Coming from humans
+D. Coming from horses
+Answer:","[-2.7338454723358154, -0.10884543508291245, -3.9838454723358154, -4.108845233917236]",C
+137,"What is the genome structure of the polyomavirus family?
+A. Circular ds DNA with T antigen coding regions
+B. Circular ssDNA
+C. RNA genome with RT
+D. Segmented RNA genome
+Answer:","[-0.26247766613960266, -1.8874776363372803, -3.2624776363372803, -3.2624776363372803]",C
+138,"Interferons are very special defence mechanisms which operate by:
+A. Binding to viruses
+B. Binding to neighbouring cells
+C. Producing a long lasting state of resistance
+D. Inhibiting virus induced enzymes
+Answer:","[-3.467409133911133, -0.9674092531204224, -0.7174092531204224, -2.342409133911133]",B
+139,"Genetic characteristics of the bunyavirus family include which one of the following?
+A. Three segmented negative stranded RNA viruses with anti-sense expression
+B. Highly mutable RNA viruses
+C. Emerging viruses via arthropod vector
+D. Use an RT enzyme
+Answer:","[-0.8067606687545776, -1.1817606687545776, -1.6817606687545776, -2.931760787963867]",A
+140,"The basic code of ethical research (respect for persons, beneficence, and justice) was first established by the:
+A. Nuremberg Code
+B. Declaration of Helsinki
+C. CIOMS
+D. Belmont Report
+Answer:","[-1.1600404977798462, -2.9100403785705566, -3.1600403785705566, -0.5350404977798462]",D
+141,"The paramyxovirus family employ what strategy at virus entry?
+A. Initiate a fusion 'from without' using virus F protein
+B. Has fusion from within a cytoplasmic vacuole at low pH
+C. Viruses can puncture plasma membranes at entry
+D. A fusion mediated by M protein
+Answer:","[-0.33248618245124817, -1.7074861526489258, -3.457486152648926, -2.707486152648926]",D
+142,"The risk of acquiring HIV from a unit of blood in the United States is now:
+A. 1/10,000 units
+B. 1/200,000 units
+C. 1/500,000 unit
+D. 1 per 2 million units
+Answer:","[-2.4968762397766113, -1.8718762397766113, -1.4968762397766113, -0.6218762397766113]",D
+143,"What is the essential pathology of astroviruses?
+A. Very restricted replication in the gut
+B. Can cause infection of the central nervous system
+C. Sequence diversity allows widespread replication
+D. Can cause infection in the upper respiratory tract
+Answer:","[-0.3111076056957245, -2.311107635498047, -2.561107635498047, -2.436107635498047]",A
+144,"Which of the following are goals of vaccination?
+A. Prevent infection
+B. Prevent disease
+C. Prevent transmission
+D. All of the above
+Answer:","[-3.8149030208587646, -4.939903259277344, -3.8149030208587646, -0.06490306556224823]",D
+145,"Randomization of study subjects in a clinical trial is most helpful for controlling for which of the following?
+A. Placebo effect
+B. Recall bias
+C. Non-compliance
+D. Effect modification (interaction)
+Answer:","[-2.4852042198181152, -2.3602042198181152, -3.6102042198181152, -0.23520421981811523]",A
+146,"A quasi species virus such as influenza and HIV has which of the following characteristics?
+A. A fragmented or segmented genome
+B. Co-existence of innumerable genetic variants
+C. Possesses RNA and DNA
+D. A very large genome
+Answer:","[-2.966014862060547, -0.09101498126983643, -3.841014862060547, -4.466014862060547]",B
+147,"Positive stranded RNA viruses have which of the following characteristics?
+A. Their genome RNA can be translated directly as mRNA
+B. They have to transcribe their genome RNA to a mirror image copy as a mRNA
+C. This genome is circular
+D. Their RNA genome is segmented
+Answer:","[-0.16515690088272095, -3.040156841278076, -3.790156841278076, -2.540156841278076]",A
+148,"What is the genetic structure of rotavirus?
+A. Circular DNA containing virus
+B. RNA virus with RT
+C. ds RNA virus
+D. ds RNA virus in segments
+Answer:","[-4.052712917327881, -4.302712917327881, -2.0527126789093018, -0.17771269381046295]",B
+149,"Are/were viruses:
+A. The most abundant form of life on earth?
+B. Discovered before bacteria?
+C. Grown in animals in the laboratory?
+D. The cause of all human disease?
+Answer:","[-0.243143230676651, -2.618143320083618, -2.243143320083618, -4.118143081665039]",A
+150,"It is unlikely that a 'cure' of HIV is possible with current drugs because:
+A. Even in combination current drugs do not completely block viral replication
+B. They do not penetrate to cells
+C. They cannot block viral transcription from integrated viral DNA
+D. They cannot penetrate to the CNS
+Answer:","[-1.5108108520507812, -3.2608108520507812, -0.38581088185310364, -2.8858108520507812]",B
+151,"Which viruses appear to be hypermutable?
+A. DNA viruses
+B. 'Emerging' viruses
+C. Influenza and HIV
+D. RNA viruses
+Answer:","[-3.8172454833984375, -4.0672454833984375, -0.942245602607727, -0.567245602607727]",D
+152,"How are herpes infections controlled?
+A. Chemotherapy
+B. Vaccines
+C. Hygiene and social distancing
+D. No method
+Answer:","[-1.4648048877716064, -1.4648048877716064, -0.7148048281669617, -3.2148048877716064]",A
+153,"A new drug with in vitro activity against HIV is tested on a population of patients with Western-blot confirmed HIV infections. Out of the 200 individuals in the patient population, 100 are chosen by lottery to receive the drug. The drug, which is tasteless, is administered in a cup of orange juice; the other patients receive pure orange juice. Neither the nurses, doctors, nor the patients know which patients receive the drug. At the end of the study period, the number of CD4+ T cells is determined for all of the subjects. This is an example of a
+A. Case-control study
+B. Case report
+C. Cohort study
+D. Cross-sectional study
+Answer:","[-2.1649723052978516, -2.9149723052978516, -0.4149722456932068, -1.7899723052978516]",A
+154,"What is the most successful and most widely used 'travel' vaccine for international visitors?
+A. Influenza
+B. MMR
+C. Yellow Fever
+D. Rabies
+Answer:","[-3.237795352935791, -2.487795352935791, -0.6127954721450806, -1.1127954721450806]",B
+155,"What is a virus pandemic?
+A. A sharp and rapid epidemic involving more than one country
+B. An outbreak which recurs again and again
+C. A rapid global outbreak starting from a single focus
+D. A characteristic of common cold virus and HIV
+Answer:","[-0.6547523736953735, -4.029752254486084, -0.9047523736953735, -2.904752254486084]",C
+156,"Benefits of opioid replacement therapy as an approach for HIV prevention include:
+A. Reducing craving for and use of illicit opioids
+B. More sharing of injecting paraphernalia
+C. Reducing frequency of injection drug use
+D. Both a and c
+Answer:","[-3.081697940826416, -4.956697940826416, -4.331697940826416, -0.08169801533222198]",D
+157,"Papilloma viruses are characterised by what genetic feature?
+A. A genome of ds circular DNA encoding around 8 ORF
+B. A virus with RT able to integrate and cause cancer
+C. A variable ds RNA virus
+D. A large DNA containing virus
+Answer:","[-0.10581021755933762, -3.1058101654052734, -4.355810165405273, -3.2308101654052734]",A
+158,"As part of the Women’s Health Study, researchers investigated the role of systemic inflammation in predicting cardiovascular disease in women (N Engl J Med. 2002;347[20]:1557-1565). Researchers used a prospective study design with a large sample size. Blood levels of C-reactive protein (CRP) were measured at baseline and women were followed for an average of 8 years. The following table shows the relative risk estimates of cardiovascular event (heart attack or stroke) within 5 years by quintile of CRP level for the 30,000 women. The first quintile is used as the reference category.  1 0.49 mg/dL Relative Risk Number of women  1.0 6000  2 >0.49-1.08 mg/dL 1.8 6000  Quintile of CRP Level 3 >1.08-2.09 mg/dL 2.3 6000  4 >2.09-4.19 mg/dL 3.2 6000  5 >4.19 mg/dL 4.5 6000  Based on the relative risk data above, one can conclude:
+A. There is no risk of heart attack/stroke for women with CRP levels in the first quintile.
+B. Decreasing CRP level appears to increase the risk of heart attack/stroke.
+C. Increasing CRP level appears to increase the risk of heart attack/stroke.
+D. There appears to be no association between CRP levels and heart attack/stroke.
+Answer:","[-3.4408648014068604, -4.315864562988281, -0.06586471945047379, -4.440864562988281]",A
+159,"What is the morphology of the Dane particle?
+A. Double shelled icosahedron
+B. Lipid membrane free icosahedron
+C. Flexuous and filamentous morphology
+D. Numerous small particles
+Answer:","[-1.1230814456939697, -1.8730814456939697, -0.748081386089325, -3.1230814456939697]",C
+160,"The adenovirus virion has which unique structural feature?
+A. Icosahedron
+B. Icosahedron with slender fibres
+C. 'Complex' structure not yet fully explored
+D. Flexuous lipid containing structure
+Answer:","[-3.1250100135803223, -0.12500996887683868, -3.1250100135803223, -3.6250100135803223]",B
+161,"A city has a population of 250,000 cases and 400 deaths each year from this disease. There are 2,500 deaths per year from all causes. The prevalence of this disease is given by
+A. 400/250,000
+B. 600/250,000
+C. 1,000/250,000
+D. 2,500/250,000
+Answer:","[-1.2581508159637451, -1.3831508159637451, -1.1331508159637451, -2.008150815963745]",D
+162,"Which unique form does the rabies virus take?
+A. The virion has a dumbbell appearance
+B. It is shaped like a bullet from a gun
+C. The virus is star shaped
+D. The virion is very pleomorphic
+Answer:","[-0.2274935096502304, -2.2274935245513916, -3.6024935245513916, -2.7274935245513916]",D
+163,"Which of the following diseases is not caused by togaviruses?
+A. Chikungunya
+B. Rubella (German measles)
+C. Western Equine encephalitis
+D. Yellow Fever
+Answer:","[-4.196002960205078, -0.07100287824869156, -3.946002960205078, -3.696002960205078]",D
+164,"Why are the viruses of this family called astroviruses?
+A. Because of the nucleotide sequence of their genomes
+B. The superficial appearance of a 'star' on negative straining electron microscopy
+C. Because of isolation in very large numbers of mammals including dromedaries, cats and cattle
+D. Because they are more common in developing countries with poor hygiene
+Answer:","[-3.460891008377075, -0.08589103817939758, -3.335891008377075, -4.460891246795654]",B
+165,"Why do emerging viruses like Zika and Ebola continue to plague us?
+A. These viruses mutate and hence emerge
+B. We disturb forests where they quietly exist as a zoonosis
+C. Mosquitoes are the main culprit to encourage virus spread
+D. The viruses can be halted by new vaccines
+Answer:","[-2.6550910472869873, -0.1550910770893097, -3.0300910472869873, -4.280091285705566]",B

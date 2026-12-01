@@ -1,0 +1,617 @@
+idx,question,prediction,label
+0,"The rate, r, of a zero-order chemical reaction A → B can be expressed as which of the following?
+A. r = k ln[A]
+B. r = k [A]^2
+C. r = k [A]
+D. r = k
+Answer:","[-4.983112335205078, -5.483112335205078, -2.811237335205078, -0.0768623948097229]",D
+1,"Infrared (IR) spectroscopy is useful for determining certain aspects of the structure of organic molecules because
+A. all molecular bonds absorb IR radiation
+B. IR peak intensities are related to molecular mass
+C. most organic functional groups absorb in a characteristic region of the IR spectrum
+D. each element absorbs at a characteristic wavelength
+Answer:","[-4.358295440673828, -4.686420440673828, -0.030170373618602753, -5.139545440673828]",C
+2,"What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?
+A. 2
+B. 3
+C. 4
+D. 5
+Answer:","[-2.4758832454681396, -1.4758832454681396, -0.7571333050727844, -1.5540082454681396]",D
+3,"When the following equation is balanced, which of the following is true?
+__ MnO4− + __ I− + __ H+ <-> __ Mn2+ + __ IO3− + __ H2O
+A. The I− : IO3− ratio is 3:1.
+B. The MnO4- : I- ratio is 6:5.
+C. The MnO4- : Mn2+ ratio is 3:1.
+D. The H+ : I− ratio is 2:1.
+Answer:","[-1.2442243099212646, -1.4317243099212646, -1.1660993099212646, -1.8535993099212646]",B
+4,"The equation ΔH = ΔU + PΔV is applicable
+A. always
+B. only for constant pressure processes
+C. only for constant temperature processes
+D. only for constant volume processes
+Answer:","[-1.3047728538513184, -0.5235229134559631, -3.0235228538513184, -2.4766478538513184]",B
+5,"Nitronyl nitroxides are stable radicals in which the unpaired electron is coupled to two equivalent nitrogen nuclei. How many lines will appear in the EPR spectrum of a solution of a rigid nitronyl nitroxide diradical with J << a?
+A. 3 lines
+B. 9 lines
+C. 5 lines
+D. 7 lines
+Answer:","[-1.394913911819458, -1.004288911819458, -1.754288911819458, -1.566788911819458]",B
+6,"Cobalt-60 is used in the radiation therapy of cancer and can be produced by bombardment of cobalt-59 with which of the following?
+A. Neutrons
+B. Alpha particles
+C. Beta particles
+D. X-rays
+Answer:","[-0.6308793425559998, -0.8808793425559998, -3.1933794021606445, -4.5840044021606445]",A
+7,"Which of the following is required for both paramagnetism and ferromagnetism?
+A. Strong oxidizing conditions
+B. Low-spin electron configuration
+C. Metallic physical properties
+D. Unpaired electrons
+Answer:","[-5.416361331939697, -5.572611331939697, -4.135111331939697, -0.025736549869179726]",D
+8,"The 1H spectrum of a mixture of dimethylsulphoxide (DMSO) and acetonitrile (AN) contains lines with relative intensities α and 3α, respectively. What is the ratio of the two concentrations, [DMSO]:[AN]?
+A. 1:1
+B. 1:3
+C. 1:6
+D. 2:3
+Answer:","[-1.8326961994171143, -1.3014461994171143, -0.832696259021759, -2.0514461994171143]",C
+9,"Which of the following statements most accurately explains why the T1 of a nucleus is sometimes longer than its T2?
+A. T1, unlike T2, is sensitive to very low-frequency molecular motions.
+B. T2, unlike T1, is sensitive to very low-frequency molecular motions.
+C. T1, unlike T2, is sensitive to molecular motions at the Larmor frequency.
+D. T2, unlike T1, is sensitive to molecular motions at the Larmor frequency.
+Answer:","[-0.7893641591072083, -2.7112390995025635, -1.3518640995025635, -1.5237390995025635]",D
+10,"The 1H Larmor frequency of benzene exceeds that of trifluoroacetic acid by 1.656 kHz on a 400 MHz spectrometer. The 1H chemical shift of benzene is 7.16 ppm. What is the chemical shift of trifluoroacetic acid?
+A. 3.02 ppm
+B. 5.03 ppm
+C. 10.56 ppm
+D. 11.30 ppm
+Answer:","[-1.3002291917800903, -1.3939791917800903, -1.3783541917800903, -1.5033541917800903]",D
+11,"Suppose that the 13C nuclei in a molecule in a 600 MHz spectrometer can be 100% polarized (p = 1). If T1 = 5.0 s, how long does it take for p to reach a value equal to twice the thermal equilibrium polarization at 298 K?
+A. [The polarization relaxes exponentially: p(t) = [p(0) - peq]exp(-t/T1) + peq.]
+B. 72.0 s
+C. 56.6 s
+D. 12.7 s
+Answer:","[-2.1434736251831055, -1.065348744392395, -1.065348744392395, -1.690348744392395]",B
+12,"Estimate the β-hyperfine value for the cyclobutyl radical (C4H7•) assuming the radical is flat and the HCH angle is 115°.
+A. 4.6 mT
+B. 27 G
+C. 5.4 mT
+D. 3.8 mT
+Answer:","[-1.259773850440979, -2.1191487312316895, -1.150398850440979, -1.291023850440979]",A
+13,"What is the ratio of line intensities in the EPR spectrum of the t-Bu radical (CH3)3C•?
+A. 1:19:36:84:126:126:84:36:19:1
+B. 1:9:36:84:126:126:84:36:9:1
+C. 1:9:35:82:120:120:82:35:9:1
+D. 1:8:28:56:70:56:28:8:1
+Answer:","[-1.7281728982925415, -1.0719228982925415, -1.1969228982925415, -1.7437978982925415]",D
+14,"Which one sentence explains most accurately why spin trapping is often used to detect free radical intermediates?
+A. spin trapping provides more structural information than direct detection by EPR
+B. spin trapping makes it easy to quantify free radical intermediates
+C. steady state concentration of free radical intermediates is often too low to enable direct detection by EPR
+D. detection of spin adducts requires lower power than direct detection of radical intermediates
+Answer:","[-2.8575329780578613, -3.4044079780578613, -0.12315799295902252, -3.7950329780578613]",D
+15,"Calculate the magnetic moment (μI) of a 13C nucleus.
+A. 6.1445 x 10^-27 J T-1
+B. 3.1445 x 10^-27 J T-1
+C. 9.1445 x 10^-27 J T-1
+D. 1.1445 x 10^-28 J T-1
+Answer:","[-0.7675759792327881, -1.158200979232788, -2.236325979232788, -2.205075979232788]",C
+16,"The normal modes of a carbon dioxide molecule that are infrared-active include which of the following?
+I. Bending
+II. Symmetric stretching
+III. Asymmetric stretching
+A. I only
+B. II only
+C. III only
+D. I and III only
+Answer:","[-2.2919249534606934, -3.7606749534606934, -1.5419249534606934, -0.41692498326301575]",D
+17,"Which of the following is a true statement about optical isomerism of complexes containing achiral ligands?
+A. Square planar complexes can display optical isomerism only if all four ligands are identical.
+B. Tetrahedral complexes never display optical isomerism.
+C. Linear complexes can display optical isomerism when both ligands are different.
+D. Octahedral complexes of monodentate ligands can display optical isomerism only when they have at least three different ligands.
+Answer:","[-0.6322714686393738, -3.3978965282440186, -1.7572715282440186, -1.3510215282440186]",D
+18,"Which one of the following statements is true:
+A. Protons and neutrons have orbital and spin angular momentum.
+B. Protons have orbital and spin angular momentum, neutrons have spin angular momentum.
+C. Protons and neutrons possess orbital angular momentum only.
+D. Protons and neutrons possess spin angular momentum only.
+Answer:","[-1.8062728643417358, -1.3218978643417358, -2.6031479835510254, -0.7125228643417358]",C
+19,"Calculate the Larmor frequency for a proton in a magnetic field of 1 T.
+A. 23.56 GHz
+B. 42.58 MHz
+C. 74.34 kHz
+D. 13.93 MHz
+Answer:","[-3.2238993644714355, -0.3488994836807251, -1.755149483680725, -2.5520243644714355]",B
+20,"Which of the following is an n-type semiconductor?
+A. Silicon
+B. Diamond
+C. Silicon carbide
+D. Arsenic-doped silicon
+Answer:","[-4.804573059082031, -4.851448059082031, -5.273323059082031, -0.023323245346546173]",D
+21,"Which of the following statements most accurately explains why the 1H spectrum of 12CHCl3 is a singlet?
+A. Both 35Cl and 37Cl have I = 0.
+B. The hydrogen atom undergoes rapid intermolecular exchange.
+C. The molecule is not rigid.
+D. Both 35Cl and 37Cl have electric quadrupole moments.
+Answer:","[-1.8322577476501465, -1.2228827476501465, -2.2853827476501465, -0.8166328072547913]",D
+22,"At 25°C, the maximum amount of PbI2 that can be dissolved in 1.00 L of pure water is 1.0 mmol. Assuming complete dissociation, the solubility product, K_sp, for lead iodide at 25°C is
+A. 1.0 × 10^−3
+B. 1.0 × 10^−6
+C. 1.0 × 10^−9
+D. 4.0 × 10^−9
+Answer:","[-2.800847053527832, -1.785222053527832, -0.9570971131324768, -0.9570971131324768]",D
+23,"The 13C spectrum of which isomer of C6H14 has lines with five distinct chemical shifts?
+A. hexane
+B. 2-methylpentane
+C. 3-methylpentane
+D. 2,3-dimethylbutane
+Answer:","[-1.9869296550750732, -1.4400546550750732, -1.4088046550750732, -0.9713046550750732]",B
+24,"Which of the following is the most common naturally-occurring form in which silicon is found?
+A. Metallic element
+B. Sulfide
+C. Fluoride
+D. Oxide
+Answer:","[-5.317764759063721, -4.442764759063721, -6.224014759063721, -0.02088974416255951]",D
+25,"Which nuclide has an NMR frequency of 115.5 MHz in a 20.0 T magnetic field?
+A. 17O
+B. 19F
+C. 29Si
+D. 31P
+Answer:","[-2.144132614135742, -1.3472577333450317, -1.3941327333450317, -0.9878827333450317]",A
+26,"Which of the following must be true about a binary liquid mixture that obeys Raoult’s law?
+I. The partial pressure of each component at equilibrium is proportional to its mole fraction in the liquid mixture.
+II. The volume of the mixture is equal to the sum of the volumes of each component before mixing.
+III. Intermolecular interactions in the mixture are identical to intermolecular interactions in the pure components.
+A. I only
+B. III only
+C. I and III only
+D. I, II, and III
+Answer:","[-0.8235040307044983, -3.2610039710998535, -0.6985040307044983, -3.7766289710998535]",D
+27,"A single line is seen in the 31P spectrum of a solution of sodium phosphate. The 31P chemical shifts of H2PO4‾ and HPO42– are 3.42 ppm and 5.82 ppm respectively. What is the chemical shift when the pH of the solution equals the pKa of H2PO4‾?
+A. 3.41 ppm
+B. 3.98 ppm
+C. 4.33 ppm
+D. 4.62 ppm
+Answer:","[-2.370073080062866, -1.0419480800628662, -0.8700730800628662, -2.041948080062866]",D
+28,"For EDTA titrations, the analyte solution and the titrant solution are both buffered at the same pH for which of the following reasons?
+I. The conditional formation constant is affected by pH.
+II. The fraction of EDTA in the fully deprotonated Y4− form varies with pH.
+III. When EDTA reacts to form a metal complex, H+ is a product in most cases.
+A. I only
+B. I and II only
+C. I and III only
+D. I, II, and III
+Answer:","[-3.9827780723571777, -1.7171530723571777, -3.1546530723571777, -0.2796531319618225]",D
+29,"The Henry’s law constant for CO2 dissolved in water at 25°C is 30.0 atm M^−1. The concentration of dissolved CO2 in a vessel pressurized with 2.0 atm of CO2 is
+A. 1.5 M
+B. 0.15 M
+C. 0.067 M
+D. 0.015 M
+Answer:","[-2.232396125793457, -1.169896125793457, -1.044896125793457, -1.482396125793457]",C
+30,"A student performs five titrations and obtains a mean result of 0.110 M, with a standard deviation of 0.001 M. If the actual concentration of the titrated solution is 0.100 M, which of the following is true about the titration results?
+A. Accurate but not precise
+B. Precise but not accurate
+C. Both accurate and precise
+D. Neither accurate nor precise
+Answer:","[-1.164158821105957, -0.664158821105957, -3.461033821105957, -1.976658821105957]",B
+31,"A Cu(II) metal ion (giso = 2.12) produces four lines with a separation of 500 MHz between each line. Express the hyperfine splitting in field units of mT and the hyperfine coupling in units of wavenumbers.
+A. 500 MHz = 0.185 mT = 0.29842 cm-1
+B. 500 MHz = 16.850 mT = 0.01667 cm-1
+C. 500 MHz = 32.953 mT = 0.76298 cm-1
+D. 500 MHz = 45.672 mT = 2.86329 cm-1
+Answer:","[-1.0513769388198853, -1.4420019388198853, -1.1920019388198853, -2.2701268196105957]",C
+32,"On the basis of oxidation-reduction potential, which of the following is most likely to occur?
+A. Al(s) + 3 NaNO3(aq) 3 Na(s) + Al(NO3)3(aq)
+B. Zn(s) + 2 Ag(NO3)(aq) → 2 Ag(s) + Zn(NO3)2(aq)
+C. Pb(s) + Ca(NO3)2(aq) → Ca(s) + Pb(NO3)2(aq)
+D. Pb(s) + 2 LiNO3(aq) → 2 Li(s) + Pb(NO3)2(aq)
+Answer:","[-2.682219982147217, -0.5884701013565063, -2.947844982147217, -1.1353451013565063]",B
+33,"Which of the following statements is not a reason why tetramethylsilane is used as a 1H chemical shift reference.
+A. Its 1H spectrum is a singlet.
+B. Its protons are quite strongly shielded.
+C. It dissolves in most organic solvents.
+D. Most organic compounds do not contain silicon atoms.
+Answer:","[-1.9092391729354858, -1.3154891729354858, -1.8467391729354858, -0.8623641729354858]",D
+34,"The X-band (9.5 GHz) EPR spectrum of a matrix isolated Na atom reveals four hyperfine lines with resonant field positions of 3074 G, 3174 G, 3274 G and 3374 G. Calculate the g value of the atom.
+A. g = 2.002
+B. g = 1.950
+C. g = 2.250
+D. g = 2.005
+Answer:","[-1.448573350906372, -1.198573350906372, -1.886073350906372, -1.182948350906372]",A
+35,"Calculate the spin angular momentum of 43Ca. [I = 7⁄2]
+A. 2.166 x 10^-34 J s
+B. 3.691 x 10^-34 J s
+C. 4.185 x 10^-34 J s
+D. 5.493 x 10^-34 J s
+Answer:","[-1.7291569709777832, -1.1510319709777832, -1.1354069709777832, -1.7291569709777832]",C
+36,"Calculate the magnetic field responsible for the polarization of 2.5 x 10^-6 for 13C at 298 K.
+A. 0.5 T
+B. 1.2 T
+C. 2.9 T
+D. 100 T
+Answer:","[-1.6561098098754883, -0.7967347502708435, -1.1561098098754883, -3.2811098098754883]",C
+37,"The T2 of an NMR line is 15 ms. Ignoring other sources of linebroadening, calculate its linewidth.
+A. 0.0471 Hz
+B. 21.2 Hz
+C. 42.4 Hz
+D. 66.7 Hz
+Answer:","[-1.3827664852142334, -0.8358914256095886, -1.5546414852142334, -2.3046414852142334]",B
+38,"What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7⁄2]
+A. 3.691 x 10^-34 J s
+B. 4.185 x 10^-34 J s
+C. 5.493 x 10^-34 J s
+D. 8.370 x 10^-34 J s
+Answer:","[-1.724712610244751, -1.427837610244751, -1.068462610244751, -1.459087610244751]",A
+39,"Of the following compounds, which has the lowest melting point?
+A. HCl
+B. AgCl
+C. CaCl2
+D. CCl4
+Answer:","[-0.6786211729049683, -2.506746292114258, -3.022371292114258, -1.0223711729049683]",A
+40,"Which of the following statements about nuclear binding energies is NOT true?
+A. Binding energy per nucleon reaches a maximum for 56Fe.
+B. Nuclear binding energies have about the same magnitude as chemical bond energies.
+C. Nuclei have slightly less mass than the sum of their component nucleons.
+D. The nuclei of heavy elements have more neutrons than protons in order to provide sufficient binding energy to hold the nuclei together.
+Answer:","[-3.082401752471924, -0.31677672266960144, -2.926151752471924, -1.7699017524719238]",B
+41,"Predict the hyperfine value for the EPR spectrum of fully deuteriated benzene radical anion C6D6•-.
+A. 0.375 mT
+B. 3.75 G
+C. 2.35 mT
+D. 0.58 G
+Answer:","[-1.0687239170074463, -1.7874739170074463, -1.3030989170074463, -1.5530989170074463]",D
+42,"The strongest base in liquid ammonia is
+A. NH3
+B. NH2−
+C. NH4+
+D. N2H4
+Answer:","[-2.086063861846924, -0.5860637426376343, -3.086063861846924, -1.3048137426376343]",B
+43,"The equilibrium populations of the 1H energy levels of a molecule are nα = nαeq and nβ = nβeq. What are the populations after a 5.0 μs pulse when B1 = 4.697 mT?
+A. nα = nβeq and nβ = nαeq
+B. nα = nαeq and nβ = nβeq
+C. nα = ½(nαeq + nβeq) and nβ = ½(nαeq + nβeq)
+D. nα = nαeq + nβeq and nβ = nαeq + nβeq
+Answer:","[-1.1014318466186523, -1.7420568466186523, -0.8045569062232971, -3.1951818466186523]",A
+44,"Calculate the Q-factor for an X-band EPR cavity with a resonator bandwidth of 1.58 MHz.
+A. Q = 1012
+B. Q = 2012
+C. Q = 3012
+D. Q = 6012
+Answer:","[-1.0047800540924072, -1.2235300540924072, -1.5985300540924072, -2.0360300540924072]",D
+45,"The 13C chemical shifts of benzene and chloroform are 128.4 ppm and 77.2 ppm respectively. What is the difference in the 13C NMR frequencies of the two compounds on a 600 MHz spectrometer?
+A. 7.73 kHz
+B. 30.7 kHz
+C. 91.6 kHz
+D. 122 kHz
+Answer:","[-2.0559868812561035, -1.0716118812561035, -1.0247368812561035, -1.7903618812561035]",A
+46,"Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)
+A. 0.050 M AlCl3
+B. 0.100 M NaCl
+C. 0.050 M CaCl2
+D. 0.100 M HCl
+Answer:","[-1.7516118288040161, -3.3453617095947266, -0.6891118288040161, -1.2516118288040161]",A
+47,"What is the strength (B1) of a 13C 90° pulse of duration 1 μs?
+A. 3.72 mT
+B. 5.18 mT
+C. 17.0 mT
+D. 23.3 mT
+Answer:","[-1.6620197296142578, -1.0057697296142578, -1.3182697296142578, -1.7557697296142578]",B
+48,"Which of the following experimental observations were explained by Planck’s quantum theory?
+A. Blackbody radiation curves
+B. Emission spectra of diatomic molecules
+C. Electron diffraction patterns
+D. Temperature dependence of reaction rates
+Answer:","[-0.0737333595752716, -2.979983329772949, -4.354983329772949, -5.308108329772949]",A
+49,"A radioactive isotope, which is used in diagnostic imaging, has a half-life of 6.0 hours. If a quantity of this isotope has an activity of 150 mCi when it is delivered to a hospital, how much activity will remain 24 hours after delivery? (mCi = microcuries)
+A. 150 mCi
+B. 38 mCi
+C. 19 mCi
+D. 9.4 mCi
+Answer:","[-3.3082973957061768, -1.3707973957061768, -0.9957973957061768, -1.0895473957061768]",D
+50,"What is the orbital angular momentum quantum number, l, of the electron that is most easily removed when ground-state aluminum is ionized?
+A. 3
+B. 2
+C. 1
+D. 0
+Answer:","[-1.6151050329208374, -1.8494800329208374, -0.9744800329208374, -1.3338550329208374]",C
+51,"Considering 0.1 M aqueous solutions of each of the following, which solution has the lowest pH?
+A. Na2CO3
+B. Na3PO4
+C. Na2S
+D. NaCl
+Answer:","[-2.643220901489258, -2.315095901489258, -0.22134588658809662, -3.643220901489258]",D
+52,"A silyl radical bearing an Si-H· fragment has a g value of 2.0033 and a pair of lines separated by 15.5 MHz. Express the splitting in units of mT, Gauss and cm-1.
+A. 15.5 MHz = 11.104 mT = 27.201 Gauss = 0.862 x 10^-4 cm-1
+B. 15.5 MHz = 7.352 mT = 10.104 Gauss = 18.39 x 10^-4 cm-1
+C. 15.5 MHz = 1.55 mT = 0.562 Gauss = 31.0 x 10^-4 cm-1
+D. 15.5 MHz = 0.553 mT = 5.530 Gauss = 5.17 x 10^-4 cm-1
+Answer:","[-0.41605061292648315, -2.072300672531128, -2.900425672531128, -1.884800672531128]",B
+53,"Elements with partially filled 4f or 5f orbitals include all of the following EXCEPT
+A. Cu
+B. Gd
+C. Eu
+D. Am
+Answer:","[-0.06806593388319016, -3.302440881729126, -4.474316120147705, -4.239941120147705]",A
+54,"Calculate spin density on the central carbon atom of malonic acid radical (•CH(COOH)2) if the hyperfine value for the α-hydrogen atom is 21.9 G.
+A. 0.95
+B. 0.85
+C. 0.15
+D. 0.65
+Answer:","[-1.1186755895614624, -1.3061755895614624, -1.2124255895614624, -2.306175708770752]",C
+55,"In fluorescence spectroscopy, the quantum yield (Φ_f) is best defined as the
+A. rate of fluorescence emission
+B. number of photons emitted
+C. number of photons emitted, divided by the number of photons absorbed
+D. number of excitation photons impinging on the sample, divided by the number of photons absorbed
+Answer:","[-3.5016250610351562, -2.6578750610351562, -0.12662507593631744, -4.142250061035156]",C
+56,"Which one of the following statements is true:
+A. Large and positive g shifts are observed when the LUMO – HOMO gap is small and λ is positive.
+B. Large deviations in g occurs when the energy difference between the SOMO and lowest lying excited state is large.
+C. A large deviation of g from ge is expected when λ is large and the energy difference between the SOMO and the lowest lying excited state is small.
+D. A small deviation of g from ge is expected when λ is small and positive.
+Answer:","[-1.8376418352127075, -1.6813918352127075, -0.5563918352127075, -2.587641716003418]",C
+57,"What is the magnetic moment of 205Tl?
+A. [ɣ (205TI = 1.569 x 108 T-1 s-1, I = ½]
+B. 0.717 x 10^-26 J T-1
+C. 0.827 x 10^-26 J T-1
+D. 1.433 x 10^-26 J T-1
+Answer:","[-1.673013687133789, -1.813638687133789, -1.094888687133789, -1.188638687133789]",C
+58,"A molecule has a rotational correlation time of 1 ns. At what magnetic field would protons in this molecule have the fastest spin-lattice relaxation? [Use eqns 5.3 and 5.4.]
+A. 3.74 T
+B. 5.19 T
+C. 6.08 T
+D. 9.49 T
+Answer:","[-1.6535066366195679, -1.2785066366195679, -1.0910066366195679, -1.6691316366195679]",A
+59,"Of the following ionic substances, which has the greatest lattice enthalpy?
+A. MgO
+B. MgS
+C. NaF
+D. NaCl
+Answer:","[-0.1982383280992508, -2.1044883728027344, -3.3857383728027344, -3.8544883728027344]",A
+60,"Which of the following compounds has a 1H resonance approximately 1.55 kHz away from TMS on a spectrometer with a 12.0 T magnet?
+A. CH3F
+B. CH3Cl
+C. CH3Br
+D. CH3I
+Answer:","[-2.1340646743774414, -1.4934395551681519, -1.0871895551681519, -1.1496895551681519]",B
+61,"Calculate the equilibrium polarization of 13C nuclei in a 20.0 T magnetic field at 300 K.
+A. 10.8 x 10^-5
+B. 4.11 x 10^-5
+C. 3.43 x 10^-5
+D. 1.71 x 10^-5
+Answer:","[-1.5141479969024658, -1.4360229969024658, -1.1860229969024658, -1.4672729969024658]",D
+62,"The magnetic moment (μI) of an unknown nuclide is 2.884 x 10^-27 J T-1. Given the nuclear spin is known to be 1, identify the unknown nuclide.
+A. 14N
+B. 2H
+C. 19F
+D. 6Li
+Answer:","[-2.012758731842041, -0.7471337914466858, -1.387758731842041, -1.965883731842041]",B
+63,"Which of the following is (are) characteristic of mass spectrometry?
+I. Analyte molecules are converted to gaseous ions.
+II. The ions are separated according to their mass-to-charge ratio.
+III. In addition to compound identification, mass spectra can be utilized to determine precise isotopic masses and isotopic ratios.
+A. II only
+B. I and II only
+C. I and III only
+D. I, II, and III
+Answer:","[-4.896361827850342, -3.5682365894317627, -4.318236827850342, -0.05261169746518135]",D
+64,"Which of the following types of spectroscopy is a light-scattering technique?
+A. Nuclear magnetic resonance
+B. Infrared
+C. Raman
+D. Ultraviolet-visible
+Answer:","[-6.1037726402282715, -5.7131476402282715, -0.010022670961916447, -5.9318976402282715]",C
+65,"When the Heisenberg uncertainty principle is applied to a quantum mechanical particle in the lowest energy level of a one-dimensional box, which of the following is true?
+A. Momentum is known exactly, but no information about position can be known.
+B. Position is known exactly, but no information about momentum can be known.
+C. No information about either position or momentum can be known.
+D. Neither position nor momentum can be known exactly.
+Answer:","[-1.5887540578842163, -3.573129177093506, -2.151254177093506, -0.4325040578842163]",D
+66,"The dissociation energy for a hydrogen-bromine bond is defined as the change in enthalpy, DH, for which of the following reactions?
+A. 2 HBr(g) → H2(g) + Br2(l)
+B. HBr(g) → H+(g) + Br−(g)
+C. H(g) + Br(g) → HBr(g)
+D. HBr(g) → H(g) + Br(g)
+Answer:","[-1.689564824104309, -2.0333147048950195, -2.0958147048950195, -0.5801898241043091]",D
+67,"23Na has an NMR frequency of 198.52 MHz in a 750 MHz NMR spectrometer. What is its magnetogyric ratio?
+A. 101.1 x 10^7 T-1 s-1
+B. 26.75 x 10^7 T-1 s-1
+C. 7.081 x 10^7 T-1 s-1
+D. 0.9377 x 10^7 T-1 s-1
+Answer:","[-1.5494498014450073, -1.1900748014450073, -0.9556998014450073, -2.361949920654297]",C
+68,"Exact solutions of the Schrödinger equation CANNOT be obtained for a
+A. simple harmonic oscillator
+B. particle in a one-dimensional box
+C. rigid rotor
+D. helium atom
+Answer:","[-4.833466053009033, -5.161591053009033, -5.427216053009033, -0.02096620947122574]",D
+69,"What is the limiting high-temperature molar heat capacity at constant volume (C_V) of a gas-phase diatomic molecule?
+A. 1.5R
+B. 2R
+C. 2.5R
+D. 3.5R
+Answer:","[-1.4209074974060059, -1.1865324974060059, -1.0146574974060059, -2.452157497406006]",D
+70,"The +1 oxidation state is more stable than the +3 oxidation state for which group 13 element?
+A. B
+B. Al
+C. In
+D. Tl
+Answer:","[-2.04693603515625, -3.07818603515625, -1.73443603515625, -0.4375610947608948]",D
+71,"The fact that the infrared absorption frequency of deuterium chloride (DCl) is shifted from that of hydrogen chloride (HCl) is due to the differences in their
+A. electron distribution
+B. dipole moment
+C. force constant
+D. reduced mass
+Answer:","[-4.479644298553467, -3.1358940601348877, -2.6515190601348877, -0.13589414954185486]",D
+72,"The number of allowed energy levels for the 55Mn nuclide are:
+A. 3
+B. 5
+C. 8
+D. 4
+Answer:","[-1.7299225330352783, -1.2767975330352783, -1.2299225330352783, -1.4017975330352783]",A
+73,"A substance that is NOT generally considered to be a toxic pollutant in water is
+A. carbonic acid
+B. a halogenated hydrocarbon
+C. lead
+D. mercury
+Answer:","[-0.07719892263412476, -3.7646989822387695, -3.3896989822387695, -4.1865739822387695]",A
+74,"All proteins absorb electromagnetic radiation of wavelength around 190 nm, which corresponds to a π → π* excitation in the protein molecule. In which region of the spectrum is this wavelength found?
+A. X-ray
+B. Ultraviolet
+C. Visible
+D. Infrared
+Answer:","[-3.7362515926361084, -0.033126480877399445, -5.345626354217529, -6.189376354217529]",B
+75,"The rotational correlation time of a spherical object of radius r immersed in a liquid with viscosity η is given by the Stokes equation: τc = 4πηr3/3kBT. A small molecule with relative molecular mass Mr = 100 in water at 298 K has τc = 50 ps. Assuming that Mr is proportional to the molecular volume, estimate τc for a small protein with Mr = 8400.
+A. 420 ns
+B. 42 ns
+C. 4.2 ns
+D. 420 ps
+Answer:","[-1.338569164276123, -1.213569164276123, -1.385444164276123, -1.682319164276123]",C
+76,"Chlorofluorocarbons (CFCs) such as F3CCCl3 are implicated in the decomposition of stratospheric ozone. Which of the following methods would be best suited to measurement of trace amounts (sub-ppb) of CFCs in an air sample?
+A. Gas chromatographic separation of the air sample on a capillary column followed by electron capture detection
+B. Gas chromatographic separation of the air sample on a packed column followed by thermal conductivity detection
+C. Gas chromatographic separation of the air sample on a capillary column followed by flame ionization detection
+D. Conversion of the sample of the chlorinated compounds to chloride ions, followed by titration with Ag+
+Answer:","[-0.1671564131975174, -3.354656457901001, -2.557781457901001, -3.276531457901001]",A
+77,"The solid-state structures of the principal allotropes of elemental boron are made up of which of the following structural units?
+A. B12 icosahedra
+B. B8 cubes
+C. B6 octahedra
+D. B4 tetrahedra
+Answer:","[-0.09816703200340271, -3.3169169425964355, -3.6294169425964355, -3.6606669425964355]",A
+78,"A buffer is made from equal concentrations of a weak acid and its conjugate base. Doubling the volume of the buffer solution by adding water has what effect on its pH?
+A. It has little effect.
+B. It significantly increases the pH.
+C. It significantly decreases the pH.
+D. It changes the pH asymptotically to the pKa of the acid.
+Answer:","[-0.018298272043466568, -5.705798149108887, -5.612048149108887, -5.112048149108887]",A
+79,"Which of the following is classified as a conjugate acid-base pair?
+A. HCl / NaOH
+B. H3O+ / H2O
+C. O2 / H2O
+D. H+ / Cl−
+Answer:","[-4.026165008544922, -0.10428978502750397, -4.119915008544922, -2.7605397701263428]",B
+80,"Which of the following metal ions cannot be used as a paramagnetic quencher?
+A. Ti3+
+B. Cr3+
+C. Fe3+
+D. Zn2+
+Answer:","[-4.745142936706543, -4.932642936706543, -4.901392936706543, -0.026392754167318344]",B
+81,"An electron and a proton are placed in a 1.0 T magnetic field at 300 K. What is the ratio of the equilibrium polarizations: |pe / pH| ?
+A. [|ɣe| = 1.761 x 10^11 T^-1 s^-1]
+B. 820
+C. 658
+D. 329
+Answer:","[-1.4900271892547607, -1.2087771892547607, -1.2712771892547607, -1.6619021892547607]",B
+82,"The amplitude of a free induction decay drops to 25% of its initial intensity after 1.0 s. Assuming exponential relaxation and Ω = 0, determine the value of T2.
+A. 0.721 s
+B. 0.750 s
+C. 1.386 s
+D. 1.661 s
+Answer:","[-0.9650783538818359, -1.230703353881836, -1.511953353881836, -2.277578353881836]",D
+83,"The molecular geometry of thionyl chloride, SOCl2, is best described as
+A. trigonal planar
+B. T-shaped
+C. tetrahedral
+D. trigonal pyramidal
+Answer:","[-2.400132656097412, -1.322007656097412, -1.540757656097412, -0.8532577157020569]",D
+84,"Which of the following procedures tend(s) to minimize the influence of random errors on measured results?
+I. Signal averaging
+II. Use of internal standards
+III. Averaging the results from multiple samples
+A. I only
+B. II only
+C. III only
+D. I and III only
+Answer:","[-1.6111605167388916, -3.6267855167388916, -2.7830355167388916, -0.3455354571342468]",D
+85,"A PO3- radical produces a pair of lines separated by 280 MHz with giso = 2.005. Calculate the expected resonant field positions of both lines in the X-band EPR spectrum (ν = 9.5 GHz).
+A. Bres for mI = -½ = 325.0 mT; Bres for mI = +½ = 335.0 mT
+B. Bres for mI = -½ = 123.5 mT; Bres for mI = +½ = 124.5 mT.
+C. Bres for mI = -½ = 333.5 mT; Bres for mI = +½ = 343.5 mT.
+D. Bres for mI = -½ = 0.218 mT; Bres for mI = +½ = 0.418 mT.
+Answer:","[-0.8595999479293823, -1.0314749479293823, -1.7502249479293823, -3.234600067138672]",D
+86,"Calculate the relative occupancies of the α and β spin energy levels for a radical species with g = 2.05, at L- and W-band frequencies (take TS = 300 K).
+A. Nα/Nβ = 0.9800 at L-band; Nα/Nβ = 0.9509 at W-band
+B. Nα/Nβ = 0.9950 at L-band; Nα/Nβ = 0.9609 at W-band
+C. Nα/Nβ = 0.9910 at L-band; Nα/Nβ = 0.9709 at W-band
+D. Nα/Nβ = 0.9850 at L-band; Nα/Nβ = 0.9809 at W-band
+Answer:","[-1.0115058422088623, -1.5115058422088623, -1.3552558422088623, -1.8865058422088623]",D
+87,"Which of the following is a primary standard for use in standardizing bases?
+A. Ammonium hydroxide
+B. Sulfuric acid
+C. Acetic acid
+D. Potassium hydrogen phthalate
+Answer:","[-5.562099456787109, -5.140224456787109, -5.562099456787109, -0.01522432453930378]",D
+88,"Which of the following is lower for argon than for neon?
+A. Melting point
+B. Boiling point
+C. Polarizability
+D. First ionization energy
+Answer:","[-2.271225929260254, -1.7556010484695435, -0.39622604846954346, -3.052475929260254]",D
+89,"The 99Ru chemical shift of [Ru(H2O)6]2+ is 16,050 ppm relative to [Ru(CN)6]2- at 0 ppm. The electronic excitation energies of [Ru(H2O)6]2+, [Ru(CN)6]2- and [Ru(NH3)6]2+ are 18,900, 40,000 and 25,600 cm-1 respectively. Assuming that the chemical shift differences are dominated by paramagnetic currents, determine the chemical shift of [Ru(NH3)6]2+.
+A. 7,530 ppm
+B. 8,090 ppm
+C. 11,070 ppm
+D. 14,840 ppm
+Answer:","[-1.390167474746704, -1.233917474746704, -1.171417474746704, -1.937042474746704]",B
+90,"During a delay, spins with an offset frequency Ω = 250 rad s-1 precess through an angle of 60°. How long is the delay?
+A. 4.19 ms
+B. 26.3 ms
+C. 240 ms
+D. 1510 ms
+Answer:","[-1.5011030435562134, -0.7823530435562134, -1.5167280435562134, -2.344852924346924]",A
+91,"Which of the following is always true of a spontaneous process?
+A. The process is exothermic.
+B. The process does not involve any work.
+C. The entropy of the system increases.
+D. The total entropy of the system plus surroundings increases.
+Answer:","[-4.492674350738525, -5.133299350738525, -3.9301743507385254, -0.03954925015568733]",D
+92,"Nitronyl nitroxides are stable radicals in which the unpaired electron is coupled to two equivalent nitrogen nuclei. How many lines will appear in the EPR spectrum of a solution of a rigid nitronyl nitroxide diradical with J >> a?
+A. 3 lines
+B. 9 lines
+C. 5 lines
+D. 7 lines
+Answer:","[-1.2968323230743408, -1.0780823230743408, -1.7030823230743408, -1.6093323230743408]",D
+93,"Redox enzyme catalysis involves the cyclic oxidation and reduction of metal ions that have at least two stable positive oxidation states. Which of the following groups of metals could be found at the active site of redox enzymes?
+A. Cu, Fe, Co
+B. Zn, Ca, Ga
+C. Sr, Ga, Mg
+D. Na, Ba, Al
+Answer:","[-0.01759527064859867, -5.330095291137695, -5.173845291137695, -5.517595291137695]",A
+94,"In the vibrational-rotational spectrum of a diatomic molecule, the R-branch of the spectrum is the result of which of the following transitions?
+A. ΔJ = 0; Δu = 0
+B. ΔJ = 1; Δu = 0
+C. ΔJ = 2; Δu = 0
+D. ΔJ = 1; Δu = 1
+Answer:","[-3.9748592376708984, -0.11548416316509247, -4.287359237670898, -2.5998592376708984]",D
+95,"Of the following atoms, which has the lowest electron affinity?
+A. F
+B. Si
+C. O
+D. Ca
+Answer:","[-2.5371274948120117, -1.6465024948120117, -3.2246274948120117, -0.3808775246143341]",D
+96,"Of the following ions, which has the smallest radius?
+A. K+
+B. Ca2+
+C. Sc3+
+D. Rb+
+Answer:","[-3.419304609298706, -3.294304609298706, -0.12242965400218964, -3.169304609298706]",C
+97,"What is the NMR frequency of 31P in a 20.0 T magnetic field?
+A. 54.91 MHz
+B. 239.2 MHz
+C. 345.0 MHz
+D. 2167 MHz
+Answer:","[-1.9232885837554932, -1.0014135837554932, -1.1420385837554932, -1.8139135837554932]",C
+98,"Predict the number of lines in the EPR spectrum of a solution of dimethylnitroxide (CH3)2NO• assuming the lines do not overlap.
+A. 21
+B. 3
+C. 7
+D. 24
+Answer:","[-1.2861268520355225, -1.6142518520355225, -1.0048768520355225, -1.8642518520355225]",B
+99,"Of the following compounds, which is LEAST likely to behave as a Lewis acid?
+A. BeCl2
+B. MgCl2
+C. ZnCl2
+D. SCl2
+Answer:","[-1.6130661964416504, -0.8161911368370056, -1.9880661964416504, -1.5193161964416504]",D

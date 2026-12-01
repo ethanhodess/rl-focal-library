@@ -1,0 +1,673 @@
+idx,question,prediction,label
+0,"Statement 1| Linear regression estimator has the smallest variance among all unbiased estimators. Statement 2| The coefficients α assigned to the classifiers assembled by AdaBoost are always non-negative.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.270825982093811, -1.395825982093811, -1.395825982093811, -1.520825982093811]",D
+1,"Statement 1| RoBERTa pretrains on a corpus that is approximate 10x larger than the corpus BERT pretrained on. Statement 2| ResNeXts in 2018 usually used tanh activation functions.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2205674648284912, -1.5955674648284912, -1.2205674648284912, -1.5955674648284912]",C
+2,"Statement 1| Support vector machines, like logistic regression models, give a probability distribution over the possible labels given an input example. Statement 2| We would expect the support vectors to remain the same in general as we move from a linear kernel to higher order polynomial kernels.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3643254041671753, -1.4893254041671753, -1.2393254041671753, -1.4893254041671753]",B
+3,"A machine learning problem involves four attributes plus a class. The attributes have 3, 2, 2, and 2 possible values each. The class has 3 possible values. How many maximum possible different examples are there?
+A. 12
+B. 24
+C. 48
+D. 72
+Answer:","[-2.6865625381469727, -1.811562418937683, -1.186562418937683, -0.8115624189376831]",D
+4,"As of 2020, which architecture is best for classifying high-resolution images?
+A. convolutional networks
+B. graph networks
+C. fully connected networks
+D. RBF networks
+Answer:","[-0.1947256624698639, -2.069725751876831, -3.694725751876831, -3.819725751876831]",A
+5,"Statement 1| The log-likelihood of the data will always increase through successive iterations of the expectation maximation algorithm. Statement 2| One disadvantage of Q-learning is that it can only be used when the learner has prior knowledge of how its actions affect its environment.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.6270451545715332, -1.5020451545715332, -1.1270451545715332, -1.3770451545715332]",B
+6,"Let us say that we have computed the gradient of our cost function and stored it in a vector g. What is the cost of one gradient descent update given the gradient?
+A. O(D)
+B. O(N)
+C. O(ND)
+D. O(ND^2)
+Answer:","[-2.1797850131988525, -1.8047850131988525, -1.3047850131988525, -0.8047849535942078]",A
+7,"Statement 1| For a continuous random variable x and its probability distribution function p(x), it holds that 0 ≤ p(x) ≤ 1 for all x. Statement 2| Decision tree is learned by minimizing information gain.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.244154930114746, -1.369154930114746, -1.369154930114746, -1.619154930114746]",B
+8,"Consider the Bayesian network given below. How many independent parameters are needed for this Bayesian Network H -> U <- P <- W?
+A. 2
+B. 4
+C. 8
+D. 16
+Answer:","[-2.0379157066345215, -1.162915587425232, -1.287915587425232, -1.287915587425232]",C
+9,"As the number of training examples goes to infinity, your model trained on that data will have:
+A. Lower variance
+B. Higher variance
+C. Same variance
+D. None of the above
+Answer:","[-0.7105319499969482, -1.2105319499969482, -1.9605319499969482, -2.7105319499969482]",A
+10,"Statement 1| The set of all rectangles in the 2D plane (which includes non axisaligned rectangles) can shatter a set of 5 points. Statement 2| The VC-dimension of k-Nearest Neighbour classifier when k = 1 is infinite.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3703343868255615, -1.6203343868255615, -1.2453343868255615, -1.3703343868255615]",A
+11,"_ refers to a model that can neither model the training data nor generalize to new data.
+A. good fitting
+B. overfitting
+C. underfitting
+D. all of the above
+Answer:","[-3.516944408416748, -1.266944408416748, -0.766944408416748, -1.516944408416748]",C
+12,"Statement 1| The F1 score can be especially useful for datasets with class high imbalance. Statement 2| The area under the ROC curve is one of the main metrics used to assess anomaly detectors.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-0.9456623792648315, -1.8206623792648315, -1.1956623792648315, -1.9456623792648315]",A
+13,"Statement 1| The back-propagation algorithm learns a globally optimal neural network with hidden layers. Statement 2| The VC dimension of a line should be at most 2, since I can find at least one case of 3 points that cannot be shattered by any line.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.6601498126983643, -1.5351498126983643, -1.1601498126983643, -1.2851498126983643]",B
+14,"High entropy means that the partitions in classification are
+A. pure
+B. not pure
+C. useful
+D. useless
+Answer:","[-2.5307459831237793, -0.15574592351913452, -3.9057459831237793, -3.1557459831237793]",B
+15,"Statement 1| Layer Normalization is used in the original ResNet paper, not Batch Normalization. Statement 2| DCGANs use self-attention to stabilize training.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.4058942794799805, -1.6558942794799805, -1.1558942794799805, -1.4058942794799805]",B
+16,"In building a linear regression model for a particular data set, you observe the coefficient of one of the features having a relatively high negative value. This suggests that
+A. This feature has a strong effect on the model (should be retained)
+B. This feature does not have a strong effect on the model (should be ignored)
+C. It is not possible to comment on the importance of this feature without additional information
+D. Nothing can be determined.
+Answer:","[-1.5388481616973877, -0.6638481020927429, -1.6638481616973877, -2.5388481616973877]",C
+17,"For a neural network, which one of these structural assumptions is the one that most affects the trade-off between underfitting (i.e. a high bias model) and overfitting (i.e. a high variance model):
+A. The number of hidden nodes
+B. The learning rate
+C. The initial choice of weights
+D. The use of a constant-term unit input
+Answer:","[-0.5434169173240662, -2.168416976928711, -1.543416976928711, -2.418416976928711]",A
+18,"For polynomial regression, which one of these structural assumptions is the one that most affects the trade-off between underfitting and overfitting:
+A. The polynomial degree
+B. Whether we learn the weights by matrix inversion or gradient descent
+C. The assumed variance of the Gaussian noise
+D. The use of a constant-term unit input
+Answer:","[-0.6162309050559998, -2.1162309646606445, -1.3662309646606445, -2.4912309646606445]",A
+19,"Statement 1| As of 2020, some models attain greater than 98% accuracy on CIFAR-10. Statement 2| The original ResNets were not optimized with the Adam optimizer.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3651187419891357, -1.4901187419891357, -1.2401187419891357, -1.4901187419891357]",A
+20,"The K-means algorithm:
+A. Requires the dimension of the feature space to be no bigger than the number of samples
+B. Has the smallest value of the objective function when K = 1
+C. Minimizes the within class variance for a given number of clusters
+D. Converges to the global optimum if and only if the initial means are chosen as some of the samples themselves
+Answer:","[-3.3789045810699463, -3.3789045810699463, -0.25390467047691345, -1.8789047002792358]",C
+21,"Statement 1| VGGNets have convolutional kernels of smaller width and height than AlexNet's first-layer kernels. Statement 2| Data-dependent weight initialization procedures were introduced before Batch Normalization.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3135392665863037, -1.6885392665863037, -1.1885392665863037, -1.4385392665863037]",A
+22,"What is the rank of the following matrix? A = [[1, 1, 1], [1, 1, 1], [1, 1, 1]]
+A. 0
+B. 1
+C. 2
+D. 3
+Answer:","[-1.0964958667755127, -1.2214958667755127, -1.7214958667755127, -1.7214958667755127]",B
+23,"Statement 1| Density estimation (using say, the kernel density estimator) can be used to perform classification. Statement 2| The correspondence between logistic regression and Gaussian Naive Bayes (with identity class covariances) means that there is a one-to-one correspondence between the parameters of the two classifiers.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.4316459894180298, -1.5566459894180298, -1.1816459894180298, -1.4316459894180298]",C
+24,"Suppose we would like to perform clustering on spatial data such as the geometrical locations of houses. We wish to produce clusters of many different sizes and shapes. Which of the following methods is the most appropriate?
+A. Decision Trees
+B. Density-based clustering
+C. Model-based clustering
+D. K-means clustering
+Answer:","[-3.5351696014404297, -0.28516948223114014, -2.2851696014404297, -2.1601696014404297]",B
+25,"Statement 1| In AdaBoost weights of the misclassified examples go up by the same multiplicative factor. Statement 2| In AdaBoost, weighted training error e_t of the tth weak classifier on training data with weights D_t tends to increase as a function of t.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.134253740310669, -1.634253740310669, -1.259253740310669, -1.634253740310669]",A
+26,"MLE estimates are often undesirable because
+A. they are biased
+B. they have high variance
+C. they are not consistent estimators
+D. None of the above
+Answer:","[-2.969791889190674, -0.34479179978370667, -2.844791889190674, -1.7197917699813843]",B
+27,"Computational complexity of Gradient descent is,
+A. linear in D
+B. linear in N
+C. polynomial in D
+D. dependent on the number of iterations
+Answer:","[-1.3835855722427368, -1.3835855722427368, -1.7585855722427368, -1.1335855722427368]",C
+28,"Averaging the output of multiple decision trees helps _.
+A. Increase bias
+B. Decrease bias
+C. Increase variance
+D. Decrease variance
+Answer:","[-3.434424877166748, -0.9344249963760376, -2.684424877166748, -0.6844249963760376]",D
+29,"The model obtained by applying linear regression on the identified subset of features may differ from the model obtained at the end of the process of identifying the subset during
+A. Best-subset selection
+B. Forward stepwise selection
+C. Forward stage wise selection
+D. All of the above
+Answer:","[-1.3300122022628784, -1.5800122022628784, -1.9550122022628784, -0.9550122022628784]",C
+30,"Neural networks:
+A. Optimize a convex objective function
+B. Can only be trained with stochastic gradient descent
+C. Can use a mix of different activation functions
+D. None of the above
+Answer:","[-1.037233591079712, -2.662233591079712, -1.037233591079712, -1.537233591079712]",C
+31,"Say the incidence of a disease D is about 5 cases per 100 people (i.e., P(D) = 0.05). Let Boolean random variable D mean a patient “has disease D” and let Boolean random variable TP stand for ""tests positive."" Tests for disease D are known to be very accurate in the sense that the probability of testing positive when you have the disease is 0.99, and the probability of testing negative when you do not have the disease is 0.97. What is P(TP), the prior probability of testing positive.
+A. 0.0368
+B. 0.473
+C. 0.078
+D. None of the above
+Answer:","[-1.0692954063415527, -1.0692954063415527, -1.8192954063415527, -1.9442954063415527]",C
+32,"Statement 1| After mapped into feature space Q through a radial basis kernel function, 1-NN using unweighted Euclidean distance may be able to achieve better classification performance than in original space (though we can’t guarantee this). Statement 2| The VC dimension of a Perceptron is smaller than the VC dimension of a simple linear SVM.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2736753225326538, -1.5236753225326538, -1.2736753225326538, -1.5236753225326538]",B
+33,"The disadvantage of Grid search is
+A. It can not be applied to non-differentiable functions.
+B. It can not be applied to non-continuous functions.
+C. It is hard to implement.
+D. It runs reasonably slow for multiple linear regression.
+Answer:","[-1.7090787887573242, -1.7090787887573242, -1.9590787887573242, -0.709078848361969]",D
+34,"Predicting the amount of rainfall in a region based on various cues is a ______ problem.
+A. Supervised learning
+B. Unsupervised learning
+C. Clustering
+D. None of the above
+Answer:","[-0.3049009442329407, -1.554900884628296, -4.179901123046875, -3.554900884628296]",A
+35,"Which of the following sentence is FALSE regarding regression?
+A. It relates inputs to outputs.
+B. It is used for prediction.
+C. It may be used for interpretation.
+D. It discovers causal relationships
+Answer:","[-4.465173244476318, -3.7151732444763184, -3.0901732444763184, -0.09017330408096313]",D
+36,"Which one of the following is the main reason for pruning a Decision Tree?
+A. To save computing time during testing
+B. To save space for storing the Decision Tree
+C. To make the training set error smaller
+D. To avoid overfitting the training set
+Answer:","[-5.289931297302246, -4.664931297302246, -3.789931297302246, -0.03993120789527893]",D
+37,"Statement 1| The kernel density estimator is equivalent to performing kernel regression with the value Yi = 1/n at each point Xi in the original data set. Statement 2| The depth of a learned decision tree can be larger than the number of training examples used to create the tree.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.555627703666687, -1.430627703666687, -1.180627703666687, -1.430627703666687]",B
+38,"Suppose your model is overfitting. Which of the following is NOT a valid way to try and reduce the overfitting?
+A. Increase the amount of training data.
+B. Improve the optimisation algorithm being used for error minimisation.
+C. Decrease the model complexity.
+D. Reduce the noise in the training data.
+Answer:","[-1.882851004600525, -0.7578510046005249, -2.3828511238098145, -1.257851004600525]",B
+39,"Statement 1| The softmax function is commonly used in mutliclass logistic regression. Statement 2| The temperature of a nonuniform softmax distribution affects its entropy.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-0.9408248066902161, -1.6908247470855713, -1.4408247470855713, -1.6908247470855713]",A
+40,"Which of the following is/are true regarding an SVM?
+A. For two dimensional data points, the separating hyperplane learnt by a linear SVM will be a straight line.
+B. In theory, a Gaussian kernel SVM cannot model any complex separating hyperplane.
+C. For every kernel function used in a SVM, one can obtain an equivalent closed form basis expansion.
+D. Overfitting in an SVM is not a function of number of support vectors.
+Answer:","[-1.0251171588897705, -1.2751171588897705, -1.4001171588897705, -2.2751171588897705]",A
+41,"Which of the following is the joint probability of H, U, P, and W described by the given Bayesian Network H -> U <- P <- W? [note: as the product of the conditional probabilities]
+A. P(H, U, P, W) = P(H) * P(W) * P(P) * P(U)
+B. P(H, U, P, W) = P(H) * P(W) * P(P | W) * P(W | H, P)
+C. P(H, U, P, W) = P(H) * P(W) * P(P | W) * P(U | H, P)
+D. None of the above
+Answer:","[-1.5189850330352783, -1.5189850330352783, -0.8939850330352783, -1.8939850330352783]",C
+42,"Statement 1| Since the VC dimension for an SVM with a Radial Base Kernel is infinite, such an SVM must be worse than an SVM with polynomial kernel which has a finite VC dimension. Statement 2| A two layer neural network with linear activation functions is essentially a weighted combination of linear separators, trained on a given dataset; the boosting algorithm built on linear separators also finds a combination of linear separators, therefore these two algorithms will give the same result.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.339998722076416, -1.589998722076416, -1.214998722076416, -1.464998722076416]",B
+43,"Statement 1| The ID3 algorithm is guaranteed to find the optimal decision tree. Statement 2| Consider a continuous probability distribution with density f() that is nonzero everywhere. The probability of a value x is equal to f(x).
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.6526602506637573, -1.2776602506637573, -1.2776602506637573, -1.4026602506637573]",B
+44,"Given a Neural Net with N input nodes, no hidden layers, one output node, with Entropy Loss and Sigmoid Activation Functions, which of the following algorithms (with the proper hyper-parameters and initialization) can be used to find the global optimum?
+A. Stochastic Gradient Descent
+B. Mini-Batch Gradient Descent
+C. Batch Gradient Descent
+D. All of the above
+Answer:","[-1.669386386871338, -1.919386386871338, -2.544386386871338, -0.5443864464759827]",D
+45,"Adding more basis functions in a linear model, pick the most probably option:
+A. Decreases model bias
+B. Decreases estimation bias
+C. Decreases variance
+D. Doesn’t affect bias and variance
+Answer:","[-2.2811436653137207, -1.6561436653137207, -0.5311436057090759, -2.1561436653137207]",A
+46,"Consider the Bayesian network given below. How many independent parameters would we need if we made no assumptions about independence or conditional independence H -> U <- P <- W?
+A. 3
+B. 4
+C. 7
+D. 15
+Answer:","[-2.1704282760620117, -1.5454283952713013, -1.1704283952713013, -1.0454283952713013]",D
+47,"Another term for out-of-distribution detection is?
+A. anomaly detection
+B. one-class detection
+C. train-test mismatch robustness
+D. background detection
+Answer:","[-0.6028427481651306, -1.1028428077697754, -3.3528428077697754, -2.4778428077697754]",A
+48,"Statement 1| We learn a classifier f by boosting weak learners h. The functional form of f’s decision boundary is the same as h’s, but with different parameters. (e.g., if h was a linear classifier, then f is also a linear classifier). Statement 2| Cross validation can be used to select the number of iterations in boosting; this procedure may help reduce overfitting.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.019158124923706, -1.644158124923706, -1.394158124923706, -1.644158124923706]",D
+49,"Statement 1| Highway networks were introduced after ResNets and eschew max pooling in favor of convolutions. Statement 2| DenseNets usually cost more memory than ResNets.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2131471633911133, -1.5881471633911133, -1.3381471633911133, -1.4631471633911133]",D
+50,"If N is the number of instances in the training dataset, nearest neighbors has a classification run time of
+A. O(1)
+B. O( N )
+C. O(log N )
+D. O( N^2 )
+Answer:","[-2.7502706050872803, -1.2502706050872803, -0.8752706050872803, -1.5002706050872803]",B
+51,"Statement 1| The original ResNets and Transformers are feedforward neural networks. Statement 2| The original Transformers use self-attention, but the original ResNet does not.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.4273693561553955, -1.5523693561553955, -1.3023693561553955, -1.3023693561553955]",A
+52,"Statement 1| RELUs are not monotonic, but sigmoids are monotonic. Statement 2| Neural networks trained with gradient descent with high probability converge to the global optimum.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3020671606063843, -1.5520671606063843, -1.3020671606063843, -1.4270671606063843]",D
+53,"The numerical output of a sigmoid node in a neural network:
+A. Is unbounded, encompassing all real numbers.
+B. Is unbounded, encompassing all integers.
+C. Is bounded between 0 and 1.
+D. Is bounded between -1 and 1.
+Answer:","[-3.025453805923462, -4.025453567504883, -0.15045371651649475, -2.650453805923462]",C
+54,"Which of the following can only be used when training data are linearly separable?
+A. Linear hard-margin SVM.
+B. Linear Logistic Regression.
+C. Linear Soft margin SVM.
+D. The centroid method.
+Answer:","[-0.8976721167564392, -1.397672176361084, -1.897672176361084, -1.647672176361084]",A
+55,"Which of the following are the spatial clustering algorithms?
+A. Partitioning based clustering
+B. K-means clustering
+C. Grid based clustering
+D. All of the above
+Answer:","[-3.7114417552948, -3.4614417552948, -3.7114417552948, -0.08644170314073563]",D
+56,"Statement 1| The maximum margin decision boundaries that support vector machines construct have the lowest generalization error among all linear classifiers. Statement 2| Any decision boundary that we get from a generative model with classconditional Gaussian distributions could in principle be reproduced with an SVM and a polynomial kernel of degree less than or equal to three.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-0.9960713982582092, -1.7460713386535645, -1.3710713386535645, -1.6210713386535645]",D
+57,"Statement 1| L2 regularization of linear models tends to make models more sparse than L1 regularization. Statement 2| Residual connections can be found in ResNets and Transformers.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-0.9183740615844727, -1.7933740615844727, -1.4183740615844727, -1.6683740615844727]",D
+58,"Suppose we like to calculate P(H|E, F) and we have no conditional independence information. Which of the following sets of numbers are sufficient for the calculation?
+A. P(E, F), P(H), P(E|H), P(F|H)
+B. P(E, F), P(H), P(E, F|H)
+C. P(H), P(E|H), P(F|H)
+D. P(E, F), P(E|H), P(F|H)
+Answer:","[-1.2254502773284912, -1.6004502773284912, -2.600450277328491, -0.8504502773284912]",B
+59,"Which among the following prevents overfitting when we perform bagging?
+A. The use of sampling with replacement as the sampling technique
+B. The use of weak classifiers
+C. The use of classification algorithms which are not prone to overfitting
+D. The practice of validation performed on every classifier trained
+Answer:","[-1.0267391204833984, -0.7767391204833984, -3.0267391204833984, -2.0267391204833984]",B
+60,"Statement 1| PCA and Spectral Clustering (such as Andrew Ng’s) perform eigendecomposition on two different matrices. However, the size of these two matrices are the same. Statement 2| Since classification is a special case of regression, logistic regression is a special case of linear regression.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.27190101146698, -1.39690101146698, -1.39690101146698, -1.52190101146698]",B
+61,"Statement 1| The Stanford Sentiment Treebank contained movie reviews, not book reviews. Statement 2| The Penn Treebank has been used for language modeling.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.4628156423568726, -1.5878156423568726, -1.2128156423568726, -1.3378156423568726]",A
+62,"What is the dimensionality of the null space of the following matrix? A = [[3, 2, −9], [−6, −4, 18], [12, 8, −36]]
+A. 0
+B. 1
+C. 2
+D. 3
+Answer:","[-1.225722074508667, -1.350722074508667, -1.350722074508667, -1.725722074508667]",C
+63,"What are support vectors?
+A. The examples farthest from the decision boundary.
+B. The only examples necessary to compute f(x) in an SVM.
+C. The data centroid.
+D. All the examples that have a non-zero weight αk in a SVM.
+Answer:","[-4.34694766998291, -2.59694766998291, -5.72194766998291, -0.09694777429103851]",B
+64,"Statement 1| Word2Vec parameters were not initialized using a Restricted Boltzman Machine. Statement 2| The tanh function is a nonlinear activation function.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2137560844421387, -1.5887560844421387, -1.3387560844421387, -1.4637560844421387]",A
+65,"If your training loss increases with number of epochs, which of the following could be a possible issue with the learning process?
+A. Regularization is too low and model is overfitting
+B. Regularization is too high and model is underfitting
+C. Step size is too large
+D. Step size is too small
+Answer:","[-0.8212986588478088, -1.571298599243164, -1.571298599243164, -1.946298599243164]",C
+66,"Say the incidence of a disease D is about 5 cases per 100 people (i.e., P(D) = 0.05). Let Boolean random variable D mean a patient “has disease D” and let Boolean random variable TP stand for ""tests positive."" Tests for disease D are known to be very accurate in the sense that the probability of testing positive when you have the disease is 0.99, and the probability of testing negative when you do not have the disease is 0.97. What is P(D | TP), the posterior probability that you have disease D when the test is positive?
+A. 0.0495
+B. 0.078
+C. 0.635
+D. 0.97
+Answer:","[-1.813493251800537, -1.688493251800537, -0.6884932518005371, -1.938493251800537]",C
+67,"Statement 1| Traditional machine learning results assume that the train and test sets are independent and identically distributed. Statement 2| In 2017, COCO models were usually pretrained on ImageNet.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2204166650772095, -1.5954166650772095, -1.2204166650772095, -1.5954166650772095]",A
+68,"Statement 1| The values of the margins obtained by two different kernels K1(x, x0) and K2(x, x0) on the same training set do not tell us which classifier will perform better on the test set. Statement 2| The activation function of BERT is the GELU.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.406509518623352, -1.406509518623352, -1.156509518623352, -1.656509518623352]",A
+69,"Which of the following is a clustering algorithm in machine learning?
+A. Expectation Maximization
+B. CART
+C. Gaussian Naïve Bayes
+D. Apriori
+Answer:","[-0.8233028650283813, -1.0733028650283813, -3.448302745819092, -1.6983028650283813]",A
+70,"You've just finished training a decision tree for spam classification, and it is getting abnormally bad performance on both your training and test sets. You know that your implementation has no bugs, so what could be causing the problem?
+A. Your decision trees are too shallow.
+B. You need to increase the learning rate.
+C. You are overfitting.
+D. None of the above.
+Answer:","[-2.718001365661621, -3.468001365661621, -0.21800130605697632, -2.343001365661621]",A
+71,"K-fold cross-validation is
+A. linear in K
+B. quadratic in K
+C. cubic in K
+D. exponential in K
+Answer:","[-1.4370137453079224, -1.1870137453079224, -1.6870137453079224, -1.3120137453079224]",A
+72,"Statement 1| Industrial-scale neural networks are normally trained on CPUs, not GPUs. Statement 2| The ResNet-50 model has over 1 billion parameters.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2873555421829224, -1.7873555421829224, -1.2873555421829224, -1.2873555421829224]",B
+73,"Given two Boolean random variables, A and B, where P(A) = 1/2, P(B) = 1/3, and P(A | ¬B) = 1/4, what is P(A | B)?
+A. 1/6
+B. 1/4
+C. 3/4
+D. 1
+Answer:","[-1.7927381992340088, -1.0427381992340088, -1.1677381992340088, -1.7927381992340088]",D
+74,"Existential risks posed by AI are most commonly associated with which of the following professors?
+A. Nando de Frietas
+B. Yann LeCun
+C. Stuart Russell
+D. Jitendra Malik
+Answer:","[-2.573087215423584, -2.823087215423584, -0.1980871707201004, -3.198087215423584]",C
+75,"Statement 1| Maximizing the likelihood of logistic regression model yields multiple local optimums. Statement 2| No classifier can do better than a naive Bayes classifier if the distribution of the data is known.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1892973184585571, -1.6892973184585571, -1.3142973184585571, -1.4392973184585571]",B
+76,"For Kernel Regression, which one of these structural assumptions is the one that most affects the trade-off between underfitting and overfitting:
+A. Whether kernel function is Gaussian versus triangular versus box-shaped
+B. Whether we use Euclidian versus L1 versus L∞ metrics
+C. The kernel width
+D. The maximum height of the kernel function
+Answer:","[-1.9072239398956299, -2.03222393989563, -0.5322239995002747, -2.03222393989563]",C
+77,"Statement 1| The SVM learning algorithm is guaranteed to find the globally optimal hypothesis with respect to its object function. Statement 2| After being mapped into feature space Q through a radial basis kernel function, a Perceptron may be able to achieve better classification performance than in its original space (though we can’t guarantee this).
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.544382095336914, -1.669382095336914, -1.044382095336914, -1.419382095336914]",A
+78,"For a Gaussian Bayes classifier, which one of these structural assumptions is the one that most affects the trade-off between underfitting and overfitting:
+A. Whether we learn the class centers by Maximum Likelihood or Gradient Descent
+B. Whether we assume full class covariance matrices or diagonal class covariance matrices
+C. Whether we have equal class priors or priors estimated from the data.
+D. Whether we allow classes to have different mean vectors or we force them to share the same mean vector
+Answer:","[-2.3474349975585938, -0.4724350869655609, -1.9724351167678833, -1.9724351167678833]",B
+79,"Statement 1| Overfitting is more likely when the set of training data is small. Statement 2| Overfitting is more likely when the hypothesis space is small.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-0.9742215275764465, -1.8492214679718018, -1.3492214679718018, -1.5992214679718018]",D
+80,"Statement 1| Besides EM, gradient descent can be used to perform inference or learning on Gaussian mixture model. Statement 2 | Assuming a fixed number of attributes, a Gaussian-based Bayes optimal classifier can be learned in time linear in the number of records in the dataset.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.2739386558532715, -1.5239386558532715, -1.2739386558532715, -1.5239386558532715]",A
+81,"Statement 1| In a Bayesian network, the inference results of the junction tree algorithm are the same as the inference results of variable elimination. Statement 2| If two random variable X and Y are conditionally independent given another random variable Z, then in the corresponding Bayesian network, the nodes for X and Y are d-separated given Z.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1040918827056885, -1.4790918827056885, -1.3540918827056885, -1.7290918827056885]",C
+82,"Given a large dataset of medical records from patients suffering from heart disease, try to learn whether there might be different clusters of such patients for which we might tailor separate treatments. What kind of learning problem is this?
+A. Supervised learning
+B. Unsupervised learning
+C. Both (a) and (b)
+D. Neither (a) nor (b)
+Answer:","[-3.7628331184387207, -0.2628330588340759, -1.6378331184387207, -5.262833118438721]",B
+83,"What would you do in PCA to get the same projection as SVD?
+A. Transform data to zero mean
+B. Transform data to zero median
+C. Not possible
+D. None of these
+Answer:","[-0.8735449910163879, -1.1235449314117432, -1.9985449314117432, -2.123544931411743]",A
+84,"Statement 1| The training error of 1-nearest neighbor classifier is 0. Statement 2| As the number of data points grows to infinity, the MAP estimate approaches the MLE estimate for all possible priors. In other words, given enough data, the choice of prior is irrelevant.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.197510004043579, -1.197510004043579, -1.572510004043579, -1.697510004043579]",C
+85,"When doing least-squares regression with regularisation (assuming that the optimisation can be done exactly), increasing the value of the regularisation parameter λ the testing error.
+A. will never decrease the training error.
+B. will never increase the training error.
+C. will never decrease the testing error.
+D. will never increase
+Answer:","[-1.5883245468139648, -1.5883245468139648, -0.9633246064186096, -1.5883245468139648]",A
+86,"Which of the following best describes what discriminative approaches try to model? (w are the parameters in the model)
+A. p(y|x, w)
+B. p(y, x)
+C. p(w|x, w)
+D. None of the above
+Answer:","[-0.35916975140571594, -1.3591697216033936, -3.7341697216033936, -3.9841697216033936]",A
+87,"Statement 1| CIFAR-10 classification performance for convolution neural networks can exceed 95%. Statement 2| Ensembles of neural networks do not improve classification accuracy since the representations they learn are highly correlated.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.5700732469558716, -1.5700732469558716, -1.0700732469558716, -1.4450732469558716]",C
+88,"Which of the following points would Bayesians and frequentists disagree on?
+A. The use of a non-Gaussian noise model in probabilistic regression.
+B. The use of probabilistic modelling for regression.
+C. The use of prior distributions on the parameters in a probabilistic model.
+D. The use of class priors in Gaussian Discriminant Analysis.
+Answer:","[-1.3639442920684814, -2.1139442920684814, -0.8639443516731262, -1.6139442920684814]",C
+89,"Statement 1| The BLEU metric uses precision, while the ROGUE metric uses recall. Statement 2| Hidden markov models were frequently used to model English sentences.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.3648616075515747, -1.4898616075515747, -1.2398616075515747, -1.4898616075515747]",A
+90,"Statement 1| ImageNet has images of various resolutions. Statement 2| Caltech-101 has more images than ImageNet.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1856420040130615, -1.5606420040130615, -1.3106420040130615, -1.5606420040130615]",C
+91,"Which of the following is more appropriate to do feature selection?
+A. Ridge
+B. Lasso
+C. both (a) and (b)
+D. neither (a) nor (b)
+Answer:","[-2.6179211139678955, -0.9929211139678955, -1.7429211139678955, -0.9929211139678955]",B
+92,"Suppose you are given an EM algorithm that finds maximum likelihood estimates for a model with latent variables. You are asked to modify the algorithm so that it finds MAP estimates instead. Which step or steps do you need to modify?
+A. Expectation
+B. Maximization
+C. No modification necessary
+D. Both
+Answer:","[-2.0745301246643066, -0.8245301842689514, -3.0745301246643066, -0.9495301842689514]",B
+93,"For a Gaussian Bayes classifier, which one of these structural assumptions is the one that most affects the trade-off between underfitting and overfitting:
+A. Whether we learn the class centers by Maximum Likelihood or Gradient Descent
+B. Whether we assume full class covariance matrices or diagonal class covariance matrices
+C. Whether we have equal class priors or priors estimated from the data
+D. Whether we allow classes to have different mean vectors or we force them to share the same mean vector
+Answer:","[-2.252986431121826, -0.5029863119125366, -2.002986431121826, -1.8779863119125366]",B
+94,"Statement 1| For any two variables x and y having joint distribution p(x, y), we always have H[x, y] ≥ H[x] + H[y] where H is entropy function. Statement 2| For some directed graphs, moralization decreases the number of edges present in the graph.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1867856979370117, -1.5617856979370117, -1.3117856979370117, -1.5617856979370117]",B
+95,"Which of the following is NOT supervised learning?
+A. PCA
+B. Decision Tree
+C. Linear Regression
+D. Naive Bayesian
+Answer:","[-0.10676634311676025, -3.8567662239074707, -3.8567662239074707, -2.8567662239074707]",A
+96,"Statement 1| A neural network's convergence depends on the learning rate. Statement 2| Dropout multiplies randomly chosen activation values by zero.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1047337055206299, -1.7297337055206299, -1.3547337055206299, -1.4797337055206299]",A
+97,"Which one of the following is equal to P(A, B, C) given Boolean random variables A, B and C, and no independence or conditional independence assumptions between any of them?
+A. P(A | B) * P(B | C) * P(C | A)
+B. P(C | A, B) * P(A) * P(B)
+C. P(A, B | C) * P(C)
+D. P(A | B, C) * P(B | A, C) * P(C | A, B)
+Answer:","[-1.391979455947876, -1.891979455947876, -2.016979455947876, -0.7669795155525208]",C
+98,"Which of the following tasks can be best solved using Clustering.
+A. Predicting the amount of rainfall based on various cues
+B. Detecting fraudulent credit card transactions
+C. Training a robot to solve a maze
+D. All of the above
+Answer:","[-1.1008086204528809, -1.9758086204528809, -3.225808620452881, -0.7258085608482361]",B
+99,"After applying a regularization penalty in linear regression, you find that some of the coefficients of w are zeroed out. Which of the following penalties might have been used?
+A. L0 norm
+B. L1 norm
+C. L2 norm
+D. either (a) or (b)
+Answer:","[-2.2940468788146973, -1.2940467596054077, -1.7940467596054077, -0.9190467596054077]",D
+100,"A and B are two events. If P(A, B) decreases while P(A) increases, which of the following is true?
+A. P(A|B) decreases
+B. P(B|A) decreases
+C. P(B) decreases
+D. All of above
+Answer:","[-1.2858142852783203, -1.7858142852783203, -1.9108142852783203, -0.9108142852783203]",B
+101,"Statement 1| When learning an HMM for a fixed set of observations, assume we do not know the true number of hidden states (which is often the case), we can always increase the training data likelihood by permitting more hidden states. Statement 2| Collaborative filtering is often a useful model for modeling users' movie preference.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.1912579536437988, -1.6912579536437988, -1.0662579536437988, -1.8162579536437988]",A
+102,"You are training a linear regression model for a simple estimation task, and notice that the model is overfitting to the data. You decide to add in $\ell_2$ regularization to penalize the weights. As you increase the $\ell_2$ regularization coefficient, what will happen to the bias and variance of the model?
+A. Bias increase ; Variance increase
+B. Bias increase ; Variance decrease
+C. Bias decrease ; Variance increase
+D. Bias decrease ; Variance decrease
+Answer:","[-2.120485782623291, -0.9954858422279358, -1.370485782623291, -1.370485782623291]",B
+103,"Which PyTorch 1.8 command(s) produce $10\times 5$ Gaussian matrix with each entry i.i.d. sampled from $\mathcal{N}(\mu=5,\sigma^2=16)$ and a $10\times 10$ uniform matrix with each entry i.i.d. sampled from $U[-1,1)$?
+A. \texttt{5 + torch.randn(10,5) * 16} ; \texttt{torch.rand(10,10,low=-1,high=1)}
+B. \texttt{5 + torch.randn(10,5) * 16} ; \texttt{(torch.rand(10,10) - 0.5) / 0.5}
+C. \texttt{5 + torch.randn(10,5) * 4} ; \texttt{2 * torch.rand(10,10) - 1}
+D. \texttt{torch.normal(torch.ones(10,5)*5,torch.ones(5,5)*16)} ; \texttt{2 * torch.rand(10,10) - 1}
+Answer:","[-1.030811071395874, -1.780811071395874, -2.155811071395874, -1.030811071395874]",C
+104,"Statement 1| The ReLU's gradient is zero for $x<0$, and the sigmoid gradient $\sigma(x)(1-\sigma(x))\le \frac{1}{4}$ for all $x$. Statement 2| The sigmoid has a continuous gradient and the ReLU has a discontinuous gradient.
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.096559762954712, -1.596559762954712, -1.471559762954712, -1.471559762954712]",A
+105,"Which is true about Batch Normalization?
+A. After applying batch normalization, the layer’s activations will follow a standard Gaussian distribution.
+B. The bias parameter of affine layers becomes redundant if a batch normalization layer follows immediately afterward.
+C. The standard weight initialization must be changed when using Batch Normalization.
+D. Batch Normalization is equivalent to Layer Normalization for convolutional neural networks.
+Answer:","[-1.442441701889038, -0.6924416422843933, -2.317441701889038, -1.817441701889038]",B
+106,"Suppose we have the following objective function: $\argmin_{w} \frac{1}{2} \norm{Xw-y}^2_2 + \frac{1}{2}\gamma \norm{w}^2_2$ What is the gradient of $\frac{1}{2} \norm{Xw-y}^2_2 + \frac{1}{2}\lambda \norm{w}^2_2$ with respect to $w$?
+A. $\nabla_w f(w) = (X^\top X + \lambda I)w - X^\top y + \lambda w$
+B. $\nabla_w f(w) = X^\top X w - X^\top y + \lambda$
+C. $\nabla_w f(w) = X^\top X w - X^\top y + \lambda w$
+D. $\nabla_w f(w) = X^\top X w - X^\top y + (\lambda+1) w$
+Answer:","[-0.4805578291416168, -1.7305577993392944, -2.230557918548584, -2.355557918548584]",C
+107,"Which of the following is true of a convolution kernel?
+A. Convolving an image with $\begin{bmatrix}1 & 0 & 0\\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}$ would not change the image
+B. Convolving an image with $\begin{bmatrix}0 & 0 & 0\\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{bmatrix}$ would not change the image
+C. Convolving an image with $\begin{bmatrix}1 & 1 & 1\\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{bmatrix}$ would not change the image
+D. Convolving an image with $\begin{bmatrix}0 & 0 & 0\\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix}$ would not change the image
+Answer:","[-1.4882197380065918, -1.3632197380065918, -1.2382197380065918, -1.4882197380065918]",B
+108,"Which of the following is false?
+A. Semantic segmentation models predict the class of each pixel, while multiclass image classifiers predict the class of entire image.
+B. A bounding box with an IoU (intersection over union) equal to $96\%$ would likely be considered at true positive.
+C. When a predicted bounding box does not correspond to any object in the scene, it is considered a false positive.
+D. A bounding box with an IoU (intersection over union) equal to $3\%$ would likely be considered at false negative.
+Answer:","[-1.1124327182769775, -1.3624327182769775, -1.8624327182769775, -1.3624327182769775]",D
+109,"Which of the following is false?
+A. The following fully connected network without activation functions is linear: $g_3(g_2(g_1(x)))$, where $g_i(x) = W_i x$ and $W_i$ are matrices.
+B. Leaky ReLU $\max\{0.01x,x\}$ is convex.
+C. A combination of ReLUs such as $ReLU(x) - ReLU(x-1)$ is convex.
+D. The loss $\log \sigma(x)= -\log(1+e^{-x})$ is concave
+Answer:","[-1.3122718334197998, -1.4372718334197998, -1.6872718334197998, -1.1872718334197998]",C
+110,"We are training fully connected network with two hidden layers to predict housing prices. Inputs are $100$-dimensional, and have several features such as the number of square feet, the median family income, etc. The first hidden layer has $1000$ activations. The second hidden layer has $10$ activations. The output is a scalar representing the house price. Assuming a vanilla network with affine transformations and with no batch normalization and no learnable parameters in the activation function, how many parameters does this network have?
+A. 111021
+B. 110010
+C. 111110
+D. 110011
+Answer:","[-1.2121576070785522, -1.5871576070785522, -1.4621576070785522, -1.3371576070785522]",A
+111,"Statement 1| The derivative of the sigmoid $\sigma(x)=(1+e^{-x})^{-1}$ with respect to $x$ is equal to $\text{Var}(B)$ where $B\sim \text{Bern}(\sigma(x))$ is a Bernoulli random variable. Statement 2| Setting the bias parameters in each layer of neural network to 0 changes the bias-variance trade-off such that the model's variance increases and the model's bias decreases
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+Answer:","[-1.4732118844985962, -1.5982118844985962, -1.0982118844985962, -1.4732118844985962]",C

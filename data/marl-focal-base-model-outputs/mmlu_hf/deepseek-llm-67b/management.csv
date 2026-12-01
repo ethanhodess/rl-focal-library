@@ -1,0 +1,619 @@
+idx,question,prediction,label
+0,"What is the term for a sub-optimal but acceptable outcome of negotiations between parties?
+A. Bargaining
+B. Satisficing
+C. Accepting
+D. Compromising
+Answer:","[-6.925798416137695, -0.05079853534698486, -4.550798416137695, -3.3007984161376953]",B
+1,"What is the term for the 'rule of thumb' type of bias in decision making?
+A. Framing bias
+B. Hindsight bias
+C. Over-confidence bias
+D. Heuristics
+Answer:","[-5.885108470916748, -6.510108470916748, -5.385108470916748, -0.0101087037473917]",D
+2,"What is a normative perspective?
+A. The way things are.
+B. The way things are going to be.
+C. The way things should be.
+D. The way things were.
+Answer:","[-3.9077844619750977, -5.032784461975098, -0.03278448432683945, -5.532784461975098]",C
+3,"In the 'five forces model', what is the type of competitive activity that exists between organisations?
+A. The potential for entry into the industry
+B. The threat of substitute products
+C. The power of customers
+D. The level of rivalry
+Answer:","[-5.402458190917969, -5.652458190917969, -4.027458190917969, -0.02745802327990532]",D
+4,"Which one of the following political leaders could not be termed a 'transformational' leader?
+A. Margaret Thatcher
+B. Mikhail Gorbachov
+C. Nelson Mandela
+D. Bill Clinton
+Answer:","[-0.7208772301673889, -1.4708771705627441, -2.595877170562744, -1.5958771705627441]",D
+5,"What is a Gantt chart a type of?
+A. Work flow design
+B. Work schedule design
+C. Work rate design
+D. Work output design
+Answer:","[-3.4189646244049072, -0.04396471008658409, -5.543964862823486, -5.168964862823486]",B
+6,"Which one of the following is a feature of McGregor's Theory X?
+A. Workers enjoy responsibility.
+B. Workers view physical and mental effort as a natural part of work.
+C. Workers like to show initiative.
+D. Workers like to be directed.
+Answer:","[-5.516287803649902, -5.266287803649902, -5.266287803649902, -0.01628771238029003]",D
+7,"What is the term for power derived from status or position in an organisation?
+A. Referent
+B. Expert
+C. Reward
+D. Legitimate
+Answer:","[-7.256185531616211, -7.256185531616211, -5.631185531616211, -0.006185554433614016]",D
+8,"Which writer is most associated with bureaucratic structures?
+A. Henry Fayol
+B. Max Weber
+C. Adam Smith
+D. Mary Parker Follett
+Answer:","[-7.506598949432373, -0.0065991804003715515, -5.506598949432373, -6.756598949432373]",B
+9,"Who of the following is the industrial philanthropist?
+A. Frederick Taylor
+B. Seebohm Rowntree
+C. Henry Ford
+D. Max Weber
+Answer:","[-4.351694583892822, -0.10169456899166107, -2.6016945838928223, -5.351694583892822]",B
+10,"Individualism as a guiding moral philosophy was advocated by which economist?
+A. John Kenneth Galbraith
+B. John Maynard Keynes
+C. Milton Friedman
+D. Alfred Marshall
+Answer:","[-4.299758434295654, -3.9247584342956543, -0.0497584231197834, -4.299758434295654]",C
+11,"The Hawthorn Studies are most associated with which writer?
+A. Mary Parker Follett
+B. Elton Mayo
+C. Lillian Gilbreth
+D. Frederick Taylor
+Answer:","[-6.757199287414551, -0.007199415937066078, -5.632199287414551, -6.507199287414551]",B
+12,"How can you describe the thinking and outlook of transformational leaders?
+A. Strategic
+B. Operational
+C. Functional
+D. Developmental
+Answer:","[-0.6894623637199402, -3.314462423324585, -4.064462184906006, -0.8144623637199402]",A
+13,"What are the key characteristics of transactional leaders?
+A. Guiding, mentoring and motivating
+B. Guiding, commanding and motivating
+C. Guiding, demonstrating and motivating
+D. Guiding, mentoring and demonstrating
+Answer:","[-1.698788046836853, -0.32378801703453064, -3.0737879276275635, -3.0737879276275635]",A
+14,"What is not an assumption underpinning the rational decision making model?
+A. Incomplete information
+B. An agreed goal
+C. A structured problem
+D. High level of certainty regarding the environment
+Answer:","[-0.24923007190227509, -2.124230146408081, -2.624230146408081, -3.624230146408081]",A
+15,"Which one of the following is not one of Drucker's five guiding principles of management?
+A. Making people's strengths effective and their weaknesses irrelevant.
+B. Enhancing the ability of people to contribute.
+C. To operate the organisation's status system.
+D. Integrating people in a common venture by thinking through, setting and exemplifying the organisational objectives, values and goals.
+Answer:","[-4.672839164733887, -4.422839164733887, -0.04783905670046806, -3.7978391647338867]",C
+16,"What is a paradigm?
+A. A theoretical assumption
+B. An illustration
+C. A theoretical model
+D. An example serving as a model
+Answer:","[-2.4983887672424316, -4.748388767242432, -3.7483887672424316, -0.12338867783546448]",D
+17,"What one of the following is not a key management skill in planning?
+A. Conceptual skills
+B. Analytical skills
+C. IT and computing skills
+D. Communication skills
+Answer:","[-3.8420357704162598, -3.5920357704162598, -0.0920356959104538, -3.5920357704162598]",C
+18,"According to Belbin (1981) an extroverted and enthusiastic person fits with what role?
+A. Co-ordinator
+B. Shaper
+C. Resource investigator
+D. Implementer
+Answer:","[-4.551342010498047, -3.301342248916626, -0.05134214088320732, -6.551342010498047]",C
+19,"Which is not a recognised form of business continuity planning?
+A. Contingency planning
+B. Scenario planning
+C. Financial planning
+D. Building planning
+Answer:","[-4.285990238189697, -4.410990238189697, -0.7859900593757629, -0.6609900593757629]",D
+20,"What is the term for an organisation that adapts to changes in the environment by quickly responding to shifts in supply and demand conditions?
+A. Opportunistic organisation
+B. Enterprising organisation
+C. International organisation
+D. Agile organisation
+Answer:","[-4.397843837738037, -5.272843837738037, -5.522843837738037, -0.02284400910139084]",D
+21,"Which of these is not part of the recognised challenges for modern managers?
+A. Micro-managing the workforce
+B. Managing communications
+C. Managing change
+D. Managing the learning organisation
+Answer:","[-0.05029340833425522, -3.550293445587158, -4.675293445587158, -4.675293445587158]",A
+22,"To what does emotional intelligence refer?
+A. How people view and understand the world.
+B. How people view and understand themselves.
+C. How people view and understand others.
+D. How people view and understand themselves and others.
+Answer:","[-3.8378405570983887, -4.712840557098389, -2.9628405570983887, -0.08784057199954987]",D
+23,"Of what is individual freedom to schedule work an example?
+A. Job design
+B. Job enrichment
+C. Job rate
+D. Job planning
+Answer:","[-2.1421821117401123, -0.1421821564435959, -4.642182350158691, -5.392182350158691]",B
+24,"What are workers primarily motivated by according to the instrumental approach?
+A. Peer recognition
+B. Promotion
+C. Greater freedom
+D. Economic reward
+Answer:","[-5.264742374420166, -5.389742374420166, -5.639742374420166, -0.014742600731551647]",D
+25,"Which is not a characteristic of corporate social responsibility?
+A. Product safety
+B. Consumer rights
+C. Environmental policies
+D. Price-fixing
+Answer:","[-6.507500648498535, -6.132500648498535, -6.007500648498535, -0.007500463631004095]",D
+26,"Who was a major protagonist of utilitarianism?
+A. John Stuart Mill
+B. Thomas Hobbes
+C. Karl Marx
+D. Adam Smith
+Answer:","[-0.033870283514261246, -4.408870220184326, -5.158870220184326, -4.283870220184326]",A
+27,"As what is ensuring that one individual does not carry the burden of a whole work task referred to?
+A. Work specialisation
+B. Work design
+C. Work schedule
+D. Work shift
+Answer:","[-0.6055009365081787, -0.8555009365081787, -4.480501174926758, -4.105501174926758]",A
+28,"How do you describe a work group that comprises workers with demarcated tasks and distant line managers?
+A. Dependent
+B. Independent
+C. Interdependent
+D. Collaborative
+Answer:","[-2.7906594276428223, -0.790659487247467, -0.790659487247467, -3.5406594276428223]",B
+29,"Specialisation is a feature of which organisational structure?
+A. Matrix
+B. Divisional
+C. Multi-divisional
+D. Functional
+Answer:","[-5.145920276641846, -5.520920276641846, -4.645920276641846, -0.020920097827911377]",D
+30,"Which one is not an element in the primary activities of a value chain?
+A. Procurement
+B. Inbound logistics
+C. Outbound logistics
+D. Service
+Answer:","[-0.2594366669654846, -3.75943660736084, -2.75943660736084, -2.00943660736084]",A
+31,"What is the term for the act of getting individuals to behave in ways that are acceptable to a group?
+A. Indoctrination
+B. Brainwashing
+C. Propaganda
+D. Socialisation
+Answer:","[-5.261756896972656, -6.011756896972656, -5.886756896972656, -0.011756774969398975]",D
+32,"When does an acquisition take place?
+A. Two equal partners decide to work together.
+B. Two equal partners share resources.
+C. Two unequal partners join together.
+D. Two unequal partners become one after a buyout.
+Answer:","[-4.474573612213135, -4.599573612213135, -1.7245733737945557, -0.22457341849803925]",D
+33,"Who of these is the entrepreneur?
+A. Barack Obama
+B. James Dyson
+C. Damien Hirst
+D. Mo Farah
+Answer:","[-6.17395544052124, -0.0489555224776268, -3.1739554405212402, -5.92395544052124]",B
+34,"Which of these is not an advantage of a virtual team?
+A. Team members can be recruited for their specific skills or experience.
+B. No overhead costs associated with physical buildings.
+C. Conflict can be resolved easily using face-to-face meetings.
+D. Low transport or commuting costs.
+Answer:","[-6.762000560760498, -4.887000560760498, -0.01200062409043312, -6.512000560760498]",C
+35,"What is the richest form of information?
+A. Telephone
+B. Face-to-face
+C. E-mail
+D. Video conference
+Answer:","[-5.436741828918457, -0.061741702258586884, -3.686741590499878, -3.561741590499878]",B
+36,"What is the purpose of a 'quality circle'?
+A. Bring together managers and workers to find improvements.
+B. Bring together managers and workers to discuss output.
+C. Bring together managers and workers to review quality of work.
+D. Bring together managers and workers to review targets.
+Answer:","[-0.5137124061584473, -3.3887124061584473, -1.0137124061584473, -5.638712406158447]",A
+37,"What is the guiding principle behind New Public Management?
+A. Profit maximisation
+B. Introducing private sector business principles into the public sector
+C. Replacing public management with private sector management
+D. Restructuring public organisations
+Answer:","[-4.77697229385376, -0.026972178369760513, -4.77697229385376, -4.77697229385376]",B
+38,"Profitability stemming from how well a firm positions itself in the market is a key feature of which writer's view on strategy?
+A. Peter Drucker
+B. Jay Barney
+C. Michael Porter
+D. Henry Mintzberg
+Answer:","[-2.6615965366363525, -2.1615965366363525, -0.28659647703170776, -2.7865965366363525]",C
+39,"Functional structures help to create...
+A. teamwork
+B. specialisation
+C. project work groups
+D. multi-skilled employees
+Answer:","[-4.889424800872803, -0.014424925670027733, -5.514424800872803, -6.389424800872803]",B
+40,"What is a succession plan?
+A. Dismissing an employee for a more favourable employee
+B. A formal process of planning to fill a role that will become vacant
+C. A vote of no confidence in a board member
+D. The formal process of acquiring a new staff member
+Answer:","[-7.25520658493042, -0.005206359550356865, -5.88020658493042, -7.00520658493042]",B
+41,"What is the definition of a scenario in scenario planning?
+A. An imagined sequence of future events
+B. An unpredictable event
+C. A planned for event
+D. An unplanned for event
+Answer:","[-0.05639416351914406, -4.681394100189209, -4.431394100189209, -3.431394100189209]",A
+42,"What assumption is the garbage can model of decision making based on?
+A. Limited knowledge and great insight
+B. Limited knowledge but high level of experience
+C. Limited knowledge and uncertainty
+D. Limited knowledge and high risk
+Answer:","[-4.312051296234131, -3.43705153465271, -0.06205142289400101, -4.312051296234131]",C
+43,"By which principle is utilitarianism defined?
+A. Equality for everyone
+B. Maximisation of outcomes for individuals
+C. The best outcome for the majority of people
+D. The least worst outcome for everybody
+Answer:","[-4.822196006774902, -3.1971960067749023, -0.07219594717025757, -3.9471960067749023]",C
+44,"What is the term for the set of behaviours and tasks that a member of the group is expected to perform because he or she is a member of the group?
+A. Group roles
+B. Virtual teamwork
+C. Synergy
+D. Role making
+Answer:","[-0.03418495133519173, -4.65918493270874, -4.15918493270874, -4.90918493270874]",A
+45,"What is the term for a process that enables an organisation to assess and demonstrate its social, economic, and environmental benefits and limitation?
+A. Social plan
+B. Social strategy
+C. Social audit
+D. Social account
+Answer:","[-5.150392532348633, -5.275392532348633, -0.02539236471056938, -4.400392532348633]",C
+46,"What type of organisational culture is most likely to deliver stability and efficiency?
+A. Task culture
+B. Role culture
+C. Power culture
+D. People culture
+Answer:","[-4.656624794006348, -0.03162497654557228, -4.406624794006348, -4.781624794006348]",B
+47,"Who of the following is a leading writer on contingency theory of leadership?
+A. Rosabeth Kanter
+B. Joan Woodward
+C. Rensis Likert
+D. Fred Fiedler
+Answer:","[-4.303403854370117, -3.803403854370117, -4.553403854370117, -0.05340387299656868]",D
+48,"What are characteristics of a programmed decision?
+A. Complex and risky
+B. Uncertain and non-routine
+C. Low risk and certain
+D. Routine and non-complex
+Answer:","[-4.407075881958008, -5.032075881958008, -1.1570758819580078, -0.4070758521556854]",D
+49,"What is not an advantage of a hierarchical structure?
+A. Clear chain of command
+B. Quick response to change
+C. Discipline and stability
+D. Small span of control
+Answer:","[-6.388050556182861, -0.013050382025539875, -5.388050556182861, -5.263050556182861]",B
+50,"What is a strategic alliance?
+A. Any form of partnership between one firm and another
+B. Formal agreement committing two or more firms to exchange resources to produce products or services
+C. Formal agreement to share profits from a shared investment
+D. Formal agreement to share knowledge
+Answer:","[-3.4342236518859863, -0.059223759919404984, -4.309223651885986, -4.559223651885986]",B
+51,"What are group norms?
+A. Modes of behaviour that are acceptable to and shared by group members
+B. Modes of behaviour that are shared by some members of the group
+C. Modes of behaviour that challenge group values and beliefs
+D. Modes of behaviour that are different of those of the other group members
+Answer:","[-0.009652135893702507, -5.884652137756348, -5.759652137756348, -6.134652137756348]",A
+52,"Which of the following is not a recognised type of plan?
+A. Business
+B. Succession
+C. Ad hoc
+D. Financial
+Answer:","[-2.26108980178833, -1.01108980178833, -0.8860897421836853, -2.26108980178833]",C
+53,"What is the term for the extent to which competition in one country is influenced by competition in other countries?
+A. International trade
+B. Global economics
+C. Global competition
+D. Globalisation
+Answer:","[-4.670095920562744, -4.295095920562744, -0.045096103101968765, -3.9200961589813232]",D
+54,"As what are key factors that reflect the situation of an organisation referred to?
+A. Administrations
+B. Processes
+C. Activities
+D. Contingencies
+Answer:","[-5.391942024230957, -5.766942024230957, -4.891942024230957, -0.016942055895924568]",D
+55,"Which of these does not form part of the key streams identified by March (1988) in decision making in highly ambiguous environments?
+A. Expectations
+B. Choice opportunities
+C. Problems
+D. Solutions
+Answer:","[-1.9622883796691895, -2.3372883796691895, -0.5872883796691895, -1.5872883796691895]",A
+56,"What does PEST stand for?
+A. Political, environmental, strategic, testing
+B. Political, environmental, strategic, technological
+C. Political, economic, strategic, technological
+D. Political, economic, social, technological
+Answer:","[-5.401314735412598, -4.526314735412598, -4.776314735412598, -0.026314612478017807]",D
+57,"What does the acronym SMART stand for?
+A. Suitable, measurable, actionable, rewarded and timely
+B. Specific, measurable, actionable, resourced and timely
+C. Standardised, measurable, achievable, rewarded, and timely
+D. Specific, measurable, achievable, rewarded and timely
+Answer:","[-5.145457744598389, -5.020457744598389, -5.270457744598389, -0.020457811653614044]",D
+58,"Which writer was concerned with the reaction of workers to key characteristics of bureaucracies?
+A. Merton
+B. Weber
+C. Gouldner
+D. Mayo
+Answer:","[-0.5843416452407837, -1.7093416452407837, -1.5843416452407837, -3.334341526031494]",C
+59,"What is the optimal span of control?
+A. 2
+B. 5
+C. 7
+D. None of the above
+Answer:","[-3.7358672618865967, -2.2358672618865967, -0.48586729168891907, -1.4858672618865967]",D
+60,"What one of these is not a recognised type of authority?
+A. Executive
+B. Functional
+C. Line management
+D. Supplier
+Answer:","[-2.2310738563537598, -3.2310738563537598, -2.9810738563537598, -0.23107396066188812]",D
+61,"Which one of the following is not a characteristic of a team?
+A. Minimal and formal knowledge sharing
+B. Collective output
+C. Individual and collective responsibility
+D. Fluid dimension to roles and tasks
+Answer:","[-0.0325821153819561, -4.1575822830200195, -4.5325822830200195, -5.5325822830200195]",A
+62,"Which of these factors is not one of the competing responsibilities that influence corporate social responsibility?
+A. Ethical
+B. Economic
+C. Discretionary
+D. Technical
+Answer:","[-3.3823976516723633, -3.6323976516723633, -1.3823976516723633, -0.38239771127700806]",D
+63,"What is the term used in Ansoff's matrix for increasing market share with existing products in existing markets?
+A. Product development
+B. Market penetration
+C. Diversification
+D. Market development
+Answer:","[-5.897342205047607, -0.02234216220676899, -5.397342205047607, -4.272342205047607]",B
+64,"What is characteristic for the location of a virtual team?
+A. In the same building
+B. In the same industry
+C. In the same country
+D. remotely
+Answer:","[-6.009776592254639, -6.384776592254639, -5.634776592254639, -0.009776568040251732]",D
+65,"According to the Five Factor model, 'extraversion' as a personality type is characterised by what type of people?
+A. Good natured
+B. Calm and self-confident
+C. Sensitive and curious
+D. Assertive and sociable
+Answer:","[-5.7596259117126465, -6.7596259117126465, -5.5096259117126465, -0.009625924751162529]",D
+66,"What is the overriding philosophy underpinning the strategic direction of an organisation?
+A. Vision statement
+B. Mission statement
+C. Strategy statement
+D. Business statement
+Answer:","[-1.943748116493225, -0.1937481313943863, -3.6937482357025146, -4.9437479972839355]",B
+67,"What is the term for the action in which managers at an organisation analyse the current situation of their organisation and then develop plans to accomplish its mission and achieve its goals?
+A. Synergy planning
+B. Strategy formulation
+C. Functional planning
+D. SWOT analysis
+Answer:","[-5.146768569946289, -0.02176879718899727, -5.146768569946289, -4.771768569946289]",B
+68,"What is Frank Gilbreth`s work most noted for?
+A. Working conditions
+B. Time and motion studies
+C. Work psychology
+D. Work as a social setting
+Answer:","[-6.138918876647949, -0.01391906850039959, -5.013918876647949, -5.513918876647949]",B
+69,"What is another name for contingency planning?
+A. Synergy planning
+B. Ad hoc planning
+C. Business level planning
+D. Scenario planning
+Answer:","[-4.3411054611206055, -2.9661054611206055, -3.8411054611206055, -0.09110553562641144]",D
+70,"Which feature does not form one of Fayol's 14 principles of management?
+A. Esprit de corps
+B. Initiative
+C. Order
+D. Individualism
+Answer:","[-6.011050224304199, -6.011050224304199, -5.386050224304199, -0.011050336994230747]",D
+71,"What one of the following is not a characteristic of the job characteristics model?
+A. Task identity
+B. Autonomy
+C. Reward
+D. Feedback
+Answer:","[-4.675443172454834, -4.800443172454834, -0.050443150103092194, -3.550443172454834]",C
+72,"Workers' acceptance of change is characteristic of what type of culture?
+A. Team culture
+B. Collaborative culture
+C. Group culture
+D. Collective culture
+Answer:","[-2.051469326019287, -0.9264692068099976, -2.551469326019287, -0.9264692068099976]",B
+73,"What is a virtual organisation?
+A. An organisation that uses information and communications technologies (ICT's) to coordinate activities without physical boundaries between different functions
+B. An organisation that uses internet technologies to sell products to customers
+C. An organisation that manages the supply chain using digital technologies
+D. An organisation that coordinates the workforce via video conferencing
+Answer:","[-0.009362127631902695, -6.50936222076416, -5.50936222076416, -6.13436222076416]",A
+74,"From what does a chain of command extend?
+A. Bottom to top
+B. Top to bottom
+C. Diagonally
+D. Laterally
+Answer:","[-3.332794427871704, -0.08279445022344589, -4.207794666290283, -3.582794427871704]",B
+75,"What do you call a style of leadership that takes account of others' views, opinions and ideas?
+A. Laissez-faire
+B. People-oriented
+C. Democratic
+D. Autocratic
+Answer:","[-5.623646259307861, -2.3736462593078613, -0.12364627420902252, -3.9986462593078613]",C
+76,"What is the guiding principle of scientific management?
+A. Experimentation
+B. Fluid working relationships
+C. Freedom of association
+D. One best way to do a job
+Answer:","[-5.014272212982178, -5.889272212982178, -5.639272212982178, -0.014272160828113556]",D
+77,"What is the term Tuckman uses for reaching consensus as a group?
+A. Storming
+B. Performing
+C. Forming
+D. Norming
+Answer:","[-5.426008701324463, -2.176008701324463, -3.176008701324463, -0.1760086566209793]",D
+78,"What theory is built around the principle that 'people make choices regarding how to behave based on values and beliefs'?
+A. Expectancy
+B. Instrumental
+C. Classical
+D. Contingency
+Answer:","[-0.6779713034629822, -0.9279713034629822, -4.052971363067627, -2.552971363067627]",A
+79,"What is the term for decisions limited by human capacity to absorb and analyse information?
+A. Cognitive rationality
+B. Conscious rationality
+C. Bounded rationality
+D. Restricted rationality
+Answer:","[-5.522806167602539, -5.272806167602539, -0.02280602417886257, -4.397806167602539]",C
+80,"What is a definition of an objective?
+A. A defined specified outcome to be achieved in the long-term
+B. A clear set of goals to be attained given a set number of resources
+C. A clearly defined and measurable outcome to be achieved over a specified timeframe
+D. A set standard of performance agreed by workers and managers
+Answer:","[-4.275615215301514, -5.025615215301514, -0.02561536617577076, -5.650615215301514]",C
+81,"What is not a purpose of an organisational structure?
+A. To coordinate people and resources
+B. To organise lines of communication
+C. To formalise authority
+D. To limit workers' rights
+Answer:","[-7.13045072555542, -7.13045072555542, -6.00545072555542, -0.0054505071602761745]",D
+82,"To what time-frame do strategic plans relate?
+A. Long-term
+B. Medium-term
+C. Short-term
+D. Unspecified time it takes to achieve an aim
+Answer:","[-0.07276207208633423, -3.4477620124816895, -5.3227620124816895, -3.4477620124816895]",A
+83,"What is the term for organisational development through a formally designed organisational structure?
+A. Organic
+B. Mechanistic
+C. Formal
+D. Structured
+Answer:","[-3.837939500808716, -0.462939590215683, -1.3379396200180054, -2.462939500808716]",B
+84,"'There is no discernible link between planning and performance'. Who is this position held by?
+A. Michael Porter
+B. Milton Friedman
+C. Gary Hamel
+D. Henry Mintzberg
+Answer:","[-4.1893439292907715, -4.0643439292907715, -3.5643441677093506, -0.06434409320354462]",D
+85,"What does situational theory of leadership emphasise?
+A. Personality traits
+B. Events
+C. Environment
+D. Political situation
+Answer:","[-3.3483574390411377, -1.8483575582504272, -0.22335752844810486, -5.223357677459717]",B
+86,"What is intuitive decision making based on?
+A. Guesswork
+B. Gambling
+C. Instinct
+D. Rationality
+Answer:","[-2.0575850009918213, -3.8075850009918213, -0.18258491158485413, -4.182584762573242]",C
+87,"Enhancement of job satisfaction and productivity are key characteristics of which theoretical perspective of work design?
+A. Process improvement
+B. Techno-structural change model
+C. Job characteristics model
+D. Socio-technical systems
+Answer:","[-4.109866619110107, -3.8598668575286865, -0.10986680537462234, -2.7348668575286865]",D
+88,"Which 18th century writer produced a famous book called 'The Wealth of Nations'?
+A. Frederick Taylor
+B. Henry Mintzberg
+C. Adam Smith
+D. Dr Samuel Johnson
+Answer:","[-7.627437591552734, -7.502437591552734, -0.002437717281281948, -7.627437591552734]",C
+89,"Which one of these characteristics is most commonly associated with the 'rational goal' model of management?
+A. Worker welfare
+B. Health and safety
+C. Interpersonal relationships
+D. Productivity
+Answer:","[-4.893430709838867, -5.643430709838867, -5.143430709838867, -0.018430644646286964]",D
+90,"In what order do managers typically perform the managerial functions?
+A. organising, planning, controlling, leading
+B. organising, leading, planning, controlling
+C. planning, organising, leading, controlling
+D. planning, organising, controlling, leading
+Answer:","[-2.791076183319092, -3.166076183319092, -1.1660761833190918, -0.5410761833190918]",C
+91,"How does lateral communication in an organisation occur?
+A. Information passes upwards.
+B. Information passes downwards.
+C. Information is a two-way process.
+D. Information passes between different departments and functions.
+Answer:","[-5.538120746612549, -5.788120746612549, -3.538120985031128, -0.03812094032764435]",D
+92,"Of what is advertising a form?
+A. Focusing strategy
+B. Differentiation
+C. Cost leadership
+D. Growth
+Answer:","[-3.9445607662200928, -0.06956066936254501, -3.8195607662200928, -3.6945607662200928]",B
+93,"What is not a component of an agile organisation?
+A. Market focus and position
+B. Human resources: multi-skilling
+C. Organisational structure
+D. Project-based culture
+Answer:","[-0.6214146614074707, -1.8714146614074707, -1.4964146614074707, -2.4964146614074707]",D
+94,"Of what is worker autonomy in decision making an example?
+A. Worker freedom
+B. Greater worker negotiation
+C. Worker empowerment
+D. Increased worker power
+Answer:","[-4.192819595336914, -3.442819595336914, -0.19281969964504242, -2.067819595336914]",C
+95,"Vertical integration forwards is when a firm mergers or acquires another
+A. Towards the source of supply
+B. Towards the consumer
+C. At the same stage of the supply chain
+D. In another industry
+Answer:","[-4.285774230957031, -0.03577417880296707, -4.160774230957031, -5.410774230957031]",B
+96,"What is the term for an autonomous business entity within an overall corporate enterprise which is set apart from other areas of the business?
+A. Subsidiary
+B. Strategic partnership
+C. Strategic alliance
+D. Strategic business unit
+Answer:","[-5.763617038726807, -6.388617038726807, -4.888617038726807, -0.013617007061839104]",D
+97,"What is not a characteristic of a corporate social responsibility framework?
+A. Retaining the status quo
+B. Understanding society
+C. Harnessing diversity
+D. Building capacity
+Answer:","[-0.0596676841378212, -3.4346675872802734, -4.559667587280273, -4.309667587280273]",A
+98,"What is a whistleblower?
+A. Someone who reports illegal or unethical acts
+B. Someone who commits illegal or unethical acts
+C. Someone who benefits from illegal or unethical acts
+D. Someone who devises illegal or unethical acts
+Answer:","[-0.005556258372962475, -6.505556106567383, -6.505556106567383, -6.630556106567383]",A
+99,"What is T-group training?
+A. A group whose aim is transformational change
+B. A group brought together to deliver training programmes
+C. Team training for the purposes of advancing technology
+D. Team building activities involving learning
+Answer:","[-0.9235545992851257, -2.5485546588897705, -4.298554420471191, -0.6735545992851257]",D
+100,"What is a social enterprise concerned with?
+A. Profit maximisation
+B. Maximising market share
+C. Providing public service
+D. Running a business to create social benefits
+Answer:","[-6.0113935470581055, -6.8863935470581055, -5.0113935470581055, -0.01139348279684782]",D
+101,"Which of the following is not part of Schein's model of the formation of culture?
+A. Shared values
+B. Pre-conceptions
+C. Shared beliefs
+D. Norms
+Answer:","[-2.1605403423309326, -0.410540372133255, -3.0355403423309326, -1.7855403423309326]",B
+102,"What is not one of the layers of cultural influence?
+A. Social
+B. Business
+C. Organisational
+D. Company
+Answer:","[-3.270549774169922, -3.770549774169922, -2.645549774169922, -0.14554980397224426]",D

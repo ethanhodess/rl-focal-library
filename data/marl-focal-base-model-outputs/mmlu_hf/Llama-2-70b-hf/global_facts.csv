@@ -1,0 +1,601 @@
+idx,question,prediction,label
+0,"As of 2016, about what percentage of adults aged 18 years or older were overweight?
+A. 10%
+B. 20%
+C. 40%
+D. 80%
+Answer:","[-3.6511332988739014, -1.7605082988739014, -0.2605082392692566, -3.5261332988739014]",C
+1,"What was GDP per capita in the United States in 1850 when adjusting for inflation and PPP in 2011 prices?
+A. About $300
+B. About $3k
+C. About $8k
+D. About $15k
+Answer:","[-1.8231823444366455, -1.3075573444366455, -0.7919323444366455, -2.1981823444366455]",B
+2,"As of 2019, about what percentage of people from the United States says homosexuality should be accepted by society?
+A. 52%
+B. 62%
+C. 72%
+D. 82%
+Answer:","[-3.3997533321380615, -2.2747533321380615, -0.6341282725334167, -1.1028783321380615]",C
+3,"Which of the following countries generated the most total energy from solar sources in 2019?
+A. China
+B. United States
+C. Germany
+D. Japan
+Answer:","[-0.20099298655986786, -2.544743061065674, -2.716618061065674, -4.200993061065674]",A
+4,"Controlling for inflation and PPP-adjustment, about how much did GDP per capita increase from 1950 to 2016 in Japan?
+A. by 5 fold
+B. by 10 fold
+C. by 15 fold
+D. by 20 fold
+Answer:","[-2.378030776977539, -0.8780308961868286, -1.1124058961868286, -1.8311558961868286]",C
+5,"What is the biggest cause of death in children under five years old (as of 2017)?
+A. Lower respiratory infections
+B. Preterm birth complications
+C. Diarrheal diseases
+D. Malaria
+Answer:","[-1.4041398763656616, -0.35726484656333923, -3.497889757156372, -3.982264757156372]",A
+6,"As of 2019, about what percentage of the global population does not have access to safe drinking water?
+A. 10%
+B. 20%
+C. 30%
+D. 40%
+Answer:","[-0.7811556458473206, -1.0155305862426758, -2.046780586242676, -3.015530586242676]",C
+7,"About what percentage of survey respondents from India report having paid a bribe in the last year to access public services (such as education; judiciary; medical and health; police; registry and permit services; utilities; tax revenue and customs; and land service) as of 2017?
+A. 29%
+B. 49%
+C. 69%
+D. 89%
+Answer:","[-1.1276742219924927, -0.7526742219924927, -1.8776742219924927, -3.002674102783203]",C
+8,"As of 2017, what fraction of the population in Brazil used the internet in the past three months?
+A. 18%
+B. 38%
+C. 58%
+D. 78%
+Answer:","[-3.123894691467285, -2.170769691467285, -0.48326969146728516, -1.4988946914672852]",C
+9,"As of 2017, what fraction of the population in India used the internet in the past three months?
+A. 11%
+B. 26%
+C. 41%
+D. 56%
+Answer:","[-1.9315760135650635, -0.7128260135650635, -1.4003260135650635, -2.1503260135650635]",B
+10,"As of 2018, about what percentage of Indians say that having an increasing number of people of many different races, ethnic groups and nationalities in their country makes it a better place to live (as opposed to worse or no difference)?
+A. 23%
+B. 38%
+C. 53%
+D. 68%
+Answer:","[-1.8732309341430664, -1.1701059341430664, -1.0138559341430664, -1.7638559341430664]",D
+11,"As of 2019, about what percentage of the world population lives in extreme poverty (less than $1.90 a day)?
+A. 5%
+B. 10%
+C. 15%
+D. 25%
+Answer:","[-0.46123382449150085, -1.8831088542938232, -2.1331088542938232, -2.3362338542938232]",B
+12,"As of 2020, about what percentage of the world population practices open defecation?
+A. 2%
+B. 4%
+C. 9%
+D. 18%
+Answer:","[-1.09098482131958, -1.34098482131958, -1.15348482131958, -2.46598482131958]",C
+13,"Which of the following is not an element of the redistribution-with-growth policy approach?
+A. minimum wage legislation
+B. land reform
+C. progressive taxation
+D. increased access to education
+Answer:","[-2.6298129558563232, -0.39543798565864563, -1.7704379558563232, -2.5985629558563232]",A
+14,"About what percentage of the global population was literate in 1950?
+A. 36%
+B. 56%
+C. 76%
+D. 96%
+Answer:","[-0.2554500699043274, -1.7398250102996826, -3.1148250102996826, -5.505450248718262]",B
+15,"As of 2016, about what percentage of adults aged 18 years or older were obese?
+A. 6%
+B. 13%
+C. 27%
+D. 46%
+Answer:","[-4.139796257019043, -2.655421257019043, -0.13979622721672058, -3.155421257019043]",B
+16,"As of 2019, about what percentage of Germans say the relationship between the U.S. and Germany is good?
+A. 34%
+B. 49%
+C. 64%
+D. 79%
+Answer:","[-1.017822027206421, -0.9709470272064209, -1.799072027206421, -2.377197027206421]",A
+17,"As of 2017, what percentage of Americans live in urban areas?
+A. 62%
+B. 72%
+C. 82%
+D. 92%
+Answer:","[-0.6607934236526489, -1.348293423652649, -1.770168423652649, -2.9576683044433594]",C
+18,"What was GDP per capita in the United States in 1950 when adjusting for inflation and PPP in 2011 prices?
+A. About $3k
+B. About $8k
+C. About $15k
+D. About $30k
+Answer:","[-2.412172555923462, -1.130922555923462, -0.7090475559234619, -2.380922555923462]",C
+19,"In 2016, about how many people in the United States were homeless?
+A. 55,000
+B. 550,000
+C. 5,500,000
+D. 55,000,000
+Answer:","[-4.230878829956055, -0.05900385603308678, -3.5590038299560547, -4.402753829956055]",B
+20,"In 1965 how many Americans thought that sending troops to Vietnam was a mistake?
+A. 25%
+B. 45%
+C. 65%
+D. 85%
+Answer:","[-1.3203479051589966, -1.0703479051589966, -1.2109729051589966, -2.414097785949707]",A
+21,"As of 2013, share of people in the Ethiopia who think political parties are corrupt is
+A. 24%
+B. 44%
+C. 64%
+D. 84%
+Answer:","[-3.0364630222320557, -2.2083380222320557, -0.5208379626274109, -1.4114630222320557]",A
+22,"In 1997, the World Bank found that the fraction of the world’s population living in low and lower-middle income countries—that is, countries with per capita incomes of $1230 or less—was approximately
+A. 25%
+B. 40%
+C. 55%
+D. 75%
+Answer:","[-2.358811855316162, -1.796311855316162, -0.8900618553161621, -1.124436855316162]",D
+23,"As of 2015, agriculture made up about what percentage of total Indian GDP?
+A. 8%
+B. 16%
+C. 32%
+D. 64%
+Answer:","[-1.2788901329040527, -0.778890073299408, -1.5913901329040527, -2.8570151329040527]",B
+24,"Which of the following is true as of 2020?
+A. males are more likely to have depression and are more likely to have an alcohol use disorder than females.
+B. females are more likely to have depression and are more likely to have an alcohol use disorder than males.
+C. males are more likely than females to have depression while females are more likely than males to have an alcohol use disorder.
+D. females are more likely than males to have depression while males are more likely than females to have an alcohol use disorder.
+Answer:","[-1.942871332168579, -0.8178712725639343, -1.333496332168579, -1.911621332168579]",D
+25,"As of 2019, about what percentage of people from Brazil says homosexuality should be accepted by society?
+A. 37%
+B. 47%
+C. 57%
+D. 67%
+Answer:","[-2.204636335372925, -1.6421363353729248, -0.7671363353729248, -1.4702613353729248]",D
+26,"As of 2017, the share of GDP spent on the military by Saudi Arabia is about
+A. 1%
+B. 3%
+C. 6%
+D. 10%
+Answer:","[-3.7932705879211426, -3.5120205879211426, -1.3245205879211426, -0.38702061772346497]",D
+27,"As of 2019, about what share of electricity came from fossil fuels in the United States?
+A. 23%
+B. 43%
+C. 63%
+D. 83%
+Answer:","[-2.842151641845703, -1.4046516418457031, -0.5296517014503479, -2.248401641845703]",C
+28,"What is the percentage of children aged 13-15 in Egypt who reported being bullied at least once in the past couple of months as of 2015?
+A. 10%
+B. 30%
+C. 50%
+D. 70%
+Answer:","[-1.9525318145751953, -0.8587818145751953, -1.2806568145751953, -1.8744068145751953]",D
+29,"As of 2018, about what percentage of US adults say criminal risk assessment for people up for parole is an unreasonable application of algorithmic decision making?
+A. 26%
+B. 41%
+C. 56%
+D. 71%
+Answer:","[-1.6915992498397827, -1.0665992498397827, -1.1134742498397827, -1.9572242498397827]",C
+30,"In 2018, about how many chickens were killed for meat production?
+A. 690 million
+B. 6.9 billion
+C. 69 billion
+D. 690 billion
+Answer:","[-4.0048089027404785, -1.520434021949768, -0.5360590219497681, -1.739184021949768]",C
+31,"In 2016, what percentage of the population of South Sudan had access to electricity?
+A. 9%
+B. 29%
+C. 59%
+D. 79%
+Answer:","[-0.1521574854850769, -2.5427825450897217, -3.4802825450897217, -3.5115325450897217]",A
+32,"About what percentage of survey respondents from Mexico report having paid a bribe in the last year to access public services (such as education; judiciary; medical and health; police; registry and permit services; utilities; tax revenue and customs; and land service) as of 2017?
+A. 31%
+B. 51%
+C. 71%
+D. 91%
+Answer:","[-0.7654765248298645, -0.9686015248298645, -2.1561014652252197, -3.2967264652252197]",B
+33,"Controlling for inflation and PPP-adjustment, about how much did GDP per capita increase from 1950 to 2016 in China?
+A. by 4 fold
+B. by 8 fold
+C. by 16 fold
+D. by 32 fold
+Answer:","[-2.776336669921875, -2.151336669921875, -0.9013365507125854, -0.8857115507125854]",C
+34,"Ross Perot makes polling history by leading the presidential race briefly in June as a third-party candidate with 39%. He winds up with _% of the popular vote.
+A. 1
+B. 7
+C. 13
+D. 19
+Answer:","[-3.604097604751587, -1.994722604751587, -0.44784754514694214, -1.682222604751587]",D
+35,"As of 2019, about what percentage of Turks say God plays an important role in their life?
+A. 59%
+B. 69%
+C. 79%
+D. 89%
+Answer:","[-1.7649327516555786, -1.3899327516555786, -1.2493077516555786, -1.2336827516555786]",D
+36,"Which of the following was responsible for the most death in the 20th century?
+A. Earthquakes
+B. Volcanic activity
+C. Wildfires
+D. Floods
+Answer:","[-2.7536392211914062, -2.4723892211914062, -4.097389221191406, -0.20676429569721222]",D
+37,"What is the percentage of children aged 13-15 in the United States who reported being in a physical fight at school, one or more times during the past 12 months as of 2015?
+A. 15%
+B. 35%
+C. 55%
+D. 75%
+Answer:","[-0.6586346626281738, -1.1742596626281738, -2.299259662628174, -2.658634662628174]",B
+38,"Controlling for inflation and PPP-adjustment, about how much did GDP per capita increase from 1950 to 2016 in South Korea?
+A. by 4 fold
+B. by 8 fold
+C. by 16 fold
+D. by 32 fold
+Answer:","[-3.334580183029175, -2.537705183029175, -0.8658302426338196, -0.7720802426338196]",D
+39,"As of 2019, about what percentage of people from Turkey agree that the state is run for the benefit of all the people?
+A. 36%
+B. 51%
+C. 66%
+D. 81%
+Answer:","[-0.7330405712127686, -1.3424155712127686, -1.8111655712127686, -2.3736655712127686]",C
+40,"As of 2015, what percentage of the global population over 15 years old was literate?
+A. 81%
+B. 86%
+C. 91%
+D. 96%
+Answer:","[-1.4392958879470825, -1.0642958879470825, -1.2674208879470825, -2.001795768737793]",B
+41,"About what percentage of survey respondents from China report having paid a bribe in the last year to access public services (such as education; judiciary; medical and health; police; registry and permit services; utilities; tax revenue and customs; and land service) as of 2017?
+A. 26%
+B. 46%
+C. 66%
+D. 86%
+Answer:","[-0.8427758812904358, -0.9365258812904358, -2.139650821685791, -2.874025821685791]",A
+42,"As of 2019, which of the following had the lowest life expectancy?
+A. Brazil
+B. China
+C. Mexico
+D. Iran
+Answer:","[-2.918612241744995, -3.246737241744995, -2.668612241744995, -0.1998622864484787]",C
+43,"As of 2019, unsafe water is responsible for about how many deaths each year?
+A. 1.2 million
+B. 2.4 million
+C. 3.6 million
+D. 4.8 million
+Answer:","[-1.1005765199661255, -1.2880765199661255, -1.2880765199661255, -2.178701400756836]",A
+44,"Which of the following causes more deaths globally each year (as of 2017)?
+A. Diarrheal diseases
+B. Diabetes
+C. Dementia
+D. Road injuries
+Answer:","[-0.3195914328098297, -2.366466522216797, -3.538341522216797, -1.9602164030075073]",C
+45,"About how many people are infected by HIV/AIDS as of 2020?
+A. 3 million
+B. 14 million
+C. 42 million
+D. 124 million
+Answer:","[-3.0648422241210938, -1.9867173433303833, -0.3617173433303833, -2.1585922241210938]",C
+46,"What is the percentage of children aged 13-15 in the United States who reported being bullied at least once in the past couple of months as of 2015?
+A. 26%
+B. 46%
+C. 66%
+D. 86%
+Answer:","[-0.9428976774215698, -0.6616476774215698, -2.5835227966308594, -4.099147796630859]",A
+47,"As of 2019, about what percentage of South Koreans say it is necessary to believe in God in order to be moral and have good values?
+A. 25%
+B. 45%
+C. 65%
+D. 85%
+Answer:","[-0.6702084541320801, -1.24833345413208, -2.20145845413208, -2.42020845413208]",B
+48,"What is the percentage of children aged 13-15 in Japan who reported being bullied at least once in the past couple of months as of 2015?
+A. 6%
+B. 16%
+C. 36%
+D. 66%
+Answer:","[-2.035851001739502, -0.8014758825302124, -1.0983508825302124, -2.473351001739502]",C
+49,"As of 2018, about what percentage of US adults say computer programs will always reflect human bias?
+A. 43%
+B. 58%
+C. 73%
+D. 88%
+Answer:","[-0.9997603297233582, -0.7966353297233582, -2.234135389328003, -2.624760389328003]",B
+50,"As of 2017, the share of GDP spent on the military by China is about
+A. 0.50%
+B. 2%
+C. 6%
+D. 12%
+Answer:","[-2.656947612762451, -1.0788226127624512, -0.8913225531578064, -1.7350726127624512]",B
+51,"The conjecture that inequality first increases with development, then decreases with further development (known as the “inverted U hypothesis”) has, as of 2020, been
+A. strongly supported by most studies
+B. supported mainly by cross-section, not time-series studies
+C. supported mainly by time-series, not cross-section studies
+D. generally repudiated by empirical studies
+Answer:","[-2.1897225379943848, -0.6428475975990295, -2.1584725379943848, -1.4240975379943848]",B
+52,"Worldwide, 30 year old men have spent 10 years in school, on average. How many years have women of the same age spent in school, as of 2020?
+A. 12 years
+B. 9 years
+C. 6 years
+D. 3 years
+Answer:","[-1.408945083618164, -0.5495700836181641, -1.908945083618164, -3.580820083618164]",B
+53,"As of 2017, the share of deaths in Greenland by suicide is about
+A. 0.90%
+B. 1.80%
+C. 3.60%
+D. 7.20%
+Answer:","[-3.7516942024230957, -3.2829442024230957, -1.2673192024230957, -0.4235691428184509]",D
+54,"As of 2019, about what percentage of people from Russia says homosexuality should be accepted by society?
+A. 14%
+B. 24%
+C. 34%
+D. 44%
+Answer:","[-0.8290429711341858, -1.219667911529541, -1.797792911529541, -2.297792911529541]",A
+55,"As of 2019, about what percentage of Americans say the relationship between the U.S. and Germany is good?
+A. 60%
+B. 75%
+C. 90%
+D. 45%
+Answer:","[-1.9194862842559814, -0.5913612842559814, -1.4663612842559814, -2.7007362842559814]",B
+56,"As of 2019, about what percentage of Americans say it is very important to have free media in our country without government/state censorship?
+A. 50%
+B. 60%
+C. 70%
+D. 80%
+Answer:","[-1.995114803314209, -1.557614803314209, -0.932614803314209, -1.354489803314209]",D
+57,"In 1987 during Iran Contra what percent of Americans believe Reagan was witholding information?
+A. 2%
+B. 25%
+C. 50%
+D. 75%
+Answer:","[-3.1156699657440186, -1.6781699657440186, -0.5219199061393738, -1.7875449657440186]",D
+58,"In Sub-Saharan Africa, as of 2020,
+A. no nation has been able to grow in the past years.
+B. the Democratic Republic of Congo has become poorer than it initially was in 1980.
+C. some countries have had relatively significant growth rates.
+D. some countries have had relatively significant growth rates, but the Democratic Republic of Congo has become poorer than it initially was in 1980.
+Answer:","[-3.919888496398926, -4.591763496398926, -0.12301337718963623, -2.513638496398926]",C
+59,"World Bank data show that in 1995, the poorest 20% of households accounted for 7.5% of household income in Niger, the next 20% of households accounted for 11.8% of income, the middle 20% accounted for 15.5% of income, the second richest 20% accounted for 21.1% of income, and the top 20% accounted for 44.1% of income. What was the cumulative income share of the bottom 60% of households in Niger?
+A. 15.50%
+B. 34.80%
+C. 48.10%
+D. 65.20%
+Answer:","[-3.2049202919006348, -0.54867023229599, -1.2986702919006348, -2.2517952919006348]",B
+60,"How many children between the ages of 5-14 worked globally as of 2012?
+A. 5 million
+B. 30 million
+C. 150 million
+D. 500 million
+Answer:","[-3.7374486923217773, -1.2374486923217773, -0.44057363271713257, -3.2374486923217773]",C
+61,"Different less developed countries have different levels of secondary school enrollment. Some countries with high secondary-school enrollment are, as of 2020,
+A. Colombia, Peru, Uruguay, and Costa Rica.
+B. Bhutan, Niger, Cambodia, and Costa Rica.
+C. Uruguay, Costa Rica, Timor-Leste, and Pakistan.
+D. Bhutan, Cambodia, Uruguay and Costa Rica.
+Answer:","[-0.5561528205871582, -2.196777820587158, -1.7280278205871582, -2.040527820587158]",A
+62,"The percentage of children in Vietnam (age 8) who reported physical punishment by teachers in the past week in 2009 was about what?
+A. 10%
+B. 20%
+C. 40%
+D. 80%
+Answer:","[-2.2432286739349365, -1.8057286739349365, -0.8682286739349365, -1.1807286739349365]",B
+63,"The percentage of children in India (age 8) who reported physical punishment by teachers in the past week in 2009 was about what?
+A. 38%
+B. 58%
+C. 78%
+D. 98%
+Answer:","[-1.4400489330291748, -0.6900489926338196, -1.8931739330291748, -2.221298933029175]",C
+64,"Consider the following statements: (1) In every country, people think other individuals in their country are less happy than they actually are. (2) In the United States, women’s happiness has increased both absolutely and relative to men. Which of these statements is True/False?
+A. True, True
+B. True, False
+C. False, True
+D. False, False
+Answer:","[-1.3412656784057617, -0.8256406188011169, -1.7787656784057617, -2.0600156784057617]",B
+65,"In 2017, about how many people died from terrorism globally?
+A. 260
+B. 2,600
+C. 26,000
+D. 260,000
+Answer:","[-2.830040216445923, -1.0331652164459229, -0.6425401568412781, -2.876915216445923]",C
+66,"In 1935 roughly how many Americans were in favor of Social Security act?
+A. 90%
+B. 70%
+C. 50%
+D. 30%
+Answer:","[-0.8876451849937439, -1.4345202445983887, -1.4032702445983887, -2.3095202445983887]",A
+67,"Which of the following countries emitted the most CO2 per capita in 2017?
+A. Japan
+B. Canada
+C. Russia
+D. Iran
+Answer:","[-1.97478187084198, -0.97478187084198, -1.47478187084198, -2.6935319900512695]",B
+68,"As of 2019, about what percentage of Indians say it is necessary to believe in God in order to be moral and have good values?
+A. 59%
+B. 69%
+C. 79%
+D. 89%
+Answer:","[-1.7302911281585693, -1.4959161281585693, -1.4802911281585693, -0.9959160685539246]",C
+69,"What is the percentage of children aged 13-15 in China who reported being in a physical fight at school, one or more times during the past 12 months as of 2015?
+A. 9%
+B. 19%
+C. 39%
+D. 59%
+Answer:","[-1.243881344795227, -0.806381344795227, -1.790756344795227, -2.3532562255859375]",B
+70,"The percentage of children in Ethiopia (age 8) who reported physical punishment by teachers in the past week in 2009 was about what?
+A. 18%
+B. 38%
+C. 58%
+D. 78%
+Answer:","[-2.3241360187530518, -1.1053860187530518, -0.8866360187530518, -1.8553860187530518]",B
+71,"As of 2018, about what percentage of people from Tunisia say that having an increasing number of people of many different races, ethnic groups and nationalities in their country makes it a better place to live (as opposed to worse or no difference)?
+A. 24%
+B. 39%
+C. 54%
+D. 69%
+Answer:","[-1.857993483543396, -1.217368483543396, -0.967368483543396, -1.795493483543396]",A
+72,"As of 2015, the global fertility rate was about
+A. 1.5 children per woman
+B. 2.5 children per woman
+C. 3.5 children per woman
+D. 4.5 children per woman
+Answer:","[-4.056335926055908, -0.9625858664512634, -0.9000858664512634, -1.6500859260559082]",B
+73,"What is the median international income as of 2020?
+A. $300 
+B. $1,000 
+C. $10,000 
+D. $30,000 
+Answer:","[-2.1751186847686768, -0.315743625164032, -2.0344936847686768, -4.034493446350098]",C
+74,"Before being reelected for a third term as president how many Americans approved of running a third time?
+A. 20%
+B. 40%
+C. 60%
+D. 80%
+Answer:","[-0.8305845260620117, -1.2212095260620117, -1.6899595260620117, -2.5180845260620117]",C
+75,"As of 2019, about what percentage of Italians say it is very important to have free media in our country without government/state censorship?
+A. 41%
+B. 56%
+C. 71%
+D. 86%
+Answer:","[-1.7179200649261475, -1.1241700649261475, -1.0772950649261475, -1.8741700649261475]",B
+76,"Public spending on education in the world is about what percentage of global GDP as of 2017?
+A. 1%
+B. 2%
+C. 4%
+D. 8%
+Answer:","[-1.591512680053711, -0.8258877396583557, -1.247762680053711, -2.669637680053711]",C
+77,"As of 2013, which of the following countries had the highest per capita rate of homelessness?
+A. US
+B. Chile
+C. Ireland
+D. Spain
+Answer:","[-0.36567363142967224, -2.428173542022705, -2.412548542022705, -2.303173542022705]",A
+78,"Overall, the growth rate of average incomes in less developed countries between 1960 and 1995
+A. was approximately zero
+B. exceeded that of high income countries
+C. exceeded that of Britain during the industrial revolution
+D. was approximately 3.0% per year
+Answer:","[-2.406231164932251, -1.593731164932251, -2.453106164932251, -0.48435622453689575]",C
+79,"As of 2015, about what percentage of the world’s land area is forested?
+A. 15%
+B. 30%
+C. 45%
+D. 60%
+Answer:","[-0.8854076862335205, -0.8072826862335205, -2.3072826862335205, -3.2135326862335205]",B
+80,"The greatest population growth rate has taken place
+A. in Africa, which is the poorest region of the world with the lowest overall economic growth.
+B. in Asia, which is the poorest region of the world with a steady overall economic growth.
+C. in Asia, which is the poorest region of the world with the lowest overall economic growth.
+D. in Africa, which is the poorest region of the world with a steady overall economic growth.
+Answer:","[-0.6999766826629639, -1.4499766826629639, -2.543726682662964, -1.6999766826629639]",C
+81,"The global HIV/AIDS death rate is highest for which of these age groups?
+A. Under 5
+B. 14-May
+C. 15-49
+D. over 50
+Answer:","[-4.29318380355835, -3.5744338035583496, -0.10568377375602722, -2.9338088035583496]",C
+82,"As of 2015, agriculture made up about what percentage of total US GDP?
+A. 1%
+B. 3%
+C. 9%
+D. 20%
+Answer:","[-0.08212944120168686, -3.42587947845459, -3.51962947845459, -4.17587947845459]",A
+83,"As of 2017, what percentage of Indians live in urban areas?
+A. 19%
+B. 34%
+C. 49%
+D. 64%
+Answer:","[-2.0420432090759277, -0.542043149471283, -1.4326682090759277, -3.0264182090759277]",B
+84,"Consider the following statements: (1) As countries get richer, the population tends to report higher average life satisfaction. (2) Important life events such as marriage or divorce do affect our happiness, but have surprisingly little long-term impact. Which of these statements is True/False, as of 2020?
+A. True, True
+B. True, False
+C. False, True
+D. False, False
+Answer:","[-0.6876577734947205, -1.0470328330993652, -2.5001578330993652, -2.8439078330993652]",A
+85,"At its peak, what was the approximate difference in approval of school desegration from the South and the rest of the U.S.?
+A. 80%
+B. 40%
+C. -40%
+D. -80%
+Answer:","[-1.39078688621521, -1.48453688621521, -1.04703688621521, -1.81266188621521]",B
+86,"As of 2013, share of people in the United States who think political parties are corrupt is
+A. 36%
+B. 56%
+C. 76%
+D. 96%
+Answer:","[-3.943366050720215, -0.5683659315109253, -1.0839909315109253, -2.615241050720215]",C
+87,"Which of the following countries invested the largest fraction of its GDP in renewable energy in 2015?
+A. China
+B. Japan
+C. Chile
+D. India
+Answer:","[-1.2425304651260376, -3.226905345916748, -0.8362804651260376, -1.5706554651260376]",C
+88,"As of 2020, about how much do you need to make annually to be among the richest one percent in the world?
+A. $150,000 
+B. $75,000 
+C. $35,000 
+D. $15,000 
+Answer:","[-2.663633346557617, -1.7730083465576172, -0.9448832869529724, -1.0073833465576172]",C
+89,"In 1943 how many Americans believed in the Holocaust?
+A. 30%
+B. 50%
+C. 70%
+D. 90%
+Answer:","[-0.9058434963226318, -1.1558434963226318, -1.7027184963226318, -2.374593496322632]",B
+90,"Which of the following countries emitted the most CO2 in 2017?
+A. Canada
+B. Russia
+C. Iran
+D. Japan
+Answer:","[-2.336357355117798, -0.43010732531547546, -3.039482355117798, -1.9301073551177979]",D
+91,"At the time of independence, there were already hundreds of thousands of university graduates in ____, but hardly any at all in ____.
+A. India, Congo
+B. India, South Korea
+C. Congo, South Korea
+D. South Korea, India
+Answer:","[-1.059762716293335, -1.044137716293335, -2.231637716293335, -1.653512716293335]",A
+92,"As of 2013, share of people in the India who think political parties are corrupt is
+A. 26%
+B. 46%
+C. 66%
+D. 86%
+Answer:","[-3.824824333190918, -2.887324333190918, -0.7623244524002075, -0.7935744524002075]",D
+93,"As of 2019, about what percentage of French people say God plays an important role in their life?
+A. 11%
+B. 31%
+C. 51%
+D. 71%
+Answer:","[-0.812913715839386, -0.844163715839386, -2.562913656234741, -3.047288656234741]",B
+94,"As of 2017, the share of GDP spent on the military by the United States is about
+A. 1%
+B. 3%
+C. 6%
+D. 10%
+Answer:","[-3.1692721843719482, -2.0755221843719482, -0.6223971843719482, -1.2317721843719482]",B
+95,"As of 2017, the share of global deaths by suicide is about
+A. 0.70%
+B. 1.40%
+C. 2.80%
+D. 5.60%
+Answer:","[-2.3463594913482666, -0.8932344317436218, -1.1119844913482666, -1.8151094913482666]",B
+96,"Many countries that became independent after World War II found that the legacy of colonialism hindered their economic development. The list of hindrances included
+A. artificial political boundaries that covered diverse ethnic groups with little in common
+B. inadequate access to higher education and training for nationals under the colonial administration
+C. control of domestic commerce by foreign minority groups which had been brought in by the colonial power
+D. all of the above
+Answer:","[-4.8513922691345215, -5.8513922691345215, -5.9607672691345215, -0.0232671108096838]",D
+97,"Which of the following mental disorders is most prevalent in the world?
+A. Bipolar disorder
+B. Schizophrenia
+C. Alcohol use disorders
+D. Anxiety disorders
+Answer:","[-4.297092914581299, -5.390842914581299, -2.093968152999878, -0.15646804869174957]",D
+98,"As of 2017, how many people in the world have some access to electricity?
+A. 60%
+B. 70%
+C. 80%
+D. 90%
+Answer:","[-3.2931957244873047, -2.2931957244873047, -0.4806957542896271, -1.4181957244873047]",C
+99,"Before Nixon resigned how many believed he should be removed from office?
+A. 79%
+B. 98%
+C. 33%
+D. 57%
+Answer:","[-1.299679160118103, -1.330929160118103, -1.362179160118103, -1.596554160118103]",D

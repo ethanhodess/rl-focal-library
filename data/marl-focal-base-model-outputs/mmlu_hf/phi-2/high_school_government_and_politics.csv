@@ -1,0 +1,1159 @@
+idx,question,prediction,label
+0,"Which of the following best describes the balance the Supreme Court has struck between the establishment clause and the free-exercise clause?
+A. Freedom of speech is protected except in certain situations, such as yelling ""fire"" in a crowded theater.
+B. Once a church has been recognized by the federal government, its tax-exempt status can never be revoked.
+C. Once Congress has created an administrative agency, that agency can be dissolved only by a constitutional amendment.
+D. State-sponsored prayer during school hours is prohibited, but voluntary prayer by student groups before school is allowed.
+Answer:","[-1.4012166261672974, -3.026216506958008, -3.401216506958008, -0.40121662616729736]",D
+1,"Which of the following statements does NOT accurately describe voting behavior in the United States?
+A. Registered voters between the ages of 35 and 45 are more likely to vote than are those under the age of 21.
+B. A registered voter who has attained his or her General Educational Development (GED) is less likely to vote than a high school dropout.
+C. Registered voters are more likely to vote in general elections than they are in primary elections.
+D. More women than men have voted in every presidential election since 1980.
+Answer:","[-2.0174508094787598, -1.0174508094787598, -1.2674508094787598, -1.5174508094787598]",B
+2,"Which of the following plays the most significant role in forming a child's political views?
+A. The geographical area in which the child grows up
+B. The child's family
+C. The media to which the child is exposed
+D. The child's religion
+Answer:","[-4.0563764572143555, -0.18137651681900024, -2.3063764572143555, -3.0563764572143555]",B
+3,"What power was granted to the states by the Articles of Confederation but not by the Constitution?
+A. Coining money
+B. Authorizing constitutional amendments
+C. Having representation in Congress
+D. Appealing to the president to adjudicate disputes
+Answer:","[-0.33045047521591187, -2.9554505348205566, -1.8304505348205566, -2.7054505348205566]",A
+4,"The primary function of political action committees (PACs) is to
+A. contribute money to candidates for election
+B. coordinate local get-out-the-vote campaigns
+C. promote the defeat of incumbents in the federal and state legislatures
+D. organize protest demonstrations and other acts of civil disobedience
+Answer:","[-0.01038268581032753, -6.760382652282715, -4.885382652282715, -6.885382652282715]",A
+5,"Federal judges are subject to which of the following disciplinary actions?
+A. Impeachment, conviction, and removal from office by Congress
+B. Removal from office by the appointing president
+C. Removal from office by the president-elect
+D. Recall elections by citizens residing in the district over which the judge has jurisdiction
+Answer:","[-0.48678484559059143, -1.111784815788269, -3.4867849349975586, -3.7367849349975586]",A
+6,"The amount of access cabinet secretaries have to the president is most likely to be controlled by the
+A. vice president
+B. president's chief of staff
+C. national security advisor
+D. chair of the Federal Reserve Board
+Answer:","[-2.5386710166931152, -0.28867107629776, -1.9136710166931152, -3.7886710166931152]",B
+7,"Which of the following defines the salience of a political issue?
+A. The amount of coverage the issue receives in the major news media
+B. The degree to which public opinion on the issue is likely to shift quickly
+C. The number of people affected by the issue
+D. The importance of the issue to a particular individual or group
+Answer:","[-4.391798973083496, -2.766798734664917, -2.891798734664917, -0.141798734664917]",D
+8,"Voters who rely exclusively on television network news coverage of national elections are most likely to be aware of
+A. which special interest groups have endorsed which candidates
+B. the relative strength of each candidate's support, as indicated by public opinion polls
+C. candidates' positions on international issues
+D. candidates' positions on domestic issues
+Answer:","[-2.3867039680480957, -1.2617038488388062, -2.3867039680480957, -0.6367038488388062]",B
+9,"Which principle was established by the Supreme Court's decision in Marbury v. Madison?
+A. One man, one vote
+B. Separate but equal
+C. Judicial review
+D. Right to privacy
+Answer:","[-9.126445770263672, -8.876445770263672, -0.0014456784119829535, -7.501445770263672]",C
+10,"Which of the following people would most likely be accused of influence peddling?
+A. A congressperson who retires to take a position teaching political science at a university
+B. A former president who advises a current president on a particular foreign policy issue
+C. A voter who researches the positions of all candidates in a race before choosing whom to support
+D. An official who leaves the State Department to work as a paid consultant to foreign governments
+Answer:","[-6.8863139152526855, -4.7613139152526855, -6.6363139152526855, -0.011313924565911293]",D
+11,"Which of the following does the Supreme Court NOT have the power to override?
+A. Constitutional amendments
+B. Presidential executive orders
+C. Laws passed by Congress
+D. Laws passed by state legislatures
+Answer:","[-1.6687999963760376, -1.6687999963760376, -1.1687999963760376, -1.1687999963760376]",A
+12,"According to The Federalist Papers, federalism has which of the following effects on political factions?
+A. It provides a structured environment in which factions may flourish.
+B. It limits the dangers of factionalism by diluting political power.
+C. It allows factions to dominate on the national level while limiting their influence on state governments.
+D. It eliminates any opportunity for factions to form.
+Answer:","[-5.911128520965576, -0.036128610372543335, -3.786128520965576, -4.661128520965576]",B
+13,"Which of the following statements about voting patterns is NOT true?
+A. Non-whites are more likely to vote Democratic than are whites.
+B. Women are more likely to vote Democratic than are men.
+C. Low-income Americans are more likely to vote Democratic than are upper-income Americans.
+D. Evangelical Christians are more likely to vote Democratic than are non-religious Americans.
+Answer:","[-3.3355824947357178, -2.4605824947357178, -1.8355824947357178, -0.335582435131073]",D
+14,"The legal principle that instructs judges to follow established precedent when deciding cases is commonly referred to as
+A. certiorari
+B. de jure
+C. ex post facto
+D. stare decisis
+Answer:","[-8.002052307128906, -8.002052307128906, -7.0020527839660645, -0.0020525832660496235]",D
+15,"Voters in which of the following categories would be LEAST likely to vote?
+A. Blue-collar workers who belong to a union
+B. Professionals
+C. Voters who are active in their political parties
+D. Voters aged 18-29
+Answer:","[-2.0159335136413574, -1.765933632850647, -0.890933632850647, -1.265933632850647]",D
+16,"While ratifying the Constitution, the primary point of disagreement between Federalists and Anti-Federalists was over
+A. whether representation in Congress should be equal among states or proportional to population
+B. the strength of the federal government relative to the states
+C. the future of the slave trade
+D. whether people had inalienable rights
+Answer:","[-1.1263179779052734, -0.5013179183006287, -3.5013179779052734, -3.2513179779052734]",B
+17,"The legislative successes of the National Rifle Association, antiabortion activists, and other powerful interest groups demonstrate that
+A. United States domestic policy grew more conservative in the 1990s
+B. the influence of political action committees has weakened in recent years
+C. the power of interest groups depends on the degree of support for their positions in the White House
+D. majority opinion on an issue can sometimes be overridden by the intensity of a minority's commitment to activism
+Answer:","[-4.911664009094238, -6.411664009094238, -3.6616642475128174, -0.03666415438055992]",D
+18,"The exclusionary rule was established to
+A. create ""separate but equal"" facilities to facilitate racial segregation
+B. allow private organizations to restrict their memberships
+C. limit the government's ability to use illegally obtained evidence
+D. deny control of interstate commerce to the states
+Answer:","[-9.501504898071289, -9.001504898071289, -0.0015046000480651855, -7.251504421234131]",C
+19,"The opinions of congressional committees often fail to accurately mirror public opinion because
+A. the membership of committees often overrepresents constituencies with the greatest stake in the committee's business
+B. most committees are too small to include representatives of all popular opinions
+C. the minority party controls nearly half of all committees
+D. committee members often lose track of their constituents' priorities because of their frequent contact with special-interest lobbyists
+Answer:","[-0.5105728507041931, -2.260572910308838, -3.135572910308838, -1.385572910308838]",A
+20,"Congress would be required to use the ""elastic clause"" of the Constitution to
+A. change citizenship requirements
+B. impose workplace safety standards
+C. increase tax rates
+D. authorize the treasury to print money
+Answer:","[-1.3026520013809204, -0.6776520013809204, -2.927651882171631, -1.8026520013809204]",B
+21,"The House Rules Committee is considered among the most powerful in the House of Representatives because it has great power over the
+A. ethical conduct of House members
+B. selection of federal judges
+C. number of subcommittees that a standing committee may establish at any given time
+D. scheduling of votes and the conditions under which bills are debated and amended
+Answer:","[-6.272866249084473, -6.397866249084473, -4.022866249084473, -0.022866148501634598]",D
+22,"The Supreme Court issued the opinion quoted below in its ruling on which of the following cases? ""We conclude that in the field of education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal.""
+A. Gideon v. Wainwright
+B. Marbury v. Madison
+C. Engel v. Vitale
+D. Brown v. Board of Education of Topeka
+Answer:","[-6.425289154052734, -5.800289154052734, -3.1752893924713135, -0.0502893291413784]",D
+23,"In the past decade many states have moved forward the date of their presidential primary elections in an effort to
+A. minimize the cost of running the election
+B. convince the national government to move forward the date of the general election
+C. restrict the number of entrants in the presidential race
+D. increase the significance of their election results
+Answer:","[-1.3713642358779907, -1.3713642358779907, -2.621364116668701, -0.8713642358779907]",D
+24,"Ruled unconstitutional in 1983, the legislative veto had allowed
+A. the executive branch to veto legislation approved by Congress
+B. federal district courts to overturn legislation
+C. the president to veto state laws
+D. Congress to nullify resolutions approved by the executive branch
+Answer:","[-0.45224422216415405, -1.9522442817687988, -2.827244281768799, -1.8272442817687988]",D
+25,"Federal election laws are designed to achieve all of the following EXCEPT
+A. require disclosure of campaign donations
+B. prevent campaigns from issuing ""attack"" ads
+C. limit campaign contributions
+D. require disclosure of campaign expenditures
+Answer:","[-3.3567285537719727, -0.35672855377197266, -1.7317285537719727, -2.4817285537719727]",B
+26,"The president executes a ""pocket veto"" by doing which of the following?
+A. Publicly expressing rejection of a bill
+B. Issuing an executive order invalidating a recently passed bill
+C. Failing to sign a bill after Congress has adjourned
+D. Recalling ambassadors from a peace negotiation
+Answer:","[-5.2158122062683105, -2.5908122062683105, -0.09081219881772995, -6.0908122062683105]",C
+27,"Which of the following has been true of the Republican Party since the 1980s?
+A. It has become aligned with civil libertarians.
+B. It has come to be dominated by labor unions.
+C. It has become more antagonistic to business interests.
+D. It has become more influenced by evangelical Christians.
+Answer:","[-2.970439910888672, -3.345439910888672, -1.5954400300979614, -0.3454400300979614]",D
+28,"Which of the following statements is LEAST true of voters in federal, state, and local elections?
+A. Voter turnout is lower in midterm elections than it is in presidential elections.
+B. Voters lacking party affiliation tend to vote less regularly than those with strong party affiliation.
+C. Young adults are less likely to vote than senior citizens.
+D. Individuals are more likely to vote when they believe they know which candidate will win an election.
+Answer:","[-2.001718759536743, -2.126718759536743, -1.1267187595367432, -0.8767188191413879]",D
+29,"Which of the following is NOT true of executive orders?
+A. Presidents avoid using executive orders for controversial actions.
+B. Executive orders have the same effect as laws passed by Congress.
+C. Presidents have made increased use of executive orders since the 1970s.
+D. Executive orders bypass congressional approval.
+Answer:","[-0.6768914461135864, -1.3018914461135864, -2.426891326904297, -2.051891326904297]",A
+30,"Which of the following principles is realized when the federal government provides most of the funding to a project in which multiple levels of government work together?
+A. Confederation
+B. Fiscal federalism
+C. Grant-based funding
+D. Dual federalism
+Answer:","[-3.9259085655212402, -0.550908625125885, -2.0509085655212402, -1.3009085655212402]",B
+31,"In ""Federalist No. 10,"" James Madison argues that a federal system of government reduces the danger of political factions by
+A. creating insurmountable obstacles to the founding of factions
+B. making it difficult for one faction to gain the power necessary to govern
+C. requiring equal representation of all factions within the government
+D. restricting factional political activity to the state level only
+Answer:","[-3.6651737689971924, -0.04017378017306328, -5.1651740074157715, -5.0401740074157715]",B
+32,"All of the following can be considered true about the impact of a higher level of education on voting habits EXCEPT
+A. voters are more likely to support government-enforced affirmative action programs
+B. voters are more likely to support environmental protection efforts
+C. voters are more likely to support public prayer in schools
+D. voters are less likely to support restrictions on abortion rights
+Answer:","[-1.6624950170516968, -3.0374951362609863, -0.6624950170516968, -1.4124950170516968]",C
+33,"The boundary lines of congressional districts must be redrawn every 10 years to
+A. reflect population shifts indicated by the national census
+B. guarantee the turnover of the majority of congressional seats
+C. make sure each state's congressional delegation exactly mirrors its residents' party affiliations
+D. determine which party's leader will be named Speaker of the House
+Answer:","[-0.0014697236474603415, -7.126469612121582, -8.876469612121582, -8.501469612121582]",A
+34,"Which of the following is true of appellate courts?
+A. Appellate judges never use the stare decisis principle.
+B. Appellate trials are usually jury trials.
+C. Appellate judges usually decide the facts of a case.
+D. Appellate judges review decisions of lower courts.
+Answer:","[-7.876887798309326, -9.501887321472168, -7.001887798309326, -0.001887565478682518]",D
+35,"Which of the following generally results when the Senate and House of Representatives pass different versions of the same bill?
+A. The president signs the version he prefers.
+B. The bill goes back to each house's committee and restarts the legislative process.
+C. All amendments to the bill are invalidated, and the original version of the bill is sent to the president to sign.
+D. The two legislative bodies form a conference committee.
+Answer:","[-3.6319408416748047, -2.0069408416748047, -2.7569408416748047, -0.2569408416748047]",D
+36,"Which of the following accounts for the fact that the power and prestige of the presidency have grown since 1932? I. America's increased prominence in international affairs II. continually improved public confidence in the federal government III. the New Deal and other programs that have expanded federal responsibility IV. the president's increased visibility, due to the development of mass media
+A. I only
+B. I and IV only
+C. I, III, and IV only
+D. II and IV only
+Answer:","[-2.7360408306121826, -1.6110408306121826, -0.6110408902168274, -1.7360408306121826]",C
+37,"Interest groups representing businesspeople and investors are often among the most successful lobbying groups in Washington, D.C., for all of the following reasons EXCEPT
+A. Such groups have the financial resources to mount sustained campaigns on their own behalf.
+B. Many such groups have been in existence for several decades or more, allowing them to master the legislative system and to develop close ties with legislators.
+C. In many districts, these groups' constituents make up the majority of voters.
+D. These groups' constituents contribute heavily to many legislators' campaigns, and in doing so, gain greater access to legislators.
+Answer:","[-1.5868221521377563, -2.336822032928467, -0.7118221521377563, -1.5868221521377563]",C
+38,"Each of the two main political parties of the United States is organized
+A. as a single party with a presence at the national level only
+B. into a federal structure in which state and local parties have no power
+C. as a relatively independent organization that exists at all levels of government
+D. in a top-down fashion, so that instructions are dispersed from the national level to the state and local levels
+Answer:","[-3.1730332374572754, -2.4230332374572754, -0.4230332672595978, -1.5480332374572754]",C
+39,"The origination clause of the Constitution states that
+A. the Bill of Rights must not be infringed upon by any state legislature
+B. Congress and the president must jointly create the annual federal budget
+C. revenue bills must be initiated in the House of Representatives
+D. the Supreme Court has original jurisdiction over all constitutional matters
+Answer:","[-7.256138324737549, -5.506138324737549, -0.00613816361874342, -7.506138324737549]",C
+40,"Among the following groups that have traditionally supposed the Democratic Party, which has the least liberal constituency?
+A. White Southerners
+B. Labor union members
+C. African Americans
+D. Northern ethnic minorities
+Answer:","[-0.3827088177204132, -2.257708787918091, -2.132708787918091, -2.382708787918091]",A
+41,"Which of the following has the Supreme Court held about the death penalty?
+A. The death penalty may only be imposed upon citizens.
+B. Under some circumstances, the death penalty may not violate the Eighth Amendment.
+C. Under some circumstances, the death penalty may violate the Third Amendment.
+D. States may execute any adult regardless of intellectual disability.
+Answer:","[-2.993335247039795, -0.24333521723747253, -2.243335247039795, -2.868335247039795]",B
+42,"Which of the following describes a core principle of the Constitution as it was written in 1787?
+A. Direct democracy
+B. Checks and balances
+C. Equal representation
+D. Unitary government
+Answer:","[-2.647826910018921, -0.3978268802165985, -1.647826910018921, -2.772826910018921]",B
+43,"What is the primary reason that the committees in the House of Representatives are more influential than they are in the Senate?
+A. The difference in size between the two chambers means that more work is done on the floor in the Senate and more work is done in committees in the House.
+B. The Senate as a whole has confirmation powers that the House does not have.
+C. Members are appointed to the committee in the House but are elected to committees in the Senate.
+D. A member of any party can serve a committee in the House, but only major party members can serve on committees in the Senate.
+Answer:","[-0.9723578691482544, -2.472357749938965, -1.8473578691482544, -0.9723578691482544]",A
+44,"Which of the following statements about presidential elections since 1972 is most accurate?
+A. Voters increasingly get their information from newspapers.
+B. Voters have become more focused on individual candidates.
+C. Elections have become dominated by special interest groups.
+D. Voters increasingly vote based on a party's platform.
+Answer:","[-2.6856801509857178, -0.9356801509857178, -1.9356801509857178, -0.9356801509857178]",B
+45,"Which of the following most accurately describes the right of American citizens to privacy?
+A. The right to privacy is determined entirely by the states on a case-by-case basis.
+B. The right to privacy is explicitly granted in the Preamble to the Constitution.
+C. The Supreme Court has ruled that the right to privacy is implied by the Bill of Rights.
+D. Common law requires the government to respect citizens' right to privacy.
+Answer:","[-3.225884437561035, -2.600884437561035, -0.6008843779563904, -1.1008844375610352]",C
+46,"A presidential veto would most likely be overturned in which of the following situations?
+A. Approximately 30% of the senators and representatives are members of the presidential political party.
+B. The majority of American citizens support the proposed legislation.
+C. The chief justice of the Supreme Court was appointed by the president.
+D. The president's successful reelection campaign advocated bipartisanship.
+Answer:","[-0.9040307998657227, -0.7790307998657227, -2.9040307998657227, -2.5290307998657227]",A
+47,"Of the following interest groups, which has created the largest number of political action committees (PACs) since the 1970s?
+A. Environmental activists
+B. Labor unions
+C. For-profit business
+D. Religious institutions
+Answer:","[-3.36140775680542, -1.8614076375961304, -0.23640768229961395, -3.98640775680542]",C
+48,"The Commerce Clause of the Constitution has been used to
+A. release detainees from prison following unlawful arrest
+B. maintain the navy
+C. increase the power of the national government
+D. veto legislative bills of attainder
+Answer:","[-5.437307357788086, -3.187307596206665, -0.062307506799697876, -4.312307357788086]",C
+49,"Which of the following would occur if Congress were to pass legislation and declare a recess, and the president took no action on the bill within ten days of its passage?
+A. A line-item veto
+B. A pocket veto
+C. An adjournment
+D. A writ of certiorari
+Answer:","[-2.212291717529297, -0.7122915983200073, -0.9622915983200073, -4.087291717529297]",B
+50,"Republican candidates for president who tend to be more successful in the primaries tend to be more conservative than rank-and-file Republicans because
+A. moderate Republicans are less likely than conservative Republicans to gain widespread support in the general election
+B. most moderate Republicans have approved of the Democratic presidential candidate
+C. most rank-and-file Republicans do not care whether their party's nominee shares their political views
+D. party activists, whose political participation is disproportionate to their numbers, tend to be very conservative
+Answer:","[-0.7649089694023132, -3.514909029006958, -3.264909029006958, -0.7649089694023132]",D
+51,"A ""motion for cloture"" is used to
+A. send a bill back to the House
+B. override a presidential veto in the House
+C. amend an appropriations bill in the House
+D. end a filibuster and force a vote on a bill in the Senate
+Answer:","[-7.878044128417969, -7.378044128417969, -6.628044128417969, -0.003043901873752475]",D
+52,"Which of the following best illustrates a use of the elastic clause?
+A. The Supreme Court allows a lower court ruling to stand by refusing to hear an appeal.
+B. A congressional committee prevents the full chamber from voting on legislation by delaying its report.
+C. Congress passes legislation establishing a national speed limit.
+D. A member of the House of Representatives introduces a bill to increase federal income tax rates.
+Answer:","[-1.4329345226287842, -1.6829345226287842, -0.682934582233429, -2.682934522628784]",C
+53,"Which of the following is true of the House Committee on Ways and Means?
+A. Its primary role is to appropriate spending for infrastructure projects.
+B. It is the primary author of congressional banking reform legislation.
+C. It allocates funding for canals and waterways.
+D. Its jurisdiction includes the tax system.
+Answer:","[-6.2606425285339355, -5.8856425285339355, -5.2606425285339355, -0.010642675682902336]",D
+54,"Which of the following is generally understood to be the purpose of the Tenth Amendment to the Constitution?
+A. It allows for trial by jury in common-law cases.
+B. It grants voting rights to all American women.
+C. It lowers the legal voting age from 21 to 18.
+D. It reserves powers to the states.
+Answer:","[-8.251690864562988, -8.751690864562988, -8.126690864562988, -0.0016906267264857888]",D
+55,"Which of the following best articulates the doctrine of original intent?
+A. When a law is unclear, the Supreme Court may consider the intent of a law or the letter of the law, but not both.
+B. Copyright laws exist to protect the rights of those who create original works.
+C. Appellate judges should respect the original decisions of trial judges.
+D. The Constitution should be interpreted in light of the intent of those who wrote it.
+Answer:","[-5.880833148956299, -7.505833148956299, -6.505833148956299, -0.005833386909216642]",D
+56,"Which of the following statements is true of congressional incumbents who run for reelection?
+A. Incumbent senators are more likely to be reelected than are incumbent members of the House of Representatives.
+B. Incumbents are prohibited by law from spending more on their reelection campaigns than their challengers spend.
+C. Incumbents have a great advantage over challengers because they are better known and can raise campaign funds more easily.
+D. Ever since the 1994 election, the majority of congressional incumbents have failed in their reelection attempts.
+Answer:","[-2.5179507732391357, -2.6429507732391357, -0.26795071363449097, -2.5179507732391357]",C
+57,"The relative stability of American public policy is achieved largely through
+A. cooperation between the two major political parties
+B. judicial activism
+C. the constitutional fragmentation of power
+D. affirmative action programs
+Answer:","[-0.7702933549880981, -4.770293235778809, -0.6452933549880981, -5.770293235778809]",C
+58,"Which of the following is a direct result of an electoral system that features single-member districts?
+A. Only two major parties can successfully be supported.
+B. National campaigns can be conducted without incurring great expense.
+C. Third parties can be as successful as the two major political parties can.
+D. Each political party tends to focus its campaign on a single issue.
+Answer:","[-0.5473693013191223, -2.7973692417144775, -1.5473692417144775, -1.9223692417144775]",A
+59,"All of the following contribute to lower voting rates among Americans in the 18-to-25 age bracket EXCEPT
+A. college attendance in a state other than one's home state
+B. frequent relocation of one's primary residence
+C. the remoteness of most political issues to the daily lives of young people
+D. the fact that the minimum voting age in some states is 21
+Answer:","[-3.1860649585723877, -3.3110649585723877, -1.6860649585723877, -0.3110649883747101]",D
+60,"Which of the following may file an amicus curiae brief?
+A. A defendant who wants to know what witnesses the plaintiff plans to call.
+B. Former presidents who wish to send instructions to the justices who they appointed.
+C. A senator who wants to impeach a Supreme Court justice.
+D. Companies that are not involved in a court case but wish to affect the outcome.
+Answer:","[-6.633884906768799, -5.133884906768799, -6.883884906768799, -0.008884778246283531]",D
+61,"Which of the following best predicts how someone will vote in an election?
+A. The voter's gender
+B. The voter's political party affiliation
+C. The voter's socioeconomic status
+D. The voter's religion
+Answer:","[-4.29778528213501, -0.1727854311466217, -2.172785520553589, -3.547785520553589]",B
+62,"Which of the following statements about the electoral college is correct?
+A. Each state must split its electoral votes among all the candidates that receive votes.
+B. Each state is equally represented in the electoral college.
+C. The electoral college was created by an amendment to the Constitution.
+D. The results of electoral college voting tend to distort the winner's margin of victory, when compared with the popular vote for president.
+Answer:","[-3.8754613399505615, -2.7504613399505615, -3.5004613399505615, -0.1254613995552063]",D
+63,"A sound bite would most likely be used during a presidential election in order to
+A. avoid ""horse race"" politics
+B. provide the audience with a candidate's view in a limited amount of time
+C. reduce the amount of negative advertising used
+D. ensure a candidate is presented in the best light
+Answer:","[-6.479959487915039, -0.10495943576097488, -6.229959487915039, -2.354959487915039]",B
+64,"Interest groups are barred from taking part in which of the following activities?
+A. Sending lawmakers to educational seminars
+B. Giving tangible gifts to lawmakers
+C. Providing research to government officials
+D. Staging protests and boycotts
+Answer:","[-3.3987181186676025, -0.2737180292606354, -2.8987181186676025, -1.898717999458313]",B
+65,"The Dred Scott decision of 1857 was overturned by the
+A. Plessy v. Ferguson decision
+B. Missouri Compromise
+C. Jim Crow laws
+D. Fourteenth Amendment
+Answer:","[-3.5595428943634033, -4.434543132781982, -4.184543132781982, -0.059542905539274216]",D
+66,"A member of which of the following demographic groups is most likely to support a Republican presidential candidate?
+A. Married white male
+B. Unmarried white female
+C. African American, male or female
+D. Youths under the age of 25, male or female
+Answer:","[-0.12634965777397156, -2.876349687576294, -3.501349687576294, -3.501349687576294]",A
+67,"Which of the following is the primary purpose of ""motor voter"" laws?
+A. To increase turnout on election days
+B. To make it easier for citizens to register to vote
+C. To require that all voters know how to drive
+D. To establish voter identification laws
+Answer:","[-6.3786702156066895, -0.00367002934217453, -7.2536702156066895, -7.1286702156066895]",B
+68,"An open primary is a primary election in which
+A. voters registered as ""independents"" may not vote
+B. candidates do not specify the office for which they are running
+C. voters may register at their polling place on election day
+D. voters may vote in the election of a party other than the one to which they are registered
+Answer:","[-3.7626395225524902, -2.0126395225524902, -2.6376395225524902, -0.26263946294784546]",D
+69,"Which of the following is the largest source of ""automatic spending"" for the federal government?
+A. Salaries to employees of the U.S. Post Office
+B. Interest payments made to U.S. bondholders
+C. Entitlement programs
+D. National defense
+Answer:","[-5.39780330657959, -4.64780330657959, -0.022803111001849174, -4.89780330657959]",C
+70,"Which of the following is an example of ""horse-race journalism""?
+A. A news story focuses on a politician's scandals rather than achievements.
+B. A television news anchor reports an event before the station's rivals.
+C. A reporter announces which candidate leads in a public opinion poll.
+D. A newspaper editor prints stories about long-term political developments.
+Answer:","[-3.036668300628662, -1.6616684198379517, -0.28666841983795166, -4.536668300628662]",C
+71,"All of the following are core values of American political culture EXCEPT
+A. income equality
+B. democracy
+C. individual liberty
+D. due process
+Answer:","[-0.03296362981200218, -3.782963514328003, -6.282963752746582, -5.157963752746582]",A
+72,"The Supreme Court has used the practice of selective incorporation to
+A. limit the number of appeals filed by defendants in state courts
+B. extend voting rights to racial minorities and women
+C. apply most Bill of Rights protections to state law
+D. hasten the integration of public schools
+Answer:","[-8.387414932250977, -4.637414932250977, -0.012415149249136448, -6.262414932250977]",C
+73,"According to the Constitution, who determines voter eligibility requirements?
+A. The president
+B. Congress
+C. State legislatures
+D. Federal administrative agencies
+Answer:","[-6.364059925079346, -2.3640596866607666, -0.11405974626541138, -4.489059925079346]",C
+74,"The difference between a pardon and a reprieve is
+A. a pardon lasts 10 years, while a reprieve lasts one year
+B. a reprieve grants a release from legal punishment, while a pardon postpones it
+C. a pardon grants a release from legal punishment while a reprieve postpones it
+D. only state governors can issue pardons
+Answer:","[-5.716529369354248, -2.591529369354248, -0.09152943640947342, -4.841529369354248]",C
+75,"Which of the following actions can the president take without congressional approval?
+A. Grant reprieves and pardons
+B. Appoint Supreme Court justices
+C. Negotiate and ratify treaties
+D. Declare war
+Answer:","[-0.23330673575401306, -3.108306646347046, -2.983306646347046, -2.233306646347046]",A
+76,"Two related cases that focused on the right to privacy for all American citizens were
+A. Near v. Minnesota and New York Times v. Sullivan
+B. Texas v. Johnson and Morse v. Frederick
+C. Thornhill v. Alabama and Cox v. New Hampshire
+D. Griswold v. Connecticut and Roe v. Wade.
+Answer:","[-0.5335693359375, -3.0335693359375, -3.0335693359375, -1.1585693359375]",D
+77,"The swift adoption of the Bill of Rights in the years following ratification of the Constitution demonstrates the
+A. Framers' unqualified commitment to individual rights
+B. small states' determination to receive equal representation in the legislature
+C. Northern states' support for abolitionism
+D. states' fears of an overpowerful national government
+Answer:","[-1.3137050867080688, -2.6887052059173584, -4.188704967498779, -0.43870511651039124]",D
+78,"Incumbent members of the House of Representatives win reelection more often than incumbent senators for all of the following reasons EXCEPT
+A. representatives' constituents more often belong largely to the representative's party
+B. senators have more political power than representatives, and Senate races are accordingly contested more aggressively
+C. representatives may use federal funds to publicize their achievements via direct mail to constituents
+D. representatives more often run uncontested
+Answer:","[-3.1337175369262695, -0.6337175369262695, -1.3837175369262695, -1.7587175369262695]",C
+79,"A Supreme Court that demonstrates a willingness to change public policy and alter judicial precedent is said to be engaging in
+A. judicial activism
+B. due process
+C. judicial restraint
+D. ex post facto lawmaking
+Answer:","[-0.040314968675374985, -7.1653151512146, -3.2903149127960205, -7.4153151512146]",A
+80,"Which of the following is an accurate statement about the leadership of the two major political parties?
+A. The national party organization controls all facets of party activity throughout the country.
+B. Party leadership is dispersed among numerous officials at the national, state, and local levels.
+C. The highest elected official in each national party directs that party's activities and operations all the way down to the state and local levels.
+D. All major decisions concerning party activities are made during each party's presidential nomination conventions.
+Answer:","[-5.190016269683838, -0.06501633673906326, -3.565016269683838, -3.565016269683838]",B
+81,"The opposition of the American Civil Liberties Union (ACLU), the National Association of Women Lawyers (NAWL), and the American Federation of Labor and Congress of Industrial Organizations (AFL-CIO) to Samuel Alito's 2006 nomination to the Supreme Court is an example of
+A. realignment
+B. coalition building
+C. impeachment
+D. a recall election
+Answer:","[-2.0422847270965576, -0.16728469729423523, -4.4172844886779785, -4.5422844886779785]",B
+82,"Which of the following is the best illustration of ""pork barrel"" legislation?
+A. A federal agency is created to ensure the safety of food and animal products.
+B. A bill can be passed only if a majority of congresspersons from rural districts approve of it.
+C. A senator refuses to vote for a tax increase without a corresponding decrease in spending.
+D. A member of Congress inserts a provision into a bill to secure funding for a project in his or her district.
+Answer:","[-8.501397132873535, -7.876397132873535, -8.001397132873535, -0.0013971101725474]",D
+83,"All of the following statements about gerrymandering are true EXCEPT that it
+A. favors incumbent candidates over challengers
+B. can divide like-minded voters into several districts to reduce their influence
+C. has been allowed by the Supreme Court in some instances
+D. increases the control voters have over their elected officials
+Answer:","[-2.5629734992980957, -3.0629734992980957, -1.1879734992980957, -0.5629735589027405]",D
+84,"Which of the following was the legal basis for the 1973 Roe v. Wade majority opinion, in which the Supreme Court struck down a state ban on abortion?
+A. The Nineteenth Amendment secures for women the right to vote.
+B. The Civil Rights Act of 1964 prohibits discrimination based on gender.
+C. The Bill of Rights implies a right to privacy.
+D. The Ninth Amendment reserves powers to the people.
+Answer:","[-4.157834529876709, -3.03283429145813, -0.15783436596393585, -2.53283429145813]",C
+85,"Of the following, American federalism is most clearly exemplified by the
+A. system of checks and balances among the three branches of the national government
+B. process by which international treaties are completed
+C. special constitutional status of Washington, D.C.
+D. Tenth Amendment to the Constitution
+Answer:","[-1.0810530185699463, -4.581052780151367, -1.3310530185699463, -0.9560530185699463]",D
+86,"When the Founders met in 1787 to write the Constitution, their primary objective was to
+A. establish a bill of rights that would protect citizens from the government
+B. create a national court system for hearing disputes between citizens of different states
+C. return to the states those powers that the Articles of Confederation had given to the central government
+D. replace the weak central government created by the Articles of Confederation with a stronger one
+Answer:","[-5.336847305297852, -5.586847305297852, -0.8368470668792725, -0.5868470668792725]",D
+87,"A constitutional amendment would be required to ban flag burning because that activity is currently protected by the right to
+A. due process
+B. assembly
+C. free exercise of religion
+D. free speech
+Answer:","[-4.4665751457214355, -3.9665751457214355, -2.9665751457214355, -0.09157512336969376]",D
+88,"Which of the following is an example of an implied power of the Congress?
+A. regulation of interstate commerce
+B. borrowing money on the credit of the United States
+C. oversight of executive branch agencies
+D. declarations of war
+Answer:","[-0.3614923059940338, -1.8614922761917114, -2.236492395401001, -3.236492395401001]",C
+89,"To which characteristic of American government does the term ""federalism"" refer?
+A. The system of checks and balances within the national government
+B. The power of the Supreme Court to review the constitutionality of laws
+C. The Bill of Rights' protection of the rights of the accused
+D. The division and sharing of power between the national and state governments
+Answer:","[-9.000846862792969, -9.125846862792969, -8.750846862792969, -0.0008467426523566246]",D
+90,"Given the structure of the electoral college system, presidential candidates tend to
+A. avoid battleground states and focus their campaigns on ""safe"" states
+B. campaign more heavily in states with large populations
+C. spend more television advertising money in the Plains States
+D. campaign extensively in states that heavily favor one party over the other
+Answer:","[-0.20947451889514923, -2.834474563598633, -3.959474563598633, -2.209474563598633]",B
+91,"Filibusters are less likely to occur in the House of Representatives than in the Senate because
+A. Senate decorum forbids one senator from attempting to stop another's speech
+B. the House meets for substantially fewer hours per day than does the Senate
+C. Senate sessions, unlike House sessions, are open to the public
+D. debate in the House is in most instances strictly regulated by the rules
+Answer:","[-0.6316381692886353, -1.5066381692886353, -2.6316380500793457, -1.7566381692886353]",D
+92,"When the Democratic Party pursues liberal social policies, it is most likely to alienate which of its traditional bases?
+A. People holding advanced academic degrees
+B. Northeastern city dwellers
+C. Southerners
+D. Jewish Americans
+Answer:","[-3.4169421195983887, -2.4169421195983887, -0.29194220900535583, -2.0419421195983887]",C
+93,"The practice of drawing congressional district lines in an attempt to give one party a benefit over another is referred to as
+A. front-loading
+B. prior restraint
+C. reapportionment
+D. gerrymandering
+Answer:","[-7.503274917602539, -7.378274917602539, -6.503274917602539, -0.003275151364505291]",D
+94,"Which of the following is NOT a way in which the powers of the executive branch are balanced by the legislative branch?
+A. The Senate may use the filibuster to block an executive order.
+B. Congress may impeach and convict a president for ""high crime and misdemeanors.""
+C. The Senate can decline to ratify a treaty.
+D. The Senate can decline to approve a president's nominee for the Supreme Court.
+Answer:","[-1.8347764015197754, -1.9597764015197754, -1.3347764015197754, -0.8347764611244202]",A
+95,"The line-item veto was found unconstitutional because
+A. it gave executive powers to the legislature
+B. it gave legislative powers to the bureaucracy
+C. it gave legislative powers to the president
+D. it delegated too many powers to the states
+Answer:","[-3.35205340385437, -3.22705340385437, -0.10205351561307907, -3.85205340385437]",C
+96,"Why do political scientists identify the presidential elections of Franklin Roosevelt in 1932 and Richard Nixon in 1968 as well as the midterm election of 1994 as ""critical elections""?
+A. The issues at stake in those elections were more important than in most elections.
+B. Those elections saw major shifts in party alignment that would last for decades.
+C. Minority voters played a key role in deciding the winners of those elections.
+D. Those elections took place during wartime.
+Answer:","[-5.509443759918213, -0.009443612769246101, -5.634443759918213, -6.884443759918213]",B
+97,"House members are more concerned about their committee assignments than are senators because
+A. House members may serve on only one committee at a time
+B. Senate committees have relatively little power to alter legislation
+C. bills in the Senate must pass through all committees before reaching the floor
+D. the rules make it extremely difficult for representatives to influence legislation on the House floor
+Answer:","[-0.2226894050836563, -2.722689390182495, -2.847689390182495, -2.597689390182495]",D
+98,"Which of the following statements about voting populations is most accurate?
+A. Individuals are less likely to vote in a closely contested race.
+B. Voters are more likely to vote at age 18 than they are at age 65.
+C. An individual with a graduate degree is more likely to vote than an individual who has only a high school diploma.
+D. Affluent individuals are less likely to vote than impoverished individuals.
+Answer:","[-2.202130079269409, -2.077130079269409, -0.3271300494670868, -3.202130079269409]",C
+99,"The primary goal of the Gramm-Rudman Acts of 1985 and 1987 was to
+A. strengthen the military
+B. increase funding for social programs
+C. reduce the federal deficit
+D. limit the president's ability to conduct foreign policy
+Answer:","[-8.126849174499512, -7.8768486976623535, -0.0018488947534933686, -7.3768486976623535]",C
+100,"Which of the following best describes the practice of ""ticket splitting""?
+A. A presidential nominee selects a running mate who can appeal to voter groups whose support of the nominee is weak.
+B. A voter chooses the presidential nominee of one major party, but chooses congressional nominees of the other major party.
+C. A mayor orders the local police force to hand out fewer parking violations in the weeks leading up to the general election.
+D. A delegate to a national party convention supports the front-runner but remains uncommitted on the party platform.
+Answer:","[-0.3197520673274994, -1.4447520971298218, -4.694752216339111, -3.5697519779205322]",B
+101,"Which of the following is the most direct result of an electoral system with single-member districts?
+A. Proliferation of many small parties
+B. A balance of power that favors the president over Congress
+C. A persistent third-party presence
+D. Development of a two-party system
+Answer:","[-3.4716434478759766, -3.7216434478759766, -3.3466434478759766, -0.09664347767829895]",D
+102,"The Voting Rights Act of 1965
+A. granted women the right to vote
+B. banned race-based discrimination
+C. granted African-Americans the right to vote
+D. suspended the use of literacy tests at voting centers
+Answer:","[-5.806354522705078, -1.5563544034957886, -0.3063543736934662, -3.056354284286499]",D
+103,"In the House of Representatives, the Rules Committee
+A. determines both the rules of the House and conditions for legislative process
+B. plays a pivotal role in the management of the Library of Congress
+C. has jurisdiction over fisheries and wildlife
+D. determines what behavior is deemed ethical in the House
+Answer:","[-0.008771106600761414, -5.258770942687988, -6.383770942687988, -6.758770942687988]",A
+104,"When an appeal is made to the Supreme Court, the court usually
+A. refuses to hear the appeal
+B. declares a mistrial
+C. orders the lower court to retry the case
+D. rules in favor of the defendant
+Answer:","[-0.30886709690093994, -3.1838669776916504, -1.68386709690094, -3.3088669776916504]",A
+105,"Under which of the following circumstances does a president usually experience a reduction in political power? I. The president is in the final two years of his or her second term II. The number and severity of international crises is increasing III. Different parties control Congress and the White House IV. The economy is strong and the president's approval ratings are high
+A. I only
+B. I and II only
+C. I and III only
+D. II and III only
+Answer:","[-2.149848222732544, -1.024848222732544, -1.649848222732544, -1.149848222732544]",C
+106,"Which of the following is LEAST likely to explain low voter turnout for an election?
+A. The preclearance provision of the Voting Rights Act
+B. Low levels of political efficacy among registered voters
+C. Regulations that require voters to show identification
+D. The frequency with which state and local elections occur
+Answer:","[-1.5655430555343628, -2.0655431747436523, -1.3155430555343628, -0.9405430555343628]",A
+107,"Members of Congress are allowed to mail letters to their constituents at the government's expense because of
+A. gerrymandering
+B. pork-barrel legislation
+C. the Sixteenth Amendment
+D. the franking privilege
+Answer:","[-7.157461643218994, -7.157461643218994, -3.532461643218994, -0.03246175870299339]",D
+108,"The idea that the Bill of Rights applies to both federal and state governments by means of the Fourteenth Amendment is called
+A. mandamus
+B. habeas corpus
+C. strict constructionism
+D. the doctrine of incorporation
+Answer:","[-8.752626419067383, -8.252626419067383, -6.502626419067383, -0.0026261862367391586]",D
+109,"If no presidential candidate receives a majority of the electoral college vote, then who becomes the president?
+A. The candidate who wins the popular national vote
+B. The incumbent vice president of the United States
+C. Whomever is selected by the United States Supreme Court
+D. The candidate who wins the majority of votes in the House
+Answer:","[-3.2342278957366943, -0.10922779142856598, -2.9842278957366943, -4.609227657318115]",D
+110,"Unlike in a closed primary election, in an open primary election
+A. voters select the winner by caucus instead of by individual ballots
+B. the election results are not binding
+C. any registered voter may participate, regardless of party affiliation
+D. voters may register to vote on the day of the election
+Answer:","[-6.885589122772217, -5.510589122772217, -0.01058900821954012, -5.385589122772217]",C
+111,"Every ten years, the majority of state legislatures are responsible for
+A. redrawing congressional district boundaries
+B. electing a new state governor
+C. evaluating the physical accessibility of polling venues
+D. deciding where to construct new elementary schools
+Answer:","[-0.013270742259919643, -4.638270854949951, -6.263270854949951, -7.138270854949951]",A
+112,"Which of the following best describes the fate of most popular third-party movements?
+A. They displace one of the two major parties and become major parties themselves.
+B. They are ultimately abandoned by the public because their politics are perceived as too radical.
+C. Their supporters become frustrated and withdraw from the political process.
+D. They disintegrate when one or both of the major parties adopt the third party's goals.
+Answer:","[-2.9504573345184326, -2.0754573345184326, -2.3254573345184326, -0.325457364320755]",D
+113,"The spoils system of awarding civil service jobs was replaced by the merit system as a result of the
+A. Truman Doctrine
+B. Fair Labor Standards Act of 1961
+C. National Industrial Recovery Act
+D. Pendleton Act of 1883
+Answer:","[-6.885513782501221, -6.635513782501221, -5.010513782501221, -0.010513869114220142]",D
+114,"The term ""iron triangle"" refers to the interrelationship of the
+A. president, Congress, and the Supreme Court
+B. electorate, Congress, and political action committees
+C. local, state, and federal governments
+D. federal bureaucracy, congressional committees, and lobbyists
+Answer:","[-6.254527568817139, -6.754527568817139, -7.129527568817139, -0.004527674522250891]",D
+115,"The No Child Left Behind Act, which established educational standards that states must meet to receive federal educational funding, is an example of which of the following?
+A. A federal mandate
+B. A constitutional amendment
+C. Affirmative action
+D. Tort reform
+Answer:","[-0.005547367036342621, -5.505547523498535, -7.755547523498535, -8.005547523498535]",A
+116,"An inherent power of the president is the power to
+A. appoint a nominee for the U.S. Supreme Court
+B. negotiate a treaty with another country
+C. declare a state of emergency following a natural disaster
+D. veto a bill passed by the U.S. Congress
+Answer:","[-1.051790475845337, -2.051790475845337, -1.176790475845337, -1.551790475845337]",C
+117,"The Supreme Court has used the Fourteenth Amendment to apply portions of the Bill of Rights to state law by citing the amendment's
+A. prohibition on unreasonable search and seizures
+B. due process clause
+C. guarantee of privacy rights
+D. abolition of slavery
+Answer:","[-3.351480484008789, -0.10148058086633682, -3.976480484008789, -3.226480484008789]",B
+118,"Political efficacy refers to the idea that
+A. political parties can provide a check to the political influence wielded by corporations
+B. individuals believe that they can influence the government through participation in the democratic process
+C. the system of checks and balances ensures that the government is both efficient and productive
+D. politicians have a duty to inform their constituents about the democratic process
+Answer:","[-8.876357078552246, -0.0013566347770392895, -7.501356601715088, -8.001357078552246]",B
+119,"Which of the following presidential powers is shared with the Senate?
+A. Deploying troops
+B. Drafting appropriations bills
+C. Negotiating treaties
+D. Forcing Congress into session
+Answer:","[-1.5818206071853638, -1.3318206071853638, -1.3318206071853638, -1.3318206071853638]",C
+120,"Which of the following is a significant difference between the Senate and the House of Representatives?
+A. Only the House has the power to issue subpoenas.
+B. Only the Senate may introduce revenue bills.
+C. States are equally represented in the House, while representation in the Senate is proportional to population.
+D. The Senate allows unlimited debate, while the House does not.
+Answer:","[-6.88468074798584, -5.25968074798584, -0.009680942632257938, -6.13468074798584]",D
+121,"A member of the president's cabinet is said to have ""gone native"" when that cabinet member
+A. resigns to take a position as a consultant to lobbying groups
+B. cedes control of his or her department to lifelong bureaucrats within the department
+C. places his or her department's priorities above the president's
+D. accepts bribes or expensive favors from businesses regulated by his or her department
+Answer:","[-2.050738573074341, -1.1757385730743408, -0.9257385730743408, -1.8007385730743408]",C
+122,"All of the following are ways in which lobbyists attempt to persuade legislators EXCEPT
+A. distributing propaganda to media
+B. endorsing candidates for office
+C. socializing with government officials
+D. acquiring corporate campaign donations for candidates
+Answer:","[-2.074092388153076, -0.9490922689437866, -1.1990922689437866, -1.6990922689437866]",D
+123,"All of the following are consequences of low voter turnout in the United States EXCEPT
+A. a perception of the government as illegitimate
+B. a lack of true democracy
+C. a lack of minority representation
+D. an imposition of a fine on non-voters
+Answer:","[-3.1479523181915283, -2.8979523181915283, -3.3979523181915283, -0.14795227348804474]",D
+124,"Which of the following statements is true regarding delegates to presidential nomination conventions?
+A. Delegates are generally more likely to register as third party voters at some point.
+B. The majority of the general population is more educated than the delegates.
+C. Delegates typically have little interest in politics.
+D. Typically, the general population is less ideological than the delegates.
+Answer:","[-1.4356410503387451, -2.435641050338745, -3.685641050338745, -0.43564102053642273]",D
+125,"All of the following are specifically mentioned in the Constitution EXCEPT
+A. judicial review
+B. the national census
+C. rules of impeachment
+D. the State of the Union address
+Answer:","[-3.283559560775757, -1.5335595607757568, -2.533559560775757, -0.40855953097343445]",A
+126,"Which of the following is true of the Supreme Court?
+A. Every case appealed to the Supreme Court is ruled upon by the court.
+B. The court helps set the public agenda by deciding which appeals to hear.
+C. The court hears all cases when two or more justices agree that the case has merit.
+D. In deciding cases, the chief justice's vote counts as two votes.
+Answer:","[-1.5134583711624146, -1.0134583711624146, -1.5134583711624146, -1.6384583711624146]",B
+127,"While best known for protecting freedom of speech and religion, the First Amendment also protects Americans' right to
+A. due process of the law in any criminal case
+B. retain personal property unless justly compensated by the government
+C. not be subjected to excessive fines or unusual punishment
+D. petition the government for a redress of grievances
+Answer:","[-2.7974212169647217, -2.5474212169647217, -1.2974212169647217, -0.5474212765693665]",D
+128,"The Voting Rights Act of 1965 has had which of the following effects?
+A. States have been prohibited from establishing voter identification requirements.
+B. Voters must now pass literacy tests before voting.
+C. Voting participation for racial minority voters has increased.
+D. The voting age was lowered from 21 to 18.
+Answer:","[-4.515624046325684, -6.640624046325684, -0.01562401931732893, -6.265624046325684]",C
+129,"Considered as a single group, the Small Business Administration, the Small Business committees in the House and Senate, and small business advocacy groups are an example of
+A. an iron triangle
+B. a conference committee
+C. a regulatory agency
+D. dual federalism
+Answer:","[-0.07388173788785934, -3.5738816261291504, -4.07388162612915, -3.6988816261291504]",A
+130,"A writ of certiorari from the Supreme Court indicates that the Court
+A. will review a lower court decision
+B. has rendered a decision on a case
+C. has decided not to hear an appeal
+D. will recess until the end of the calendar year
+Answer:","[-0.01366498600691557, -5.638665199279785, -4.763665199279785, -7.388665199279785]",A
+131,"Which of the following does NOT appear in the Constitution?
+A. The electoral college
+B. Political parties
+C. Separation of powers
+D. The term length for members of Congress
+Answer:","[-4.4072771072387695, -0.5322773456573486, -3.1572773456573486, -1.0322773456573486]",B
+132,"Which of the following constitutional principles might be violated if the Environmental Protection Agency issued, enforced, and adjudicated all disputes regarding a new regulation?
+A. Vertical federalism
+B. Due process of law
+C. Comity
+D. Separation of powers
+Answer:","[-2.458158016204834, -1.708158016204834, -2.333158016204834, -0.45815804600715637]",D
+133,"Which of the following correctly states the relationship between the federal and state judiciaries?
+A. Federal courts are higher courts than state courts and may overturn state decisions on any grounds.
+B. The two are entirely autonomous, and neither ever hears cases that originate in the other.
+C. The two are generally autonomous, although federal courts may rule on the constitutionality of state court decisions.
+D. State courts are trial courts; federal courts are appeals courts.
+Answer:","[-3.3434958457946777, -4.093495845794678, -0.09349581599235535, -3.3434958457946777]",C
+134,"An example of a categorical grant would be
+A. money loaned by the federal government to cities to fund school maintenance
+B. money given by the federal government to states without conditions
+C. money loaned by the federal government to a private company to prevent it from failing
+D. money given by the federal government to states to fund Head Start early education programs
+Answer:","[-4.233705520629883, -0.6087055206298828, -4.108705520629883, -0.8587055206298828]",D
+135,"When the Supreme Court decides to take a case on appeal it
+A. issues a writ of habeas corpus
+B. issues a writ of certiorari
+C. issues amicus curiae briefs
+D. engages in judicial review
+Answer:","[-8.295361518859863, -0.045361921191215515, -4.5453619956970215, -3.4203619956970215]",B
+136,"Which of the following is true of federal judges?
+A. They serve four-year terms that coincide with the presidential term.
+B. They are appointed for life and can only be removed by impeachment.
+C. They are elected by Congress and serve ten-year terms.
+D. They are appointed for life and cannot be removed from office.
+Answer:","[-1.6186953783035278, -1.8686953783035278, -3.3686952590942383, -0.49369537830352783]",B
+137,"Congress has attempted to protect independent regulatory agencies from political influence by requiring that each agency
+A. be led by a group of commissioners representing both major political parties
+B. plan policy cooperatively with the appropriate congressional committees
+C. reapply for funding at the end of each fiscal year
+D. submit all planned policy changes to the president for approval
+Answer:","[-0.771735668182373, -1.146735668182373, -1.646735668182373, -3.646735668182373]",A
+138,"Which of the following is true of congressional redistricting?
+A. The responsibility for redrawing congressional districts belongs to congressional committees.
+B. It is a noncontroversial process because it has few political ramifications.
+C. It occurs every 10 years to reflect changes in population according to the census.
+D. The Supreme Court has ruled that legislators may not consider racial demographics when redrawing districts.
+Answer:","[-5.168081283569336, -6.043081283569336, -0.043081097304821014, -3.418081045150757]",C
+139,"Which of the following most accurately describes The Federalist Papers?
+A. The Federalist party platform during the presidency of John Adams, the first Federalist president
+B. A popular anti-British booklet of the pre-Revolutionary era
+C. A collection of essays arguing the merits of the Constitution
+D. A series of congressional acts defining the relationship between the federal and state governments
+Answer:","[-6.508861064910889, -5.133861064910889, -0.008861028589308262, -7.258861064910889]",C
+140,"Which of the following is true of court cases in which one private party is suing another?
+A. They are tried in civil court.
+B. The federal court system has exclusive jurisdiction over them.
+C. They are tried in criminal court.
+D. The state court system has exclusive jurisdiction over them.
+Answer:","[-0.0569196417927742, -3.931919574737549, -4.181919574737549, -3.931919574737549]",A
+141,"Which of the following statements about political action committees (PACs) is most accurate?
+A. They may only campaign for issues, not for individual candidates
+B. Their activities are not regulated by the Federal Election Commission (FEC)
+C. Their activities are limited to national presidential elections
+D. They raise money to influence federal, state, and local elections
+Answer:","[-5.385081768035889, -6.510081768035889, -5.885081768035889, -0.010081561282277107]",D
+142,"The line-item veto was ruled unconstitutional because it
+A. violated the legislative process by which bills become laws
+B. allowed Congress to eliminate sections of legislation without a two-thirds majority
+C. gave states the ability to override federal legislation
+D. empowered Congress to nullify executive actions
+Answer:","[-0.21405592560768127, -1.7140558958053589, -5.214056015014648, -5.089056015014648]",A
+143,"In which of the following cases did the Supreme Court decision establish the ""separate but equal"" doctrine of state-sponsored racial segregation?
+A. Plessy v. Ferguson
+B. McCulloch v. Maryland
+C. Gibbons v. Ogden
+D. Brown v. Board of Education
+Answer:","[-0.0034925672225654125, -7.12849235534668, -7.37849235534668, -6.50349235534668]",A
+144,"Which of the following categories of spending are paid without an appropriations bill?
+A. Department of Education special acts and authorizations
+B. Justice department budgets
+C. Federal budget entitlements
+D. Department of Defense funding
+Answer:","[-2.2962710857391357, -4.921271324157715, -0.1712711602449417, -3.0462710857391357]",C
+145,"The Reorganization Plan 1 of 1939 and Executive Order 8248 allow the president to select the staff for the
+A. Peace Corps
+B. White House Office
+C. Senate Committee on Appropriations
+D. Cabinet
+Answer:","[-3.559812068939209, -1.559812068939209, -3.684812068939209, -0.3098120093345642]",B
+146,"Failed felony prosecutions at the state level are sometimes retried at the federal level
+A. on appeal by state prosecutors
+B. under the ""double jeopardy"" provision of the Constitution
+C. because new evidence has voided the state-level verdict
+D. as civil liberties violations
+Answer:","[-1.7309153079986572, -0.8559153079986572, -0.9809153079986572, -3.8559153079986572]",D
+147,"Compared with political parties in countries such as England and Israel, both of which have multiparty systems, American political parties are
+A. less interested in influencing the outcome of elections
+B. less clearly identified with consistent political ideologies
+C. less effective at raising money from political supporters
+D. better able to reflect the goals of their entire constituencies
+Answer:","[-2.902833938598633, -0.4028339684009552, -3.527833938598633, -1.4028339385986328]",B
+148,"All of the following are true under the system of checks and balances EXCEPT
+A. the president's nominees must be approved by the Senate before taking office
+B. two-thirds of the Senate must approve presidentially negotiated treaties
+C. the president can override a congressional veto and pass laws
+D. Congress can override a presidential veto
+Answer:","[-1.9952068328857422, -2.745206832885742, -0.37020689249038696, -2.245206832885742]",C
+149,"The Supreme Court case Regents of University of California v. Bakke concerned which of the following issues?
+A. The rights of students to protest on a publicly funded campus
+B. In-class prayer at a publicly funded school
+C. The rights of students to carry concealed weapons on campus
+D. The use of racial quotas in public university admissions
+Answer:","[-7.005736351013184, -5.755736351013184, -7.005736351013184, -0.005736317951232195]",D
+150,"Why has network news coverage become less diverse in recent years?
+A. Decreasing liberal bias in the news media
+B. Increasing visibility for individual candidates on TV
+C. Increasing concentration of ownership in the news media
+D. Decreasing cost of political ads on TV
+Answer:","[-8.129422187805176, -6.254422664642334, -0.004422645550221205, -6.879422664642334]",C
+151,"Politicians and political reporters are natural adversaries; the adversarial nature of their relationship, however, is tempered by the fact that
+A. younger politicians who are more comfortable with the media are gradually displacing older politicians
+B. government regulations on interaction between the two groups are very strict
+C. each group is dependent on the other to perform its job effectively
+D. very few media outlets will cover a story that is embarrassing to a political leader
+Answer:","[-4.895327091217041, -5.270327091217041, -0.020326992496848106, -5.020327091217041]",C
+152,"Both the War Powers Act of 1974 and the Budget and Impoundment Control Act of 1974 represent efforts by Congress to limit the powers of the
+A. Joint Chiefs of Staff
+B. House Ways and Means Committee
+C. Central Intelligence Agency
+D. president
+Answer:","[-4.642920970916748, -6.892920970916748, -5.767920970916748, -0.01792083866894245]",D
+153,"Under the Articles of Confederation, the national government had the power to
+A. negotiate treaties
+B. collect taxes
+C. establish a federal judiciary
+D. enforce its laws
+Answer:","[-1.1513628959655762, -0.6513628363609314, -2.901362895965576, -2.276362895965576]",A
+154,"According to Brown v. Board of Education (1954), which of the following amendments was violated by the ""separate but equal"" doctrine that had been established in Plessy v. Ferguson (1896)?
+A. First Amendment
+B. Sixth Amendment
+C. Ninth Amendment
+D. Fourteenth Amendment
+Answer:","[-6.031683444976807, -5.656683444976807, -3.7816834449768066, -0.03168341889977455]",D
+155,"The Framers of the Constitution sought to insulate the Senate from public opinion by
+A. restricting Senate membership to those who previously served in the House of Representatives
+B. delegating the responsibility for electing senators to the state legislatures
+C. requiring all spending bills to originate in the House of Representatives
+D. empowering the Senate to provide advice and consent to the executive branch
+Answer:","[-0.985417366027832, -0.735417366027832, -3.235417366027832, -2.235417366027832]",B
+156,"All of the following statements about Congress are true EXCEPT:
+A. Only Congress can pass laws.
+B. A proposed amendment must be approved by two-thirds of the delegates in both houses of Congress.
+C. Congress can override a presidential veto if two-thirds of the House and Senate agree to do so.
+D. Congressional power over the bureaucracy is less than that of the president.
+Answer:","[-3.142958879470825, -3.267958879470825, -3.017958879470825, -0.142958864569664]",D
+157,"The majority of Supreme Court justices
+A. are appointed by presidents of the same political party
+B. have no prior judicial experience
+C. switch party affiliation during their term
+D. stay on the court for only a decade
+Answer:","[-0.42467984557151794, -3.049679756164551, -1.4246798753738403, -2.924679756164551]",A
+158,"Which of the following most accurately states the impact of the Civil Rights Act of 1964 on school desegregation in the South?
+A. Because it included no enforcement provisions, the Civil Rights Act of 1964 had no appreciable effect on school desegregation.
+B. By overturning the ""separate but equal"" principle, the Civil Rights Act of 1964 ended segregation in public schools.
+C. The Civil Rights Act of 1964 hastened school desegregation by cutting off federal funds to discriminatory school systems.
+D. The Civil Rights Act of 1964 sent federal troops to every segregated public school in the South to force school desegregation.
+Answer:","[-2.312419891357422, -1.3124198913574219, -0.5624199509620667, -2.812419891357422]",C
+159,"A presidential plurality victory occurs when
+A. the winning candidate receives less than 50 percent of the popular vote
+B. candidates receive an equal number of electoral votes and the popular vote determines the winner
+C. the Senate declares the formal winner
+D. the winning candidate receives more than 50% of the popular vote
+Answer:","[-0.7150015830993652, -2.8400015830993652, -3.9650015830993652, -0.8400015830993652]",A
+160,"Which of the following statements best characterizes cooperative federalism?
+A. The executive and legislative branches working on legislation together
+B. The federal government granting power over a policy area to the states
+C. Governments working with businesses to address an issue
+D. State and federal governments working on the same issue
+Answer:","[-5.100250720977783, -0.6002506613731384, -4.100250720977783, -0.8502506613731384]",D
+161,"In Gideon v. Wainwright, the Supreme Court ruled that criminal defendants in state cases have the right
+A. to representation by an attorney
+B. not to incriminate themselves
+C. to a speedy trial
+D. not to be punished excessively
+Answer:","[-0.009433221071958542, -5.009433269500732, -7.384433269500732, -6.634433269500732]",A
+162,"Which of the following is not a special position held by a member of Congress?
+A. President pro tempore
+B. Speaker of the House
+C. Congressional Management Foundation Chair
+D. Minority Whip
+Answer:","[-3.762924909591675, -3.762924909591675, -0.137924924492836, -2.512924909591675]",C
+163,"All of the following statements concerning the likelihood that a person will vote are true EXCEPT:
+A. When there is a strong front-runner in a state, people in that state are less likely to vote.
+B. White-collar workers are more likely to vote than are blue-collar workers, with the exception of blue-collar workers who belong to unions.
+C. Voters who are registered as independent are less likely to vote than those who are registered Democrats or Republicans.
+D. There is no difference in the likelihood of voting among those with undergraduate degrees and those with postgraduate degrees.
+Answer:","[-0.6196988821029663, -2.369699001312256, -2.244699001312256, -1.3696988821029663]",D
+164,"Which of the following statements about the House of Representatives is true?
+A. All revenue bills must originate in the Senate before moving to the House.
+B. Representation in the House is allocated equally among the states, while representation in the Senate is allocated proportional to population.
+C. The Speaker of the House wields less power than the president pro tempore of the Senate.
+D. The House has a Committee on Ways and Means, while the Senate does not.
+Answer:","[-4.425809860229492, -0.1758100986480713, -2.5508100986480713, -2.6758100986480713]",D
+165,"Which of the following best describes the Supreme Court's doctrine of incorporation?
+A. Although the Constitution empowers the federal government to regulate international trade, states may establish boycotts of goods imported from countries that use child labor.
+B. While the Congress creates laws, and the executive branch enacts and enforces those laws, only the Supreme Court may decide which laws and executive actions are unconstitutional.
+C. The Fifth Amendment guarantees that an individual may not be deprived of life, liberty, or property without due process, and this protection provides a legal justification for those who do not wish to serve on a jury.
+D. The Bill of Rights articulates certain rights in order to protect individuals from the federal government, and the Fourteenth Amendment extends most of those rights to protect individuals from the state governments as well.
+Answer:","[-4.079781532287598, -3.8297815322875977, -3.3297815322875977, -0.07978158444166183]",D
+166,"People who join a political party other than the one to which their parents belong most often do so because of
+A. peer pressure
+B. economic issues
+C. religious beliefs
+D. pressure from their employers
+Answer:","[-0.2537512481212616, -2.003751277923584, -2.753751277923584, -3.753751277923584]",B
+167,"The right of American citizens to petition the government for a redress of grievances is protected under the
+A. First Amendment
+B. Second Amendment
+C. Third Amendment
+D. Eighth Amendment
+Answer:","[-0.025843778625130653, -6.025843620300293, -4.650843620300293, -4.400843620300293]",A
+168,"In the majority of cases, federal programs are implemented by
+A. private businesses working as subcontractors to the government
+B. state and local governments, by means of federal funding
+C. Congress, through the local offices of its elected representatives
+D. the federal courts, by means of criminal prosecutions
+Answer:","[-1.0268605947494507, -0.6518605947494507, -2.1518607139587402, -5.65186071395874]",B
+169,"How many votes in the Senate must a presidential nominee to the Supreme Court receive in order to be confirmed?
+A. Forty percent
+B. Fifty-one percent
+C. Fifty-five percent
+D. Sixty percent
+Answer:","[-4.033142566680908, -1.4081424474716187, -0.6581424474716187, -1.5331424474716187]",B
+170,"Appointments to which of the following positions must be confirmed by the Senate before taking effect? I. Director of Homeland Security II. Secretary of the Treasury III. National Security Advisor IV. U.S. Ambassador to the United Nations
+A. II only
+B. I and III only
+C. II and IV only
+D. I, II, and IV only
+Answer:","[-1.4811642169952393, -1.7311642169952393, -2.3561642169952393, -0.7311641573905945]",D
+171,"Which of the following best describes a block grant?
+A. Money provided to individuals to fund research projects
+B. Funds with few restrictions that are provided to state or local governments for general purpose use
+C. Funds distributed among states according to a set formula
+D. Money that can only be used for a specific purpose
+Answer:","[-6.942026615142822, -0.06702668964862823, -3.8170266151428223, -3.1920266151428223]",B
+172,"A member of the House of Representatives wishing to influence tax policy would most likely try to serve on which of the following committees?
+A. Commerce
+B. Ways and Means
+C. Education and the Workforce
+D. Resources
+Answer:","[-6.629110336303711, -0.004110103473067284, -6.754110336303711, -6.754110336303711]",B
+173,"Which of the following is an example of devolution?
+A. Allowing states to decide how to meet federally mandated greenhouse gas emissions targets
+B. A ""race to the bottom"" in which states compete with one another to have the fewest environmental regulations
+C. A state that legalizes marijuana possession in conflict with federal law
+D. A state being prevented from implementing a fuel efficiency standard that is more stringent than that set by the federal government
+Answer:","[-0.46150046586990356, -2.711500406265259, -2.336500406265259, -1.5865004062652588]",A
+174,"Which committee in the House of Representatives determines the procedure by which bills are debated and amended?
+A. Ways and Means
+B. Judiciary
+C. Ethics
+D. Rules
+Answer:","[-5.508865833282471, -6.383865833282471, -6.258865833282471, -0.00886563677340746]",D
+175,"The government promotes preferential treatment for members of groups that have historically suffered from discrimination by means of
+A. the New Federalism
+B. affirmative action programs
+C. Social Security benefits
+D. bills of attainder
+Answer:","[-5.511663436889648, -0.011663578450679779, -6.636663436889648, -5.136663436889648]",B
+176,"The rules governing the electoral college make it especially important for presidential candidates to
+A. win as many states as possible, regardless of the size of the states
+B. spend most of their time campaigning in the South
+C. campaign most aggressively among those who will be chosen as electors
+D. concentrate their campaign efforts on ""battleground"" states
+Answer:","[-2.9411849975585938, -4.816184997558594, -0.3161848783493042, -1.5661848783493042]",D
+177,"Which of the following CANNOT limit the influence of the federal courts?
+A. A constitutional amendment to the contrary of a court decision
+B. The impeachment of a federal judge
+C. A governor's failure to enforce a court decision
+D. A national election recalling an unpopular judge
+Answer:","[-0.9386605024337769, -1.6886605024337769, -1.6886605024337769, -1.4386605024337769]",D
+178,"All of the following are constitutionally mandated presidential powers EXCEPT the power to
+A. negotiate treaties
+B. veto legislation
+C. grant reprieves and pardons
+D. declare war
+Answer:","[-2.159601926803589, -0.7846019864082336, -1.9096019268035889, -1.2846019268035889]",D
+179,"The Constitution, as originally ratified, addressed all of the following weaknesses of the Articles of Confederation EXCEPT the
+A. lack of a chief executive office
+B. national government's inability to levy taxes effectively
+C. absence of a central authority to regulate interstate trade
+D. omission of a universal suffrage clause
+Answer:","[-1.330493688583374, -1.830493688583374, -2.580493688583374, -0.705493688583374]",D
+180,"Among the executive branch's checks on the legislative branch is the president's power to
+A. call special sessions of Congress
+B. introduce bills to the floor of Congress
+C. address Congress during its debate on bills
+D. vote on acts of Congress
+Answer:","[-0.429759681224823, -3.8047597408294678, -1.3047597408294678, -2.9297597408294678]",A
+181,"Which of the following accurately describes individual entitlements?
+A. Congress provides funds to the states, and the states decide how best to spend the money.
+B. Congress is allowed to fund these programs only when the federal government has a budget surplus.
+C. Congress must pay benefits to anyone who qualifies to receive them.
+D. Congress grants money to states, provided that certain criteria are met.
+Answer:","[-2.8484385013580322, -3.0984385013580322, -0.22343848645687103, -2.3484385013580322]",C
+182,"Which of the following is true of most third parties in U.S. history?
+A. They arose and succeeded during times of prosperity.
+B. They were created to protest wars.
+C. At some point they won a majority of seats in Congress.
+D. They flourished during periods of widespread dissatisfaction.
+Answer:","[-3.710090398788452, -2.960090398788452, -2.210090398788452, -0.21009038388729095]",D
+183,"The principles of freedom-""we hold these truths to be self-evident, that all men are created equal""- stated in the Declaration of Independence were influenced by the beliefs of political philosopher
+A. Thomas Hobbes
+B. Niccolo Macchiavelli
+C. Jonathan Edwards
+D. John Locke
+Answer:","[-6.508991241455078, -6.383991241455078, -5.508991241455078, -0.008991465903818607]",D
+184,"Divided government frequently results in
+A. reapportionment of voting districts
+B. amendments to the Constitution
+C. conflict between states and the federal government
+D. delays in the confirmation of those nominated to be ambassadors
+Answer:","[-2.882113218307495, -2.757113218307495, -0.38211318850517273, -1.6321132183074951]",D
+185,"Which of the following is true of Congress's power of oversight?
+A. Congressional oversight activities most often take place at the committee and subcommittee levels.
+B. State challenges to congressional oversight have severely weakened Congress's oversight powers.
+C. Congressional oversight is primarily directed at the judicial branch.
+D. Constituent input does not influence congressional oversight.
+Answer:","[-0.006756673566997051, -5.756756782531738, -6.631756782531738, -6.506756782531738]",A
+186,"Which of the following is the most accurate statement about writs of certiorari?
+A. Fewer than 5% of petitions for writs of certiorari are granted by the Supreme Court.
+B. The Supreme Court grants writs of certiorari only when there is a ""circuit split.""
+C. The lower court's ruling is overturned if the Supreme Court denies a writ of certiorari.
+D. Only the solicitor general may petition for a writ of certiorari.
+Answer:","[-0.6060241460800171, -2.1060242652893066, -1.356024146080017, -2.6060242652893066]",A
+187,"Federal election laws require that, in
+A. an area that has a substantial community of non-English speakers, voters be provided with ballots in their native language
+B. an electoral district that has historically low voter turnout, polling places be open for longer than the typical work day
+C. a state with a budget deficit, a tax be collected from each voter to pay for the cost of the election
+D. a region with racial diversity, congressional district lines be drawn to guarantee that at least one elected congressperson be of a racial minority
+Answer:","[-0.04382038488984108, -3.668820381164551, -5.418820381164551, -4.418820381164551]",A
+188,"The absence of a political party solely dedicated to labor and working class issues in the United States
+A. proves U.S. politicians are not concerned about serving working-class constituencies
+B. is the result of government restrictions placed on the political activities of labor unions
+C. reflects the difficulty of unifying a party around a single issue in a ""winner-take-all"" format
+D. demonstrates that, in the United States, most political issues regarding workers have been decided in the workers' favor
+Answer:","[-3.806039810180664, -2.181039810180664, -0.18103986978530884, -3.556039810180664]",C
+189,"The Civil Rights Act of 1964 was passed to reinforce the
+A. presidential veto
+B. system of checks and balances
+C. states' power to challenge federal regulation
+D. Fourteenth Amendment
+Answer:","[-5.913588523864746, -3.788588523864746, -4.538588523864746, -0.03858855366706848]",D
+190,"Which of the following is NOT part of the ""iron triangles"" that influence public policy-making?
+A. House committees
+B. Senate committees
+C. The courts
+D. Bureaucratic agencies
+Answer:","[-4.940872669219971, -4.690872669219971, -0.06587286293506622, -3.06587290763855]",C
+191,"The attorney general is the head of which of the following entities?
+A. The Senate Judiciary Committee
+B. The Department of Justice
+C. The Department of State
+D. The Judge Advocate General's Corps
+Answer:","[-6.011805534362793, -0.011805431917309761, -6.261805534362793, -5.011805534362793]",B
+192,"The Supreme Court's decision in Miranda v. Arizona was based mainly on the
+A. Constitutional prohibition of ex post facto laws
+B. incorporation of the Fifth Amendment through the due process clause of the Fourteenth Amendment
+C. Eighth Amendment restriction against cruel and unusual punishment
+D. abolition of slavery by the Thirteenth Amendment
+Answer:","[-4.562732696533203, -0.06273271143436432, -3.187732696533203, -4.812732696533203]",B

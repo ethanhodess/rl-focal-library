@@ -1,0 +1,1063 @@
+idx,question,prediction,label
+0,"Which one of the following is the most appropriate definition of a 99% confidence interval?
+A. 99% of the time in repeated samples, the interval would contain the true value of the parameter
+B. 99% of the time in repeated samples, the interval would contain the estimated value of the parameter
+C. 99% of the time in repeated samples, the null hypothesis will be rejected
+D. 99% of the time in repeated samples, the null hypothesis will not be rejected when it was false
+Answer:","[-1.258147954940796, -1.430022954940796, -1.617522954940796, -1.305022954940796]",A
+1,"What is the main difference between the Dickey Fuller (DF) and Phillips-Perron (PP) approaches to unit root testing?
+A. ADF is a single equation approach to unit root testing while PP is a systems approach
+B. PP tests reverse the DF null and alternative hypotheses so that there is stationarity under the null hypothesis of the PP test
+C. The PP test incorporates an automatic correction for autocorrelated residuals in the test regression
+D. PP tests have good power in small samples whereas DF tests do not.
+Answer:","[-1.640617847442627, -1.484367847442627, -1.359367847442627, -1.171867847442627]",C
+2,"If there were a leverage effect in practice, what would be the shape of the news impact curve for as model that accounted for that leverage?
+A. It would rise more quickly for negative disturbances than for positive ones of the same magnitude
+B. It would be symmetrical about zero
+C. It would rise less quickly for negative disturbances than for positive ones of the same magnitude
+D. It would be zero for all positive disturbances
+Answer:","[-1.0008766651153564, -1.4540016651153564, -1.6102516651153564, -1.6571266651153564]",A
+3,"Which of the following statements is false concerning the linear probability model?
+A. There is nothing in the model to ensure that the estimated probabilities lie between zero and one
+B. Even if the probabilities are truncated at zero and one, there will probably be many observations for which the probability is either exactly zero or exactly one
+C. The error terms will be heteroscedastic and not normally distributed
+D. The model is much harder to estimate than a standard regression model with a continuous dependent variable
+Answer:","[-1.2535014152526855, -1.4878764152526855, -1.4878764152526855, -1.3628764152526855]",D
+4,"Which of the following statements concerning the regression population and sample is FALSE?
+A. The population is the total collection of all items of interest
+B. The population can be infinite
+C. In theory, the sample could be larger than the population
+D. A random sample is one where each individual item from the population is equally likely to be drawn.
+Answer:","[-1.456047534942627, -1.518547534942627, -1.549797534942627, -1.112297534942627]",C
+5,"Which of the following statements is INCORRECT concerning a comparison of the Box-Pierce Q and the Ljung-Box Q* statistics for linear dependence in time series?
+A. Asymptotically, the values of the two test statistics will be equal
+B. The Q test has better small-sample properties than the Q*
+C. The Q test is sometimes over-sized for small samples
+D. As the sample size tends towards infinity, both tests will show a tendency to always reject the null hypothesis of zero autocorrelation coefficients.
+Answer:","[-1.5375694036483765, -1.4906944036483765, -1.2094444036483765, -1.3656944036483765]",B
+6,"A parsimonious model is one that
+A. Includes too many variables
+B. Includes as few variables as possible to explain the data
+C. Is a well-specified model
+D. Is a mis-specified model
+Answer:","[-2.053640365600586, -0.9755153656005859, -1.678640365600586, -1.194265365600586]",A
+7,"Which of the following is NOT a feature of continuously compounded returns (i.e. log-returns)?
+A. They can be interpreted as continuously compounded changes in the prices
+B. They can be added over time to give returns for longer time periods
+C. They can be added across a portfolio of assets to give portfolio returns
+D. They are usually fat-tailed
+Answer:","[-1.3917120695114136, -1.4854620695114136, -1.5323370695114136, -1.2042120695114136]",C
+8,"Which of the following features of financial asset return time-series could be captured using a standard GARCH(1,1) model?
+
+i) Fat tails in the return distribution
+
+
+ii) Leverage effects
+
+
+iii) Volatility clustering
+
+
+iv) Volatility affecting returns
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.4135794639587402, -2.5698294639587402, -0.9604544639587402, -0.8042044639587402]",B
+9,"Consider the estimation of a GARCH-M model. If the data employed were a time-series of daily corporate bond percentage returns, which of the following would you expect the value of the GARCH-in-mean parameter estimate to be?
+A. Less than -1
+B. Between -1 and 0
+C. Between 0 and 1
+D. Bigger than 1
+Answer:","[-1.4021373987197876, -1.6521373987197876, -1.3708873987197876, -1.1990123987197876]",C
+10,"Under which of the following situations would bootstrapping be preferred to pure simulation?
+
+i) If it is desired that the distributional properties of the data in the experiment
+
+are the same as those of some actual data
+
+
+ii) If it is desired that the distributional properties of the data in the experiment
+
+are known exactly
+
+
+iii) If the distributional properties of the actual data are unknown
+
+
+iv) If the sample of actual data available is very small
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iv) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.5744407176971436, -2.5744407176971436, -0.6681907176971436, -1.1056907176971436]",B
+11,"Which of the following may be consequences of one or more of the CLRM assumptions being violated?
+
+i) The coefficient estimates are not optimal
+
+
+ii) The standard error estimates are not optimal
+
+
+iii) The distributions assumed for the test statistics are inappropriate
+
+
+iv) Conclusions regarding the strength of relationships between the dependent
+
+and independent variables may be invalid.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.550292730331421, -2.612792730331421, -0.8159177899360657, -0.9096677899360657]",D
+12,"Which of the following statements is true concerning forecasting in econometrics?
+A. Forecasts can only be made for time-series data
+B. Mis-specified models are certain to produce inaccurate forecasts
+C. Structural forecasts are simpler to produce than those from time series models
+D. In-sample forecasting ability is a poor test of model adequacy
+Answer:","[-1.5110927820205688, -1.7142177820205688, -1.2454677820205688, -1.2142177820205688]",D
+13,"The pacf is necessary for distinguishing between
+A. An AR and an MA model
+B. An AR and an ARMA model
+C. An MA and an ARMA model
+D. Different models from within the ARMA family
+Answer:","[-1.478643774986267, -1.634893774986267, -1.353643774986267, -1.166143774986267]",B
+14,"Negative residual autocorrelation is indicated by which one of the following?
+A. A cyclical pattern in the residuals
+B. An alternating pattern in the residuals
+C. A complete randomness in the residuals
+D. Residuals that are all close to zero
+Answer:","[-1.2239043712615967, -1.2082793712615967, -1.8645293712615967, -1.3957793712615967]",B
+15,"Which of the following statements are true concerning a comparison between ARCH(q) and GARCH(1,1) models?
+
+i) The ARCH(q) model is likely to be the more parsimonious
+
+
+ii) The ARCH(q) model is the more likely to violate non-negativity constraints
+
+
+iii) The ARCH(q) model can allow for an infinite number of previous lags of squared
+
+returns to affect the current conditional variance
+
+
+iv) The GARCH(1,1) model will usually be sufficient to capture all of the dependence
+
+in the conditional variance
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.310265302658081, -2.372765302658081, -0.9352653622627258, -0.8883903622627258]",A
+16,"Which of the following statements are true concerning a triangular or recursive system?
+
+i) The parameters can be validly estimated using separate applications of OLS to
+
+each equation
+
+
+ii) The independent variables may be correlated with the error terms in other
+
+equations
+
+
+iii) An application of 2SLS would lead to unbiased but inefficient parameter estimates
+
+
+iv) The independent variables may be correlated with the error terms in the equations
+
+in which they appear as independent variables
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.4088075160980225, -2.4869325160980225, -0.7838075160980225, -1.0025575160980225]",C
+17,"Which one of the following statements best describes the algebraic representation of the fitted regression line?
+A. \hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t
+B. \hat{y}_t = \hat{\alpha} + \hat{\beta}x_t
+C. \hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + u_t
+D. y_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t
+Answer:","[-1.8139163255691528, -2.1420412063598633, -0.9857913255691528, -1.0795413255691528]",B
+18,"What are the dimensions of $\hat{u}^t \hat{u}?
+A. T x k
+B. T x 1
+C. k x 1
+D. 1 x 1
+Answer:","[-1.218118667602539, -1.514993667602539, -1.624368667602539, -1.311868667602539]",D
+19,"The characteristic roots of the MA process
+
+$y_t = -3u_{t-1} + u_{t-2} + u_t$
+
+are
+A. 1 and 2
+B. 1 and 0.5
+C. 2 and -0.5
+D. 1 and -3
+Answer:","[-1.2241462469100952, -1.5366462469100952, -1.6616462469100952, -1.2241462469100952]",B
+20,"Which of the following is an equivalent expression for saying that the explanatory variable is ""non-stochastic""?
+A. The explanatory variable is partly random
+B. The explanatory variable is fixed in repeated samples
+C. The explanatory variable is correlated with the errors
+D. The explanatory variable always has a value of one
+Answer:","[-1.526930809020996, -1.480055809020996, -1.308180809020996, -1.292555809020996]",B
+21,"Suppose that the Durbin Watson test is applied to a regression containing two explanatory variables plus a constant with 50 data points. The test statistic takes a value of 1.53. What is the appropriate conclusion?
+A. Residuals appear to be positively autocorrelated
+B. Residuals appear to be negatively autocorrelated
+C. Residuals appear not to be autocorrelated
+D. The test result is inconclusive
+Answer:","[-0.905717134475708, -1.530717134475708, -1.483842134475708, -1.905717134475708]",D
+22,"If OLS is used in the presence of autocorrelation, which of the following will be likely consequences?
+
+i) Coefficient estimates may be misleading
+
+
+ii) Hypothesis tests could reach the wrong conclusions
+
+
+iii) Forecasts made from the model could be biased
+
+
+iv) Standard errors may inappropriate
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.4880411624908447, -2.6130411624908447, -0.7380411028862, -1.0192911624908447]",A
+23,"What will be the properties of the OLS estimator in the presence of multicollinearity?
+A. It will be consistent, unbiased and efficient
+B. It will be consistent and unbiased but not efficient
+C. It will be consistent but not unbiased
+D. It will not be consistent
+Answer:","[-1.0474741458892822, -1.6099741458892822, -1.5474741458892822, -1.4693491458892822]",A
+24,"Which one of the following would NOT be a consequence of using non-stationary data in levels form?
+A. The regression $R^2$ may be spuriously high
+B. Test statistics may not follow standard distributions
+C. Statistical inferences may be invalid
+D. Parameter estimates may be biased
+Answer:","[-1.175691843032837, -1.613191843032837, -1.378816843032837, -1.456941843032837]",D
+25,"If a series, y, follows a random walk, what is the optimal one-step ahead forecast of y?
+A. The current value of y
+B. Zero
+C. One
+D. The average value of y over the in-sample period
+Answer:","[-1.717732548713684, -1.748982548713684, -0.9833575487136841, -1.327107548713684]",A
+26,"The order condition is
+A. A necessary and sufficient condition for identification
+B. A necessary but not sufficient condition for identification
+C. A sufficient but not necessary condition for identification
+D. A condition that is nether necessary nor sufficient for identification
+Answer:","[-1.2818838357925415, -1.5162588357925415, -1.4537588357925415, -1.3287588357925415]",B
+27,"If an estimator is said to have minimum variance, which of the following statements is NOT implied?
+A. The probability that the estimate is a long way away from its true value is minimised
+B. The estimator is efficient
+C. Such an estimator would be termed ""best""
+D. Such an estimator will always be unbiased
+Answer:","[-1.317194938659668, -1.379694938659668, -1.676569938659668, -1.239069938659668]",D
+28,"Which of the following are disadvantages of the Dickey-Fuller / Engle-Granger approach to testing for cointegration and modelling cointegrating relationships?
+
+i) Only one cointegrating relationship can be estimated
+
+ii) Particularly for small samples. There is a high chance of the tests suggestingthat variables are not cointegrated when they are
+
+iii) It is not possible to make inferences on the cointegrating regression
+
+iv) The procedure forces the researcher to specify which is the dependent variable and which are the independent variables.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.286057233810425, -2.457932233810425, -0.80168217420578, -1.0204322338104248]",D
+29,"Which of the following statements is true concerning the population regression function (PRF) and sample regression function (SRF)?
+A. The PRF is the estimated model
+B. The PRF is used to infer likely values of the SRF
+C. Whether the model is good can be determined by comparing the SRF and the PRF
+D. The PRF is a description of the process thought to be generating the data.
+Answer:","[-1.5301012992858887, -1.7332262992858887, -1.3894762992858887, -1.0769762992858887]",D
+30,"Which one of the following is a disadvantage of the general to specific or ""LSE"" (""Hendry"") approach to building econometric models, relative to the specific to general approach?
+A. Some variables may be excluded at the first stage leading to coefficient biases
+B. The final model may lack theoretical interpretation
+C. The final model may be statistically inadequate
+D. If the initial model is mis-specified, all subsequent steps will be invalid.
+Answer:","[-1.3016040325164795, -1.8953540325164795, -1.3797290325164795, -1.1453540325164795]",B
+31,"Which of the following statements are true concerning maximum likelihood (ML) estimation in the context of GARCH models?
+
+i) Maximum likelihood estimation selects the parameter values that maximise the
+
+probability that we would have actually observed the values of the series y that we
+
+actually did.
+
+
+ii) GARCH models can only be estimated by ML and not by OLS
+
+
+iii) For estimation of a standard linear model (with no GARCH), the OLS and ML
+
+estimates for the slope and intercept parameters will be identical but the estimator
+
+for the variance of the disturbances is slightly different
+
+
+iv) Most computer packages use numerical procedures to estimate GARCH models
+
+rather than a set of analytical formulae
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.432382583618164, -2.510507583618164, -0.7136324644088745, -1.0886324644088745]",D
+32,"Including relevant lagged values of the dependent variable on the right hand side of a regression equation could lead to which one of the following?
+A. Biased but consistent coefficient estimates
+B. Biased and inconsistent coefficient estimates
+C. Unbiased but inconsistent coefficient estimates
+D. Unbiased and consistent but inefficient coefficient estimates.
+Answer:","[-1.7320040464401245, -1.9507540464401245, -1.4663790464401245, -0.8101290464401245]",A
+33,"Which one of the following factors is likely to lead to a relatively high degree of out-of-sample forecast accuracy?
+A. A model that is based on financial theory
+B. A model that contains many variables
+C. A model whose dependent variable has recently exhibited a structural change
+D. A model that is entirely statistical in nature with no room for judgmental modification of forecasts
+Answer:","[-2.222466468811035, -2.378716468811035, -1.0505914688110352, -0.8162165284156799]",A
+34,"Which of the following are plausible approaches to dealing with residual autocorrelation?
+
+i) Take logarithms of each of the variables
+
+ii) Add lagged values of the variables to the regression equation
+
+iii) Use dummy variables to remove outlying observations
+
+iv) Try a model in first differenced form rather than in levels.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.6324105262756348, -2.7574105262756348, -0.8355354070663452, -0.8511604070663452]",A
+35,"For an autoregressive process to be considered stationary
+A. The roots of the characteristic equation must all lie inside the unit circle
+B. The roots of the characteristic equation must all lie on the unit circle
+C. The roots of the characteristic equation must all lie outside the unit circle
+D. The roots of the characteristic equation must all be less than one in absolute value
+Answer:","[-1.3196712732315063, -1.4134212732315063, -1.5540462732315063, -1.3040462732315063]",C
+36,"Which of the following statements are true concerning information criteria?
+
+(i) Adjusted R-squared is an information criterion
+
+(ii) If the residual sum of squares falls when an additional term is added, the value of the information criterion will fall
+
+(iii) Akaike's information criterion always leads to model orders that are at least as large as those of Schwarz's information criterion
+
+(iv) Akaike's information criterion is consistent
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.181924343109131, -2.338174343109131, -0.8069244027137756, -1.0725493431091309]",B
+37,"The ""within transform"" involves
+A. Taking the average values of the variables
+B. Subtracting the mean of each entity away from each observation on that entity
+C. Estimating a panel data model using least squares dummy variables
+D. Using both time dummies and cross-sectional dummies in a fixed effects panel model
+Answer:","[-2.1289243698120117, -1.9414244890213013, -1.3789244890213013, -0.7539244890213013]",B
+38,"The purpose of ""augmenting"" the Dickey-Fuller test regression is to
+A. Ensure that there is no heteroscedasticity in the test regression residuals.
+B. Ensure that the test regression residuals are normally distributed
+C. Ensure that there is no autocorrelation in the test regression residuals
+D. Ensure that all of the non-stationarity is taken into account.
+Answer:","[-1.3829970359802246, -1.9298720359802246, -1.6173720359802246, -0.9298719763755798]",C
+39,"If a series, y, follows a random walk with drift b, what is the optimal one-step ahead forecast of the change in y?
+A. The current value of y
+B. Zero
+C. One
+D. The average value of the change in y over the in-sample period
+Answer:","[-1.89182710647583, -1.82932710647583, -0.9855770468711853, -1.17307710647583]",D
+40,"Which of the following are plausible approaches to dealing with a model that exhibits heteroscedasticity?
+
+i) Take logarithms of each of the variables
+
+ii) Use suitably modified standard errors
+
+iii) Use a generalised least squares procedure
+
+iv) Add lagged values of the variables to the regression equation.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.625945568084717, -2.782195568084717, -0.7665704488754272, -0.9228204488754272]",C
+41,"Which of the following statements are true concerning the standardised residuals (residuals divided by their respective conditional standard deviations) from an estimated GARCH model?
+
+i) They are assumed to be normally distributed
+
+
+ii) Their squares will be related to their lagged squared values if the GARCH model is
+
+appropriate
+
+
+iii) In practice, they are likely to have fat tails
+
+
+iv) If the GARCH model is adequate, the standardised residuals and the raw residuals
+
+will be identical
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.3516602516174316, -2.4610352516174316, -0.8360353708267212, -0.9610353708267212]",B
+42,"Which one of the following statements is true concerning VARs?
+A. The coefficient estimates have intuitive theoretical interpretations
+B. The coefficient estimates usually have the same sign for all of the lags of a given variable in a given equation
+C. VARs often produce better forecasts than simultaneous equation structural models
+D. All of the components of a VAR must be stationary before it can be used for forecasting
+Answer:","[-1.675612211227417, -1.863112211227417, -0.956862211227417, -1.347487211227417]",C
+43,"Which of the following statements is INCORRECT concerning the classical hypothesis testing framework?
+A. If the null hypothesis is rejected, the alternative is accepted
+B. The null hypothesis is the statement being tested while the alternative encompasses the remaining outcomes of interest
+C. The test of significance and confidence interval approaches will always give the same conclusions
+D. Hypothesis tests are used to make inferences about the population parameters.
+Answer:","[-1.2366774082183838, -1.3929274082183838, -1.6585524082183838, -1.3304274082183838]",A
+44,"An ARMA(p,q) (p, q are integers bigger than zero) model will have
+A. An acf and pacf that both decline geometrically
+B. An acf that declines geometrically and a pacf that is zero after p lags
+C. An acf that declines geometrically and a pacf that is zero after q lags
+D. An acf that is zero after p lags and a pacf that is zero after q lags
+Answer:","[-1.7936806678771973, -1.8718056678771973, -1.2468056678771973, -0.949930727481842]",A
+45,"Suppose that the following regression is estimated using 27 quarterly observations:
+
+$y_t = \beta_1 + \beta_2 x_2 + \beta_3 x_{3t} + u_t$
+
+What is the appropriate critical value for a 2-sided 5% size of test of $H_0: \beta_3 = 1$?
+A. 1.64
+B. 1.71
+C. 2.06
+D. 1.96
+Answer:","[-1.428483486175537, -1.553483486175537, -1.209733486175537, -1.397233486175537]",C
+46,"Suppose that two researchers, using the same 3 variables and the same 250 observations on each variable, estimate a VAR. One estimates a VAR(6), while the other estimates a VAR(4). The determinants of the variance-covariance matrices of the residuals for each VAR are 0.0036 and 0.0049 respectively. What is the values of the test statistic for performing a test of whether the VAR(6) can be restricted to a VAR(4)?
+A. 77.07
+B. 0.31
+C. 0.33
+D. 4.87
+Answer:","[-1.267177700996399, -1.501552700996399, -1.298427700996399, -1.517177700996399]",A
+47,"Which of the following is a DISADVANTAGE of using pure time-series models (relative to structural models)?
+A. They are not theoretically motivated
+B. They cannot produce forecasts easily
+C. They cannot be used for very high frequency data
+D. It is difficult to determine the appropriate explanatory variables for use in pure time-series models
+Answer:","[-1.9342269897460938, -2.2936019897460938, -1.4967269897460938, -0.6529769897460938]",A
+48,"Which of the following are alternative names for the dependent variable (usually denoted by y) in linear regression analysis?
+
+(i) The regressand
+
+(ii) The regressor
+
+(iii) The explained variable
+
+(iv) The explanatory variable
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.4838149547576904, -2.5463149547576904, -0.7025649547576904, -1.0775649547576904]",B
+49,"Which of the following are advantages of the VAR approach to modelling the relationship between variables relative to the estimation of full structural models?
+
+i) VARs receive strong motivation from financial and economic theory
+
+
+ii) VARs in their reduced forms can be used easily to produce time-series forecasts
+
+
+iii) VAR models are typically highly parsimonious
+
+
+iv) OLS can be applied separately to each equation in a reduced form VAR
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.5027379989624023, -2.6902379989624023, -0.7214878797531128, -1.0183628797531128]",A
+50,"Which of the following statements is TRUE concerning the standard regression model?
+A. y has a probability distribution
+B. x has a probability distribution
+C. The disturbance term is assumed to be correlated with x
+D. For an adequate model, the residual (u-hat) will be zero for all sample data points
+Answer:","[-1.4876827001571655, -1.8626827001571655, -1.4408077001571655, -1.0345577001571655]",A
+51,"Consider the following model for $y_t$:
+
+$y_t = \mu + \lambda t + u_t$
+
+Which one of the following most accurately describes the process for $y_t$?
+A. A unit root process
+B. A stationary process
+C. A deterministic trend process
+D. A random walk with drift
+Answer:","[-1.226870059967041, -1.461245059967041, -1.773745059967041, -1.211245059967041]",C
+52,"Which of the following is correct concerning logit and probit models?
+A. They use a different method of transforming the model so that the probabilities lie between zero and one
+B. The logit model can result in too many observations falling at exactly zero or exactly one
+C. For the logit model, the marginal effect of a change in one of the explanatory variables is simply the estimate of the parameter attached to that variable, whereas this is not the case for the probit model
+D. The probit model is based on a cumulative logistic function
+Answer:","[-1.6847025156021118, -1.9972025156021118, -0.8253275156021118, -1.4972025156021118]",A
+53,"What is the most important disadvantage of the diagonal VECH approach to building multivariate GARCH models that is overcome by the BEKK formulation?
+A. The diagonal VECH model is hard to interpret intuitively
+B. The diagonal VECH model contains too many parameters
+C. The diagonal VECH model does not ensure a positive-definite variance-covariance matrix
+D. The BEKK model reduces the dimensionality problem that arises when a number of series are modelled together.
+Answer:","[-1.7550238370895386, -1.9737738370895386, -1.3487738370895386, -0.8643988370895386]",C
+54,"If a relevant variable is omitted from a regression equation, the consequences would be that:
+
+i) The standard errors would be biased
+
+
+ii) If the excluded variable is uncorrelated with all of the included variables, all of
+
+the slope coefficients will be inconsistent.
+
+
+iii) If the excluded variable is uncorrelated with all of the included variables, the
+
+intercept coefficient will be inconsistent.
+
+
+iv) If the excluded variable is uncorrelated with all of the included variables, all of
+
+the slope and intercept coefficients will be consistent and unbiased but inefficient.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2099690437316895, -2.3193440437316895, -0.834969162940979, -1.038094162940979]",C
+55,"Which of the following are alternative names for the independent variable (usually denoted by x) in linear regression analysis?
+
+(i) The regressor
+
+(ii) The regressand
+
+(iii) The causal variable
+
+(iv) The effect variable
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.48110032081604, -2.48110032081604, -0.6842252612113953, -1.12172532081604]",B
+56,"Consider the OLS estimator for the standard error of the slope coefficient. Which of the following statement(s) is (are) true?
+
+(i) The standard error will be positively related to the residual variance
+
+(ii) The standard error will be negatively related to the dispersion of the observations on the explanatory variable about their mean value
+
+(iii) The standard error will be negatively related to the sample size
+
+(iv) The standard error gives a measure of the precision of the coefficient estimate.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2486090660095215, -2.3267340660095215, -0.7798590064048767, -1.0923590660095215]",D
+57,"What is the meaning of the term ""heteroscedasticity""?
+A. The variance of the errors is not constant
+B. The variance of the dependent variable is not constant
+C. The errors are not linearly independent of one another
+D. The errors have non-zero mean
+Answer:","[-0.7642124891281128, -1.5454624891281128, -2.2173376083374023, -1.5923374891281128]",A
+58,"If a Durbin Watson statistic takes a value close to zero, what will be the value of the first order autocorrelation coefficient?
+A. Close to zero
+B. Close to plus one
+C. Close to minus one
+D. Close to either minus one or plus one
+Answer:","[-0.9794647097587585, -1.7450897693634033, -1.4794647693634033, -1.5263397693634033]",C
+59,"Under the null hypothesis of a Bera-Jarque test, the distribution has
+A. Zero skewness and zero kurtosis
+B. Zero skewness and a kurtosis of three
+C. Skewness of one and zero kurtosis
+D. Skewness of one and kurtosis of three.
+Answer:","[-1.5292682647705078, -1.7792682647705078, -1.3573932647705078, -1.0448932647705078]",B
+60,"If an estimator is said to be consistent, it is implied that
+A. On average, the estimated coefficient values will equal the true values
+B. The OLS estimator is unbiased and no other unbiased estimator has a smaller variance
+C. The estimates will converge upon the true values as the sample size increases
+D. The coefficient estimates will be as close to their true values as possible for small and large samples.
+Answer:","[-2.660797119140625, -2.535797119140625, -0.535797119140625, -1.363922119140625]",C
+61,"Which of the following is a typical characteristic of financial asset return time-series?
+A. Their distributions are thin-tailed
+B. They are not weakly stationary
+C. They are highly autocorrelated
+D. They have no trend
+Answer:","[-2.0260415077209473, -2.2760415077209473, -0.7291664481163025, -1.3072915077209473]",D
+62,"Which of the following assumptions are required to show the consistency, unbiasedness and efficiency of the OLS estimator?
+
+i) $E(u_t) = 0$
+
+
+ii) $\text{Var}(u_t) = \sigma^2$
+
+
+iii) $\text{Cov}(u_t, u_{t-j}) = 0 \forall j$
+
+
+iv) $u_t \sim N(0, \sigma^2)$
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2610936164855957, -2.4485936164855957, -0.9485936760902405, -0.8704686760902405]",C
+63,"Which of the following is a disadvantage of the fixed effects approach to estimating a panel model?
+A. The model is likely to be technical to estimate
+B. The approach may not be valid if the composite error term is correlated with one or more of the explanatory variables
+C. The number of parameters to estimate may be large, resulting in a loss of degrees of freedom
+D. The fixed effects approach can only capture cross-sectional heterogeneity and not temporal variation in the dependent variable.
+Answer:","[-1.9489848613739014, -1.9802348613739014, -1.1989848613739014, -0.9021098613739014]",C
+64,"Consider an identical situation to that of question 21, except that now a 2-sided alternative is used. What would now be the appropriate conclusion?
+A. H0 is rejected
+B. H0 is not rejected
+C. H1 is rejected
+D. There is insufficient information given in the question to reach a conclusion
+Answer:","[-1.1364765167236328, -1.2927265167236328, -1.5114765167236328, -1.7146015167236328]",A
+65,"The price of a house is best described as what type of number?
+A. Discrete
+B. Cardinal
+C. Ordinal
+D. Nominal
+Answer:","[-1.8567193746566772, -1.7160943746566772, -0.9660943746566772, -1.2942193746566772]",B
+66,"If a Johansen ""trace"" test for a null hypothesis of 2 cointegrating vectors is applied to a system containing 4 variables is conducted, which eigenvalues would be used in the test?
+A. All of them
+B. The largest 2
+C. The smallest 2
+D. The second largest
+Answer:","[-1.6698776483535767, -1.5448776483535767, -1.3417526483535767, -1.1073776483535767]",C
+67,"Which of the following statements is true concerning variance decomposition analysis of VARs?
+
+i) Variance decompositions measure the impact of a unit shock to each of the variables on the VAR
+
+ii) Variance decompositions can be thought of as measuring the proportion of the forecast error variance that is attributable to each variable
+
+iii) The ordering of the variables is important for calculating impulse responses but not variance decompositions
+
+iv) It is usual that most of the forecast error variance for a given variable is attributable to shocks to that variable
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2158167362213135, -2.3408167362213135, -0.7626917362213135, -1.1220667362213135]",A
+68,"Suppose that we have estimated a GARCH model for daily equity returns, and we are interested in producing a 10-day forecast of the volatility (measured by the standard deviation of returns) for use in a value at risk model. How could such a forecast most validly be calculated?
+A. Produce 1, 2, 3, ..., 10 step ahead conditional variance forecasts and add them up
+B. Produce 1, 2, 3, ..., 10 step ahead conditional variance forecasts and add them up and take the square root
+C. Produce 1, 2, 3, ..., 10 step ahead conditional variance forecasts, take the square roots of each one and add them up
+D. Produce a 1-step ahead conditional variance forecast, take its square root and multiply it by the square root of 10
+Answer:","[-1.4422448873519897, -1.5359948873519897, -1.4578698873519897, -1.1766198873519897]",B
+69,"Suppose that the value of $R^2$ for an estimated regression model is exactly zero. Which of the following are true?
+
+i) All coefficient estimates on the slopes will be zero
+
+ii) The fitted line will be horizontal with respect to all of the explanatory variables
+
+iii) The regression line has not explained any of the variability of y about its mean value
+
+iv) The intercept coefficient estimate must be zero.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.170041799545288, -2.295041799545288, -0.7950417995452881, -1.107541799545288]",C
+70,"A white noise process will have
+
+(i) A zero mean
+
+(ii) A constant variance
+
+(iii) Autocovariances that are constant
+
+(iv) Autocovariances that are zero except at lag zero
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.3808865547180176, -2.4277615547180176, -0.8496366143226624, -0.9433866143226624]",A
+71,"Which of the following statements are true concerning the Box-Jenkins approach to diagnostic testing for ARMA models?
+
+(i) The tests will show whether the identified model is either too large or too small
+
+(ii) The tests involve checking the model residuals for autocorrelation, heteroscedasticity, and non-normality
+
+(iii) If the model suggested at the identification stage is appropriate, the acf and pacf for the residuals should show no additional structure
+
+(iv) If the model suggested at the identification stage is appropriate, the coefficients on the additional variables under the overfitting approach will be statistically insignificant
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2632734775543213, -2.4351484775543213, -0.8413984179496765, -0.9820234179496765]",A
+72,"Which one of the following would be a plausible response to a finding of residual non-normality?
+A. Use a logarithmic functional form instead of a linear one
+B. Add lags of the variables on the right hand side of the regression model
+C. Estimate the model in first differenced form
+D. Remove any large outliers from the data.
+Answer:","[-1.7059556245803833, -1.8465806245803833, -1.6278306245803833, -0.7997056245803833]",D
+73,"The fixed effects panel model is also sometimes known as
+A. A seemingly unrelated regression model
+B. The least squares dummy variables approach
+C. The random effects model
+D. Heteroscedasticity and autocorrelation consistent
+Answer:","[-2.5298829078674316, -2.2486329078674316, -0.5455077886581421, -1.467382788658142]",B
+74,"Which of the following statements is TRUE concerning OLS estimation?
+A. OLS minimises the sum of the vertical distances from the points to the line
+B. OLS minimises the sum of the squares of the vertical distances from the points to the line
+C. OLS minimises the sum of the horizontal distances from the points to the line
+D. OLS minimises the sum of the squares of the horizontal distances from the points to the line.
+Answer:","[-1.2713067531585693, -1.2556817531585693, -1.7713067531585693, -1.3650567531585693]",B
+75,"If the standard tools for time-series analysis, such as estimation of the acf, pacf and spectral analysis, find no evidence of structure in the data, this implies that the data are which of the following?
+A. Normally distributed
+B. Uncorrelated
+C. Independent
+D. Fat-tailed
+Answer:","[-1.9829893112182617, -1.9986143112182617, -1.3423643112182617, -0.7954892516136169]",B
+76,"If two variables, $x_t$ and $y_t$ are said to be cointegrated, which of the following statements are true?
+
+i) $x_t$ and $y_t$ must both be stationary
+
+
+ii) Only one linear combination of $x_t$ and $y_t$ will be stationary
+
+
+iii) The cointegrating equation for $x_t$ and $y_t$ describes the short-run relationship
+
+between the two series
+
+
+iv) The residuals of a regression of $y_t$ on $x_t$ must be stationary
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.349764108657837, -2.412264108657837, -0.7716390490531921, -1.052889108657837]",A
+77,"A dependent variable whose values are not observable outside a certain range but where the corresponding values of the independent variables are still available would be most accurately described as what kind of variable?
+A. Censored
+B. Truncated
+C. Multinomial variable
+D. Discrete choice
+Answer:","[-1.3355634212493896, -0.7730634808540344, -1.6324384212493896, -2.6011884212493896]",A
+78,"A Hausman test would be used for
+A. Determining whether an equation that is part of a simultaneous system is identified
+B. Determining whether a simultaneous framework is needed for a particular variable
+C. Determining whether 2SLS or ILS is optimal
+D. Determining whether the structural form equations can be obtained via substitution from the reduced forms
+Answer:","[-1.6052213907241821, -1.5427213907241821, -1.4645963907241821, -1.0739713907241821]",B
+79,"Under the matrix notation for the classical linear regression model, $y = X \beta + u$, what are the dimensions of $u$?
+A. T x k
+B. T x 1
+C. k x 1
+D. 1 x 1
+Answer:","[-1.2637391090393066, -1.4512391090393066, -1.6387391090393066, -1.2793641090393066]",B
+80,"How many parameters will be required to be estimated in total for all equations of a standard form, unrestricted, tri-variate VAR(4), ignoring the intercepts?
+A. 12
+B. 4
+C. 3
+D. 36
+Answer:","[-1.4608455896377563, -1.3358455896377563, -1.0702205896377563, -1.8358455896377563]",D
+81,"A researcher tests for structural stability in the following regression model:
+
+$y_t = \beta_1 + \beta_2 x_{2t} + \beta_3 x_{3t} + u_t$
+
+The total sample of 200 observations is split exactly in half for the sub-sample regressions. Which would be the unrestricted residual sum of squares?
+A. The RSS for the whole sample
+B. The RSS for the first sub-sample
+C. The RSS for the second sub-sample
+D. The sum of the RSS for the first and second sub-samples
+Answer:","[-1.519278883934021, -1.816153883934021, -1.534903883934021, -0.925528883934021]",D
+82,"Suppose that we are interested in testing the null hypothesis that a GARCH(2,2) model can be restricted to a process with a constant conditional variance using the likelihood ratio test approach. Which of the following statements are true?
+A. The test statistic will follow a chi-squared distribution with 2 degrees of freedom under the null hypothesis
+B. The value of the log-likelihood function will almost always be bigger for the restricted model than for the unrestricted model
+C. If the relevant values of the log-likelihood functions are -112.3 and -118.4, the value of the test statistic is 12.2
+D. The likelihood ratio test compares the slopes of the log-likelihood function at the maximum and at the restricted parameter value.
+Answer:","[-1.5955417156219482, -1.8924167156219482, -1.4236667156219482, -0.9861667156219482]",C
+83,"Which one of the following is NOT a plausible remedy for near multicollinearity?
+A. Use principal components analysis
+B. Drop one of the collinear variables
+C. Use a longer run of data
+D. Take logarithms of each of the variables
+Answer:","[-1.3090656995773315, -1.4965656995773315, -1.6528156995773315, -1.1684406995773315]",D
+84,"Consider the following AR(2) process:
+
+yt = 1.5 yt-1 - 0.5 yt-2 + ut
+
+This is a
+A. Stationary process
+B. Unit root process
+C. Explosive process
+D. Stationary and unit root process
+Answer:","[-1.3700271844863892, -1.3231521844863892, -1.5262771844863892, -1.3544021844863892]",B
+85,"Which of the following could be used as a test for autocorrelation up to third order?
+A. The Durbin Watson test
+B. White's test
+C. The RESET test
+D. The Breusch-Godfrey test
+Answer:","[-1.5988816022872925, -1.6770066022872925, -1.0520066022872925, -1.3801316022872925]",D
+86,"The residual from a standard regression model is defined as
+A. The difference between the actual value, y, and the mean, y-bar
+B. The difference between the fitted value, y-hat, and the mean, y-bar
+C. The difference between the actual value, y, and the fitted value, y-hat
+D. The square of the difference between the fitted value, y-hat, and the mean, y-bar
+Answer:","[-1.5294855833053589, -1.5294855833053589, -1.3263605833053589, -1.2326105833053589]",C
+87,"If OLS is applied separately to each equation that is part of a simultaneous system, the resulting estimates will be
+A. Unbiased and consistent
+B. Biased but consistent
+C. Biased and inconsistent
+D. It is impossible to apply OLS to equations that are part of a simultaneous system
+Answer:","[-0.860360860824585, -1.641610860824585, -1.625985860824585, -1.704110860824585]",C
+88,"Which one of the following is NOT an example of mis-specification of functional form?
+A. Using a linear specification when y scales as a function of the squares of x
+B. Using a linear specification when a double-logarithmic model would be more appropriate
+C. Modelling y as a function of x when in fact it scales as a function of 1/x
+D. Excluding a relevant variable from a linear regression model
+Answer:","[-1.466823935508728, -1.451198935508728, -1.544948935508728, -1.154323935508728]",D
+89,"Suppose that we wished to evaluate the factors that affected the probability that an investor would choose an equity fund rather than a bond fund or a cash investment. Which class of model would be most appropriate?
+A. A logit model
+B. A multinomial logit
+C. A tobit model
+D. An ordered logit model
+Answer:","[-0.5623328685760498, -1.7498328685760498, -2.07795786857605, -2.06233286857605]",B
+90,"Which of the following statements will be true if the number of replications used in a Monte Carlo study is small?
+
+i) The statistic of interest may be estimated imprecisely
+
+
+ii) The results may be affected by unrepresentative combinations of random draws
+
+
+iii) The standard errors on the estimated quantities may be unacceptably large
+
+
+iv) Variance reduction techniques can be used to reduce the standard errors
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iv) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.7418086528778076, -2.7574336528778076, -0.5230586528778076, -1.2886836528778076]",D
+91,"Which of the following is a disadvantage of the random effects approach to estimating a panel model?
+A. The approach may not be valid if the composite error term is correlated with one or more of the explanatory variables
+B. The number of parameters to estimate may be large, resulting in a loss of degrees of freedom
+C. The random effects approach can only capture cross-sectional heterogeneity and not temporal variation in the dependent variable.
+D. All of (a) to (c) are potential disadvantages of the random effects approach.
+Answer:","[-1.7259528636932373, -1.9134528636932373, -1.1322028636932373, -1.0853278636932373]",A
+92,"Which of the following could result in autocorrelated residuals?
+
+i) Slowness of response of the dependent variable to changes in the values of the independent variables
+
+ii) Over-reactions of the dependent variable to changes in the independent variables
+
+iii) Omission of relevant explanatory variables that are autocorrelated
+
+iv) Outliers in the data
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.3430283069610596, -2.4055283069610596, -0.7336533665657043, -1.1086533069610596]",C
+93,"Which of the following statements are true concerning the acf and pacf?
+
+(i) The acf and pacf are often hard to interpret in practice
+
+(ii) The acf and pacf can be difficult to calculate for some data sets
+
+(iii) Information criteria represent an alternative approach to model order determination
+
+(iv) If applied correctly, the acf and pacf will always deliver unique model selections
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.1821203231811523, -2.3696203231811523, -0.8383702039718628, -1.0258702039718628]",C
+94,"Which of the following conditions are necessary for a series to be classifiable as a weakly stationary process?
+
+(i) It must have a constant mean
+
+(ii) It must have a constant variance
+
+(iii) It must have constant autocovariances for given lags
+
+(iv) It must have a constant probability distribution
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2369842529296875, -2.4401092529296875, -1.0026092529296875, -0.8307342529296875]",C
+95,"Consider the following equation and determine the class of model that it best represents
+
+$y_{it} = \alpha + \beta_{it} + \mu_i + \nu_{it}$
+A. An entity fixed effects model
+B. A time fixed effects model
+C. A random effects model
+D. A pure time series model
+Answer:","[-1.843031644821167, -1.733656644821167, -0.858656644821167, -1.452406644821167]",A
+96,"Note that statistical tables are not necessary to answer this question. For a sample of 1000 observations, the Dickey-Fuller test statistic values are
+A. More negative than (i.e. bigger in absolute value than) those in the left hand tail of a normal distribution
+B. Less negative than (i.e. smaller in absolute value than) those in the left hand tail of a normal distribution
+C. Obtained from an analytical formula for the density of the Dickey-Fuller distribution
+D. More negative (i.e. bigger in absolute value) for a 10% size of test than a 5% test.
+Answer:","[-1.3005141019821167, -1.7223891019821167, -1.4411391019821167, -1.2380141019821167]",A
+97,"Suppose that a hypothesis test is conducted using a 5% significance level. Which of the following statements are correct?
+
+(i) The significance level is equal to the size of the test
+
+(ii) The significance level is equal to the power of the test
+
+(iii) 2.5% of the total distribution will be in each tail rejection region for a 2-sided test
+
+(iv) 5% of the total distribution will be in each tail rejection region for a 2-sided test.
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.176051378250122, -2.379176378250122, -0.8166763186454773, -1.051051378250122]",B
+98,"Which one of the following criticisms of the Dickey-Fuller/Engle-Granger approach to dealing with cointegrated variables is overcome by the Engle-Yoo (EY) procedure?
+A. In the context of small samples, Dickey Fuller tests are prone to conclude that there is a unit root in a series when there is not
+B. The Engle-Granger (EG) approach can only detect up to one cointegrating relationship even though there could be more than one
+C. The variables are treated asymmetrically in the cointegrating tests
+D. It is not possible to perform tests about the cointegrating relationship
+Answer:","[-1.2838077545166016, -1.9556827545166016, -1.8463077545166016, -0.8931828141212463]",D
+99,"Consider a series that follows an MA(1) with zero mean and a moving average coefficient of 0.4. What is the value of the autocovariance at lag 1?
+A. 0.4
+B. 1
+C. 0.34
+D. It is not possible to determine the value of the autocovariances without knowing the disturbance variance.
+Answer:","[-1.7436487674713135, -1.5092737674713135, -0.7905237674713135, -1.9311487674713135]",D
+100,"Which of the following estimation techniques are available for the estimation of over-identified systems of simultaneous equations?
+
+i) OLS
+
+ii) ILS
+
+iii) 2SLS
+
+iv) IV
+A. (iii) only
+B. (iii) and (iv) only
+C. (ii), (iii), and (iv) only
+D. (i), (ii), (iii) and (iv)
+Answer:","[-2.4044435024261475, -2.5763185024261475, -1.0138185024261475, -0.7638185620307922]",B
+101,"Which one of the following statements best describes a Type II error?
+A. It is the probability of incorrectly rejecting the null hypothesis
+B. It is equivalent to the power of the test
+C. It is equivalent to the size of the test
+D. It is the probability of failing to reject a null hypothesis that was wrong
+Answer:","[-1.3774964809417725, -1.5962464809417725, -1.6587464809417725, -1.0493714809417725]",D
+102,"Which one of the following would be the most appropriate as a 95% (two-sided) confidence interval for the intercept term of the model given in question 21?
+A. (-4.79,2.19)
+B. (-4.16,4.16)
+C. (-1.98,1.98)
+D. (-5.46,2.86)
+Answer:","[-1.2404841184616089, -1.8186091184616089, -2.0529842376708984, -0.8811091184616089]",D
+103,"Which of the following are characteristics of a stationary process?
+
+i) It crosses its mean value frequently
+
+
+ii) It has constant mean and variance
+
+
+iii) It contains no trend component
+
+
+iv) It will be stationary in first difference form
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.563661813735962, -2.704286813735962, -0.8292868733406067, -0.8761618733406067]",D
+104,"Consider again the VAR model of equation 16. Which of the following conditions must hold for it to be said that there is bi-directional feedback?
+A. The b and d coefficients significant and the a and c coefficients insignificant
+B. The a and c coefficients significant and the b and d coefficients insignificant
+C. The a and c coefficients significant
+D. The b and d coefficients significant
+Answer:","[-1.3556350469589233, -1.6525100469589233, -1.7306350469589233, -1.0118850469589233]",D
+105,"Consider the following sample autocorrelation estimates obtained using 250 data points:
+
+1) Lag 1 2 3
+
+2) Coefficient 0.2 -0.15 -0.1
+
+3) Assuming that the coefficients are approximately normally distributed, which of the coefficients are statistically significant at the 5% level?
+A. 1 only
+B. 1 and 2 only
+C. 1, 2 and 3 only
+D. It is not possible to determine the statistical significance since no standard errors have been given
+Answer:","[-1.4641733169555664, -1.4016733169555664, -1.1047983169555664, -1.6829233169555664]",B
+106,"Which one of the following is examined by looking at a goodness of fit statistic?
+A. How well the population regression function fits the data
+B. How well the sample regression function fits the population regression function
+C. How well the sample regression function fits the data
+D. How well the population regression function fits the sample regression function.
+Answer:","[-1.219120979309082, -1.250370979309082, -1.531620979309082, -1.640995979309082]",C
+107,"Which of the following statements are correct concerning the use of antithetic variates as part of a Monte Carlo experiment?
+
+i) Antithetic variates work by reducing the number of replications required to cover the whole probability space
+
+ii) Antithetic variates involve employing a similar variable to that used in the simulation, but whose properties are known analytically
+
+iii) Antithetic variates involve using the negative of each of the random draws and repeating the experiment using those values as the draws
+
+iv) Antithetic variates involve taking one over each of the random draws and repeating the experiment using those values as the draws
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iv) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.466531276702881, -2.529031276702881, -0.6071562170982361, -1.2477812767028809]",B
+108,"Which one of the following statements is true concerning alternative forecast accuracy measures?
+A. Mean squared error is usually highly correlated with trading rule profitability
+B. Mean absolute error provides a quadratic loss function
+C. Mean absolute percentage error is a useful measure for evaluating asset return forecasts
+D. Mean squared error penalises large forecast errors disproportionately more than small forecast errors
+Answer:","[-1.6183483600616455, -1.9308483600616455, -1.2589733600616455, -1.0245983600616455]",D
+109,"Which of the following criticisms of standard (""plain vanilla"") GARCH models can be overcome by EGARCH models?
+
+i) Estimated coefficient values from GARCH models may be negative
+
+ii) GARCH models cannot account for leverage effects
+
+iii) The responsiveness of future volatility to positive and negative shocks is symmetric under a GARCH formulation
+
+iv) GARCH models cannot allow for a feedback from the volatility to the returns
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.404341220855713, -2.560591220855713, -0.8418411016464233, -0.9199661016464233]",C
+110,"Suppose that 100 separate firms were tested to determine how many of them ""beat the market"" using a Jensen-type regression, and it is found that 3 fund managers significantly do so. Does this suggest prima facie evidence for stock market inefficiency?
+A. Yes
+B. No
+C. In order to answer this question, you would need to test every fund manager trading in that market
+D. There is insufficient information given in the question to draw a conclusion about market efficiency.
+Answer:","[-1.3868118524551392, -0.9649368524551392, -1.6524368524551392, -1.7774368524551392]",B
+111,"Which of the following are advantages of the use of panel data over pure cross-sectional or pure time-series modelling?
+
+(i) The use of panel data can increase the number of degrees of freedom and therefore the power of tests
+
+(ii) The use of panel data allows the average value of the dependent variable to vary either cross-sectionally or over time or both
+
+(iii) The use of panel data enables the researcher allows the estimated relationship between the independent and dependent variables to vary either cross-sectionally or over time or both
+A. (i) only
+B. (i) and (ii) only
+C. (ii) only
+D. (i), (ii), and (iii)
+Answer:","[-2.544205665588379, -2.669205665588379, -1.7785807847976685, -0.38795575499534607]",B
+112,"If the Engle-Granger test is applied to the residuals of a potentially cointegrating regression, what would be the interpretation of the null hypothesis?
+A. The variables are cointegrated
+B. The variables are not cointegrated
+C. Both variables are stationary
+D. Both variables are non-stationary
+Answer:","[-1.287545084953308, -1.006295084953308, -1.803170084953308, -1.662545084953308]",B
+113,"Which of the following statements are true concerning the autocorrelation function (acf) and partial autocorrelation function (pacf)?
+
+i) The acf and pacf will always be identical at lag one whatever the model
+
+ii) The pacf for an MA(q) model will in general be non-zero beyond lag q
+
+iii) The pacf for an AR(p) model will be zero beyond lag p
+
+iv) The acf and pacf will be the same at lag two for an MA(1) model
+A. (ii) and (iv) only
+B. (i) and (iii) only
+C. (i), (ii), and (iii) only
+D. (i), (ii), (iii), and (iv)
+Answer:","[-2.2451634407043457, -2.3701634407043457, -0.8232883810997009, -1.0264134407043457]",C

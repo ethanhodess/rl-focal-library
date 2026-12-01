@@ -1,0 +1,1867 @@
+idx,question,prediction,label
+0,"Aesthetics deals with objects that are_____.
+A. essential to our existence
+B. unimportant to most people
+C. not essential to our existence
+D. rarely viewed
+Answer:","[-1.090335488319397, -1.434085488319397, -1.152835488319397, -2.2309603691101074]",C
+1,"For Socrates, an unexamined life is a tragedy because it results in grievous harm to _____.
+A. the state
+B. the justice system
+C. the body
+D. the soul
+Answer:","[-3.0179548263549805, -2.9085798263549805, -0.31482988595962524, -1.7992048263549805]",D
+2,"According to Kant, nothing can be called “good” without qualification except _____.
+A. right action
+B. good consequences
+C. happiness
+D. a good will
+Answer:","[-0.7769991755485535, -1.6363742351531982, -2.3238742351531982, -1.4019992351531982]",D
+3,"Plato's view is that true beauty is _____.
+A. found in everyday objects
+B. nonexistent
+C. everywhere in the natural world
+D. not of this world
+Answer:","[-2.4072654247283936, -2.2041404247283936, -0.3447655141353607, -2.4072654247283936]",D
+4,"In Aristotle’s terminology, incontinence is when:
+A. one does not know that one’s actions are wrong.
+B. one knows that one’s actions are wrong, but does them anyway.
+C. one knows that one’s feelings are inappropriate, and does not act on them.
+D. one does the right action, but for the wrong reason.
+Answer:","[-1.809941053390503, -1.247441053390503, -1.403691053390503, -1.200566053390503]",B
+5,"Nagel claims that most skeptical arguments:
+A. are the result of applying arbitrarily stringent standards.
+B. are based on linguistic confusions.
+C. are logically self-refuting.
+D. grow from the consistent application of ordinary standards.
+Answer:","[-2.29107666015625, -2.66607666015625, -0.8223266005516052, -0.9473266005516052]",D
+6,"Rawls conceives of the original contract as one to:
+A. enter a particular society.
+B. set up a particular form of government.
+C. establish the principles of justice for the basic structure of society.
+D. establish the content of morality.
+Answer:","[-3.374492645263672, -3.108867645263672, -0.1557425558567047, -2.749492645263672]",C
+7,"According to Singer, compliance with his principle requires:
+A. modest changes to our personal habits, but not to our society as a whole.
+B. modest changes to our personal habits, as well as to society.
+C. drastic changes to our personal habits, but not to our society.
+D. drastic changes to both our personal habits and to our society.
+Answer:","[-2.0298595428466797, -0.9986094236373901, -1.9517344236373901, -1.0298594236373901]",D
+8,"For Socrates, the soul is harmed by lack of _____.
+A. knowledge
+B. wealth
+C. community
+D. courage
+Answer:","[-0.8072192668914795, -2.2290942668914795, -1.0415942668914795, -2.4009692668914795]",A
+9,"According to Kant, morality requires us to:
+A. perform the action that leads to the greatest total happiness.
+B. act only on maxims that we can will to become universal laws.
+C. behave only in such a way as a perfectly virtuous person would behave.
+D. place the interests of others above the interests of ourselves.
+Answer:","[-3.6977474689483643, -0.35399743914604187, -3.5414974689483643, -1.4164974689483643]",B
+10,"According to Gauthier, the basis of morality is:
+A. maximizing the utility of all sentient beings.
+B. God’s commands.
+C. the agreement of rational persons choosing the terms of their interaction.
+D. the purposive order of nature.
+Answer:","[-3.493610382080078, -3.571735382080078, -0.11861037462949753, -2.962360382080078]",C
+11,"Anscombe claims that it is not profitable to do moral philosophy until we have an adequate philosophy of:
+A. religion.
+B. physics.
+C. psychology.
+D. art.
+Answer:","[-1.5973668098449707, -1.4254918098449707, -0.7536167502403259, -2.5192418098449707]",C
+12,"Mill claims that one of the strongest objections to utilitarianism is drawn from the idea of:
+A. duty.
+B. justice.
+C. virtue.
+D. supererogation.
+Answer:","[-1.9901196956634521, -1.8963696956634521, -1.2401196956634521, -0.8651196956634521]",B
+13,"Berkeley asserts that existing and perceiving are _____.
+A. one and the same thing
+B. both nonexistent
+C. two distinct things
+D. imaginary
+Answer:","[-1.50980806350708, -1.91605806350708, -0.5723080039024353, -2.71293306350708]",A
+14,"According to Rawls, the term “justice as fairness” conveys the idea that the principles of justice are agreed to in an initial position that is _____.
+A. rational
+B. artificial
+C. constitutional
+D. fair
+Answer:","[-1.8222448825836182, -2.072244882583618, -1.3847448825836182, -0.7753698229789734]",D
+15,"Berkeley believes that sensible things cannot exist except in _____.
+A. a mind
+B. absolute existence
+C. material substance
+D. a material universe
+Answer:","[-0.5414628982543945, -1.6195878982543945, -2.0102128982543945, -2.4633378982543945]",A
+16,"Singer claims that his argument upsets the traditional distinction between:
+A. duty and charity.
+B. egoism and altruism.
+C. rights and privileges.
+D. positive and negative rights.
+Answer:","[-1.464282512664795, -0.6674075722694397, -2.089282512664795, -2.042407512664795]",A
+17,"In his discussion of the Divided Line, Plato says that, in contrast to mere belief or opinion, knowledge is a belief for which we give reasons or justifications by appealing:
+A. to what our senses reveal to us about how things appear to us, not how they  really are.
+B. beyond the Forms to images of goodness, beauty, and truth obtained from particular objects.
+C. to what we sincerely believe is true about the Forms based on our experiences in the world.
+D. beyond sense experience to unchanging ideas (Forms) that are perceived as rationally ordered.
+Answer:","[-2.8542966842651367, -2.7136716842651367, -1.7761715650558472, -0.35429659485816956]",D
+18,"What was Clarence Darrow's belief about life's meaning?
+A. Life was not worthwhile.
+B. Life was hard but worthwhile.
+C. Life was uncertain but ultimately rewarding.
+D. Life was meaningful for most people.
+Answer:","[-3.018087863922119, -3.002462863922119, -0.33058789372444153, -1.7055878639221191]",A
+19,"Stevenson’s primary aim in this paper is to:
+A. provide an account of what makes right actions right.
+B. establish which things are good in themselves.
+C. develop a theory of good moral character.
+D. make ethical questions clear.
+Answer:","[-1.045636534690857, -1.936261534690857, -1.123761534690857, -1.733136534690857]",D
+20,"According to Moore, we are thinking about good whenever we think about:
+A. pleasure.
+B. things that we desire.
+C. intrinsic value.
+D. none of the above.
+Answer:","[-2.7636632919311523, -2.6855382919311523, -0.27928823232650757, -2.2167882919311523]",C
+21,"Baier argues that genuine moral rules:
+A. must be for the good of human beings.
+B. make take into account the interests of all sentient beings.
+C. must take into account the interests of all living beings.
+D. are primarily directed toward promoting self-interest.
+Answer:","[-1.4181032180786133, -1.7774782180786133, -1.2306032180786133, -1.2306032180786133]",A
+22,"Nussbaum claims that to many current ethical theorists, turning to an ethical approach based on the virtues is connected with a turn toward:
+A. rationalism.
+B. empiricism.
+C. relativism.
+D. absolutism.
+Answer:","[-1.558408260345459, -1.730283260345459, -0.964658260345459, -1.495908260345459]",C
+23,"Philosophy is concerned primarily with identifying beliefs about human existence and evaluating arguments that support those beliefs.  These activities can be summarized in two questions that drive philosophical investigations:
+A. why should we bother? and what are the consequences of our believing one thing over another?
+B. what do you mean? and how do you know?
+C. who really believes X? and how can we explain differences in people's beliefs?
+D. how do philosophers argue? and are their differences important?
+Answer:","[-0.9339600801467896, -1.1839600801467896, -2.9652099609375, -1.4183350801467896]",B
+24,"Epictetus claims that things within our power are __________ and things not in our power are __________.
+A. free and unhindered; free and unhindered
+B. free and unhindered; servile and subject to hindrance
+C. servile and subject to hindrance; free and unhindered
+D. servile and subject to hindrance; servile and subject to hindrance
+Answer:","[-1.473555564880371, -1.067305564880371, -1.707930564880371, -1.411055564880371]",B
+25,"Hume divides our perceptions into two categories:
+A. sensations and emotions.
+B. impressions and ideas.
+C. static and dynamic.
+D. simple and complex.
+Answer:","[-1.8325523138046265, -0.3169272840023041, -3.066927194595337, -2.770052194595337]",B
+26,"Aristotle says  that what makes things be what they are--their essence--does not exist apart from individ-uals that exist in the world.  So if all the members of a species were destroyed, then their essence or form:
+A. would likewise be destroyed.
+B. would be destroyed only if there were no one around to remember the species.
+C. would continue existing (as with Plato's Forms) in some other realm of being.
+D. would not be destroyed because there was no essence or form originally to be destroyed; there are only individuals, not universal essences or natures of things.
+Answer:","[-2.340991735458374, -2.012866735458374, -1.278491735458374, -0.7159916758537292]",A
+27,"According to Socrates, an unexamined life is not worth living; and it certainly could not be a virtuous life.  Why not?
+A. Because if someone did not know how to act virtuously, he or she would still be considered virtuous by others who also did not know the principles for good living.
+B. Because since Socrates was a philosopher, he of course thought that people who examined their lives philosophically were more virtuous than those who did not.
+C. Because without knowing the rationale for why one should act in a particular way, one does not know whether actions are justified and ought to be repeated.
+D. Because a virtuous life would be one in which someone does what the rest of the society says is right, and that means examining views other than one's own.
+Answer:","[-2.7689435482025146, -2.2064435482025146, -0.36269351840019226, -2.0501935482025146]",C
+28,"""There is no rationale for myth because it is through myth that reason itself is defined.""  This means that:
+A. mythos is ultimately based on logos, just as myth is ultimately based on reasoning or thinking.
+B. myth does not ""explain"" how things are related as much as it simply reveals them as related.
+C. metaphysicians are justified in reasoning as they do because there is only one true answer about being.
+D. myth and reason are the same: ""myth"" defines ""reason,"" and ""reason"" defines ""myth.""
+Answer:","[-0.7725947499275208, -1.100719690322876, -2.710094690322876, -2.006969690322876]",B
+29,"According to Epicurus, a law is unjust when:
+A. it is not in accordance with natural law.
+B. it is not in accordance with the traditions of society.
+C. it is offensive to the gods.
+D. it is not beneficial to those it affects.
+Answer:","[-2.800175666809082, -2.784550666809082, -1.8470505475997925, -0.3314255475997925]",D
+30,"Leo Tolstoy says that art is _____.
+A. expression
+B. form
+C. representation
+D. abstract
+Answer:","[-0.3306517004966736, -2.2994017601013184, -2.2056517601013184, -2.7056517601013184]",A
+31,"Aquinas holds that the last end of man is:
+A. pleasure.
+B. happiness or beatitude.
+C. the satisfaction of desire.
+D. freedom from anxiety.
+Answer:","[-2.4668397903442383, -0.38871482014656067, -2.3418397903442383, -1.9824647903442383]",B
+32,"According to Kant, the supreme principle of morality is:
+A. analytic and a priori.
+B. analytic and a posteriori.
+C. synthetic and a priori.
+D. synthetic and a posteriori.
+Answer:","[-1.3603203296661377, -1.8446953296661377, -0.8603203296661377, -1.8290703296661377]",C
+33,"Epicurus claims that all other virtues spring from:
+A. prudence.
+B. temperance.
+C. justice.
+D. courage.
+Answer:","[-1.4163179397583008, -1.5256929397583008, -1.1350679397583008, -1.5413179397583008]",A
+34,"According to Butler, it is impossible to:
+A. approve of the actions of others without imitating them.
+B. do something of which one does not oneself approve.
+C. be motivated by genuine benevolence.
+D. do that which is good and not to approve of it.
+Answer:","[-0.8909292221069336, -1.4690542221069336, -1.9378042221069336, -1.5471792221069336]",D
+35,"The systematic use of critical reasoning to try to find answers to fundamental questions about reality, morality, and knowledge is called _____.
+A. the argumentative method
+B. the philosophical method
+C. propositional logic
+D. syllogistic reasoning
+Answer:","[-0.6268697381019592, -0.8143697381019592, -4.2362446784973145, -4.9237446784973145]",B
+36,"According to Mill, to determine whether one pleasure is more valuable than another, we must _____.
+A. determine which one is objectively most pleasurable
+B. determine which pleasure most experienced people prefer
+C. consult philosophers of the past
+D. consult science
+Answer:","[-0.47663289308547974, -2.007882833480835, -2.632882833480835, -1.773507833480835]",B
+37,"According to Hobbes, the definition of injustice is _____.
+A. disobedience to a sovereign
+B. disobedience to God's law
+C. failure to abide by a contract
+D. failure to respect inherent rights
+Answer:","[-1.4684617519378662, -2.405961751937866, -1.3434617519378662, -0.874711811542511]",C
+38,"Kant claims that the natural purpose of reason is to:
+A. produce happiness.
+B. produce pleasure.
+C. produce knowledge.
+D. produce a good will.
+Answer:","[-4.374917984008789, -3.796792984008789, -2.937417984008789, -0.0936678797006607]",D
+39,"Hare claims that the two essential features of the logic of moral judgments are:
+A. consequentialism and hedonism.
+B. universalizability and prescriptivity.
+C. contractualism and rule-following.
+D. consistency and coherence.
+Answer:","[-2.8452537059783936, -0.37650373578071594, -2.1577537059783936, -1.9858787059783936]",B
+40,"Mill defines “utility” as:
+A. usefulness for some craft.
+B. usefulness to society.
+C. pleasure and the absence of pain.
+D. it promotes the interests of all and does not harm anyone.
+Answer:","[-2.703249931335449, -0.9376249313354492, -1.7032499313354492, -1.0313749313354492]",C
+41,"To Kant, making a lying promise would be wrong because _____.
+A. lying to people can cause them harm
+B. lying to people harms society
+C. you could not consistently will that everyone should make lying promises
+D. most people condemn the practice
+Answer:","[-1.1843043565750122, -1.7780543565750122, -1.2311793565750122, -1.4655543565750122]",C
+42,"How does Stevenson respond to the objection that his theory does not account for the kind of goodness that is objective and is known a priori?
+A. He claims to have proven that such a property does not exist.
+B. He claims to have offered an account of just such a property.
+C. He claims he does not understand such a property.
+D. None of the above.
+Answer:","[-1.8192869424819946, -0.5224119424819946, -1.8349119424819946, -2.522411823272705]",C
+43,"Wolf claims that interpreting Kant’s ethics so that it consists of a finite set of constraints:
+A. yields an unattractive picture of moral sainthood.
+B. implausibly places an “upper bound” on moral worthiness.
+C. yields a theory that is too demanding.
+D. transforms the theory into a form of contractarianism.
+Answer:","[-1.4976966381072998, -1.4820716381072998, -1.2320716381072998, -1.3726966381072998]",B
+44,"The famous statement “An unexamined life is not worth living” is attributed to _____.
+A. Aristotle
+B. John Locke
+C. Socrates
+D. Plato
+Answer:","[-2.6145989894866943, -2.2083489894866943, -0.3958490490913391, -3.3177239894866943]",C
+45,"Paley maintains that the key difference between the “contrivance” of a watch and that of nature is that the latter is _____.
+A. simpler
+B. more natural
+C. older
+D. greater and grander
+Answer:","[-1.5264475345611572, -1.4170725345611572, -1.6045725345611572, -1.0889475345611572]",D
+46,"Concerning the relationship between morality and theology, Bentham claims that:
+A. we must first know whether something is right before we can know whether it conforms to God’s will.
+B. we must first know whether something conforms to God’s will before we can know that it is right.
+C. God exists, but does not concern himself with matters of morality.
+D. God does not exist.
+Answer:","[-1.230020523071289, -0.9956455230712891, -2.198770523071289, -1.495645523071289]",A
+47,"For the soft determinist, to say that you could have done otherwise is to say that you would have done otherwise if _____.
+A. your desires were always the same
+B. your desires were completely under your control
+C. your desires had been different
+D. your desires played no role in your decisions
+Answer:","[-2.2402024269104004, -2.0527024269104004, -0.6933275461196899, -1.33395254611969]",C
+48,"According to Ross, our prima facie duties:
+A. can be proven.
+B. are self-evident.
+C. cannot be known.
+D. are not objective.
+Answer:","[-1.54598867893219, -1.21786367893219, -1.20223867893219, -1.67098867893219]",B
+49,"According to Rawls, behind the veil of ignorance, the principles of justice are _____.
+A. the result of coercion
+B. impractical
+C. chosen arbitrarily
+D. the result of a fair agreement or bargain
+Answer:","[-5.072788238525391, -4.932163238525391, -4.479038238525391, -0.02591312862932682]",D
+50,"In Aquinas’s view, man’s ultimate happiness consists in:
+A. pleasure
+B. acts of the moral virtues.
+C. loving God.
+D. contemplating God.
+Answer:","[-3.5442771911621094, -2.1067771911621094, -0.3724020719528198, -1.8411520719528198]",D
+51,"Taurek claims that if faced with the choice between saving the life of X or the arm of Y:
+A. Y is obligated to choose saving the life of X.
+B. we are obligated to choose saving the life of X.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-0.8064001798629761, -1.790775179862976, -1.712650179862976, -1.697025179862976]",D
+52,"Wolf argues that the unattractiveness of the moral saint:
+A. gives us reason to abandon utilitarianism.
+B. gives us reason to abandon Kantianism.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-1.7926559448242188, -2.0426559448242188, -0.667655885219574, -1.7614059448242188]",D
+53,"Plato's suggestion that knowledge is innate or remembered as a result of being triggered by experience is in response to a paradox he sets up for himself.  The paradox, now referred to as Meno's Paradox, has to do with the question of:
+A. how a person can remember anything about the realm of the Forms after the shock of being born into this world.
+B. how knowledge of the Forms can ever be anything other than a generalization of experience.
+C. how anyone can recognize the correct answer to a question without already knowing the answer.
+D. how concepts bound to the realm of becoming have meaning only when associated with the realm of Being.
+Answer:","[-1.7042820453643799, -0.6886571049690247, -2.11053204536438, -1.6574070453643799]",C
+54,"Gauthier claims that there is nothing for practical rationality to be besides:
+A. moral justification.
+B. deliberative justification.
+C. epistemic justification.
+D. an illusion.
+Answer:","[-1.569845199584961, -1.569845199584961, -1.085470199584961, -1.413595199584961]",B
+55,"Socrates' claim that ""the unexamined life is not worth living"" is often cited as a central theme in the activities of people.  By it, Socrates is typically understood to mean that:
+A. it is sometimes simply not worth all the effort of examining life and its problems in great detail; sometimes it is better simply to ""go with the flow.""
+B. while taking a reflective attitude toward life is interesting and even sometimes important, most of what makes life worth living is not worth examining.
+C. simply doing whatever everyone else does without thinking about why we should do what we do can hardly be thought of as worthwhile, noble, or admirable.
+D. it is a waste of time to sit around thinking about whether life is worth living; we should leave such reflection to talk-show hosts, political figures, and religious leaders.
+Answer:","[-2.129514694213867, -1.7388895750045776, -0.6451395750045776, -1.7388895750045776]",C
+56,"Nagel claims that the problem of moral luck is closely connected to the problem of:
+A. the existence of God.
+B. freedom of the will.
+C. psychological egoism.
+D. universals.
+Answer:","[-2.1883978843688965, -1.360273003578186, -0.813398003578186, -1.688398003578186]",B
+57,"""Is there anything you would be willing to die for?"" is a philosophical question insofar as:
+A. it does not have any right or wrong answer because it is a meaningless question.
+B. it is a meaningless question because everyone could have a different answer to it.
+C. it forces us to articulate and justify our beliefs about what we know and ought to do.
+D. it is more concerned with one's religious beliefs than with factual claims about the world.
+Answer:","[-2.9056107997894287, -2.5306107997894287, -0.21811076998710632, -2.8118607997894287]",C
+58,"Hume defines virtue as:
+A. a tendency to maximize happiness.
+B. a tendency to pursue justice.
+C. whatever mental action or quality gives a spectator a sentiment of approbation.
+D. whatever mental action or quality brings about the best consequences for all.
+Answer:","[-2.810133457183838, -2.919508457183838, -0.21638333797454834, -2.544508457183838]",C
+59,"Parfit claims that:
+A. it is possible for an outcome to be worse for a particular person than some alternative.
+B. it is possible for an outcome to be worse than some alternative.
+C. both a and b.
+D. neither a. nor b.
+Answer:","[-1.435715913772583, -1.451340913772583, -1.154465913772583, -1.607590913772583]",C
+60,"According to Baier’s theory, the second step in assessing whether an action is morally permissible is to find out:
+A. whether it is forbidden by a moral rule of one’s group.
+B. whether the moral rule forbidding it is a genuine moral rule.
+C. whether it is forbidden by a law.
+D. whether one can approve of it.
+Answer:","[-1.9670706987380981, -0.5139456987380981, -2.5451955795288086, -1.7170706987380981]",B
+61,"According to Hume, morality is ultimately based on:
+A. reason.
+B. God’s commands.
+C. social agreements.
+D. sympathy.
+Answer:","[-2.8265202045440674, -2.6858952045440674, -0.373395174741745, -1.7015202045440674]",D
+62,"According to Kant, moral laws are:
+A. necessary and apply to all rational beings.
+B. contingent and apply only to human beings.
+C. culturally relative.
+D. grounded in God’s commands.
+Answer:","[-0.0905555784702301, -3.2311806678771973, -4.215555667877197, -3.4811806678771973]",A
+63,"Wolf claims that ultimately, normative questions must be assessed from:
+A. the moral point of view.
+B. the point of view of virtue.
+C. the point of view of individual perfection.
+D. a perspective that is unattached to a commitment to any well-ordered system of values.
+Answer:","[-1.8811523914337158, -1.8967773914337158, -1.3499023914337158, -0.834277331829071]",D
+64,"Baier claims that for a rule to belong the morality of a group, the rule must be:
+A. part of the mores of the group.
+B. universally teachable.
+C. not merely a taboo.
+D. all of the above.
+Answer:","[-1.5590938329696655, -2.480968952178955, -2.121593952178955, -0.5434688329696655]",D
+65,"According to Sartre, if God does not exist, _____.
+A. anything is permissible
+B. moral values must come from nature
+C. moral values still exist
+D. man does not exist
+Answer:","[-1.7954671382904053, -2.0454671382904053, -0.5610921382904053, -2.0298421382904053]",A
+66,"Baggini accuses pessimists of mixing up the two senses of _____.
+A. philosophy
+B. religion
+C. meaning
+D. time
+Answer:","[-2.531813859939575, -2.156813859939575, -0.3443138003349304, -2.375563859939575]",C
+67,"Which of the following is an example of deception in business research?
+A. The obtaining of company material without permission.
+B. The researcher wearing a disguise during an observation.
+C. The researcher representing their research as being about a different topic.
+D. The researcher failing to ask permission to interview someone.
+Answer:","[-1.6467794179916382, -1.5999044179916382, -0.9592794179916382, -1.5217794179916382]",C
+68,"Feinberg claims that most arguments for psychological egoism:
+A. make reference to neuroscience.
+B. are based on controlled studies.
+C. are based on interviews and surveys.
+D. are nonempirical in character.
+Answer:","[-2.6609933376312256, -2.8953683376312256, -0.7078682780265808, -0.9734932780265808]",D
+69,"Descartes had been disillusioned by his discovery that many of the alleged truths learned in his youth were _____.
+A. contrary to his religion
+B. TRUE
+C. FALSE
+D. beyond question
+Answer:","[-1.4175688028335571, -1.1988188028335571, -1.3394438028335571, -1.6675688028335571]",C
+70,"Critics of the divine command theory have argued that the theory implies that God's commands are _____.
+A. well supported
+B. unclear
+C. unknowable
+D. arbitrary
+Answer:","[-1.9268980026245117, -1.9581480026245117, -1.1612730026245117, -0.9268980622291565]",D
+71,"Aquinas argues that the end of every action is:
+A. some desire.
+B. some pleasure.
+C. some good.
+D. some emotional state.
+Answer:","[-2.9732329845428467, -2.8638579845428467, -0.19198307394981384, -2.7388579845428467]",C
+72,"Epicurus holds that philosophy is:
+A. not suitable for the young.
+B. not suitable for the old.
+C. important, but unpleasant.
+D. none of the above.
+Answer:","[-2.384639263153076, -2.603389263153076, -0.5252642631530762, -1.4315142631530762]",D
+73,"According to Parfit, both Taurek and Lewis assume that for there to be a “sum of pain,” it must be:
+A. all felt at a single time.
+B. all felt by a single person.
+C. all be caused by a single source.
+D. all of the above.
+Answer:","[-2.0027036666870117, -3.5808286666870117, -2.6745786666870117, -0.26832860708236694]",B
+74,"Mill claims that in deciding how to act:
+A. we should always calculate the expected consequences of our action.
+B. we should depend on rules of thumb derived from the principle of utility.
+C. we should consult tradition.
+D. we should consult scripture.
+Answer:","[-0.6754358410835266, -0.9879358410835266, -3.159810781478882, -2.612935781478882]",B
+75,"An important formal characteristic of art is_____.
+A. social meaning
+B. faithful representation
+C. its power to evoke strong emotions
+D. coherence
+Answer:","[-2.306469202041626, -2.259594202041626, -0.6189691424369812, -1.368969202041626]",D
+76,"According to Hobbes, in the condition of man in which there is a state of war of everyone against everyone, every man has a right to _____.
+A. some things
+B. lawful treatment
+C. due process
+D. everything
+Answer:","[-0.5763943791389465, -1.8263943195343018, -2.2951443195343018, -1.7482693195343018]",D
+77,"In the case of the debtors, the moral argument against imprisoning A relies on:
+A. fear.
+B. universalizability.
+C. considerations of the consequences of doing so.
+D. all of the above.
+Answer:","[-1.846255898475647, -1.611880898475647, -0.971255898475647, -1.346255898475647]",B
+78,"According to Hume, justice:
+A. has no value.
+B. has value in part because it is useful to society.
+C. has value solely because it is useful to society.
+D. has value solely because it is useful to the agent.
+Answer:","[-1.9855164289474487, -0.9230164289474487, -1.4386414289474487, -1.4855164289474487]",C
+79,"Why is it important that personal data about research participants are kept within secure, confidential records?
+A. So that the participants cannot find out what has been written about them.
+B. In case individuals, places, or organizations can be harmed through identification or disclosure of personal information.
+C. So that government officials, teachers, and other people in authority can have easy access to the data.
+D. To enable the researcher to track down individuals and find out more about their lives.
+Answer:","[-2.643509864807129, -0.2060099095106125, -2.862259864807129, -2.893509864807129]",B
+80,"Berkeley insists that heat and cold are _____.
+A. illusions
+B. physical objects
+C. only things existing apart from our minds
+D. only sensations existing in our minds
+Answer:","[-0.4235853850841522, -2.0017104148864746, -2.2204604148864746, -2.2985854148864746]",D
+81,"According to Moore, the most fundamental question in all of ethics is:
+A. whether life is worth living.
+B. whether God exists.
+C. how “good” is to be defined.
+D. whether morality is objective.
+Answer:","[-2.5582234859466553, -2.6988484859466553, -0.6207234859466553, -1.1519734859466553]",C
+82,"Bentham claims that actions are right or wrong in virtue of:
+A. the motives behind them.
+B. their consequences.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-2.992457151412964, -0.19558215141296387, -3.086207151412964, -2.539332151412964]",B
+83,"Which of the following concepts can be defined, according to Moore?
+A. good
+B. yellow
+C. horse
+D. all of the above
+Answer:","[-1.6407601833343506, -2.2345101833343506, -1.6095101833343506, -0.7188852429389954]",C
+84,"Cicero argues that we will never go morally astray if we:
+A. follow our conscience.
+B. follow the laws.
+C. follow religious edicts.
+D. follow Nature as our guide.
+Answer:","[-1.1878399848937988, -1.6722149848937988, -1.6409649848937988, -1.1722149848937988]",D
+85,"According to Kant, the moral worth of an action depends on:
+A. the moral character of the agent who performs it.
+B. the consequences of the action.
+C. the maxim that is acted on.
+D. all of the above.
+Answer:","[-2.9398436546325684, -2.9085936546325684, -0.25234362483024597, -2.1742186546325684]",C
+86,"Epictetus recommends that we refrain from:
+A. laughing without restraint.
+B. casually going to lectures.
+C. having sex before marriage.
+D. all of the above.
+Answer:","[-1.9813332557678223, -3.5594582557678223, -3.2313332557678223, -0.24695830047130585]",D
+87,"Nussbaum claims that our modern debates about homosexuality:
+A. are continuations of the very same debate about sexual activity that went on in the Greek world.
+B. are interminable because there is no objective answer as to whether homosexuality is immoral.
+C. are carried out in a manner that is not virtuous.
+D. none of the above.
+Answer:","[-0.6934066414833069, -1.349656581878662, -2.130906581878662, -2.130906581878662]",D
+88,"To say that ""philosophy"" (like ""love"" or ""art"") is not a closed concept means that we cannot state the necessary and sufficient conditions by which it is defined.  Rather, philosophic issues are identifiable as having ""family resemblances"" with one another.  In other words:
+A. there is no one distinguishing feature that identifies an issue as philosophic, only an overlapping of issues roughly associated with one another.
+B. the way we come to think about philosophy, love, or art really depends on how we were raised by our families to identify things as resembling one another.
+C. the necessary and sufficient condition for something to be considered philosophic is that it answers either of these questions: What does it mean? and How do you know?
+D. philosophy is not a closed discipline insofar as it is willing to accept any answer suggested by the ""human family"" as being true.
+Answer:","[-1.2597776651382446, -1.5254026651382446, -1.5410276651382446, -1.2754026651382446]",A
+89,"According to Ross, we should construct a moral theory by:
+A. constructing logical proofs for moral principles.
+B. consulting social conventions.
+C. reflecting on what we really think.
+D. consulting scripture.
+Answer:","[-2.3257739543914795, -2.0913989543914795, -0.4038989841938019, -2.2163989543914795]",C
+90,"A prima facie duty is a characteristic of an act in virtue of which the act:
+A. seems to be right, although this might be illusory.
+B. tends to be right, although this might be outweighed by other considerations.
+C. is right.
+D. is the first thing that an agent ought to do, above all else.
+Answer:","[-1.5863914489746094, -1.3676414489746094, -0.8363915085792542, -2.2426414489746094]",B
+91,"According to Socrates, the task of the wise and virtuous person is not simply to learn various examples of just or virtuous actions but to learn the essence of justice or virtue, because:
+A. by knowing enough examples of justice or virtue, we will live a worthwhile life even if we do not know what makes them examples of justice or virtue.
+B. knowledge of individual examples alone would not prepare someone for situations of justice or virtue to which the examples do not immediately apply.
+C. what makes an action just or virtuous can be known only by asking people for their opinions and respecting each answer as equally valuable.
+D. justice and virtue are universal goals of all human beings, even if people do not always agree on how to achieve those ends.
+Answer:","[-1.7971923351287842, -1.3440673351287842, -2.328442335128784, -0.7503173351287842]",B
+92,"Baier claims that ethical skepticism is often due to:
+A. confused metaphysical theories.
+B. confused epistemological theories.
+C. confused religious views.
+D. confused scientific theories.
+Answer:","[-1.1630208492279053, -1.4286458492279053, -1.5067708492279053, -1.5067708492279053]",B
+93,"Aquinas claim that all human operations appear to serve:
+A. those in power.
+B. those of high status.
+C. those who contemplate the truth.
+D. those who act wickedly.
+Answer:","[-2.498098611831665, -2.638723611831665, -0.3418486416339874, -2.013723611831665]",C
+94,"According to Stevenson, moral disagreements involve:
+A. disagreement in interest.
+B. disagreement in belief.
+C. disagreement in theory.
+D. disagreement in practice.
+Answer:","[-2.2491846084594727, -1.7491846084594727, -0.7648096084594727, -1.3741846084594727]",A
+95,"According to Hobbes, whenever and wherever men live without a common power to keep them all in awe, there is _____.
+A. negotiation
+B. war
+C. democracy
+D. freedom
+Answer:","[-5.489545822143555, -0.02079564332962036, -5.333295822143555, -4.520795822143555]",B
+96,"Hare claims that all moral arguments are:
+A. useless.
+B. valid.
+C. ad hominem.
+D. sound.
+Answer:","[-1.8606104850769043, -0.7356104850769043, -2.0168604850769043, -1.4699854850769043]",C
+97,"Apart from the fact that it is ""not a nice thing to do"", what is an important ethical disadvantage of deceiving participants?
+A. It can damage the professional reputation of the researcher and their discipline.
+B. It makes it more difficult to gain access to deviant or hidden populations.
+C. It means that records of personal data about the participants cannot be made anonymous.
+D. None of the above.
+Answer:","[-1.0588382482528687, -1.2307132482528687, -1.8557132482528687, -1.6057132482528687]",A
+98,"Stevenson claims that the primary use of ethical judgments is to:
+A. state facts.
+B. influence the interests of others.
+C. describe one’s own approval of things.
+D. none of the above.
+Answer:","[-2.1040282249450684, -0.6665281653404236, -1.5571532249450684, -1.8852782249450684]",B
+99,"Butler claims that, strictly speaking, the only thing that anyone has a right to is:
+A. life.
+B. liberty.
+C. property.
+D. happiness.
+Answer:","[-1.7094594240188599, -0.7875844240188599, -1.5688344240188599, -1.8813344240188599]",D
+100,"Augustine holds that we can never err:
+A. in any circumstances whatsoever.
+B. except through ignorance.
+C. except through wickedness.
+D. except through temptation.
+Answer:","[-1.435968279838562, -1.045343279838562, -1.545343279838562, -1.639093279838562]",B
+101,"According to Brandt’s theory, an ideal moral rule is one that would:
+A. maximize positive utility, ignoring negative utility.
+B. minimize negative utility, ignoring positive utility.
+C. maximize utility, with both positive and negative utilities being counted.
+D. take no account of either positive or negative utility.
+Answer:","[-1.9551494121551514, -2.0332744121551514, -0.5488994121551514, -1.9082744121551514]",C
+102,"Hare asserts that ethics and science are similar in that:
+A. both seek to provide us with true beliefs about the world.
+B. both are essential components of a worthwhile life.
+C. both involve testing general principles by examining their logical consequences.
+D. all of the above.
+Answer:","[-1.5032457113265991, -1.8313707113265991, -1.5032457113265991, -0.9407457113265991]",C
+103,"Hume argues that the criteria for judging aesthetic value are _____.
+A. entirely subjective
+B. unchangeable
+C. entirely objective
+D. unknown
+Answer:","[-0.6967064142227173, -1.7748314142227173, -1.4935814142227173, -2.2435812950134277]",A
+104,"How many categories of ethical principles do Diener and Crandell refer to?
+A. Three: harm to students; lack of informed consent; invasion of privacy on social media.
+B. Four: harm to participants; lack of informed consent; invasion of privacy; involvement of deception
+C. Two: ethical and unethical
+D. Two: right and wrong
+Answer:","[-2.037454128265381, -0.9280792474746704, -1.9124542474746704, -1.1468292474746704]",B
+105,"In response to the claim that deliberative justification is incomplete:
+A. Gauthier expands the definition of deliberative justification.
+B. Gauthier argues that deliberative justification by definition takes account of all relevant considerations.
+C. Gauthier claims that deliberative justification works.
+D. Gauthier argues that all theories of justification are equally incomplete.
+Answer:","[-1.5717430114746094, -1.0092430114746094, -1.4623680114746094, -1.6498680114746094]",C
+106,"Aquinas claims that the ultimate perfection of operation is:
+A. delight.
+B. peace.
+C. pleasure.
+D. Godliness.
+Answer:","[-3.6822850704193115, -3.5260350704193115, -3.1510350704193115, -0.10416004061698914]",A
+107,"Rawls argues that parties in the original position would not accept utilitarianism because:
+A. it is too difficult to determine which policies would maximize happiness.
+B. doing so would be too risky.
+C. it requires us to do unjust things, such as executing innocent people.
+D. they would be behind the veil of ignorance and thus would never have heard of utilitarianism.
+Answer:","[-1.7087578773498535, -1.7087578773498535, -1.0525078773498535, -1.2556328773498535]",B
+108,"What does the notion of “meaning in life” refer to?
+A. external meaning
+B. god's plan
+C. internalmeaning
+D. meaning in an afterlife
+Answer:","[-4.058192253112793, -3.745692253112793, -0.08944222331047058, -3.183192253112793]",C
+109,"Stevenson identifies the meaning of a term with:
+A. the empirical observations to which it applies.
+B. all the psychological causes and effects that attend its utterance.
+C. the psychological causes and effects it has a tendency to be connected with.
+D. the set of other words that are synonyms to the original word.
+Answer:","[-1.9378684759140015, -1.7191184759140015, -0.6253684759140015, -1.9691184759140015]",C
+110,"Hume thinks that each mind perceives _____.
+A. the same beauty
+B. a different beauty
+C. a warped sense of beauty
+D. objective beauty
+Answer:","[-1.0697031021118164, -1.3353281021118164, -1.5540781021118164, -1.7103281021118164]",B
+111,"Descartes says that the chief characteristic of physical things is that _____.
+A. they cannot be measured
+B. science can study them
+C. they do not have extension
+D. they have extension
+Answer:","[-1.4049606323242188, -1.8737106323242188, -1.3737106323242188, -1.0612106323242188]",D
+112,"In Book II of the Republic, Glaucon claims that justice originates from:
+A. a social agreement.
+B. nature.
+C. the gods.
+D. the powerful.
+Answer:","[-0.3418698012828827, -1.794994831085205, -2.966869831085205, -2.654369831085205]",A
+113,"Augustine identifies evil with:
+A. the influence of the devil.
+B. the absence of good.
+C. a unique force, opposed to goodness.
+D. pain.
+Answer:","[-1.6514580249786377, -1.6202080249786377, -0.8233329653739929, -1.7764580249786377]",B
+114,"According to Paley, we must conclude that a watch had an intelligent designer if the watch _____.
+A. shows purposefulness
+B. has a structure
+C. runs well
+D. is engraved
+Answer:","[-0.5013706684112549, -1.9857456684112549, -2.266995668411255, -1.9076206684112549]",A
+115,"According to Bentham, a moral sanction is:
+A. pleasure or pain inflicted by chance members of the community.
+B. pleasure or pain inflicted by a judge in accordance with a rule.
+C. pleasure or pain that it is permissible to inflict on someone.
+D. none of the above.
+Answer:","[-1.6636977195739746, -0.4918227195739746, -2.1949477195739746, -2.4449477195739746]",A
+116,"Augustine claims that Academic skepticism:
+A. is true, and can be proven.
+B. is true, but cannot be proven
+C. is false but cannot be refuted.
+D. is false and can be refuted.
+Answer:","[-1.8252017498016357, -1.7939517498016357, -0.8564517498016357, -1.4033267498016357]",D
+117,"If you assume that a set of statements is true, and yet you can deduce a false or absurd statement from it, then the original set of statements as a whole must be false. This kind of argument is known as _____.
+A. modus tollens
+B. modus ponens
+C. hypothetical syllogism
+D. reductio ad absurdum
+Answer:","[-0.24157698452472687, -1.7728270292282104, -4.1634521484375, -3.585326910018921]",D
+118,"Aristotle ends the Ethics with a segue to a discussion of:
+A. aesthetics.
+B. theology.
+C. politics.
+D. natural science.
+Answer:","[-2.4341554641723633, -2.1841554641723633, -0.3560303747653961, -2.3404054641723633]",C
+119,"Kant claims that the moral law is given to each person by:
+A. society.
+B. one’s own will.
+C. God.
+D. Nature.
+Answer:","[-2.955847978591919, -1.971472978591919, -0.4245980381965637, -1.877722978591919]",B
+120,"Aesthetics addresses questions that interest _____.
+A. only philosophers
+B. only critics
+C. no one
+D. philosophers and nonphilosophers
+Answer:","[-1.9448665380477905, -1.9917415380477905, -1.3667415380477905, -0.7729915380477905]",D
+121,"The control condition claims:
+A. it is morally wrong to ever lose control of oneself.
+B. it is morally wrong to try to control the lives of (adult) others.
+C. one cannot be morally assessed for what is due to factors outside one’s control.
+D. one cannot be morally blamed for taking control of one’s own life.
+Answer:","[-1.8661953210830688, -1.2411953210830688, -1.1630703210830688, -1.4286953210830688]",C
+122,"According to Feinberg, the claim that we always feel pleasure when we get what we want:
+A. is true, and supports psychological egoism.
+B. is true, but does not support psychological egoism.
+C. is false, and would not support psychological egoism even if it were true.
+D. is false, but would support psychological egoism if it were true.
+Answer:","[-1.5117565393447876, -1.3086315393447876, -1.1836315393447876, -1.6055065393447876]",C
+123,"Plato distinguishes knowledge from mere belief or opinion by saying that knowledge must be a true belief for which one can give a justification, a rationale, or ""logos.""  In terms of his image of the Divided Line, for Plato, knowledge is attained only when our sensible experience is:
+A. grounded ultimately in what our senses reveal to us about the world of becoming.
+B. based on images of the good, beauty, and truth obtained from particular objects and on which the concepts and Forms depend.
+C. replaced by what we sincerely believe is true or have come to believe based on our upbringing.
+D. understood in terms of concepts or innate ideas (Forms) that are perceived as rationally ordered.
+Answer:","[-3.9735963344573975, -3.2392213344573975, -3.3954713344573975, -0.09859627485275269]",D
+124,"What are the two principal answers to whether life has any meaning for us?
+A. the external view and the internal view
+B. the pessimist'sview and the optimist'sview
+C. the religious view and the liberal view
+D. the theistic view and the agnostics view
+Answer:","[-0.3931594789028168, -2.1119093894958496, -2.6431593894958496, -2.1119093894958496]",B
+125,"Bentham defines the fecundity of a pleasure or pain as:
+A. its chance of occurring.
+B. the degree to which it is felt.
+C. its chance of being followed by sensations of the same kind.
+D. how long it lasts.
+Answer:","[-1.8766047954559326, -1.8609797954559326, -0.5953548550605774, -1.9859797954559326]",C
+126,"Disagreements about the aesthetic value or social relevance of a piece of art are _____.
+A. uncommon
+B. common
+C. vacuous
+D. never serious
+Answer:","[-1.7683565616607666, -0.8464815020561218, -1.3933565616607666, -1.9089815616607666]",B
+127,"Aristotle states that if we ask what the highest good of human action is:
+A. there is no agreement about the answer.
+B. most people agree that it is pleasure.
+C. nearly everyone agrees that it is happiness.
+D. there is no objective answer to this question.
+Answer:","[-2.076594352722168, -1.889094352722168, -0.6078444123268127, -1.732844352722168]",C
+128,"When faced with the complaint that utilitarianism is a doctrine worthy of swine, Mill responds that pleasures differ in:
+A. purity.
+B. quality.
+C. species.
+D. weight.
+Answer:","[-1.8818285465240479, -0.9443285465240479, -1.1787035465240479, -1.9130785465240479]",B
+129,"According to Aquinas, an infinite regress of causes is _____.
+A. finite
+B. possible
+C. impossible
+D. necessary
+Answer:","[-1.577138900756836, -1.749013900756836, -0.6865138411521912, -2.170888900756836]",C
+130,"Epictetus claims that if the wife and children of a virtuous man were to die, he should feel:
+A. righteous indignation.
+B. moderate grief.
+C. undisturbed.
+D. envy of those who still have their loved ones.
+Answer:","[-2.6088006496429443, -2.2025506496429443, -0.46817561984062195, -1.6713006496429443]",C
+131,"Like most rationalists, Plato defines knowledge as justified true belief.  In terms of this definition, we might be able to claim to know something as true which might actually be false, but it is impossible for us really to know something that is false.  Why?
+A. Because to know something that is false is to know no real thing, nothing (i.e., not to know at all).
+B. Because what we know as true is ultimately based on what we claim to know as true.
+C. Because we cannot give a justification or reason for believing in something that is false.
+D. Because in contrast to our knowledge of the unchanging Forms, beliefs about particular objects can change.
+Answer:","[-1.115883231163025, -1.240883231163025, -1.459633231163025, -1.912758231163025]",A
+132,"By “animal motion,” Hobbes means:
+A. involuntary operations such as heartbeat and breathing.
+B. instinctive behavior, such as nursing young.
+C. irrational behavior.
+D. all voluntary behavior.
+Answer:","[-1.249242901802063, -1.217992901802063, -1.655492901802063, -1.499242901802063]",D
+133,"Taurek claims that:
+A. the death of two people is always worse than the death of one.
+B. the death of two people is sometimes less bad than the death of one.
+C. the death of two people is always exactly as bad as the death of one.
+D. the notion of the sum of two people’s losses should be rejected.
+Answer:","[-1.334932565689087, -1.241182565689087, -1.569307565689087, -1.444307565689087]",D
+134,"Which of the following ideas is not associated with the stance of situation ethics?
+A. Anything goes
+B. Principled relativism
+C. The end justifies the means
+D. No choice
+Answer:","[-1.0466225147247314, -1.4216225147247314, -1.8122475147247314, -1.4216225147247314]",A
+135,"For Plato, ordinary sensible objects exist and are knowable as examples or instances of Ideas or ""Forms"" that do not exist in our ordinary sensible world.  Forms do not exist in the sensible world because:
+A. in the sensible world only mathematical objects (e.g., triangles) can be known using hypotheses which are recollected when we are asked the right kinds of questions.
+B. unlike everything in the sensible world, Forms are not individual things but rather the universal essences or natures by which individual things are what they are and are known.
+C. nothing in the sensible, experienced world could exist or be identified as one particular thing or another unless there were a ""Sensible World"" Form (like the Form of beauty or justice).
+D. the sensible world consists of changing Forms that exist and are known in terms of other changing Forms, which in turn exist and are known in terms of yet others in an endless regress.
+Answer:","[-1.9443514347076416, -0.4756014943122864, -2.3037264347076416, -2.0381014347076416]",B
+136,"Descartes declares that he is _____.
+A. a body
+B. a dream
+C. a thing that thinks
+D. a thing that cannot exist
+Answer:","[-2.869342803955078, -3.259967803955078, -0.15059277415275574, -3.150592803955078]",C
+137,"Aquinas says that the first efficient cause of everything is _____.
+A. the universe
+B. God
+C. nature
+D. an infinite series
+Answer:","[-4.399613857269287, -0.02461373433470726, -5.180863857269287, -5.149613857269287]",B
+138,"Hume claims that a person who is unaffected by images of human happiness or misery will also be indifferent to:
+A. art and beauty.
+B. virtue and vice.
+C. his own well-being.
+D. all of the above.
+Answer:","[-1.8712400197982788, -2.0274901390075684, -1.9181150197982788, -0.5743650197982788]",B
+139,"When using visual methods in a research project what should you take into consideration alongside the legal guidelines?
+A. What constitutes a public space
+B. Protecting individuals from potential harm
+C. Any risk of invasion of privacy
+D. All of the above.
+Answer:","[-2.138598918914795, -3.513598918914795, -2.732348918914795, -0.37297385931015015]",D
+140,"According to Epicurus, the wise man:
+A. yearns for the end of life.
+B. fears the cessation of life.
+C. is unconcerned with death.
+D. realizes that death is an illusion.
+Answer:","[-2.449769973754883, -2.356019973754883, -0.527894914150238, -1.4810199737548828]",C
+141,"To illustrate the attempt to do injustice with impunity, Cicero considers the story of:
+A. the ring of Gyges.
+B. Icarus.
+C. Achilles and Agamemnon.
+D. Oedipus the King.
+Answer:","[-0.32606828212738037, -1.8416932821273804, -2.65419340133667, -3.04481840133667]",A
+142,"Epicurus states that of all the things required for a complete life, the greatest is:
+A. honor.
+B. friendship.
+C. luxury.
+D. good food.
+Answer:","[-2.4869837760925293, -0.5807338356971741, -1.5026087760925293, -2.0182337760925293]",B
+143,"Parfit claims that the magnitude of pains:
+A. can be precisely compared.
+B. can be compared, but only roughly.
+C. can be compared within individuals, but not between individuals.
+D. cannot compared either within individuals or between individuals.
+Answer:","[-1.5877110958099365, -1.7439610958099365, -0.9314610362052917, -1.4939610958099365]",B
+144,"Nagel claims that prior to reflection, it is plausible that people cannot be morally assessed for:
+A. actions that affect only themselves.
+B. their character.
+C. what is due to factors beyond their control.
+D. actions that do not violate anyone’s rights.
+Answer:","[-1.4173774719238281, -1.3392524719238281, -1.4642524719238281, -1.3392524719238281]",C
+145,"According to Anscombe, “moral obligation” currently signifies:
+A. the norms of a society.
+B. the feelings of an individual.
+C. the commands of God.
+D. no real concept at all.
+Answer:","[-2.549424648284912, -2.033799648284912, -0.4556747376918793, -1.8619247674942017]",D
+146,"Hume says that beauty is _____.
+A. a quality in things themselves
+B. a matter of a priori knowledge
+C. judged by logical standards
+D. no quality in things themselves
+Answer:","[-0.6886526346206665, -1.9386526346206665, -2.173027515411377, -1.4386526346206665]",D
+147,"According to Plato, we can attain knowledge only by seeing beyond this world of particular, changing objects to the true essences or Forms in terms of which things in this world are intelligible.  For example, we know what triangularity is not from comparing sensible triangles but by thinking of the ideal of triangularity in terms of which these sensible figures are recognized as triangles.  From this Plato concludes that all knowledge (as opposed to opinion) is innate, because:
+A. from the moment we are born we know what things are in the world in terms of ideas that we get through our senses.
+B. since we are born with senses (that is, our senses are innate), we can know things about the sensible world with certainty as long as we rely on the senses alone.
+C. our knowledge of the world is not really of the sensible world itself but of the world grasped mathematically and ideally.
+D. since our absolutely certain knowledge of things cannot be based on the changing things in sensible experience, it must merely be triggered by sensible experience.
+Answer:","[-2.0209035873413086, -2.0521535873413086, -0.6146536469459534, -1.6459035873413086]",C
+148,"According to Stevenson, empirical methods:
+A. are never useful in resolving ethical disagreement.
+B. are sometimes useful in resolving ethical disagreement, but are not always sufficient.
+C. are in principle always sufficient for resolving ethical disagreement.
+D. provide the only responsible way to engage in moral philosophy.
+Answer:","[-2.072566032409668, -1.6038159132003784, -1.1194409132003784, -1.0725659132003784]",B
+149,"Before his conversion, what was Tolstoy surrounded by?
+A. what is considered complete happiness
+B. things that no one would want
+C. what is considered heavenly bliss
+D. what is considered deep insight
+Answer:","[-1.2210140228271484, -1.5178890228271484, -1.5178890228271484, -1.3303890228271484]",A
+150,"According to Sartre, what existentialists have in common is that they think that _____.
+A. essence precedes existence
+B. objectivity must be a starting point
+C. existence is a myth
+D. existence precedes essence
+Answer:","[-2.633293867111206, -2.883293867111206, -2.617668867111206, -0.22704380750656128]",D
+151,"Feinberg takes his remarks about the two different senses of pleasure to refute:
+A. psychological egoism.
+B. psychological egoistic hedonism.
+C. ethical egoism.
+D. all of the above.
+Answer:","[-1.5314140319824219, -1.4845390319824219, -1.2189140319824219, -1.3595390319824219]",D
+152,"Rawls claims that a conception of justice should be justified by:
+A. deducing it from self-evident premises.
+B. direct acquaintance via moral intuition.
+C. the mutual support of many considerations, which it fits into one coherent view.
+D. none of the above.
+Answer:","[-4.114389896392822, -3.442514657974243, -0.09876476228237152, -3.114389657974243]",C
+153,"Epictetus claims that the only thing one can call one’s own is:
+A. the way one deals with one’s impressions.
+B. one’s family.
+C. one’s friends.
+D. one’s body.
+Answer:","[-0.1870584636926651, -2.827683448791504, -3.671433448791504, -2.468308448791504]",A
+154,"In Hobbes’s view, to say something is good is to say that:
+A. it is conducive to human happiness.
+B. you desire it.
+C. most people desire it.
+D. most people ought to desire it.
+Answer:","[-0.6978375315666199, -1.9009625911712646, -2.0415875911712646, -1.5103375911712646]",B
+155,"Moore claims that there is no meaning in saying that pleasure is good, unless:
+A. goodness and pleasure are the same thing.
+B. good is something different than pleasure.
+C. all good things are pleasant.
+D. all pleasant things are good.
+Answer:","[-1.341259479522705, -1.106884479522705, -1.653759479522705, -1.544384479522705]",B
+156,"Baier asserts that when we ask for moral advice, we are asking for others to:
+A. issue commands.
+B. inform us of their preferences.
+C. deliberate with us.
+D. empathize with us.
+Answer:","[-2.4936740398406982, -2.4311740398406982, -0.6655490398406982, -1.1655490398406982]",C
+157,"Moral theories that say that the rightness of actions depends solely on their consequences are _____.
+A. deontological
+B. virtue oriented
+C. consequentialist
+D. egoistic
+Answer:","[-4.923300266265869, -3.892050266265869, -0.04830021783709526, -4.017050266265869]",C
+158,"Socrates tells Crito that he should attempt to break out of prison if and only if doing so would be:
+A. to his advantage.
+B. harmful to his enemies and advantageous to his friends.
+C. pleasing to the gods.
+D. just.
+Answer:","[-2.327850341796875, -0.4997254014015198, -2.280975341796875, -1.655975341796875]",D
+159,"According to the Ideal Moral Code theory, one is obligated to do what the ideal moral rules would require:
+A. in one’s actual institutional setting.
+B. in an ideal institutional setting.
+C. in a setting devoid of institutions.
+D. in a world in which everyone complied with those rules perfectly.
+Answer:","[-1.7958064079284668, -0.358306348323822, -2.795806407928467, -2.623931407928467]",A
+160,"According to Cicero, the most practical branch of philosophy deals with:
+A. logic.
+B. natural science.
+C. moral duties.
+D. expedience.
+Answer:","[-2.4470701217651367, -2.1658201217651367, -0.4626951813697815, -1.7908201217651367]",C
+161,"According to Socrates, the value or quality of one's life depends on understanding the principles of, or basic rationale for human existence.  Without such knowledge (he suggests) life lacks virtue, because:
+A. acting virtuously means acting in way that is informed about what one is doing and why.
+B. someone who does not understand existence philosophically could never do anything right.
+C. to have the power or ability to do anything at all requires that we know what we are doing.
+D. not only is virtue knowledge but also the unexamined life is not worth living.
+Answer:","[-0.6371291875839233, -2.309004306793213, -3.090254306793213, -1.1371291875839233]",A
+162,"Rawls claims that students with fewer native assets (such as intelligence) should be given:
+A. more attention and resources than those with more native assets.
+B. the same level of attention and resources as those with more native assets.
+C. less attention and fewer resources than those with more native assets.
+D. virtually no educational resources.
+Answer:","[-0.7918378710746765, -1.2918379306793213, -1.9480879306793213, -2.0574629306793213]",A
+163,"Nussbaum claims that the specification of particular virtues:
+A. will always consist of a single answer.
+B. might sometimes turn out to be a disjunction.
+C. is necessarily relative to a culture.
+D. can be settled in such a way as to be no longer revisable.
+Answer:","[-1.746830701828003, -1.371830701828003, -1.121830701828003, -1.418705701828003]",B
+164,"According to Rawls, we can enter the original position:
+A. only by leaving society and remaking social institutions from scratch.
+B. at any time, by simply following a certain procedure.
+C. only if we somehow forget who we are, which is very rare.
+D. none of the above.
+Answer:","[-2.7113442420959473, -0.1800941824913025, -3.1019692420959473, -2.9457192420959473]",B
+165,"Mill argues that virtue:
+A. is not desirable.
+B. is desirable only as a means to one’s own happiness.
+C. is desirable only as a means to the happiness of others.
+D. is desirable as part of one’s happiness.
+Answer:","[-2.4593093395233154, -2.3499343395233154, -0.5686843395233154, -1.3811843395233154]",D
+166,"Bentham claims that utilitarian calculations:
+A. should be performed prior to each action.
+B. need not be performed before each action, but should always be kept in mind.
+C. are merely a formal device, and do not have practical application.
+D. are fundamentally flawed.
+Answer:","[-1.6470483541488647, -0.6626733541488647, -1.9126733541488647, -1.9595483541488647]",B
+167,"Nussbaum claims that for Aristotle the reference of each virtue term is fixed by:
+A. conventional use.
+B. grounding experiences.
+C. a thick description of the virtue.
+D. tradition.
+Answer:","[-1.702254056930542, -1.764754056930542, -0.858504056930542, -1.514754056930542]",B
+168,"According to Gauthier, deliberative justification:
+A. is refuted by moral requirements.
+B. is replaced once we acknowledge moral requirements.
+C. refutes morality.
+D. ignores morality and seemingly replaces it.
+Answer:","[-1.5838764905929565, -1.2870014905929565, -1.2713764905929565, -1.4432514905929565]",D
+169,"Nussbaum claims that recent anthropological work has shown that fear is:
+A. partially learned and culturally variant.
+B. universally experienced in roughly the same way.
+C. not present in certain societies.
+D. none of the above.
+Answer:","[-0.4364745616912842, -1.7489745616912842, -2.389599561691284, -2.452099561691284]",A
+170,"Of the ways of escaping moral arguments that he discusses, Hare claims:
+A. none of them are successful.
+B. some, but not all of them are successful.
+C. all are entirely successful.
+D. all might be successful, but at a price.
+Answer:","[-2.1327481269836426, -1.2889981269836426, -1.2889981269836426, -1.1171231269836426]",D
+171,"Most of those who take the externalist approach to meaning view the matter from a _____ standpoint.
+A. secular
+B. nonreligious
+C. religious
+D. pragmatic
+Answer:","[-2.1615095138549805, -2.1771345138549805, -0.5365095138549805, -1.6927595138549805]",C
+172,"According to Hume, reason:
+A. should serve our passions.
+B. should operate completely independently of our passions.
+C. should be used to direct our passions.
+D. should be used to extinguish our passions.
+Answer:","[-2.009420871734619, -1.4937958717346191, -0.9469208121299744, -1.3844208717346191]",A
+173,"In response to the argument that famine relief is counterproductive because it leads to overpopulation, Singer claims that:
+A. this has empirically been shown to be false.
+B. this is true, but should not be of moral concern to us.
+C. this is a reason to give money to population control efforts.
+D. there is no such thing as “overpopulation.”
+Answer:","[-2.829432725906372, -2.563807725906372, -0.25130772590637207, -2.470057725906372]",C
+174,"Of the two versions of the principle that Singer considers:
+A. he considers the stronger version to be correct.
+B. he considers the weaker version to be correct.
+C. he ends up rejecting them both.
+D. he claims that they are equivalent.
+Answer:","[-1.0450384616851807, -1.1700384616851807, -1.7481634616851807, -1.8262884616851807]",A
+175,"According to the scripture that Butler discusses in Sermon One, human beings are:
+A. independent and autonomous individuals.
+B. all a part of one body.
+C. all a part of God.
+D. part of the animal kingdom.
+Answer:","[-1.286022663116455, -1.536022663116455, -1.098522663116455, -1.754772663116455]",B
+176,"At first Descartes supposes that everything he sees is _____.
+A. TRUE
+B. FALSE
+C. part of him
+D. undeniable
+Answer:","[-1.220230221748352, -1.735855221748352, -1.095230221748352, -1.657730221748352]",B
+177,"According to Socrates, just as there is a difference between what an ironic statement says and its true meaning, so also appearances differ from reality.  Even though societies or individuals appear to differ about what is required for the good life, that in no way contradicts the fact that:
+A. what is right or wrong, true or false varies from one culture to another.
+B. appearances are the only real way we have for knowing reality.
+C. the distinction of appearance and reality is the basis for the dialectical discovery of truth.
+D. there are objective principles for thought and action that are required for the good life.
+Answer:","[-2.595834732055664, -2.548959732055664, -0.6270846724510193, -1.173959732055664]",D
+178,"An example of a morally impossible rule would be:
+A. lie whenever doing so is necessary to prevent a catastrophe.
+B. always do whatever brings about the greatest happiness.
+C. always assert what you don’t think to be the case.
+D. all of the above.
+Answer:","[-1.5295536518096924, -1.8420536518096924, -1.2014286518096924, -1.1389286518096924]",C
+179,"According to Locke, every man, by consenting with others to make one body politic under one government, puts himself under an obligation to everyone of that society to submit to the determination of_____.
+A. the majority
+B. the king
+C. the judges
+D. his own will
+Answer:","[-0.3673079013824463, -2.2735579013824463, -2.3048079013824463, -2.2735579013824463]",A
+180,"Bentham claims that nature has placed mankind under two sovereign masters:
+A. pain and pleasure.
+B. good and evil.
+C. God and the devil.
+D. duty and self-interest.
+Answer:","[-0.5686797499656677, -1.1468048095703125, -2.9905548095703125, -2.7561798095703125]",A
+181,"The biblical account of the soul is at odds with _____.
+A. a unitary concept of the soul
+B. the identity theory
+C. soul-body dualism
+D. the idea of a monistic soul
+Answer:","[-2.2326176166534424, -1.7638676166534424, -0.5451176762580872, -1.9669926166534424]",C
+182,"According to Aristotle, happiness is:
+A. a state of mind.
+B. a feeling or sensation.
+C. a craft.
+D. activity of the soul in accordance with virtue.
+Answer:","[-4.316262722015381, -4.519387722015381, -3.253762722015381, -0.06626275181770325]",D
+183,"Mill says that the ultimate end of utilitarianism is an existence as free of pain as possible and as rich as possible in _____.
+A. lower pleasures
+B. spiritual attainment
+C. social achievement
+D. enjoyments
+Answer:","[-1.6863040924072266, -2.4831790924072266, -1.1238040924072266, -0.9050540924072266]",D
+184,"What was Schopenhauer's attitude toward life?
+A. He thought life was uncertain but worthwhile.
+B. He thought life was hard but ultimately hopeful.
+C. He thought life was bereft of meaning.
+D. He believed in an afterlife in which all misery vanishes.
+Answer:","[-3.860758066177368, -3.235758066177368, -0.3607581555843353, -1.4232581853866577]",C
+185,"When it comes to defining good, Moore claims that many past philosophers are guilty of:
+A. begging the question.
+B. circular reasoning.
+C. the naturalistic fallacy.
+D. the ad hominem fallacy.
+Answer:","[-1.4486191272735596, -1.3236191272735596, -0.9173691272735596, -2.3392441272735596]",C
+186,"According to Aristotle, we should begin ethical inquiry by specifying:
+A. which things are intrinsically valuable.
+B. the aim of human life.
+C. what our fundamental duties are.
+D. what constraints on behavior it would be reasonable to agree to.
+Answer:","[-1.4402652978897095, -1.9090152978897095, -1.1590152978897095, -1.2058902978897095]",B
+187,"According to Epicurus, the wealth required for a good life is:
+A. easily procured.
+B. attainable for everyone, but only through great effort.
+C. available only to the rich.
+D. available only to the gods.
+Answer:","[-0.7234212756156921, -1.254671335220337, -1.910921335220337, -2.520296335220337]",A
+188,"Feinberg claims that the story about Abraham Lincoln:
+A. provides some evidence for psychological egoism.
+B. provides some evidence against psychological egoism.
+C. provides no evidence for or against psychological egoism.
+D. actually involves a confusion between ethical egoism and psychological egoism.
+Answer:","[-1.509890079498291, -0.9317651391029358, -1.509890079498291, -1.822390079498291]",B
+189,"According to d'Holbach, all the mental and moral attributes that people think are evidence for an immaterial soul are in fact _____.
+A. purely intellectual
+B. purely physical and natural
+C. ethereal
+D. undetermined
+Answer:","[-2.0869579315185547, -0.5088328123092651, -1.8057078123092651, -2.2119579315185547]",B
+190,"Hare claims that a person who refuses to make any positive moral judgments:
+A. is irrational.
+B. is immoral.
+C. cannot coherently invoke morality to protect one’s own interests.
+D. couldn’t possibly exist.
+Answer:","[-1.803728699684143, -1.694353699684143, -0.7099786996841431, -1.850603699684143]",C
+191,"Hobbes claims that all of the laws of nature can be summarized in the precept:
+A. maximize happiness.
+B. never treat another person as a means to your ends.
+C. do not do to another what you would not have done to yourself.
+D. practice virtue in all that you do.
+Answer:","[-2.2290430068969727, -1.1040430068969727, -0.9946680068969727, -1.6665430068969727]",C
+192,"In Aristotle’s view, the virtues are:
+A. acquired through habit.
+B. acquired through philosophical reflection.
+C. a gift from the gods.
+D. innate.
+Answer:","[-0.461852490901947, -1.7431025505065918, -2.727477550506592, -2.071227550506592]",A
+193,"Mill claims that the distinction between justice and other moral obligations corresponds perfectly to the distinction between:
+A. perfect and imperfect obligations.
+B. positive and negative duties.
+C. strong and weak duties.
+D. absolute and relative obligations.
+Answer:","[-1.659496784210205, -1.128246784210205, -1.331371784210205, -1.518871784210205]",A
+194,"Descartes declares that an evil demon _____.
+A. undoubtedly exists
+B. could not possibly exist
+C. could possibly be deceiving him
+D. must exist if God exists
+Answer:","[-1.3956830501556396, -1.7238080501556396, -1.1769330501556396, -1.3331830501556396]",C
+195,"During his trial, Socrates argues that he would never intentionally corrupt others because:
+A. it is his duty not to do so.
+B. this would make them vicious, and they would then harm him.
+C. he would be likely to get caught if he did so.
+D. he would not know how.
+Answer:","[-1.1272681951522827, -1.0960181951522827, -1.8616431951522827, -1.7053931951522827]",B
+196,"According to Kant, laws of nature are laws according to which __________, and laws of freedom are laws according to which __________.
+A. everything will happen; everything will happen
+B. everything will happen; everything ought to happen
+C. everything ought to happen; everything will happen
+D. everything ought to happen; everything ought to happen
+Answer:","[-1.5643011331558228, -1.0799261331558228, -1.6268011331558228, -1.3768011331558228]",B
+197,"Augustine claims that to be happy, one must know:
+A. the causes of natural occurrences.
+B. the causes of good and evil.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-2.423156499862671, -0.5950314998626709, -1.345031499862671, -2.345031499862671]",B
+198,"According to Wolf, a moral saint:
+A. cannot read Victorian novels.
+B. cannot have a sarcastic wit.
+C. cannot have an interest in gourmet cooking.
+D. all of the above.
+Answer:","[-2.062081813812256, -3.937081813812256, -3.280831813812256, -0.21833176910877228]",B
+199,"According to Socrates, justice is when a soul is ruled by its:
+A. respect for the law.
+B. rational part.
+C. desire for honor.
+D. none of the above.
+Answer:","[-1.1138439178466797, -1.0513439178466797, -1.7232189178466797, -1.9575939178466797]",B
+200,"Singer claims that his conclusions are similar to those of:
+A. Plato.
+B. Aristotle.
+C. Thomas Aquinas.
+D. Immanuel Kant.
+Answer:","[-1.5583834648132324, -1.4490084648132324, -1.1208834648132324, -1.5427584648132324]",C
+201,"In Cicero’s view, each person is invested by Nature with two characters:
+A. universal and individual.
+B. virtuous and vicious.
+C. good and evil.
+D. divine and beastly.
+Answer:","[-1.2074527740478516, -1.1918277740478516, -1.3793277740478516, -1.9418277740478516]",A
+202,"Aristotle saw his theory of the virtues as:
+A. final and complete.
+B. open-ended and revisable.
+C. relative to his culture.
+D. applicable only to himself.
+Answer:","[-1.6016621589660645, -0.7266620993614197, -1.9297871589660645, -1.7891621589660645]",B
+203,"Nussbaum claims that in cross-cultural communication, inhabitants of different conceptual schemes tend to view their interaction:
+A. in a relativist way.
+B. in an absolutist way.
+C. in a Kantian way.
+D. in an Aristotelian way.
+Answer:","[-1.3213046789169312, -1.1650546789169312, -1.3525546789169312, -1.8369296789169312]",D
+204,"Cicero claims that there could be “no more pernicious doctrine” than the idea that:
+A. the gods do not care what we do.
+B. a thing may be expedient without being morally right.
+C. moral rightness is relative to one’s culture.
+D. it is sometimes permissible to lie.
+Answer:","[-2.232314109802246, -0.6229392290115356, -2.576064109802246, -1.2791892290115356]",B
+205,"An important moral criterion of adequacy is known as _____.
+A. simplicity
+B. consistency with our considered moral judgments
+C. fruitfulness
+D. fallibility
+Answer:","[-2.1796607971191406, -0.7577857971191406, -1.5702857971191406, -1.5702857971191406]",B
+206,"Gauthier claims that moral agreements that are equally favorable to all parties are desirable because they:
+A. satisfy our desire for fairness.
+B. satisfy the conceptual constraint against exploitation.
+C. maximize the productivity of society.
+D. invite the stable compliance of everyone.
+Answer:","[-0.9192807078361511, -1.575530767440796, -2.153655767440796, -1.294280767440796]",A
+207,"Baier argues that moral rules:
+A. always must be applied to everyone alike.
+B. must applied to everyone alike in the absence of morally relevant differences.
+C. only apply to some members of a group.
+D. are the same in every society.
+Answer:","[-1.9071223735809326, -0.6883724331855774, -1.5946223735809326, -1.9539973735809326]",B
+208,"Anscombe claims that an adequate moral psychology would include:
+A. an answer to the mind-body problem.
+B. analyses of concepts such as “action” and “intention.”
+C. an explanation of how free will is possible.
+D. all of the above.
+Answer:","[-1.948360800743103, -1.823360800743103, -1.526485800743103, -0.745235800743103]",B
+209,"According to Parfit, the obligation to give priority to the welfare of one’s children is:
+A. agent-relative.
+B. agent-neutral.
+C. absolute.
+D. none of the above.
+Answer:","[-1.6135787963867188, -1.0510787963867188, -1.1135787963867188, -2.1135787963867188]",A
+210,"Epictetus recommends that we act:
+A. according to our passions.
+B. so as to do whatever comes naturally, without much thought.
+C. only after careful reflection on the consequences of our actions.
+D. so as to benefit the greatest number.
+Answer:","[-4.319888591766357, -4.038638591766357, -0.21051348745822906, -1.8511384725570679]",C
+211,"Descartes says that, for all he knows, he may be _____.
+A. dreaming
+B. a god
+C. infallible
+D. perfect
+Answer:","[-0.6527063250541687, -1.6995813846588135, -2.2933313846588135, -1.6683313846588135]",A
+212,"When Euthyphro attempts to define the holy as prosecuting wrongdoers, Socrates objects that:
+A. there are many other things that are also holy.
+B. prosecuting wrongdoers is not always holy.
+C. there is disagreement about what counts as “wrongdoing.”
+D. all of the above.
+Answer:","[-1.5139296054840088, -2.482679605484009, -2.076429605484009, -0.5764296054840088]",A
+213,"Wolf claims that morality:
+A. is merely a cultural artifact.
+B. is not really relevant to our lives.
+C. provides a comprehensive guide to conduct.
+D. none of the above.
+Answer:","[-2.82944393157959, -2.90756893157959, -0.1888188123703003, -2.87631893157959]",D
+214,"According to Bentham, considerations of pain and pleasure determine:
+A. what we ought to do.
+B. what we will do.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-0.8291335105895996, -1.2510085105895996, -2.0322585105895996, -1.9541335105895996]",C
+215,"Augustine claims that all created things are:
+A. eternally and unchangeably good.
+B. good when taken together, but not good separately.
+C. good, even taken separately.
+D. none of the above.
+Answer:","[-2.0014166831970215, -2.0795416831970215, -0.5014166235923767, -2.0170416831970215]",C
+216,"In Augustine’s view, lying is:
+A. often permissible if done for the right reasons.
+B. not evil in itself, although it can have bad consequences.
+C. permissible only in very rare circumstances.
+D. never permissible.
+Answer:","[-1.5504038333892822, -1.7222788333892822, -1.2066538333892822, -1.1754038333892822]",D
+217,"Whereas the social sciences (e.g., psychology, sociology, economics) ask questions about how people think and act, philosophy is the study of:
+A. how people with different beliefs or backgrounds disagree with one another.
+B. what beliefs mean and whether people with different beliefs are justified in having them.
+C. the reasons why philosophic questions never have better or worse answers.
+D. questions that can be answered better by appealing to scientific experiments.
+Answer:","[-2.211463212966919, -0.16458827257156372, -3.805213212966919, -4.008338451385498]",B
+218,"Plato indicates that the knowledge of pure reason is preferable to conceptual understanding, because knowing that something is a certain kind of thing is not as good as knowing:
+A. how we come to learn what to call a thing in virtue of our own experiences.
+B. the logos or rationale of the thing, that is, why it is the way it is.
+C. why we differ among ourselves about what we claim to know.
+D. the difference between knowledge and opinion as outlined in Plato's divided line image.
+Answer:","[-1.5777199268341064, -0.5152199864387512, -2.6089699268341064, -2.1245949268341064]",B
+219,"According to Socrates, a clear sign that a person has _____ is her exclusive pursuit of social status, wealth, power, and pleasure.
+A. philosophical ambition
+B. worldly wisdom
+C. exceptional desires
+D. an unhealthy soul
+Answer:","[-1.5298606157302856, -2.373610496520996, -0.6861106157302856, -1.6861106157302856]",D
+220,"Philo says the analogy that Cleanthes uses to make his case is _____.
+A. too complicated
+B. weak
+C. strong
+D. not based on a legitimate method of reasoning
+Answer:","[-2.159055709838867, -1.2840555906295776, -0.8309305906295776, -1.7684305906295776]",B
+221,"How did Tolstoy's life change after his crisis of meaning?
+A. His income increased dramatically.
+B. He distrusted everyone.
+C. He became religious.
+D. He became an agnostic.
+Answer:","[-6.06836462020874, -5.16211462020874, -0.037114761769771576, -3.5996148586273193]",C
+222,"Which of the following is not one of Ross’s prima facie duties?
+A. Fidelity
+B. Beneficence
+C. Non-maleficence
+D. Legality
+Answer:","[-1.3671205043792725, -1.3358705043792725, -1.5546205043792725, -1.3358705043792725]",D
+223,"Cicero claims that it is sometimes permissible to:
+A. commit acts of injustice.
+B. break one’s promises.
+C. steal.
+D. none of the above.
+Answer:","[-1.2686201333999634, -1.5186201333999634, -1.3623701333999634, -1.4404951333999634]",B
+224,"According to Hobbes, without a common power to keep them in awe humans would exist in a state of:
+A. peace and harmony.
+B. mutual indifference.
+C. cautious mistrust.
+D. war of every man against every man.
+Answer:","[-4.566659927368164, -4.176034927368164, -0.22290997207164764, -1.754159927368164]",D
+225,"Traditionally art has been defined as _____.
+A. wealth
+B. utility
+C. representation
+D. well being
+Answer:","[-3.851018190383911, -3.288518190383911, -0.0853932648897171, -3.851018190383911]",C
+226,"One objection to Singer’s theory that he considers is that it:
+A. does not do enough to address suffering in other countries besides our own.
+B. inappropriately makes proximity morally important.
+C. does not account for the fact that we have stricter obligations to our loved ones than to strangers.
+D. requires too drastic a revision to our moral scheme.
+Answer:","[-1.2229087352752686, -1.5822837352752686, -1.4572837352752686, -1.3322837352752686]",D
+227,"Anselm assumes that a being that exists in reality is greater than a being that _____.
+A. is worshipped
+B. is embodied
+C. exists only in the understanding
+D. exists without flaws
+Answer:","[-1.6922554969787598, -2.0360054969787598, -0.8485055565834045, -1.3641304969787598]",C
+228,"According to Baier, a rule can be said to be for the good of human beings only if:
+A. it is not harmful.
+B. it does not impose unnecessary restrictions.
+C. it promotes the good of some people.
+D. all of the above.
+Answer:","[-2.3625476360321045, -2.8000476360321045, -2.4250476360321045, -0.28442254662513733]",D
+229,"A prominent view is that an object has aesthetic value if it _____.
+A. cannot be defined
+B. has no utility
+C. serves some important function
+D. has no meaning
+Answer:","[-1.6723310947418213, -1.8285810947418213, -0.7504560351371765, -1.7348310947418213]",C
+230,"Hobbes describes felicity as:
+A. a state of tranquility.
+B. a continual progress of desire from one object to another.
+C. a state of contemplation.
+D. the absence of desire.
+Answer:","[-2.203953981399536, -0.28207895159721375, -3.016453981399536, -2.469578981399536]",B
+231,"According to Sartre, there is at least one being in whom existence precedes essence, and this being is _____.
+A. God
+B. man
+C. primitive man
+D. future man
+Answer:","[-3.1758577823638916, -0.12898287177085876, -3.1289827823638916, -3.3789827823638916]",B
+232,"In Butler’s view, acting virtuously consists of acting in accordance with:
+A. our strongest inward principle.
+B. our highest inward principle.
+C. all of our inward principles.
+D. the commands of God.
+Answer:","[-0.7890552878379822, -1.492180347442627, -2.070305347442627, -1.648430347442627]",B
+233,"Anscombe criticizes Sidgwick on the grounds that:
+A. he does not distinguish between the foreseen and intended consequences of one’s action.
+B. he endorses the divine law conception of ethics.
+C. he claims that there is a “natural balance” to the universe.
+D. all of the above.
+Answer:","[-1.1404905319213867, -2.8592405319213867, -2.8904905319213867, -0.5779904723167419]",A
+234,"Why is it ""easier said than done"" to ensure that the principle of informed consent is adhered to?
+A. It is not practicable to present every participant with all the information about the study.
+B. Sometimes it is desirable to withhold certain pieces of information, such as the length of time an interview will take.
+C. If the participants knew exactly what the researcher was intending to study, they might change their behavior.
+D. All of the above.
+Answer:","[-1.2660996913909912, -2.422349691390991, -2.422349691390991, -0.6879746913909912]",D
+235,"In Hobbes’s view, a law of nature is:
+A. a command of God.
+B. a principle of duty, known by intuition.
+C. a principle, known by reason, which forbids one from doing something destructive of one’s life.
+D. None of the above.
+Answer:","[-3.004638433456421, -2.410888433456421, -0.22338832914829254, -2.848388433456421]",C
+236,"A Loving Saint is someone:
+A. whose happiness lies in the happiness of others.
+B. who pays little or no attention to his own happiness, in light of the overriding importance of morality.
+C. loves all human beings equally.
+D. is morally perfect only in relation to those he loves.
+Answer:","[-1.1411173343658447, -1.5161173343658447, -1.5473673343658447, -1.4067423343658447]",A
+237,"Moore defines good as:
+A. pleasure.
+B. that which we desire.
+C. that which we desire to desire.
+D. none of the above.
+Answer:","[-2.2719345092773438, -1.1781845092773438, -0.9594345092773438, -1.6000595092773438]",D
+238,"Feinberg claims that when people are hungry, they typically desire:
+A. to eat food.
+B. pleasant gustatory sensations.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-1.0695059299468994, -1.2726309299468994, -1.3351309299468994, -2.2570059299468994]",A
+239,"According to Hobbes, the right of nature is:
+A. an entitlement to the fruits of one’s labors.
+B. a claim not to be harmed by others.
+C. the right of the king to rule his subjects.
+D. the liberty to use one’s powers to preserve one’s life.
+Answer:","[-2.8426761627197266, -0.5770512819290161, -2.7489261627197266, -1.1551762819290161]",D
+240,"According to Socrates, it is important that we discover what makes a particular action (e.g., a merciful or just act) the kind of action that it is, because without such knowledge:
+A. no one in society will ever do any action that really is merciful or just, only those actions that they think are merciful or just.
+B. the primary purpose of human existence--which is to think and to know--is replaced by a focus on morality (acting and doing).
+C. we can refer only to how people characterize actions without knowing why such actions should be characterized that way.
+D. there would be no way to distinguish one kind of action (e.g., a merciful action) from another kind of action (e.g., a just action).
+Answer:","[-0.6907423734664917, -1.7376173734664917, -2.1438674926757812, -1.5969923734664917]",C
+241,"Feinberg claims that the best way to pursue happiness is to:
+A. pursue pleasure.
+B. pursue happiness.
+C. forget about happiness.
+D. none of the above.
+Answer:","[-2.1735377311706543, -0.23603785037994385, -3.0641627311706543, -3.0329127311706543]",C
+242,"Hobbes defines injustice as:
+A. taking more than one’s share of a good.
+B. failure to perform one’s covenant.
+C. treating another person as a mere means.
+D. violating a law of nature.
+Answer:","[-2.3526296615600586, -2.4151296615600586, -0.555754542350769, -1.430754542350769]",B
+243,"In Butler’s view, injustice is caused by:
+A. desires for external goods.
+B. love of injustice.
+C. ill-will toward others.
+D. self-hatred.
+Answer:","[-1.8795900344848633, -1.7702150344848633, -1.0045900344848633, -1.1764650344848633]",A
+244,"According to Rawls, the two parts of his theory:
+A. are interdependent: You cannot accept one part without accepting the other.
+B. are independent: You can accept either part without accepting the other.
+C. are provable from self-evident premises.
+D. cannot be justified via rational means.
+Answer:","[-0.7643933296203613, -1.5300183296203613, -2.1706433296203613, -1.6237683296203613]",B
+245,"Aristotle divides the virtues into:
+A. natural virtues and artificial virtues.
+B. moral virtues and intellectual virtues.
+C. positive virtues and negative virtues.
+D. human virtues and divine virtues.
+Answer:","[-2.0499157905578613, -0.9249159097671509, -1.2686659097671509, -1.6592909097671509]",B
+246,"The idea that mental states are dispositions to behave in particular ways in certain circumstances is known as _____.
+A. logical nominalism
+B. logical behaviorism
+C. methodological behaviorism
+D. eliminative materialism
+Answer:","[-2.4428882598876953, -1.2085131406784058, -0.9585131406784058, -1.4741381406784058]",B
+247,"The view that art is defined by its form is known as _____.
+A. informalism
+B. expressionism
+C. formalism
+D. structuralism
+Answer:","[-5.347728252410889, -3.8164780139923096, -0.03522803261876106, -4.925853252410889]",C
+248,"If the world that we individually perceive is limited to an internal perspective, then there is no way that we could determine whether our own perspective is useful, true, or valuable because:
+A. we know whether our internal perspective is correct only by comparing it with an objective, external perspective (the ""real"" world).
+B. whatever we appeal to in order to prove that our perspective is right itself would be part of the standard we use in evaluating that perspective.
+C. scientific research that reveals facts about the world would cause us to challenge our perceptions in a dreamworld of our own making.
+D. without limiting our perspective to an internal dreamworld, we cannot achieve any objective, external knowledge of the real world.
+Answer:","[-1.068490743637085, -1.084115743637085, -2.162240743637085, -1.615365743637085]",B
+249,"Anscombe claims that on Sidgwick’s view, the badness of an action must be estimated in light of:
+A. its actual consequences.
+B. its expected consequences.
+C. whether it violates any duties.
+D. whether it violates divine law.
+Answer:","[-1.1817508935928345, -1.4942508935928345, -1.3692508935928345, -1.5567508935928345]",B
+250,"Which method is most commonly associated with a lack of informed consent?
+A. Qualitative content analysis
+B. In-depth interviewing
+C. Covert observation
+D. Structured interviewing
+Answer:","[-1.620803713798523, -1.542678713798523, -1.261428713798523, -1.198928713798523]",C
+251,"Epictetus claims that when someone strikes you, what really angers you is:
+A. the force of the blow.
+B. their malicious intentions.
+C. your own judgment.
+D. the insult involved.
+Answer:","[-1.8485546112060547, -1.7079296112060547, -0.8798046112060547, -1.4110546112060547]",C
+252,"Craig argues that the series of events in time cannot be actually infinite, so we know that _____.
+A. the universe is finite in the past and began to exist
+B. the universe is infinite in the past
+C. the universe never is uncaused
+D. the universe exists only in the mind
+Answer:","[-0.4724375605583191, -1.8786876201629639, -2.644312620162964, -1.9099376201629639]",A
+253,"Aquinas claims that:
+A. pleasure exists for its own sake.
+B. pleasure exists for the sake of operation.
+C. operation exists for the sake of pleasure.
+D. both b and c.
+Answer:","[-1.8796911239624023, -1.7078161239624023, -1.1296911239624023, -1.1453161239624023]",B
+254,"Anscombe claims that the notion of moral obligation is derived from the concept of:
+A. preference.
+B. maximizing utility.
+C. positive law.
+D. divine law.
+Answer:","[-1.6055920124053955, -1.6680920124053955, -1.0118420124053955, -1.4180920124053955]",D
+255,"In Brandt’s terminology, a moral code has currency in a society only if:
+A. a high proportion of the adults in the society subscribe to its principles.
+B. it is recognized as the moral code of the society.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-0.6961877346038818, -1.2899377346038818, -2.289937734603882, -2.133687734603882]",C
+256,"The morality that Gauthier describes as facing a foundational crisis essentially involves:
+A. enlightened egoism.
+B. pure altruism.
+C. justified constraint.
+D. prima facie duties.
+Answer:","[-2.3882508277893066, -2.1695008277893066, -0.5601257085800171, -1.513250708580017]",C
+257,"In spite of the fact that Socrates claims to be ignorant of the essence or nature of certain things like justice, he is wise insofar as he recognizes that without such knowledge actions are rationally unjustified.  That is, his wisdom consists in his recognition not only that he is ignorant of such essences but also that:
+A. justice, like knowledge, requires that we admit that we know nothing and never will.
+B. he knows what he is supposed to be looking for--knowledge of the essences of things.
+C. knowledge of the essences of things is impossible, because that would require that we know what we are looking for before we know what it is we are looking for.
+D. his method of asking questions about essences is itself unjustified because he does not know why he engages in such a practice.
+Answer:","[-1.601566195487976, -1.585941195487976, -1.289066195487976, -1.164066195487976]",B
+258,"Hare refers to people who endorse ideals without regard for whether people’s interests are pursued by them as:
+A. fanatics.
+B. amoralists.
+C. immoralists.
+D. maniacs.
+Answer:","[-1.1005257368087769, -1.5067757368087769, -1.3974007368087769, -1.6474007368087769]",A
+259,"In Aquinas’s view, acts of prudence are solely about matters of:
+A. pleasure.
+B. desire.
+C. moral virtue.
+D. piety.
+Answer:","[-3.5316402912139893, -3.1253902912139893, -0.1410152167081833, -2.8753902912139893]",C
+260,"According to Locke, a man in the state of nature will relinquish his absolute freedom to the state because _____.
+A. he will also enjoy absolute freedom when subject to the state
+B. in the state of nature the enjoyment of his freedom is very uncertain and vulnerable
+C. he wants to have absolute power over others
+D. he rejects the laws of the state of nature
+Answer:","[-1.235353708267212, -1.172853708267212, -2.016603708267212, -1.329103708267212]",B
+261,"Augustine claims that there can be no evil where there is no:
+A. hatred.
+B. greed.
+C. love.
+D. good.
+Answer:","[-1.8343884944915771, -1.9281384944915771, -0.5843885540962219, -2.006263494491577]",D
+262,"According to Ross, justice is:
+A. when all laws are followed.
+B. when contracts and promises are adhered to.
+C. when the distribution of happiness is in accordance with merit.
+D. when the guilty are punished for their crimes.
+Answer:","[-2.8503007888793945, -2.6471757888793945, -0.47530072927474976, -1.3971757888793945]",C
+263,"Logical behaviorism is at odds with our commonsense intuition that mental states _____.
+A. cause behavior
+B. never cause behavior
+C. exist
+D. do not exist
+Answer:","[-1.1936572790145874, -1.3967822790145874, -1.0530322790145874, -2.318657398223877]",A
+264,"Ross claims that we learn of our prima facie duties:
+A. by seeing the prima facie rightness of particular acts, and then apprehending general principles.
+B. by apprehending general principles, and then inferring the prima facie rightness of particular acts.
+C. by proving them philosophically.
+D. from the explicit moral instruction we receive as children.
+Answer:","[-0.5635688304901123, -1.5635688304901123, -2.5635688304901123, -1.9541938304901123]",A
+265,"Anscombe criticizes as absurd Kant’s idea of:
+A. the thing in itself.
+B. the categorical imperative.
+C. the phenomenal self.
+D. legislating for oneself.
+Answer:","[-0.7724969983100891, -1.2724969387054443, -1.9912469387054443, -2.1318719387054443]",D
+266,"In the Inquiry, Hume claims that our final verdicts on moral matters are derived from:
+A. reason.
+B. a moral sense that is unique to each person.
+C. a moral sense that is universal in our species.
+D. emotion.
+Answer:","[-2.3193719387054443, -1.5693719387054443, -0.6006219387054443, -1.9443719387054443]",C
+267,"According to Nagel, the problem of moral luck arises because:
+A. philosophers try to apply arbitrarily stringent standards to moral responsibility.
+B. the self is threatened with dissolution by the absorption of its acts into the class of events.
+C. our moral theories are hopelessly off track.
+D. our theories of human action are hopelessly off track.
+Answer:","[-1.2240506410598755, -1.3021756410598755, -1.4584256410598755, -1.6146756410598755]",B
+268,"A moral theory explains _____.
+A. why an action is right or wrong
+B. why one moral event caused another
+C. where a moral agent got her values
+D. why people do what they do
+Answer:","[-0.15845730900764465, -2.5022072792053223, -4.002207279205322, -3.0959572792053223]",A
+269,"Anscombe criticizes Butler on the grounds that:
+A. our consciences are fallible.
+B. the notion of “legislating for oneself” is absurd.
+C. we really can derive an “ought” from an “is.”
+D. the concept of “pleasure” is unclear.
+Answer:","[-1.3895374536514282, -1.7801624536514282, -1.2176624536514282, -1.2645374536514282]",A
+270,"Mill claims that a happy life is one of:
+A. tranquility.
+B. excitement.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-1.6880173683166504, -1.5317673683166504, -0.8442673683166504, -1.8130173683166504]",C
+271,"According to Moore, “pleasure is good” means the same thing as:
+A. “pleasure is desired.”
+B. “pleasure is pleasant.”
+C. “we desire to desire pleasure.”
+D. none of the above.
+Answer:","[-1.1198822259902954, -1.0261322259902954, -2.198007106781006, -1.6042572259902954]",D
+272,"To argue that he is obliged to obey the laws of Athens, Socrates compares the city to:
+A. an employer.
+B. a parent.
+C. a friend.
+D. a spouse.
+Answer:","[-2.339533805847168, -0.3082837164402008, -2.152033805847168, -2.980158805847168]",B
+273,"Soft determinism entails that _____.
+A. we are free to choose our desires
+B. there are no restraints on human behavior
+C. the thesis of determinism is false
+D. the thesis of determinism is true
+Answer:","[-2.3841161727905273, -2.1809911727905273, -0.5091161727905273, -1.6497411727905273]",D
+274,"In the moral life, feelings are _____.
+A. essential and inevitable
+B. essential to impartiality
+C. an unerring guide
+D. reason based
+Answer:","[-0.8786575198173523, -1.925532579421997, -1.831782579421997, -1.284907579421997]",A
+275,"According to Cicero, it is expedient to be:
+A. just.
+B. generous.
+C. kind.
+D. all of the above.
+Answer:","[-1.167306900024414, -2.886056900024414, -1.682931900024414, -0.8235569000244141]",D
+276,"Brandt claims that whether a moral code is ideal depends in part on:
+A. the complexity of the rules.
+B. how many people would likely violate it.
+C. the costs of its restrictions, in terms of the guilt it induces.
+D. all of the above.
+Answer:","[-2.360297441482544, -3.079047441482544, -1.610297441482544, -0.42279741168022156]",D
+277,"The view that we consist of two distinct substances (body and mind) and that these two interact is known as _____.
+A. functionalism
+B. identity theory
+C. substance dualism
+D. materialism
+Answer:","[-3.5106732845306396, -2.5731732845306396, -0.21379826962947845, -2.4637982845306396]",C
+278,"According to Stevenson, the word “good” has a pleasing emotive meaning that fits it for:
+A. descriptive use.
+B. constructive use.
+C. dynamic use.
+D. propositional use.
+Answer:","[-1.581400752067566, -1.237650752067566, -1.206400752067566, -1.597025752067566]",C
+279,"According to Locke, the chief end of men's uniting into a commonwealth is _____.
+A. domination over other commonwealths
+B. the preservation of the state of nature
+C. the preservation of their property
+D. the preservation of their absolute power
+Answer:","[-2.216754198074341, -1.6230041980743408, -0.5605041980743408, -2.107379198074341]",C
+280,"Hare claims that once two people agree on the meaning of the term “ought”:
+A. they will share all the same moral opinions.
+B. they will disagree morally only if they disagree about the facts of the case.
+C. they will disagree morally only if they have different inclinations.
+D. none of the above.
+Answer:","[-1.9323652982711792, -0.5886152982711792, -1.7917402982711792, -2.0261154174804688]",D
+281,"To explain the notion of a prima facie duty, Ross draws an analogy with:
+A. natural laws.
+B. the laws of a nation.
+C. the commands of a dictator.
+D. our emotions.
+Answer:","[-0.8508782386779785, -1.2571282386779785, -1.8977532386779785, -1.9915032386779785]",A
+282,"In the Republic, Thrasymachus claims that justice is:
+A. telling the truth and paying one’s debts.
+B. doing what pleases the gods.
+C. the advantage of the stronger.
+D. a harmony of the soul.
+Answer:","[-1.9927434921264648, -1.8364934921264648, -0.7114934325218201, -1.5552434921264648]",C
+283,"Epictetus claims that the desire for one’s loved ones to live forever is:
+A. a natural instinct.
+B. a sign of genuine love.
+C. blasphemous.
+D. silly.
+Answer:","[-0.9732840061187744, -1.5514090061187744, -1.4264090061187744, -1.7857840061187744]",D
+284,"According to Sartre, the first principle of existentialism is that _____.
+A. God is dead
+B. man is all-powerful
+C. man is nothing else but what he makes of himself
+D. man is nothing
+Answer:","[-3.4027767181396484, -3.6371517181396484, -0.13715167343616486, -2.6996517181396484]",C
+285,"Aristotle claims that:
+A. virtue is in our power, and so is vice.
+B. virtue is in our power, but vice is not.
+C. vice is in our power, but virtue is not.
+D. neither virtue nor vice is in our power.
+Answer:","[-0.6584710478782654, -1.5178461074829102, -2.12722110748291, -1.9553461074829102]",A
+286,"Hume describes reason as:
+A. cool and disengaged.
+B. the source of all moral actions.
+C. the first spring or impulse to desire.
+D. all of the above.
+Answer:","[-1.817708134651184, -3.1770832538604736, -1.895833134651184, -0.44270816445350647]",A
+287,"According to Brandt, John Stuart Mill’s view most closely resembles:
+A. act-utilitarianism.
+B. a rule-utilitarianism based on the actual rules of society.
+C. a rule-utilitarianism based on ideal moral rules.
+D. Kant’s ethics.
+Answer:","[-1.665478229522705, -1.477978229522705, -0.8373532891273499, -1.915478229522705]",C
+288,"The version of utilitarianism that Brandt defends makes rightness a function of:
+A. the consequences of particular acts.
+B. the actual and recognized rules of society.
+C. ideal rules.
+D. whether or not one’s maxim can be universalized.
+Answer:","[-2.0895187854766846, -2.2301437854766846, -0.5582687258720398, -1.6363937854766846]",C
+289,"""When a person starts on the discovery of the absolute by the light of reason only, and without any assistance of sense, and perseveres until by pure intelligence he arrives at the perception of the absolute good, he at last finds himself at the end of the intellectual world. . . . Dialectic, and dialectic alone, goes directly to the first principle and is the only science which does away with hypotheses in order to make her ground secure.""  Here Plato indicates how hypothetical knowledge cannot provide the foundation of dialectical knowledge, insofar as hypotheses simply:
+A. explain sense experiences in terms of general concepts which themselves are not explained.
+B. show how particular objects of experience cause us to recall innate ideas.
+C. describe sense experience without providing an explanation for dialectical methods.
+D. reject the use of reason, preferring instead dialectic, to achieve knowledge.
+Answer:","[-1.4711027145385742, -1.7679777145385742, -1.6586027145385742, -0.9086027145385742]",A
+290,"What are some of the frequent frustrations in writing or reading about research ethics?
+A. Writers differ over what is ethically acceptable.
+B. The same debates are rehearsed over decades.
+C. Cases of ethical violation tend to be linked with certain research methods.
+D. All of the above.
+Answer:","[-0.7216958999633789, -2.377945899963379, -2.768570899963379, -1.096695899963379]",D
+291,"According to Cicero, immorality is __________, and expediency is __________.
+A. repugnant to Nature; repugnant to Nature.
+B. repugnant to Nature; in accord with Nature.
+C. in accord with Nature; repugnant to Nature.
+D. in accord with Nature; in accord with Nature.
+Answer:","[-1.1480276584625244, -1.2574026584625244, -1.6167776584625244, -1.6167776584625244]",B
+292,"Epicurus conceives of death as:
+A. the beginning of the afterlife.
+B. one component of the continuous cycle of rebirth.
+C. the deprivation of all sensation.
+D. the greatest harm that one can suffer.
+Answer:","[-1.9333781003952026, -1.7146281003952026, -0.8865031003952026, -1.3396281003952026]",C
+293,"Nussbaum claims that at the first stage of ethical inquiry, terms for the virtues should be:
+A. as descriptive as possible.
+B. those that are conventionally used.
+C. neutral between competing specifications of the virtue.
+D. none of the above.
+Answer:","[-1.6155714988708496, -1.9124464988708496, -0.7249464392662048, -1.7874464988708496]",C
+294,"The four main divisions of philosophy are metaphysics, epistemology, axiology, and _____.
+A. bioethics
+B. logic
+C. aesthetics
+D. categorical logic
+Answer:","[-1.8169724941253662, -1.7075974941253662, -0.5357224345207214, -2.676347494125366]",B
+295,"Da Vinci's Mona Lisa is_____.
+A. representational
+B. abstract
+C. obscure
+D. nonrepresentational
+Answer:","[-0.5932146906852722, -1.843214750289917, -1.968214750289917, -1.936964750289917]",A
+296,"According to Butler, the degree to which one acts compassionately depends on:
+A. the strength of his affection of compassion.
+B. the strength of his other affections besides compassion.
+C. both a and b.
+D. neither a nor b.
+Answer:","[-1.4449055194854736, -1.2730305194854736, -1.1324055194854736, -1.8511555194854736]",C
+297,"One example of bad constitutive moral luck would be:
+A. a person who is by nature envious and ungenerous.
+B. a person who lived in Nazi Germany in 1940.
+C. a person who drives drunk and hits a child.
+D. all of the above.
+Answer:","[-2.080855369567871, -1.737105369567871, -1.377730369567871, -0.8152303695678711]",A
+298,"Moore defines the naturalistic fallacy as the view that:
+A. everything that is natural is good.
+B. everything that is good is natural.
+C. good is identical to a natural property.
+D. all of the above.
+Answer:","[-1.7405986785888672, -1.8655986785888672, -1.0999736785888672, -1.0999736785888672]",C
+299,"Mill claims that the principle of utility:
+A. can be proven from self-evident principles.
+B. can be proven from principles that are known empirically.
+C. cannot be proven, and this is a unique problem for the theory.
+D. cannot be proven, but this is common to all first principles.
+Answer:","[-1.7554669380187988, -1.3335919380187988, -0.8648419380187988, -1.9585919380187988]",D
+300,"The theory that says mental states are nothing but brain states is known as _____.
+A. brain theory
+B. epiphenominalism
+C. identity theory
+D. logical behaviorism
+Answer:","[-0.6067718267440796, -1.5286468267440796, -2.497396945953369, -1.8723968267440796]",C
+301,"Butler claims that in the strictest and most proper sense, tofollow nature is to:
+A. act as one pleases.
+B. act on any of one’s passions.
+C. act on one’s strongest passion.
+D. act on one’s conscience.
+Answer:","[-2.902247905731201, -3.011622905731201, -0.964747965335846, -0.667872965335846]",D
+302,"According to Craig, the kalam cosmological argument establishes that _____.
+A. the God of Christianity exists
+B. the universe has a cause
+C. the Big Bang model is false
+D. the universe is uncaused
+Answer:","[-1.466679334640503, -0.5760543346405029, -2.497929334640503, -2.091679334640503]",B
+303,"Singer claims that famine relief organizations direct our aid to distant refugees:
+A. more effectively than we could get it to our close neighbors.
+B. almost as effectively as we could get it to our close neighbors.
+C. quite inefficiently, but they are still worth donating to.
+D. very inefficiently, and are therefore not worth donating to.
+Answer:","[-1.3883042335510254, -1.6070542335510254, -1.0289292335510254, -1.6539292335510254]",B
+304,"Kant says that when trying to decide whether an action is morally permissible, we must ask if we can consistently will that the maxim of our action should become _____.
+A. a rule for maximizing happiness
+B. a contingent law
+C. a universal law
+D. a rule of thumb
+Answer:","[-4.481942176818848, -3.9975669384002686, -0.04444202780723572, -4.356942176818848]",C
+305,"Aesthetic values have to do with _______
+A. the moral value of works of art and other objects that could be judged beautiful
+B. good and bad works of art and other objects that could be judged beautiful
+C. the moral values of artists and critics
+D. pragmatic decisions regarding the display of art
+Answer:","[-0.21172772347927094, -2.0242276191711426, -3.6648526191711426, -3.4929776191711426]",B
+306,"According to Feinberg, a good moral education:
+A. will make no use of pleasure or pain as sanctions.
+B. will be based entirely on the use of pleasure and pain as sanctions.
+C. will produce someone who does the right thing out of deference to authority.
+D. will produce someone who does the right thing simply because it is right.
+Answer:","[-3.48319673538208, -3.46757173538208, -2.71757173538208, -0.13944675028324127]",D
+307,"For Socrates, the belief that ""virtue is knowledge"" is related to his claim that ""the unexamined life is not worth living,"" because he believes that:
+A. the unexamined life is one in which we live day to day without asking questions about who we are and why we are here in the first place.
+B. the Delphic oracle identified Socrates as the wisest person on earth because he claimed to know nothing.
+C. by questioning traditional beliefs, we learn to recognize how some answers seem to be more satisfactory than others.
+D. the only way to be a good or worthwhile person is to know how human beings should behave based on universal norms or values.
+Answer:","[-1.9463770389556885, -2.3995020389556885, -0.6182520985603333, -1.4932520389556885]",D
+308,"Craig says an actually infinite number of things _____.
+A. is possible
+B. is meaningless
+C. exists somewhere
+D. cannot exist
+Answer:","[-0.6899771094322205, -1.5024771690368652, -1.8931021690368652, -2.0962271690368652]",D
+309,"Descartes believed that interaction between body and mind took place in _____.
+A. ectoplasm
+B. the brain stem
+C. the pineal gland
+D. the nervous system
+Answer:","[-2.541832685470581, -2.198082685470581, -1.338707685470581, -0.604332685470581]",C
+310,"Which of the following is a form of harm that might be suffered by research participants?
+A. Physical injury
+B. Stress and anxiety
+C. Impaired development
+D. All of the above
+Answer:","[-1.9375050067901611, -2.796880006790161, -3.281255006790161, -0.2968800663948059]",D

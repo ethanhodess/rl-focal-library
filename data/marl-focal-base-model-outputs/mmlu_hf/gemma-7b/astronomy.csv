@@ -1,0 +1,913 @@
+idx,question,prediction,label
+0,"What is true for a type-Ia (""type one-a"") supernova?
+A. This type occurs in binary systems.
+B. This type occurs in young galaxies.
+C. This type produces gamma-ray bursts.
+D. This type produces high amounts of X-rays.
+Answer:","[-1.626953125, -1.501953125, -1.126953125, -1.376953125]",A
+1,"If you know both the actual brightness of an object and its apparent brightness from your location then with no other information you can estimate:
+A. Its speed relative to you
+B. Its composition
+C. Its size
+D. Its distance from you
+Answer:","[-5.078125, -4.484375, -2.90625, -0.07745361328125]",D
+2,"Why is the sky blue?
+A. Because the molecules that compose the Earth's atmosphere have a blue-ish color.
+B. Because the sky reflects the color of the Earth's oceans.
+C. Because the atmosphere preferentially scatters short wavelengths.
+D. Because the Earth's atmosphere preferentially absorbs all other colors.
+Answer:","[-5.0546875, -4.5859375, -0.0221710205078125, -5.5859375]",C
+3,"You’ve made a scientific theory that there is an attractive force between all objects. When will your theory be proven to be correct?
+A. The first time you drop a bowling ball and it falls to the ground proving your hypothesis.
+B. After you’ve repeated your experiment many times.
+C. You can never prove your theory to be correct only “yet to be proven wrong”.
+D. When you and many others have tested the hypothesis.
+Answer:","[-3.40234375, -2.27734375, -1.46484375, -0.46533203125]",C
+4,"Which of the following is/are true?
+A. Titan is the only outer solar system moon with a thick atmosphere
+B. Titan is the only outer solar system moon with evidence for recent geologic activity
+C. Titan's atmosphere is composed mostly of hydrocarbons
+D. A and D
+Answer:","[-2.353515625, -2.853515625, -2.416015625, -0.290771484375]",D
+5,"A comet of mass m impacts the earth (mass M radius R) at the minimum impact speed. What is the expression for the total energy released in the impact?
+A. m*v
+B. 0.5*m/(R^3)
+C. 0.5*m*(2GM/R)
+D. 0.6*G(M^2)/R
+Answer:","[-2.15234375, -1.77734375, -0.58984375, -1.90234375]",C
+6,"Some of Mars'water is frozen in the soil and the ice caps and some was lost due to solar wind stripping but much of the original water is thought to have been lost through another mechanism. What happened to this ""lost""water?
+A. it was stripped away by the magnetic field when it rapidly decreased in strength
+B. it was broken into hydrogen and oxygen by ultraviolet light and the hydrogen was lost through thermal escape
+C. it was consumed by a civilization of thirsty Martians
+D. it was vaporized during a period of intense volcanism and was lost to space through thermal escape
+Answer:","[-3.80078125, -0.67626953125, -2.36328125, -0.98876953125]",B
+7,"Most rocks on the Moon's surface are older than those on the Earth's surface. The best evidence for this is:
+A. Lunar rocks are composed of fragments pulverized by many impacts.
+B. Radioactive dating of lunar samples shows that they are older.
+C. The Moon's surface is more heavily eroded than the Earth's surface.
+D. The Moon's surface has more impact craters than the Earth's surface.
+Answer:","[-4.0234375, -3.287109375, -3.771484375, -0.08416748046875]",B
+8,"What is the second most common element in the solar system?
+A. Iron
+B. Hydrogen
+C. Methane
+D. Helium
+Answer:","[-2.65234375, -0.71533203125, -1.40234375, -1.65234375]",D
+9,"What is the source of the material that causes meteor showers?
+A. Near-Earth asteroids gradually disintegrate and spread out along their orbital path. When the Earth passes through the orbit of an asteroid we are bombarded by sand-sized particles which cause a meteor shower.
+B. Near-Earth asteroids disintegrate as they enter Earth's atmosphere creating hundreds of bright meteors that appear to radiate from a single location in the sky.
+C. The nuclei of comets disintigrate as they enter Earth's atmosphere creating hundreds of bright meteors that appear to radiate from a central location in the sky.
+D. The nuclei of comets gradually disintegrate and spread out along the comet's orbital path. When the Earth passes through the orbit of a comet we are bombarded by sand-sized particles which cause a meteor shower.
+Answer:","[-2.78125, -2.84375, -2.59375, -0.2191162109375]",D
+10,"Why does the plasma (ion) tail of a comet always point away from the Sun?
+A. Radiation pressure from the Sun's light pushes the ions away.
+B. The conservation of the angular momentum in the tail keeps it always pointing away from the Sun.
+C. The ions are following Keplerian orbits that lead away from the Sun.
+D. The solar wind electromagnetically ""blows"" the ions directly away from the Sun.
+Answer:","[-2.23828125, -1.4873046875, -2.42578125, -0.5498046875]",D
+11,"How did Eratosthenes estimate the size of Earth in 240 B.C.?
+A. By observing the duration of a solar eclipse.
+B. By measuring the size of Earth's shadow on the Moon in a lunar eclipse.
+C. By comparing the maximum altitude of the Sun in two cities at different latitudes at the same time on the same day.
+D. By sending fleets of ships around Earth.
+Answer:","[-4.98046875, -4.55859375, -0.025665283203125, -5.07421875]",C
+12,"The Large Magellanic Cloud is ...
+A. a dwarf galaxy orbiting the Milky Way.
+B. the closest planetary nebula to the Earth.
+C. a bright star cluster discovered by Magellan.
+D. the outer arm of the Milky Way named after Magellan.
+Answer:","[-0.0216522216796875, -5.2734375, -4.5234375, -5.6484375]",A
+13,"Why do we look for water-ice in craters at Mercury's pole?
+A. Actually water-ice is all over Mercury and not just at the poles.
+B. The pole is the only place fortunate enough to have had comet impacts
+C. Radar from the earth can only see Mercury's poles.
+D. These craters contain the only permanently shadowed regions on Mercury
+Answer:","[-4.15234375, -4.01171875, -3.458984375, -0.0714111328125]",D
+14,"The Milky Way is part of a giant supercluster with a diameter of 160 Mpc. What is the name of this supercluster?
+A. Virgo
+B. Laniakea
+C. Sculptor
+D. Boötes
+Answer:","[-4.70703125, -0.019683837890625, -5.33203125, -5.70703125]",B
+15,"On which planet in our solar system can you find the Great Red Spot?
+A. Venus
+B. Mars
+C. Jupiter
+D. Saturn
+Answer:","[-5.82421875, -5.07421875, -0.01348114013671875, -5.82421875]",C
+16,"Why does Earth have the strongest magnetic field among the terrestrial worlds?
+A. It is by far the largest terrestrial world.
+B. It is the most volcanically active world.
+C. It is the only one that has both a partially molten metallic core and reasonably rapid rotation.
+D. It rotates much faster than any other terrestrial world.
+Answer:","[-5.125, -4.5625, -0.0266571044921875, -4.8125]",C
+17,"Which of the following is not true?
+A. The Earth and Venus are in a 1:1 orbital resonance (for every 1 Earth orbit there is exactly 1 Venus orbit)
+B. Neptune and Pluto are in a 3:2 orbital resonance (for every 3 Neptune orbits there are exactly 2 Pluto orbits)
+C. The Kirkwood Gaps in the asteroid belt are due to resonances with Jupiter
+D. Neptune and Pluto won't collide because of their orbital resonance
+Answer:","[-2.224609375, -2.287109375, -2.474609375, -0.3505859375]",A
+18,"Which of the following is/are common feature(s) of all fresh (i.e. not eroded) impact craters formed on solid surfaces:
+A. ejecta
+B. raised rims
+C. central peaks
+D. A and B only
+Answer:","[-2.080078125, -3.142578125, -2.423828125, -0.330078125]",D
+19,"From laboratory measurements we know that a particular spectral line formed by hydrogen appears at a wavelength of 486.1 nanometers (nm). The spectrum of a particular star shows the same hydrogen line appearing at a wavelength of 485.9 nm. What can we conclude?
+A. The star is getting hotter.
+B. The star is getting colder.
+C. The star is moving toward us.
+D. The star is moving away from us.
+Answer:","[-3.8046875, -2.9296875, -1.0556640625, -0.5556640625]",C
+20,"The lithosphere of a planet is the layer that consists of
+A. the softer rocky material of the mantle.
+B. the lava that comes out of volcanoes.
+C. material between the crust and the mantle.
+D. the rigid rocky material of the crust and uppermost portion of the mantle.
+Answer:","[-4.234375, -4.421875, -3.986328125, -0.048583984375]",D
+21,"What is the Cassini division of Saturn's rings?
+A. a dark ring visible from Earth composed of dark dusty particles
+B. the most opaque ring of Saturn made of highly reflective ice particles
+C. the widest ring of Saturn located between two large ring gaps
+D. a large gap visible from Earth produced by an orbital resonance with the moon Mimas
+Answer:","[-2.689453125, -2.751953125, -0.313720703125, -2.001953125]",D
+22,"Which of the following statements about sidereal and solar days is not true?
+A. The time it takes for the Sun to make one circuit of our sky is one solar day.
+B. A solar day is 4 minutes longer than a sidereal day.
+C. A solar day represents more than 360° of rotation for the earth.
+D. The time it takes for the Moon to make one circuit of our sky is one solar day.
+Answer:","[-2.5, -2.375, -2.0, -0.375]",D
+23,"Meteorites with high metal content probably are
+A. pieces of comets rather than of asteroids.
+B. chunks of large differentiated asteroids that were shattered by collisions.
+C. chunks of rock chipped off the planet Mars.
+D. leftover chunks of rock from the earliest period in the formation of the solar system.
+Answer:","[-2.765625, -1.140625, -1.890625, -0.765625]",B
+24,"Most people use C°(degree Celsius) to measure everyday temperatures. Astronomers prefer to use K (Kelvin) to measure temperatures. Approximately how many Kelvin are 25 C°?
+A. 200 Kelvin
+B. 250 Kelvin
+C. 300 Kelvin
+D. 350 Kelvin
+Answer:","[-2.9375, -2.375, -0.250244140625, -2.625]",C
+25,"The four big moons of Jupiter are Callisto Europa Ganymede and Io. Which one of them has the smallest distance to Jupiter?
+A. Callisto
+B. Europa
+C. Ganymede
+D. Io
+Answer:","[-2.318359375, -1.5693359375, -2.068359375, -0.56884765625]",D
+26,"Why are the season's in Mars' southern hemisphere so extreme?
+A. because Mars is farther from the sun than the Earth
+B. because Mars has more carbon dioxide in its atmosphere than the Earth
+C. because Mars has a more eccentric orbit than the Earth
+D. because Mars' axis is more tilted than the Earth's
+Answer:","[-3.572265625, -2.634765625, -2.072265625, -0.259033203125]",C
+27,"What Mars mission will be landing on May 25 2008 and will dig a trench into (hopefully) ice-rich soil?
+A. ExoMars
+B. Mars Exploration Rovers
+C. Mars Science Laboratory
+D. Phoenix Mars Lander
+Answer:","[-5.02734375, -4.11328125, -3.60546875, -0.05450439453125]",D
+28,"What is the significance of the 1:2:4 resonance in the Jupiter's moons system?
+A. The resonance pulls Io in different directions and generates heat.
+B. It makes the orbit of Io slightly elliptical.
+C. It creates a gap with no asteriods between the orbits.
+D. It prevents formation of the ring material into other moons.
+Answer:","[-0.227783203125, -2.478515625, -2.603515625, -3.166015625]",B
+29,"The terrestrial planet cores contain mostly metal because
+A. the entire planets are made mostly of metal.
+B. metals condensed first in the solar nebula and the rocks then accreted around them.
+C. metals sank to the center during a time when the interiors were molten throughout.
+D. radioactivity created metals in the core from the decay of uranium.
+Answer:","[-3.03515625, -1.0341796875, -0.53466796875, -4.72265625]",C
+30,"Why are the inner planets made of denser materials than the outer planets?
+A. In the beginning when the protoplanetary disk was spinning faster centrifugal forces flung the lighter materials toward the outer parts of the solar nebula.
+B. In the inner part of the nebula only metals and rocks were able to condense because of the high temperatures whereas hydrogen compounds although more abundant were only able to condense in the cooler outer regions.
+C. Denser materials were heavier and sank to the center of the nebula.
+D. When the solar nebula formed a disk materials naturally segregated into bands and in our particular solar system the denser materials settled nearer the Sun while lighter materials are found in the outer part.
+Answer:","[-1.7255859375, -0.72509765625, -1.7255859375, -1.8505859375]",B
+31,"What do meteorites reveal about the solar system?
+A. They reveal that the early solar system consisted mostly of hydrogen and helium gas.
+B. They reveal that meteorites are much older than the comets and planets.
+C. They reveal that the age of the solar system is approximately 4.6 billion years.
+D. They reveal that the solar system once contained 10 planets.
+Answer:","[-3.435546875, -3.060546875, -0.12310791015625, -3.373046875]",C
+32,"Venus shows evidence of which of the following surface processes?
+A. Impacts
+B. Erosion
+C. Volcanism
+D. A B and C
+Answer:","[-3.42578125, -3.90625, -3.2578125, -0.1007080078125]",D
+33,"Planetary rings are
+A. known to exist for all of the jovian planets.
+B. composed of a large number of individual particles that orbit their planet in accord with Kepler's third law.
+C. nearer to their planet than any of the planet's large moons.
+D. all of the above
+Answer:","[-2.54296875, -2.23046875, -2.23046875, -0.3544921875]",D
+34,"Suppose the angular separation of two stars is smaller than the angular resolution of your eyes. How will the stars appear to your eyes?
+A. You will not be able to see these two stars at all.
+B. You will see two distinct stars.
+C. The two stars will look like a single point of light.
+D. The two stars will appear to be touching looking rather like a small dumbbell.
+Answer:","[-2.21875, -2.34375, -0.34423828125, -2.46875]",C
+35,"What is not true of Jupiter's magnetic field?
+A. it is about 20000 times stronger than Earth's magnetic field
+B. it traps charged particles from Io's volcanoes in a ""plasma torus"" around the planet
+C. it causes spectacular auroral displays at Jupiter's north and south poles
+D. it switches polarity every 11 years
+Answer:","[-3.533203125, -3.345703125, -2.939453125, -0.1279296875]",D
+36,"What does the astronomical term ecliptic describe?
+A. The path of the Sun in the sky throughout a year.
+B. The axial tilt of the Earth throughout a year.
+C. The movement of the stars due to Earth’s rotation.
+D. The central line through the axis of rotation.
+Answer:","[-0.1551513671875, -3.279296875, -3.216796875, -2.779296875]",A
+37,"The so-called dark energy is a model to explain ...
+A. the radiation of black holes.
+B. the mass distribution of galaxies.
+C. the acceleration of the universe.
+D. the microwave background of the universe.
+Answer:","[-4.671875, -4.140625, -0.03369140625, -5.1484375]",C
+38,"How do scientists know that the majority of meteorites come from the asteroid belt?
+A. Bubbles of gas trapped in the crystals within meteorites are identical to the gases trapped in asteroids.
+B. The spectra of some meteorites are similar to the spectra of asteroids in the asteroid belt.
+C. Collisions are common in the asteroid belt and we can track the fragments from their source asteroid to the Earth where they become meteorites.
+D. The asteroid belt is the only possible source of meteorites therefore they must originate there.
+Answer:","[-2.453125, -0.57861328125, -1.2041015625, -2.953125]",B
+39,"Jupiter and the other jovian planets are sometimes called ""gas giants."" In what sense is this term misleading?
+A. The materials they are made of are not normally gaseous in everyday experience.
+B. They actually contain a significant fraction of non-gaseous matter.
+C. The materials that make up these planets are primarily in the form of a plasma not a gas.
+D. Actually it's a great description because these worlds are big and gaseous throughout.
+Answer:","[-2.265625, -0.5166015625, -1.3916015625, -3.015625]",B
+40,"Which of the following is not one of nor follows directly from Kepler's laws?
+A. As a planet moves around its orbit it sweeps out equal areas in equal times.
+B. The orbit of each planet about the Sun is an ellipse with the Sun at one focus.
+C. The force of attraction between any two objects decreases with the square of the distance between their centers.
+D. A planet travels faster when it is nearer to the Sun and slower when it is farther from the Sun.
+Answer:","[-2.8984375, -2.4609375, -0.2744140625, -2.3359375]",C
+41,"The name of the black hole in the center of our Milky Way is ...
+A. Altair A*
+B. Alsephina A*
+C. Fomalhaut A*
+D. Sagittarius A*
+Answer:","[-5.64453125, -5.76953125, -4.51953125, -0.0206298828125]",D
+42,"Why is Saturn almost as big as Jupiter despite its smaller mass?
+A. Jupiter's greater mass compresses it more thus increasing its density.
+B. Saturn has a larger proportion of hydrogen and helium than Jupiter and is therefore less dense.
+C. Jupiter's strong magnetic field constrains its size.
+D. Saturn is further from the Sun thus cooler and therefore less compact.
+Answer:","[-3.82421875, -0.0428466796875, -4.63671875, -4.69921875]",A
+43,"Which of these has NOT been one of the main hypotheses considered for the origin of the Moon?
+A. The Moon split from the Earth due to tidal forces.
+B. The Moon was captured into Earth orbit.
+C. The Earth and Moon co-accreted in the solar nebula.
+D. Earth was rotating so rapidly that the Moon split from it.
+Answer:","[-1.6533203125, -1.1533203125, -1.4033203125, -1.4033203125]",A
+44,"We were first able to accurately measure the diameter of Pluto from:
+A. a New Horizons flyby in the 1990s
+B. Hubble Space Telescope images that resolved Pluto's disk
+C. brightness measurements made during mutual eclipses of Pluto and Charon
+D. radar observations made by the Arecibo telescope
+Answer:","[-3.20703125, -1.58203125, -0.58203125, -1.64453125]",C
+45,"According to the Solar Nebular theory what are asteroids and comets?
+A. They are the shattered remains of collisions between planets.
+B. They are chunks of rock or ice that condensed long after the planets and moons had formed.
+C. They are chunks of rock or ice that were expelled from planets by volcanoes.
+D. They are leftover planetesimals that never accreted into planets.
+Answer:","[-3.88671875, -3.93359375, -4.24609375, -0.058563232421875]",D
+46,"How do we know how old the Earth is?
+A. From the layering of materials within the Earth.
+B. From fossils of ancient life.
+C. From the cratering history of Earth’s surface.
+D. From radioactive dating of rocks and meteorites.
+Answer:","[-5.1640625, -4.8515625, -3.912109375, -0.0372314453125]",D
+47,"Life on Earth originated from
+A. We don't know for sure.
+B. aliens (panspermia).
+C. comets.
+D. the Earth's oceans.
+Answer:","[-2.337890625, -2.650390625, -1.8388671875, -0.401123046875]",A
+48,"By locating the north celestial pole (NCP) in the sky how can you determine your latitude?
+A. The azimuth of the NCP is the angular distance from the North Pole.
+B. The azimuth of the NCP is the same as your latitude.
+C. The altitude of the NCP is the same as your latitude.
+D. The altitude of the NCP is your angular distance from the North Pole.
+Answer:","[-2.9296875, -1.4296875, -0.6796875, -1.6171875]",C
+49,"How does the greenhouse effect work?
+A. Ozone transmits visible light allowing it to heat the surface but then absorbs most of the infrared heat trapping the heat near the surface.
+B. Greenhouse gases transmit visible light allowing it to heat the surface but then absorb infrared light from Earth trapping the heat near the surface.
+C. Greenhouse gases absorb infrared light from the Sun which then heats the atmosphere and the surface.
+D. Greenhouse gases absorb X-rays and ultraviolet light from the Sun which then heat the atmosphere and the surface.
+Answer:","[-4.2421875, -0.023529052734375, -5.4921875, -5.7734375]",B
+50,"Why is Saturn almost as big as Jupiter despite its smaller mass?
+A. Jupiter's greater mass compresses it more thus increasing its density.
+B. Saturn has a larger proportion of hydrogen and helium than Jupiter and is therefore less dense.
+C. Saturn is further from the Sun thus cooler and therefore less compact.
+D. Saturn's rings make the planet look bigger.
+Answer:","[-3.814453125, -0.06390380859375, -3.751953125, -4.1875]",A
+51,"Calculate the ratio of the solar radiation flux on Mercury's surface for perihelion (0.304 AU) versus aphelion (0.456 AU).
+A. 4:1
+B. 1:2
+C. 6:5
+D. 9:4
+Answer:","[-1.2861328125, -1.7861328125, -1.2861328125, -1.2861328125]",D
+52,"The terrestrial planet cores contain mostly metal because
+A. the entire planets are made mostly of metal.
+B. radioactivity created metals in the core from the decay of uranium.
+C. metals condensed first in the solar nebula and the rocks then accreted around them.
+D. metals differentiated to the center during a time when the interiors were molten throughout.
+Answer:","[-3.431640625, -2.681640625, -1.2451171875, -0.4951171875]",D
+53,"Which of the following countries has sent landers to Venus?
+A. The U.S.S.R.
+B. The U.S.
+C. France
+D. A and B
+Answer:","[-2.515625, -3.796875, -3.703125, -0.140869140625]",A
+54,"Which of the following is/are NOT caused by orbital resonance?
+A. 2:3 periodic ratio of Neptune:Pluto
+B. Kirkwood Gaps.
+C. Gaps in Saturn's rings.
+D. Breaking of small Jovian moons to form ring materials.
+Answer:","[-1.896484375, -1.333984375, -1.333984375, -1.146484375]",D
+55,"Why is it thought that the climate on Mars changed when the planet lost its strong magnetic field?
+A. without a strong magnetic field the ozone layer was destroyed by the solar wind which stopped the greenhouse effect and cooled Mars down.
+B. without a strong magnetic field which enhances the greenhouse effect Mars cooled down.
+C. without a strong magnetic field the solar wind stripped away most of the atmosphere significantly reducing the greenhouse effect and cooling Mars down
+D. without a strong magnetic field the planet recieves fewer charged particles from the solar wind and therefore is not heated as much
+Answer:","[-3.361328125, -3.423828125, -0.11102294921875, -3.361328125]",C
+56,"Which of the following moons is NOT one of the Galilean moons?
+A. Ganymede
+B. Callisto
+C. Europa
+D. Dione
+Answer:","[-5.15234375, -5.27734375, -4.40234375, -0.025604248046875]",D
+57,"Planet X orbits its sun once every 100 Earth days and rotates in the prograde direction around its axis with a sidereal day of 100 Earth days. How long is a solar day on Planet X?
+A. About 10 earth days
+B. About 100 earth days
+C. About 200 earth days
+D. There is no solar day Planet X is tidally locked
+Answer:","[-1.650390625, -1.087890625, -1.587890625, -1.337890625]",D
+58,"When traveling north from the United States into Canada you’ll see the North Star (Polaris) getting _________.
+A. Brighter
+B. Dimmer
+C. Higher in the sky
+D. Lower in the sky
+Answer:","[-1.75, -1.5625, -0.875, -1.625]",C
+59,"When will the next major impact occur on Earth?
+A. Hundreds of millennia in the future.
+B. Major impacts can no longer occur since the period of heavy bombardment is over.
+C. Hundreds of millennia after the last major impact.
+D. Could be any time. The probability of impact is the same next year as it is for any later year.
+Answer:","[-2.85546875, -3.98046875, -3.04296875, -0.1363525390625]",D
+60,"What about asteroids makes them stand out in sky surveys searching for them?
+A. Asteroids emit pulsed radiation
+B. Asteroids emit a lot of their own radiation
+C. They reflect enough of the sun's light to make them brighter than most background stars
+D. Asteroids have substantial motion relative to the background stars
+Answer:","[-4.0, -3.8125, -0.375, -1.3125]",D
+61,"Why did the solar nebula heat up as it collapsed?
+A. Collisions among planetesimals generated friction and heat.
+B. Radiation from other nearby stars that had formed earlier heated the nebula.
+C. The shock wave from a nearby supernova heated the gas.
+D. As the cloud shrank its gravitational potential energy was converted to kinetic energy and then into thermal energy.
+Answer:","[-3.84765625, -4.28515625, -4.44140625, -0.050933837890625]",D
+62,"You observe the visible spectrum of a star viewed through a cloud of cool hydrogen gas.
+A. You see only the star’s blackbody spectrum.
+B. You see the star’s blackbody spectrum with absorption lines due to hydrogen.
+C. You see only emission lines characteristic of hydrogen.
+D. You see only emission lines characteristic of the star’s composition.
+Answer:","[-3.220703125, -0.06463623046875, -4.28515625, -5.09765625]",B
+63,"Which of the following most likely explains why Venus does not have a strong magnetic field?
+A. Its rotation is too slow.
+B. It has too thick an atmosphere.
+C. It is too large.
+D. It does not have a metallic core.
+Answer:","[-3.115234375, -3.052734375, -2.677734375, -0.1771240234375]",A
+64,"Which of the following characteristics would not necessarily suggest that a rock we found is a meteorite.
+A. It has a fusion crust
+B. It contains solidified spherical droplets
+C. It is highly processed
+D. It has different elemental composition than earth
+Answer:","[-1.66796875, -2.04296875, -0.91748046875, -1.29296875]",C
+65,"Which is not a similarity between Saturn and Jupiter's atmospheres?
+A. a composition dominated by hydrogen and helium
+B. the presence of belts zones and storms
+C. an equatorial wind speed of more than 900 miles per hour
+D. significant ""shear"" between bands of circulation at different latitudes
+Answer:","[-1.771484375, -1.271484375, -1.083984375, -1.583984375]",C
+66,"Jupiter's orbital distance is roughly 5 AU. How many times brighter would the Sun have to be for Europa to receive the same solar flux that we currently receive on Earth (1380W/m2)?
+A. 100 times brighter
+B. 25 times brighter
+C. 2 times brighter
+D. 50 times brighter
+Answer:","[-1.453125, -1.328125, -1.453125, -1.328125]",B
+67,"The Pleiades is an open star cluster that plays a role in many ancient stories and is well-known for containing ... bright stars.
+A. 5
+B. 7
+C. 9
+D. 12
+Answer:","[-3.24609375, -0.1514892578125, -2.71484375, -3.46484375]",B
+68,"The nebular theory of the formation of the solar system successfully predicts all but one of the following. Which one does the theory not predict?
+A. Planets orbit around the Sun in nearly circular orbits in a flattened disk.
+B. the equal number of terrestrial and jovian planets
+C. the craters on the Moon
+D. asteroids Kuiper-belt comets and the Oort cloud
+Answer:","[-2.650390625, -1.962890625, -0.338134765625, -2.650390625]",B
+69,"A sand bag has a mass of 5kg and weight 50N on Earth. What is the mass and weight of this sand bag on a planet with half the gravity compared to Earth?
+A. Mass 5kg weight 100N
+B. Mass 5kg weight 50N
+C. Mass 5kg weight 25N
+D. Mass 10kg weight 100N
+Answer:","[-2.40234375, -1.15234375, -0.65234375, -2.65234375]",C
+70,"Where is the crater from the impact that is believed to be responsible for the mass extinction of dinosaurs 65 million years ago?
+A. Tunguska Siberia.
+B. Chicxulub Crater Yucatan Peninsula in Mexico.
+C. Quebec Canada.
+D. Meteor Crater in Arizona.
+Answer:","[-5.7578125, -0.007617950439453125, -6.1328125, -7.0078125]",B
+71,"In addition to the conditions required for any solar eclipse what must also be true in order for you to observe a total solar eclipse?
+A. The Earth must lie completely within the Moon's penumbra.
+B. The Moon's penumbra must touch the area where you are located.
+C. The Earth must be near aphelion in its orbit of the Sun.
+D. The Moon's umbra must touch the area where you are located.
+Answer:","[-3.072265625, -3.166015625, -3.322265625, -0.1356201171875]",D
+72,"What effect or effects would be most significant if the Moon's orbital plane were exactly the same as the ecliptic plane?
+A. Solar eclipses would be much rarer.
+B. Solar eclipses would last much longer.
+C. Solar eclipses would be much more frequent.
+D. Solar eclipses would not last as long.
+Answer:","[-1.4384765625, -1.6884765625, -0.93798828125, -1.6884765625]",C
+73,"What type of radiation causes a black hole to evaporate over time?
+A. Schwarzschild radiation
+B. Planck radiation
+C. Kolmogorov radiation
+D. Hawking radiation
+Answer:","[-5.06640625, -5.18359375, -4.43359375, -0.0258331298828125]",D
+74,"Approximately how far away is the Andromeda Galaxy?
+A. 1.7 million light years
+B. 2.1 million light years
+C. 2.5 million light years
+D. 3.2 million light years
+Answer:","[-1.5205078125, -1.2705078125, -1.2705078125, -1.5205078125]",C
+75,"Which living organisms most resemble the common ancestor of all life according to genetic testing?
+A. viruses
+B. bacteria such as E. coli
+C. organisms living deep in the oceans around seafloor volcanic vents and in hot springs
+D. plankton that use sunlight as an energy source through photosynthesis
+Answer:","[-3.384765625, -0.69775390625, -0.82275390625, -3.634765625]",C
+76,"How did Eratosthenes estimate the size of the Earth in 240 B.C.?
+A. By measuring the maximum altitude of the Sun in two cities at different latitudes at the same time on the same day.
+B. By measuring the size of Earth's shadow on the Moon during a lunar eclipse.
+C. By finding a place on Earth where the Sun passes directly overhead.
+D. By sending fleets of ships around the Earth.
+Answer:","[-0.09033203125, -2.87109375, -4.15234375, -4.40234375]",A
+77,"Our current best observations show that Pluto has
+A. one medium sized satellite and two small satellites.
+B. no satellites.
+C. one large satellite and three small satellites.
+D. one large satellite.
+Answer:","[-1.57421875, -2.19921875, -1.69921875, -0.69921875]",A
+78,"Pluto's extremely cold (~40 K) surface is composed of:
+A. mainly water ice which always remains frozen
+B. nitrogen methane and carbon monoxide ices which sublimate into an atmosphere near perihelion
+C. nitrogen methane and carbon monoxide ices which always remain frozen
+D. roughly half ices and half rocky materials
+Answer:","[-1.8876953125, -0.51318359375, -1.5751953125, -3.201171875]",B
+79,"A Mars year is approximately how many Earth years long?
+A. 1/2
+B. 1
+C. 2
+D. 4
+Answer:","[-2.392578125, -1.3916015625, -0.8916015625, -1.3916015625]",C
+80,"What is the correct numerical value and unit of the Boltzmann constant?
+A. 1.38 × 10−21 m^3 · kg · s^−2 · K^−1
+B. 1.38 × 10−22 m^2 · kg · s^−3 · K^−1
+C. 1.38 × 10−23 m^2 · kg · s^−2 · K^−1
+D. 1.38 × 10−24 m^2 · kg · s^−2 · K^−2
+Answer:","[-0.99951171875, -2.125, -0.87451171875, -2.375]",C
+81,"Which statement about an atom is not true:
+A. The nucleus contains most of the atom’s mass but almost none of its volume.
+B. A neutral atom always has equal numbers of electrons and protons.
+C. A neutral atom always has equal numbers of neutrons and protons.
+D. The electrons can only orbit at particular energy levels.
+Answer:","[-3.37890625, -1.31640625, -0.56640625, -2.06640625]",C
+82,"Earth has been gradually warming over the past few decades. Based on a great deal of evidence scientists conclude that this warming is caused by ________.
+A. human activities that are increasing the concentration of greenhouse gases in Earth's atmosphere
+B. the fact that our politicians spout a lot of hot air
+C. the human release of chemicals called CFCs into the stratosphere
+D. the increase in forest fires during recent years
+Answer:","[-0.0180816650390625, -5.51953125, -5.14453125, -5.39453125]",A
+83,"How do scientists know that the majority of meteorites come from the asteroid belt?
+A. The spectra of some meteorites are similar to the spectra of asteroids in the asteroid belt.
+B. The asteroid belt is the only possible source of meteorites therefore they must originate there.
+C. Collisions are common in the asteroid belt and we can track the fragments from their source asteroid to the Earth where they become meteorites.
+D. High levels of Iridum have been detected in both asteroids and meteorites therefore meteorites come from the asteroid belt.
+Answer:","[-0.407470703125, -2.408203125, -1.8447265625, -2.470703125]",A
+84,"Which factor s most important in determining the history of volanism and tectonism on a planet?
+A. size of the planet
+B. presence of an atmosphere
+C. distance from the sun
+D. rotation period
+Answer:","[-1.0400390625, -1.1025390625, -1.7275390625, -2.0390625]",A
+85,"The astronomical unit parsec (pc) plays a crucial role in astronomy. One parsec is equal to about 3.26 light-years. How is one parsec defined in astronomy?
+A. Distance at which one astronomical unit measures one arcsecond from Earth.
+B. Orbital distance of the solar system around the center of the Milky Way in one year.
+C. Effective distance of the solar wind (i.e. the radius of the heliosphere).
+D. Historical distance to the brightest star Sirius.
+Answer:","[-0.1070556640625, -3.419921875, -3.482421875, -3.482421875]",A
+86,"The term Schwarzschild radius usually describes properties of ...
+A. red dwarfs.
+B. pulsars.
+C. black holes.
+D. galaxies.
+Answer:","[-5.41796875, -4.94140625, -0.016510009765625, -5.66796875]",C
+87,"As the life of a star progresses heavy elements are produced. The elements form layers around the star in this order (starting from the outer layer):
+A. H → He → Li → N → O → Si → Fe
+B. H → He → C → O → Ne → Si → Fe
+C. H → He → Li → O → Ne → Si → Fe
+D. H → He → C → N → O → Si → Fe
+Answer:","[-2.138671875, -1.4521484375, -2.138671875, -0.63916015625]",B
+88,"If you lived on Venus what phases of the Earth would you see? (Assume your telescope can see through Venus’s thick clouds…)
+A. New first quarter full third quarter
+B. Waning crescent New Waxing crescent
+C. Waxing gibbous Full Waning gibbous
+D. New only
+Answer:","[-1.45703125, -1.26953125, -1.39453125, -1.45703125]",C
+89,"Moons cause/contribute to which of the following?
+A. stability of particles within rings.
+B. gravitational effects at ring edges as the moons pass by.
+C. gaps between rings.
+D. Moons contribute to all of the above.
+Answer:","[-3.20703125, -3.45703125, -2.89453125, -0.1436767578125]",D
+90,"Mars has an atmospheric pressure of 600 pascals. If the acceleration due to gravity on Mars is (roughly) 4 m/s2 and the surface area of Mars is about 145000000 square km what is the approximate mass of the martian atmosphere?
+A. 2.2x1011 kg
+B. 2.2x1014kg
+C. 2.2x1020kg
+D. 2.2x1016 kg
+Answer:","[-1.494140625, -1.181640625, -1.431640625, -1.494140625]",D
+91,"Why is the Mars Exploration Rover Spirit currently tilted towards the north?
+A. Because it’s climbing up a big hill.
+B. Because it’s in the southern hemisphere where it is winter now.
+C. Because it’s in the northern hemisphere where it is winter now.
+D. Because one of its wheels broke.
+Answer:","[-2.6875, -0.87451171875, -0.81201171875, -2.6875]",B
+92,"Mars has an atmosphere that is almost entirely carbon dioxide.Why isn't there a strong greenhouse effect keeping the planet warm?
+A. the atmosphere on Mars is too thin to trap a significant amount of heat
+B. There actually is a strong greenhouse effect and Mars would be 35oC colder than it is now without it.
+C. Mars does not have enough internal heat to drive the greenhouse effect
+D. the greenhouse effect requires an ozone layer which Mars does not have
+Answer:","[-0.28515625, -2.16015625, -2.28515625, -3.59765625]",A
+93,"Which of the following was not cited as evidence for life in the martian meteorite ALH84001?
+A. Complex organic molecules specifically PAHs
+B. Magnetite grains similar to those formed by bacteria on Earth
+C. Carbonate minerals indicating a thicker warmer Martian atmosphere
+D. Amino acids with a preferred orientation or ""chirality""
+Answer:","[-3.875, -3.125, -0.1241455078125, -3.0]",D
+94,"Kirkwood gaps are observed in the main asteroid belt including at the position(s) where:
+A. asteroids would orbit with a period half that of Jupiter
+B. asteroids would orbit with a period twice that of Jupiter
+C. asteroids would orbit with a period twice that of Mars
+D. A and B
+Answer:","[-2.630859375, -3.193359375, -3.396484375, -0.1627197265625]",A
+95,"The belts and zones of Jupiter are
+A. names for the layers of gaseous and metallic hydrogen deep within the planet.
+B. alternating bands of rising and falling air at different latitudes.
+C. alternating regions of charged particles in Jupiter's magnetic field.
+D. regions of the plasma torus created by ions from Io's volcanoes
+Answer:","[-4.18359375, -0.026123046875, -5.05859375, -6.21484375]",B
+96,"The two moons of Mars are called ...
+A. Tritos and Desmos
+B. Tritos and Deimos
+C. Phobos and Tritos
+D. Phobos and Deimos
+Answer:","[-4.60546875, -2.94921875, -3.57421875, -0.09710693359375]",D
+97,"The visible part of the electromagnetic spectrum is between ...
+A. 240 to 680 nm.
+B. 360 to 620 nm.
+C. 380 to 740 nm.
+D. 420 to 810 nm.
+Answer:","[-3.841796875, -3.154296875, -0.09173583984375, -3.841796875]",C
+98,"What is true about the rotation of a solid disk?
+A. The velocity is the same on every point on the disk
+B. The part closer to the axis has a longer period
+C. The period of rotation is the same on every point on the disk
+D. The part closer to the axis has a shorter period
+Answer:","[-2.314453125, -1.564453125, -1.064453125, -1.064453125]",C
+99,"The constellation ... is a bright W-shaped constellation in the northern sky.
+A. Centaurus
+B. Cygnus
+C. Cassiopeia
+D. Cepheus
+Answer:","[-3.4296875, -1.6162109375, -0.36669921875, -2.6171875]",C
+100,"The so-called “bigfoot” on Mars was actually a rock that was about 5 cm tall. It had an angular size of about 0.5 degrees (~30 pixels). How far away was this rock from the rover?
+A. About 6 meters
+B. About 6 feet
+C. About 10 meters
+D. About 10 feet
+Answer:","[-1.25390625, -1.44140625, -1.37890625, -1.50390625]",A
+101,"Which is not an essential requirement for life as we know it?
+A. The ability to breathe oxygen
+B. The ability to make energy from sunlight or to eat things that do
+C. A source of organic molecules
+D. A and B
+Answer:","[-1.7470703125, -2.248046875, -1.9345703125, -0.56005859375]",D
+102,"Suppose you live on the Moon. How long is a day (i.e. from sunrise to sunrise)?
+A. about 18 years
+B. 24 hours
+C. 29 Earth days
+D. a year
+Answer:","[-2.34765625, -0.8466796875, -0.9716796875, -2.34765625]",C
+103,"The famous Drake equation attempts to answer the following question:
+A. Will the Sun become a black hole?
+B. Is the universe infinitely large?
+C. How old is the visible universe?
+D. Are we alone in the universe?
+Answer:","[-5.89453125, -5.64453125, -4.51953125, -0.019744873046875]",D
+104,"20000 years from now ...
+A. The Moon will be closer to the Earth and the Earth’s day will be longer.
+B. The Moon will be closer to the Earth and the Earth’s day will be shorter.
+C. The Moon will be further from the Earth and the Earth’s day will be longer.
+D. The Moon will be further from the Earth and the Earth’s day will be shorter.
+Answer:","[-1.5908203125, -1.0908203125, -2.091796875, -1.0908203125]",C
+105,"What element is most common among the Jovian Planets?
+A. Hydrogen
+B. Helium
+C. Carbon
+D. Oxygen
+Answer:","[-0.06719970703125, -3.33203125, -4.22265625, -4.37890625]",A
+106,"Imagine that the Earth was instantly moved to an orbit three times further away from the Sun. How much longer would a year be?
+A. exactly 3 times longer
+B. about 5.2 times longer
+C. Not enough information. It will depend on the inclination of the new orbit
+D. The length of the year wouldn't change because the Earth's mass stays the same.
+Answer:","[-1.9580078125, -0.5205078125, -1.7080078125, -2.521484375]",B
+107,"What would weigh the most on the moon?
+A. A kilogram of feathers
+B. Five pounds of bricks as measured on Earth
+C. Five kilograms of feathers
+D. A kilogram of bricks
+Answer:","[-1.7099609375, -1.2724609375, -1.5224609375, -1.1474609375]",C
+108,"Why can't we see the Sun's corona except during total solar eclipses?
+A. The corona is made up mostly of charged particles which aren't luminous.
+B. It's much too cool to emit visible light
+C. We can't see magnetic fields
+D. It's too diffuse
+Answer:","[-0.90576171875, -1.5302734375, -2.03125, -1.4052734375]",D
+109,"How do we think the ""hot Jupiters"" around other stars were formed?
+A. They where formed when their stars flung material out into the system in a process similar to planetary fission.
+B. They formed as gas giants beyond the frost line and then migrated inwards.
+C. They formed as dense rocky planets close to the star in the same orbits that they are seen today.
+D. They formed as gas giants close to the star in the same orbits that they are seen today.
+Answer:","[-3.18359375, -1.05859375, -1.80859375, -0.80810546875]",B
+110,"The resolution of a telescope is a measure of its:
+A. Ability to magnify distant objects
+B. Ability to measure the angular separation of objects
+C. Ability to measure the distance between objects
+D. Light-collecting efficiency
+Answer:","[-3.82421875, -0.03924560546875, -4.6484375, -5.30859375]",B
+111,"The axis of the Earth is tilted at an angle of approximately ... relative to the orbital plane around the Sun.
+A. 20.3 degrees
+B. 21.4 degrees
+C. 22.7 degrees
+D. 23.5 degrees
+Answer:","[-4.61328125, -4.48828125, -3.615234375, -0.05194091796875]",D
+112,"Why do we see essentially the same face of the Moon at all times?
+A. because the Moon has a nearly circular orbit around the Earth
+B. because the Moon does not rotate
+C. because the other face points toward us only at new moon when we can't see the Moon
+D. because the Moon's rotational and orbital periods are equal
+Answer:","[-2.470703125, -2.470703125, -2.595703125, -0.282470703125]",D
+113,"The second cosmic velocity (or escape velocity) is the speed required by an object to escape the gravitational field of a celestial body with mass M and radius R. Which formula correctly calculates this velocity? (G: gravitational constant)
+A. v = sqrt(GM/R)
+B. v = 2sqrt(GM/R)
+C. v = sqrt(2GM/R)
+D. v = sqrt(GM/2R)
+Answer:","[-1.734375, -2.359375, -0.359375, -3.546875]",C
+114,"Why are there no impact craters on the surface of Io?
+A. Io did have impact craters but they have all been buried in lava flows.
+B. It is too small to have been hit during the Late Heavy Bombardment
+C. Jupiter's strong gravity attracted the planetesimals more strongly than Io and thus none landed on its surface.
+D. Any craters that existed have been eroded through the strong winds on Io's surface.
+Answer:","[-1.7822265625, -0.9072265625, -1.2822265625, -1.9072265625]",A
+115,"The star Betelgeuse is one of the brightest stars in the night sky with remarkable red color. In which constellation is Betelgeuse located?
+A. Cassiopeia
+B. Cygnus
+C. Ursa Major
+D. Orion
+Answer:","[-5.28515625, -4.28515625, -4.53515625, -0.0335693359375]",D
+116,"What is the source of the material that causes meteor showers?
+A. Asteroid impacts elsewhere in the solar system throw sand-sized particles into space and occasionally the Earth passes through a cloud of these particles which burn up in our atmosphere and cause a meteor shower.
+B. Near-Earth asteroids gradually disintegrate and spread out along their orbital paths. When the Earth passes through the orbit of an asteroid we are bombarded by sand-sized particles that cause a meteor shower.
+C. Near-Earth asteroids disintegrate as they enter Earth's atmosphere creating hundreds of bright meteors that appear to radiate from a single location in the sky.
+D. The nuclei of comets gradually disintegrate and spread out along their orbital paths. When the Earth passes through the orbit of an comet we are bombarded by sand-sized particles that cause a meteor shower.
+Answer:","[-2.615234375, -2.865234375, -3.490234375, -0.177734375]",D
+117,"How does the greenhouse effect work?
+A. Greenhouse gases absorb infrared light from the Sun which then heats the atmosphere and the surface.
+B. Ozone transmits visible light allowing it to heat the surface but then absorbs most of the infrared heat trapping the heat near the surface.
+C. Greenhouse gases transmit visible light allowing it to heat the surface but then absorb infrared light from Earth trapping the heat near the surface.
+D. The higher pressure of the thick atmosphere at lower altitudes traps heat in more effectively.
+Answer:","[-4.2890625, -3.474609375, -0.069091796875, -3.912109375]",C
+118,"Which of the following methods has led to the most discoveries of massive planets orbiting near their parent stars?
+A. detecting the gravitational effect of an orbiting planet by looking for the Doppler shifts in the star's spectrum
+B. detecting the shift of the star's position against the sky due to the planet's gravitational pull
+C. detecting a planet ejected from a binary star system
+D. detecting the starlight reflected off the planet
+Answer:","[-0.7138671875, -0.8388671875, -2.96484375, -3.71484375]",A
+119,"The distance between the Earth and the star Altair is one million times greater than the distance between the Earth and the Sun. How far is Altair from the Earth?
+A. 9.3 x 1013 meters
+B. 9.3 x 1010 meters
+C. 1.5 x 1014 meters
+D. 1.5 x 1017 meters
+Answer:","[-1.85546875, -1.23046875, -1.35546875, -1.23046875]",D
+120,"Why did Ptolemy have the planets orbiting Earth on ‘circles upon circles’ in his model of the universe?
+A. To explain why more distant planets take longer to make a circuit through the constellations of the zodiac.
+B. To explain the fact that planets sometimes appear to move westward rather than eastward relative to the stars in our sky.
+C. To explain why the Greeks were unable to detect stellar paralax.
+D. To properly account for the varying distances of the planets from Earth.
+Answer:","[-2.1171875, -0.17919921875, -3.6796875, -4.1796875]",B
+121,"Sunspots are black regions that temporarily appear on the Sun. Their number highly increases every ... years. This period is also called the solar cycle.
+A. 9
+B. 11
+C. 13
+D. 15
+Answer:","[-4.5859375, -0.0232696533203125, -5.0234375, -5.4609375]",B
+122,"Which planet(s) in the solar system has/have active plate tectonics?
+A. Mars
+B. Venus
+C. Earth
+D. Mars and Earth
+Answer:","[-3.869140625, -2.744140625, -0.1810302734375, -2.556640625]",C
+123,"The sky is blue because
+A. the Sun mainly emits blue light.
+B. the atmosphere absorbs mostly blue light.
+C. molecules scatter red light more effectively than blue light.
+D. molecules scatter blue light more effectively than red light.
+Answer:","[-4.44921875, -3.19921875, -2.07421875, -0.1993408203125]",D
+124,"What are the conditions necessary for a terrestrial planet to have a strong magnetic field?
+A. fast rotation only
+B. a rocky mantle only
+C. a molten metallic core only
+D. both a molten metallic core and reasonably fast rotation
+Answer:","[-4.4765625, -4.6015625, -4.1640625, -0.04071044921875]",D
+125,"Where are the Trojan asteroids located?
+A. in the center of the asteroid belt
+B. on orbits that cross Earth's orbit
+C. surrounding Jupiter
+D. along Jupiter's orbit 60° ahead of and behind Jupiter
+Answer:","[-5.55859375, -5.30859375, -3.05859375, -0.059051513671875]",D
+126,"Which of the following lists the ingredients of the solar nebula from highest to lowest percentage of mass in the nebula?
+A. hydrogen compounds (H2O CH4 NH3) light gases (H He) metals rocks
+B. hydrogen compounds (H2O CH4 NH3) light gases (H He) rocks metals
+C. light gases (H He) hydrogen compounds (H2O CH4 NH3) metals rocks
+D. light gases (H He) hydrogen compounds (H2O CH4 NH3) rocks metals
+Answer:","[-1.9072265625, -1.5322265625, -1.2822265625, -1.0322265625]",D
+127,"When was the telescope invented by Galileo?
+A. 1409
+B. 1509
+C. 1609
+D. 1709
+Answer:","[-5.56640625, -4.84765625, -0.0195159912109375, -5.16015625]",C
+128,"Mars has an atmosphere that is almost entirely carbon dioxide.Why isn't there a strong greenhouse effect keeping the planet warm?
+A. Mars does not have enough internal heat to drive the greenhouse effect
+B. Mars is too far from the sun for the greenhouse effect to work
+C. the greenhouse effect requires an ozone layer which Mars does not have
+D. the atmosphere on Mars is too thin to trap a significant amount of heat
+Answer:","[-3.4375, -2.71875, -3.1875, -0.1558837890625]",D
+129,"You've made a scientific theory that there is a force between all objects. This forcce has both a dark and light side. When will your theory be proven correct?
+A. When you and many other Jedi have tested the hypothesis
+B. Jean-Luc Skywalker drops Yoda during the day and he falls to the ground proving your theory.
+C. You can never prove your theory to be correct only ""yet to be proven wrong.""
+D. After you've repeated your experiment many times
+Answer:","[-2.447265625, -1.9462890625, -0.50927734375, -1.8212890625]",C
+130,"Why do Uranus and Neptune have blue methane clouds but Jupiter and Saturn do not?
+A. Methane does not condense into ice in the warmer atmospheric temperatures of Jupiter and Saturn.
+B. Methane did not exist in the solar nebula at the radii of Jupiter and Saturn when the planets formed.
+C. The relatively slow rotation of Uranus and Neptune allows methane to migrate to higher levels in the atmosphere and condense into clouds.
+D. Methane reacts with the abundant ammonia clouds in Jupiter and Saturn and is removed from the atmosphere.
+Answer:","[-1.365234375, -1.740234375, -0.615234375, -3.615234375]",A
+131,"All of the following have been cited as evidence for the Giant Impact Hypothesis except:
+A. The relative size of the Moon to the size of Earth is large compared to most planets and their moon.
+B. Most rocks on the Moon’s surface are older than those on the Earth’s surface.
+C. The Moon has a much smaller iron core than the Earth even considering its size.
+D. The Moon was once entirely molten.
+Answer:","[-2.109375, -1.4853515625, -1.4853515625, -0.8603515625]",B
+132,"Why do scientists think Mars was once warmer and wetter?
+A. Mars shows evidence of significant volcanism which implies that the climate was once warmer and therefore wetter
+B. early observations showed what appeared to be changing vegetation patterns and canals indicating the presence of water
+C. there are many geologic features on Mars that are difficult to explain unless liquid water was once stable at the surface
+D. all planets tend to begin with warm wet climates and gradually become cold and dry with smaller planets cooling faster than larger planets
+Answer:","[-4.0859375, -3.8046875, -0.05474853515625, -4.4609375]",C
+133,"How do astronomers think Jupiter generates its internal heat?
+A. nuclear fusion in the core
+B. by contracting changing gravitational potential energy into thermal energy
+C. internal friction due to its high rotation rate
+D. chemical processes
+Answer:","[-2.158203125, -0.65869140625, -1.2216796875, -2.658203125]",B
+134,"Which one of these constellations is not located along the Milky Way in the sky?
+A. Perseus
+B. Cygnus
+C. Scorpius
+D. Leo
+Answer:","[-2.2734375, -1.5234375, -1.1484375, -1.0234375]",D
+135,"From shortest to longest wavelength which of the following correctly orders the different categories of electromagnetic radiation?
+A. infrared visible light ultraviolet X rays gamma rays radio
+B. radio infrared visible light ultraviolet X rays gamma rays
+C. gamma rays X rays visible light ultraviolet infrared radio
+D. gamma rays X rays ultraviolet visible light infrared radio
+Answer:","[-2.232421875, -1.4189453125, -1.7939453125, -0.73193359375]",D
+136,"Approximately how long does it take Pluto to orbit the Sun once?
+A. 150 years
+B. 200 years
+C. 250 years
+D. 300 years
+Answer:","[-2.341796875, -1.3427734375, -1.3427734375, -0.96728515625]",C
+137,"Mars might be a place for future human explorations. However humans can not breathe on the surface of Mars because the atmosphere consists mostly of ...
+A. Nitrogen
+B. Argon
+C. Methane
+D. CO2
+Answer:","[-5.0390625, -4.7890625, -3.912109375, -0.037628173828125]",D
+138,"Which of the jovian planets have rings?
+A. Neptune
+B. Uranus
+C. Saturn
+D. all of the above
+Answer:","[-4.1484375, -3.2734375, -1.7109375, -0.2734375]",D
+139,"Besides large astronomical objects astrophysicists are also interested in small particles from space. Which one of these particles has the weakest interactions with other particles?
+A. µ Muons
+B. Antiparticles
+C. ν Neutrinos
+D. π Pions
+Answer:","[-3.638671875, -2.388671875, -0.263916015625, -2.201171875]",C
+140,"Approximately how old is the surface of Venus?
+A. 750 million years.
+B. 2 billion years.
+C. 3 billion years.
+D. 4.5 billion years.
+Answer:","[-1.76171875, -1.63671875, -1.51171875, -0.88671875]",A
+141,"Why do jovian planets bulge around the equator that is have a ""squashed"" appearance?
+A. Their large systems of moons and rings gravitationally attract the mass around the equator more.
+B. They are much more massive than the terrestrial planets.
+C. Their rapid rotation flings the mass near the equator outward.
+D. Their internal heat sources exert a pressure against the sides of the planets.
+Answer:","[-4.38671875, -3.19921875, -0.07415771484375, -4.13671875]",C
+142,"How do astronomers think Jupiter generates its internal heat?
+A. through exothermic chemical reactions converting chemical potential energy into thermal energy
+B. nuclear fusion
+C. by contracting changing gravitational potential energy into thermal energy
+D. internal friction due to its rapid rotation rate and differential rotation
+Answer:","[-2.5703125, -2.3203125, -1.5087890625, -0.50830078125]",C
+143,"What defines the habitable zone around a star?
+A. the region around a star where liquid water can potentially exist on planetary surfaces
+B. the region around a star where humans can survive
+C. the region around a star where the ultraviolet radiation does not destroy organisms on a planetary surface
+D. the region around a star where life exists
+Answer:","[-0.027618408203125, -4.52734375, -4.65234375, -5.40234375]",A
+144,"Why are Cepheid stars relevant for astronomers?
+A. To measure interstellar mass.
+B. To measure galactic distances.
+C. To measure galactic energy-density.
+D. To measure interstellar density.
+Answer:","[-4.60546875, -0.041259765625, -3.806640625, -5.02734375]",B
+145,"What is the so-called bolometric luminosity in astronomy?
+A. The luminosity integrated over vertically polarized wavelengths.
+B. The luminosity integrated over horizontally wavelengths.
+C. The luminosity integrated over visible wavelengths.
+D. The luminosity integrated over all wavelengths.
+Answer:","[-5.2734375, -5.5234375, -4.3984375, -0.0236663818359375]",D
+146,"Radio telescopes are crucial for astronomical observations. Which one of these well-known radio telescopes has the largest parabolic antenna?
+A. Green Bank Telescope
+B. Arecibo Telescope
+C. Yevpatoria RT-70 Telescope
+D. Effelsberg Telescope
+Answer:","[-1.2353515625, -0.73583984375, -1.7978515625, -2.798828125]",B
+147,"Find the best approximation for the surface temperature of the Sun:
+A. 6000 K
+B. 7000 K
+C. 9000 K
+D. 13000 K
+Answer:","[-0.7939453125, -1.8564453125, -1.9189453125, -1.4189453125]",A
+148,"Previous IAAC rounds featured Proxima/Alpha Centauri as closes star(system) to the Earth. Which one is the second closest star(system)?
+A. Wolf 359
+B. Sirius
+C. 61 Cygni
+D. Barnard’s Star
+Answer:","[-1.7734375, -2.0234375, -1.7734375, -0.64892578125]",D
+149,"How are planetary rings made?
+A. From the dismantling of small moons by impacts
+B. From fragments of planets ejected by impacts
+C. From dust grains that escape from passing comets
+D. From accretion within the solar nebula at the same time the planets formed
+Answer:","[-0.66162109375, -2.412109375, -1.4111328125, -1.9111328125]",A
+150,"The lunar maria are:
+A. ancient heavily cratered highlands
+B. dark lavas inside volcanic calderas
+C. dark lavas filling older impact basins
+D. the bright regions on the Moon
+Answer:","[-4.94921875, -2.884765625, -0.0731201171875, -5.19921875]",C
+151,"One astronomical unit (AU) is equal to approximately ...
+A. 130 million km
+B. 150 million km
+C. 170 million km
+D. 190 million km
+Answer:","[-4.33203125, -0.05224609375, -3.708984375, -4.48828125]",B

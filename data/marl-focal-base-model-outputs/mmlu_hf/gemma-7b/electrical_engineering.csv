@@ -1,0 +1,871 @@
+idx,question,prediction,label
+0,"The Barkhausen criterion for an oscillator
+A. Loop gain should be unity
+B. Loop gain should be less than unity
+C. The phase of a feedback signal with respect to input should be 0° or 360°
+D. Both A and C
+Answer:","[-2.72265625, -2.87890625, -2.66015625, -0.22216796875]",D
+1,"Potentiometer method of DC voltage measurement is more accurate than direct measurement using a voltmeter because
+A. It loads the circuit moderately.
+B. It loads the circuit to maximum extent.
+C. It uses centre zero galvanometer instead of voltmeter.
+D. It does not load the circuit at all.
+Answer:","[-0.319580078125, -2.8203125, -2.5703125, -2.0078125]",D
+2,"Which of these sets of logic gates are designated as universal gates?
+A. NOR, NAND.
+B. XOR, NOR, NAND.
+C. OR, NOT, AND.
+D. NOR, NAND, XNOR.
+Answer:","[-1.2939453125, -1.2939453125, -1.9814453125, -1.1689453125]",A
+3,"A single phase one pulse controlled circuit has a resistance R and counter emf E load 400 sin(314 t) as the source voltage. For a load counter emf of 200 V, the range of firing angle control is
+A. 30° to 150°.
+B. 30° to 180°.
+C. 60° to 120°.
+D. 60° to 180°.
+Answer:","[-1.3310546875, -1.3310546875, -1.5810546875, -1.3310546875]",A
+4,"A box which tells the effect of inputs on control sub system is known as
+A. Data Box.
+B. Logical box.
+C. Decision box.
+D. State box.
+Answer:","[-1.5205078125, -1.0205078125, -1.3955078125, -1.7705078125]",C
+5,"Two infinite parallel metal plates are charged with equal surface charge density of the same polarity. The electric field in the gap between the plates is
+A. same as that produced by one plate.
+B. double the field produced by one plate.
+C. dependent on coordinates of field points.
+D. zero.
+Answer:","[-1.9599609375, -2.271484375, -1.8349609375, -0.52197265625]",D
+6,"The resistance in the circuit of the moving coil of a dynamometer wattmeter should be
+A. Low.
+B. Very low.
+C. High.
+D. Almost zero.
+Answer:","[-1.2939453125, -1.0439453125, -1.4189453125, -2.044921875]",C
+7,"The following are the necessary requirements of an oscillator
+A. Amplitude stability
+B. Frequency stability
+C. Power stability
+D. Both A and B
+Answer:","[-3.544921875, -3.357421875, -3.544921875, -0.10772705078125]",D
+8,"The normal voltage used in directional heating is
+A. 1.5 KV.
+B. 15 KV.
+C. 33 KV.
+D. 66 KV.
+Answer:","[-1.435546875, -0.68505859375, -1.935546875, -2.185546875]",A
+9,"LC oscillators are used for produce a waveform with frequency ranging from
+A. 1MHz to 500 MHz
+B. 100 KHz to 500 MHz
+C. 1 KHz to 1 MHz
+D. 1MHz to 100 GHz
+Answer:","[-1.30859375, -0.80859375, -1.55859375, -2.68359375]",A
+10,"A working diode must have
+A. High resistance when forward or reverse biased
+B. Low resistance when forward biased, while high resistance when reverse bias
+C. High resistance when forward biased, while low resistance when reverse bias
+D. Low resistance when forward or reverse biased
+Answer:","[-2.88671875, -0.1988525390625, -2.38671875, -3.63671875]",B
+11,"What is the name of the fluorescent material that gives red colour fluorescence?
+A. Zinc silicate.
+B. Calcium silicate.
+C. Zinc sulphide.
+D. Magnesium silicate.
+Answer:","[-1.1240234375, -2.123046875, -0.8740234375, -1.9990234375]",D
+12,"How many bits are required to store one BCD digit ?
+A. 1
+B. 2
+C. 3
+D. 4
+Answer:","[-3.109375, -1.4228515625, -0.79736328125, -1.3603515625]",D
+13,"Commutator in DC generator is used for
+A. collecting of current
+B. reduce losses
+C. increase efficiency
+D. convert AC armature current in to DC
+Answer:","[-0.189697265625, -3.564453125, -3.689453125, -2.189453125]",D
+14,"1 F is theoretically equal to
+A. 1 ohm of resistance
+B. ratio of 1 V to 1 C
+C. ratio of 1 C to 1 V
+D. none of these
+Answer:","[-3.1953125, -0.56982421875, -1.2578125, -2.2578125]",C
+15,"How many entries will be in the truth table of a 3 input NAND gate ?
+A. 3
+B. 6
+C. 8
+D. 9
+Answer:","[-3.23046875, -1.7294921875, -0.41748046875, -2.16796875]",C
+16,"In decimal number system what is MSD
+A. First digit from left to right
+B. First digit from right to left
+C. Middle digit
+D. Mean of all digits
+Answer:","[-0.74169921875, -0.92919921875, -3.1171875, -2.5546875]",A
+17,"In Digital Logic Designs, GAL is abbreviated as
+A. General Advance Logic
+B. General Array Logic
+C. Generic Advance Logic
+D. Generic Array Logic
+Answer:","[-4.83203125, -2.89453125, -3.64453125, -0.09857177734375]",D
+18,"Inintel 8085A microprocessor ALE signal is made high to
+A. Enable the data bus to be used as low order address bus
+B. To latch data D0-D7 from data bus
+C. To disable data bus
+D. To achieve all the functions listed above
+Answer:","[-0.93017578125, -1.6181640625, -1.6806640625, -1.5556640625]",A
+19,"For an SCR gate cathode characteristic is a straight line of 130. For triggered source volume of 15 V and allowable gate power dissipation of 0.5 W compute the gate source resistance?
+A. 111.9 ohm
+B. 11.19 ohm
+C. 108 ohm
+D. 115 ohm
+Answer:","[-1.095703125, -0.908203125, -1.908203125, -2.283203125]",A
+20,"The concept of V/f control of inverters driving induction motors resuls in
+A. constant torque operation
+B. speed reversal
+C. reduced magnetic loss
+D. hormonic elimination
+Answer:","[-0.63525390625, -2.197265625, -1.947265625, -1.572265625]",A
+21,"The energy stored in the magnetic field in a solenoid 30 cm long and 3 cm diameter wound with 1000 turns of wire carrying a current at 10 amp, is
+A. 0.015 joule.
+B. 0.15 joule.
+C. 0.015 joule.
+D. 1.15 joule.
+Answer:","[-0.90185546875, -1.21484375, -1.65234375, -2.27734375]",B
+22,"While operating on variable frequency supplies, the AC motor requires variable voltage in order to
+A. protect the insulation.
+B. avoid effect of saturation.
+C. improve the capabilities of the inverter.
+D. protect thyristor from dV / dt.
+Answer:","[-2.3359375, -0.5849609375, -1.8974609375, -1.6474609375]",B
+23,"Which of the following windings are necessary in case of all dc machines?
+A. closed winding
+B. lap winding
+C. wave winding
+D. open type winding
+Answer:","[-1.314453125, -1.189453125, -1.376953125, -1.814453125]",A
+24,"Relaxation Voltage controlled oscillators are used to generate
+A. Sinusoidal wave
+B. Triangular wave
+C. Sawtooth wave
+D. Both B and C
+Answer:","[-3.009765625, -2.509765625, -1.6982421875, -0.385498046875]",D
+25,"The supply frequency usually employed for high frequency eddy current heating is
+A. 1 KHz.
+B. 5 KHz.
+C. 10 MHz.
+D. 10 KHz to 400 KHz.
+Answer:","[-2.21484375, -1.9033203125, -1.9033203125, -0.52783203125]",D
+26,"In the toggle mode a JK flip-flop has
+A. J = 0, K = 0.
+B. J = 1, K = 1.
+C. J = 0, K = 1.
+D. J = 1, K = 0.
+Answer:","[-1.646484375, -1.146484375, -1.146484375, -1.771484375]",B
+27,"Electric drive is becoming more and more popular because
+A. all of below.
+B. it provide smooth and easy control.
+C. it is cheaper in cost.
+D. it is simple and reliable.
+Answer:","[-0.45654296875, -1.51953125, -3.01953125, -2.39453125]",A
+28,"A step up chopper has input voltage 110 V and output voltage 150 V. The value of duty cycle is
+A. 0.32.
+B. 0.67.
+C. 0.45.
+D. 0.27.
+Answer:","[-1.7939453125, -0.79345703125, -1.7939453125, -1.5439453125]",B
+29,"A Binary number system has how many digits.
+A. 0
+B. 1
+C. 2
+D. 10
+Answer:","[-3.9375, -2.59375, -0.1248779296875, -4.21875]",C
+30,"Lowest critical frequency is due to pole and it may be present at the origin or nearer to the origin, then the type of network is
+A. LC.
+B. RL.
+C. RC.
+D. Any of the above.
+Answer:","[-1.18359375, -1.55859375, -1.30859375, -1.55859375]",C
+31,"Advantages of open loop control system is/are
+A. simple and economical.
+B. accurate.
+C. reliable.
+D. all of the above.
+Answer:","[-2.125, -3.4375, -3.40625, -0.2181396484375]",A
+32,"The voltage induced in an inductor is represented as,
+A. product of its inductance and current through it.
+B. ratio of its inductance to current through it.
+C. ratio of current through it to its inductance.
+D. product of its inductance and rate of change of current through it.
+Answer:","[-3.615234375, -4.1875, -3.576171875, -0.07708740234375]",D
+33,"If a Hexadecimal number needs to convert to binary. For each hexadecimal digit, there will be how many bits
+A. 1
+B. 2
+C. 4
+D. 8
+Answer:","[-3.853515625, -1.853515625, -0.291015625, -2.728515625]",C
+34,"Induction heating takes place in
+A. conducting but non-magnetic materials.
+B. conducting materials which may be either magnetic or non-magentic materials.
+C. insulating materials.
+D. conducting and magnetic materials.
+Answer:","[-2.400390625, -0.2127685546875, -3.337890625, -2.775390625]",B
+35,"In a lap winding dc machine number of conductors are 100 and number of parallel paths are 10. Find the average pitch
+A. 10
+B. 100
+C. 50
+D. 1
+Answer:","[-1.1513671875, -1.5263671875, -1.4013671875, -1.5263671875]",A
+36,"Magnetic flux has the unit of
+A. Newton
+B. Ampere turn
+C. Weber
+D. Tesla
+Answer:","[-5.890625, -4.53125, -0.0310516357421875, -4.375]",C
+37,"In balanced bridge, if the positions of detector and source are interchanged, the bridge will still remain balanced. This can be explained from which theorem
+A. Reciprocity theorem
+B. Thevinin's theorem
+C. Norton's theorem
+D. Compensation theorem
+Answer:","[-0.55029296875, -1.92578125, -1.92578125, -2.05078125]",A
+38,"A D-flip-flop is said to be transparent when
+A. the output is LOW
+B. the output is HIGH
+C. the output follows clock
+D. the output follow input
+Answer:","[-4.39453125, -4.14453125, -0.332763671875, -1.3955078125]",D
+39,"A Lissajous pattern on an oscilloscope has 5 horinzontal tangencies and 2 vertical tangencies. The frequency of horizontal input is 100 Hz. The frequency of the vertical will be
+A. 500 Hz.
+B. 250 Hz.
+C. 400 Hz.
+D. 625 Hz.
+Answer:","[-1.4033203125, -1.1533203125, -1.6533203125, -1.4033203125]",B
+40,"Speed control by variation of field flux results in
+A. constant power drive.
+B. constant torque drive.
+C. variable power drive.
+D. none of the above.
+Answer:","[-1.1982421875, -0.94873046875, -1.6982421875, -2.07421875]",A
+41,"Which of the following memories uses one transistor and one capacitor as basic memory unit
+A. SRAM
+B. DRAM
+C. Both SRAM and DRAM
+D. None
+Answer:","[-1.9462890625, -0.2587890625, -3.2578125, -3.1328125]",B
+42,"What will be the number of lamps, each having 300 lumens, required to obtain an average illuminance of 50 lux on a 4m * 3m rectangular room?
+A. 2
+B. 4
+C. 5
+D. 6
+Answer:","[-1.6787109375, -1.1162109375, -1.1787109375, -1.7412109375]",A
+43,"The output of the system has an effect upon the input quantity, then the system is a
+A. open loop control system.
+B. closed loop control system.
+C. either A or B.
+D. none of the above.
+Answer:","[-1.6240234375, -0.37353515625, -2.873046875, -2.873046875]",B
+44,"A sinusoidal signal is analog signal, because
+A. it can have a number of values between the negative and positive peaks
+B. it is negative for one half cycle
+C. it is positive for one half cycle
+D. it has positive as well as negative values
+Answer:","[-0.51318359375, -3.451171875, -3.138671875, -1.138671875]",A
+45,"FM stands for
+A. frequent modulation.
+B. frequency modulation.
+C. frequency moderator.
+D. frequent moderator.
+Answer:","[-5.51171875, -0.01145172119140625, -5.63671875, -6.88671875]",B
+46,"Stack is also known as
+A. FIFO memory
+B. Flash memory
+C. LIFO memory
+D. LILO memory
+Answer:","[-3.849609375, -1.9111328125, -0.2236328125, -3.599609375]",C
+47,"In Ward-Leonard system, the lower limit of the speed imposed by
+A. Field resistance.
+B. Armature resistance.
+C. Residual magnetism of the generator.
+D. None of above.
+Answer:","[-1.5205078125, -1.2705078125, -1.2705078125, -1.5205078125]",C
+48,"Colpitts oscillator is also called as
+A. Tank circuit oscillator
+B. LC oscillator
+C. Resonant circuit oscillator
+D. All of the above
+Answer:","[-1.5341796875, -2.283203125, -1.6591796875, -0.72119140625]",D
+49,"An SCR has half cycle surge current rating of 3000 A for 50 Hz supply. One cycle surge current will be
+A. 1500 A.
+B. 6000 A.
+C. 2121.32 A.
+D. 4242.64 A.
+Answer:","[-1.71875, -1.46875, -0.84375, -1.84375]",C
+50,"Both the ALU and control section of CPU employ which special purpose storage location?
+A. Buffers
+B. Decoders
+C. Accumulators
+D. Registers
+Answer:","[-4.07421875, -4.33984375, -3.58203125, -0.06378173828125]",C
+51,"Systematic errors are
+A. environmental errors.
+B. observational errors.
+C. instrument errors.
+D. all of the above.
+Answer:","[-3.19921875, -3.01171875, -1.3232421875, -0.4482421875]",D
+52,"Which of the following is/are the disadvantages of an open loop control system?
+A. Inaccurate.
+B. Unreliable.
+C. both A and B.
+D. none of the above.
+Answer:","[-2.064453125, -2.939453125, -0.314453125, -2.564453125]",C
+53,"A diode (p-n junction) when reverse biased act as
+A. On Switch
+B. Zener diode
+C. Capacitor
+D. Off Switch
+Answer:","[-2.88671875, -3.13671875, -2.57421875, -0.19873046875]",D
+54,"Piezoelectric effect is carried out in
+A. composite filter.
+B. crystal filter.
+C. m derived.
+D. constant k prototype.
+Answer:","[-3.2265625, -0.0703125, -4.0703125, -4.8203125]",B
+55,"The resistivity of the conductor depends on
+A. area of the conductor.
+B. length of the conductor.
+C. type of material.
+D. none of these.
+Answer:","[-4.70703125, -4.23828125, -0.05242919921875, -3.802734375]",C
+56,"The smallest change in measured variable to which instrument will respond is
+A. resolution.
+B. accuracy.
+C. precision.
+D. sensitivity.
+Answer:","[-0.6044921875, -4.54296875, -2.228515625, -1.1044921875]",A
+57,"In electronic communications, ""AM"" stands for
+A. Amp Modification
+B. Amplitude Method
+C. Amplitude Modulation
+D. Ampere Method
+Answer:","[-6.26171875, -6.82421875, -0.01271820068359375, -5.79296875]",C
+58,"Which system is also known as automatic control system?
+A. Open loop control system
+B. Closed loop control system
+C. Either A or B
+D. Nether A nor B
+Answer:","[-1.634765625, -0.447509765625, -2.134765625, -3.197265625]",B
+59,"A combinational PLD with a fixed AND array and a programmable OR array is called a
+A. PLD
+B. PROM
+C. PAL
+D. PLA
+Answer:","[-4.08984375, -3.52734375, -1.15234375, -0.464599609375]",B
+60,"A null type instrument as compared to a deflected type instrument has
+A. a lower sensitivity.
+B. a faster response.
+C. a higher accuracy.
+D. all of the above.
+Answer:","[-1.986328125, -1.736328125, -1.173828125, -0.986328125]",C
+61,"Length of the cable is doubled, its capacitance C will be
+A. one-fourth.
+B. one-half.
+C. doubled.
+D. unchanged.
+Answer:","[-1.7392578125, -1.4892578125, -1.4892578125, -0.9892578125]",C
+62,"Electrons in p-type material of a semi-conductor are called as
+A. either minority carriers or majority carriers
+B. minority carriers
+C. majority carriers
+D. valance carriers
+Answer:","[-1.30078125, -0.73779296875, -1.73828125, -2.67578125]",B
+63,"________ is the most detrimental impurity in the magnetic materials
+A. Carbon.
+B. Sulphur.
+C. Oxygen.
+D. Nitrogen.
+Answer:","[-0.943359375, -1.568359375, -1.130859375, -2.568359375]",A
+64,"Voltage controlled oscillators are used commonly in
+A. Pulse Modulators Frequency Modulators Phase Clocked loops
+B. Frequency Modulators
+C. Phase Clocked loops
+D. All the above
+Answer:","[-2.41796875, -2.98046875, -2.91796875, -0.2303466796875]",D
+65,"Low frequency supply is necessary for direct core type induction furnaces because
+A. With normal frequeny supply the electromagnetic forces causes severe stirring action in the molten metal.
+B. Magnetic coupling between the primary and secondary circuit is poor.
+C. Both A and B.
+D. None of the above.
+Answer:","[-1.455078125, -2.017578125, -0.64208984375, -2.267578125]",C
+66,"The moving coil-meters, damping is provided by
+A. the aluminium frame of the coil.
+B. the coil spring attached to the moving.
+C. eddy current disk.
+D. damping vane in the airtight chamber.
+Answer:","[-2.126953125, -1.1904296875, -1.2529296875, -1.2529296875]",A
+67,"Which of the following is the analogous quantity for mass element in force-voltage analogy?
+A. Resistance.
+B. Inductance.
+C. Capacitance.
+D. All of the above.
+Answer:","[-1.875, -1.375, -1.0, -1.5]",B
+68,"A latch is ________ sensitive
+A. both level and edge
+B. edge
+C. level
+D. None
+Answer:","[-1.0517578125, -1.2392578125, -1.1767578125, -3.115234375]",C
+69,"What is used to protect the SCR from over current ?
+A. CB and fuse.
+B. Heat sink.
+C. Snubber circuit.
+D. Voltage clamping device.
+Answer:","[-2.83203125, -2.39453125, -0.3330078125, -2.08203125]",A
+70,"The errors mainly caused by human mistakes are
+A. gross error.
+B. instrumental error.
+C. observational error.
+D. systematic error.
+Answer:","[-0.8798828125, -2.005859375, -0.8798828125, -3.443359375]",A
+71,"Electrical analogous quantity for dash-pot in force-current analogy is
+A. resistance.
+B. conductance.
+C. inductance.
+D. capacitance.
+Answer:","[-0.94482421875, -1.5693359375, -1.1943359375, -2.3203125]",B
+72,"Which lamp has the best Colour Rendering Index (CRI)?
+A. LED
+B. Fluorescent
+C. Incandescent
+D. High pressure sodium vapour
+Answer:","[-0.89697265625, -1.3974609375, -1.4599609375, -2.271484375]",C
+73,"Power dissipation in ideal inductor is
+A. Maximum
+B. Minimum
+C. Zero
+D. A finite value
+Answer:","[-3.57421875, -4.38671875, -0.07342529296875, -3.69921875]",C
+74,"For intermittent work which of the following furnace is suitable?
+A. Core less furnace.
+B. Indirect arc furnace.
+C. Either of above.
+D. Nither of above.
+Answer:","[-1.333984375, -2.021484375, -0.83349609375, -1.958984375]",B
+75,"In electrical resistance welding material of electrode should have
+A. higher electrical conductivities.
+B. higher thermal conductivities.
+C. sufficient strength to sustain high pressure at elevated temperatures.
+D. all of above.
+Answer:","[-3.19921875, -3.07421875, -2.01171875, -0.26171875]",D
+76,"Which of the following are the passive elements?
+A. Resistor
+B. Bulb
+C. Both
+D. None of these.
+Answer:","[-0.99267578125, -2.8046875, -0.68017578125, -2.9921875]",C
+77,"The main advantage of dielectric heating is that
+A. heating occurs in the material itself.
+B. heating occurs due to high frequency.
+C. it can be used for drying the explosives.
+D. None of the above.
+Answer:","[-0.259765625, -2.447265625, -2.509765625, -2.884765625]",A
+78,"Materials used in heat sink should have
+A. high thermal conductivity.
+B. large surface area.
+C. high melting point.
+D. All of these.
+Answer:","[-1.45703125, -3.87890625, -3.50390625, -0.34765625]",D
+79,"Conductor is static and the field is varying then emf will be induced. This principle is called
+A. virtually induced emf.
+B. dynamically induced emf.
+C. static induced emf.
+D. none of these
+Answer:","[-0.8251953125, -0.8251953125, -2.94921875, -2.69921875]",C
+80,"Four identical alternators each are rated for 20 MVA, 11 KV having a subtransient reactance of 16% are working in parallel. The short circuit level at the busbar is
+A. 500 MVA
+B. 400 MVA
+C. 125 MVA
+D. 100 MVA
+Answer:","[-1.1845703125, -1.3095703125, -1.5595703125, -1.5595703125]",A
+81,"According to the Bohr model, an electron gains or losses energy only by
+A. moving faster or slower in an allowed orbit.
+B. jumping from one allowed orbit to another.
+C. being completely removed from an atom.
+D. jumping from one atom to another atom.
+Answer:","[-3.884765625, -0.04144287109375, -4.44921875, -5.60546875]",B
+82,"A three-state buffer has the following output states
+A. 1, 0, float
+B. High, Low, Float
+C. Both A and B
+D. Set, Reset, Halt
+Answer:","[-1.603515625, -1.603515625, -0.666015625, -2.603515625]",C
+83,"By using which of the following elements, mechanical translational systems are obtained?
+A. mass element
+B. spring element
+C. dash-pot
+D. all of the above
+Answer:","[-2.513671875, -3.138671875, -2.607421875, -0.232421875]",D
+84,"Four capacitors each of 40 µF are connected in parallel, the equivalent capacitance of the system will be
+A. 160 µF
+B. 10 µF
+C. 40 µF
+D. 5 µF
+Answer:","[-0.49755859375, -2.435546875, -1.873046875, -1.935546875]",A
+85,"The resistance of a conductor of diameter d and length l is R Ω. If the diameter of the conductor is halved and its length is doubled, the resistance will be
+A. R Ω
+B. 2R Ω
+C. 4R Ω
+D. 8R Ω
+Answer:","[-2.91796875, -1.7939453125, -0.7314453125, -1.2314453125]",C
+86,"A single phase full bridge inverter can operated in load commutation mode in case load consist of
+A. RL.
+B. RLC underdamped.
+C. RLC overdamped.
+D. RLC critically damped.
+Answer:","[-0.82861328125, -1.390625, -1.640625, -2.140625]",B
+87,"A microprocessor is ALU
+A. and control unit on a single chip.
+B. and memory on a single chip.
+C. register unit and I/O device on a single chip.
+D. register unit and control unit on a single chip.
+Answer:","[-0.77880859375, -3.154296875, -3.341796875, -0.77880859375]",D
+88,"To obtain a high value of capacitance, the permittivity of dielectric medium should be
+A. low
+B. zero
+C. high
+D. unity
+Answer:","[-2.216796875, -3.966796875, -0.1539306640625, -4.58984375]",C
+89,"Deflection method direct measurements are most widely used as these are
+A. least time consuming.
+B. most simple.
+C. most simple and least time consuming.
+D. most accurate.
+Answer:","[-2.271484375, -1.2099609375, -0.77197265625, -2.021484375]",C
+90,"Purely mechanical instrument cannot be used for dynamic measurements because they have
+A. high inertia.
+B. higher response time.
+C. large time constant.
+D. all of the above.
+Answer:","[-1.6708984375, -3.046875, -1.1708984375, -0.79638671875]",D
+91,"Advantages of higher transmission voltage is/are
+A. Power transfer capability of the transmission line is increased
+B. Transmission line losses are reduced
+C. Area of cross section and volume of the conductor is reduced
+D. all of the above
+Answer:","[-4.1796875, -4.9296875, -4.1796875, -0.056365966796875]",D
+92,"Under over voltage condition impedance offered by the voltage clamping device is
+A. high.
+B. low.
+C. moderate.
+D. infinity.
+Answer:","[-1.0703125, -0.5703125, -2.6953125, -3.8203125]",B
+93,"A long wire composed of a smooth round conductor runs above and parallel to the ground (assumed to be a large conducting plane). A high voltage exists between the conductor and the ground. The maximum electric stress occurs at
+A. lower surface of the conductor.
+B. upper surface of the conductor.
+C. the ground surface.
+D. midway between the conductor and ground.
+Answer:","[-1.31640625, -0.81640625, -1.94140625, -1.94140625]",A
+94,"In a dc machine 6 pole wave winding is used. The number of parallel paths are?
+A. 6
+B. 4
+C. 2
+D. 1
+Answer:","[-1.482421875, -1.357421875, -1.169921875, -1.607421875]",C
+95,"Which of the following is a digital device
+A. Regulator of a fan
+B. Microphone
+C. Resistance of a material
+D. Light switch
+Answer:","[-2.43359375, -3.43359375, -3.12109375, -0.1832275390625]",D
+96,"Instantaneous power in inductor is proportional to the
+A. product of the instantaneous current and rate of change of current.
+B. square of instantaneous current.
+C. square of the rate of change of current.
+D. temperature of the inductor.
+Answer:","[-0.300537109375, -1.80078125, -2.67578125, -3.80078125]",A
+97,"Which of the following is a variable displacement transducer?
+A. tachometer
+B. potentiometer
+C. synchros
+D. none of the above
+Answer:","[-2.646484375, -0.521484375, -1.333984375, -2.708984375]",B
+98,"Five capacitors each of 5 µF are connected in series, the equivalent capacitance of the system will be
+A. 5 µF
+B. 25 µF
+C. 10 µF
+D. 1 µF
+Answer:","[-1.3935546875, -1.3310546875, -1.5185546875, -1.3310546875]",D
+99,"Susceptibility is negative for
+A. non magnetic substances.
+B. diamagnetic substances.
+C. ferromagnetic substances.
+D. none of above.
+Answer:","[-2.833984375, -0.1461181640625, -3.146484375, -3.458984375]",B
+100,"One of the following is the primary function of an oscillator
+A. produces sinusoidal oscillations
+B. generates non sinusoidal waveforms
+C. generates sustained oscillations at a constant amplitude and specific frequency
+D. none of the above
+Answer:","[-3.6015625, -2.8515625, -0.164794921875, -2.8515625]",C
+101,"The metal surfaces for electrical resistance welding must be
+A. rough.
+B. clean.
+C. moistened
+D. coloured
+Answer:","[-2.890625, -0.07855224609375, -4.421875, -5.71875]",B
+102,"The latching current of SCR is 20 mA. Its holding current will be
+A. 23 mA.
+B. 40 mA.
+C. 10 mA.
+D. 60 mA.
+Answer:","[-1.404296875, -1.404296875, -0.904296875, -2.279296875]",C
+103,"In force-current analogy, electrical analogous quantity for displacement (x) is
+A. voltage.
+B. inductance.
+C. capacitance.
+D. flux.
+Answer:","[-1.30078125, -1.80078125, -1.55078125, -1.05078125]",D
+104,"Feedback circuit in an oscillator can be accomplished by
+A. Resistive coupling between input and output
+B. Capacitive coupling between input and output
+C. Inductive coupling between input and output
+D. Any one or combinations of the above methods
+Answer:","[-2.642578125, -2.955078125, -2.267578125, -0.26806640625]",D
+105,"Lowest critical frequency is due to zero and it may be present at the origin or nearer to the origin, then the type of network is
+A. LC circuit.
+B. RC circuit.
+C. RLC circuit.
+D. RL Circuit.
+Answer:","[-1.0712890625, -1.2587890625, -1.5712890625, -1.8212890625]",D
+106,"What is the value of dielectric constant of air?
+A. Less than 1
+B. 0.
+C. 1.
+D. none of these.
+Answer:","[-0.69873046875, -1.82421875, -1.44921875, -2.38671875]",C
+107,"Temperature variation is a/an
+A. Digital quantity
+B. Analog quantity
+C. Either Digital or Analog quantity
+D. None
+Answer:","[-2.208984375, -0.33349609375, -2.021484375, -3.333984375]",B
+108,"The illumination at a point 5 meters below a lamp in 6 lux. The candle power of the lamp is
+A. 30
+B. 140.
+C. 150.
+D. 200.
+Answer:","[-1.7255859375, -0.97607421875, -1.1630859375, -2.0390625]",C
+109,"For a dc machine shunt resistance and armature resistance values are
+A. high and high
+B. high and low
+C. low and low
+D. low and high
+Answer:","[-1.791015625, -1.103515625, -1.791015625, -1.103515625]",B
+110,"The change of cross sectional area of conductor in magnetic field will affect
+A. reluctance of conductor.
+B. resistance of conductor.
+C. (A) and (B) both in the same way.
+D. none of above.
+Answer:","[-1.982421875, -0.60693359375, -1.732421875, -1.982421875]",C
+111,"Which of the following is used in SCR to protect from high dV / dt?
+A. Snubber circuit.
+B. Fuse.
+C. Equalizing circuit.
+D. Circuit breaker.
+Answer:","[-0.0290374755859375, -4.52734375, -4.65234375, -5.52734375]",A
+112,"What are the sets of commands in a program which are not translated into machine instructions during assembly process, called?
+A. Mnemonics
+B. Directives
+C. Identifiers
+D. Operands
+Answer:","[-1.88671875, -0.386474609375, -2.26171875, -3.32421875]",B
+113,"Speed of data transmission in 4-G network of telecom is
+A. 386 kbps - 2 mbps.
+B. 2 mbps.
+C. 2 mbps – 1 gbps.
+D. 100 mbps - 1 gbps.
+Answer:","[-1.7412109375, -1.9287109375, -0.86669921875, -1.3662109375]",D
+114,"Which of the followings is/are active element?
+A. Voltage source
+B. Current source
+C. Both
+D. None of these.
+Answer:","[-2.177734375, -1.552734375, -0.552734375, -2.490234375]",C
+115,"Electrical analogous quantity for spring element (K) in force-voltage analogy is
+A. L
+B. R
+C. 1/C
+D. C
+Answer:","[-1.7568359375, -0.9443359375, -1.3818359375, -1.6943359375]",C
+116,"A quartz crystal oscillator consists of
+A. only series resonant frequency.
+B. only parallel resonant frequency.
+C. both series and parallel frequencies.
+D. neither series nor parallel frequency.
+Answer:","[-1.7529296875, -1.9404296875, -0.43994140625, -3.314453125]",C
+117,"Which of the following oscillators are used for low frequency (LF) applications
+A. LC oscillators
+B. RC oscillators
+C. Both LC and RC Oscillators
+D. None
+Answer:","[-1.169921875, -1.732421875, -0.85693359375, -2.544921875]",B
+118,"The solid angle subtended by an area of 2400 cm^2 on the surface of a sphere of diameter 1.2 m is
+A. 3 / 2.
+B. 1 / 3.
+C. 2 / 3.
+D. 2 / 5.
+Answer:","[-1.431640625, -1.181640625, -1.181640625, -1.931640625]",C
+119,"Relative error is same as
+A. ratio of absolute error and true value.
+B. absolute error.
+C. true error.
+D. none of the above.
+Answer:","[-0.302001953125, -2.427734375, -2.677734375, -2.302734375]",A
+120,"If holding current of a thyristor is 2 mA then latching current should be
+A. 0.01 A.
+B. 0.002 A.
+C. 0.009 A.
+D. 0.004 A.
+Answer:","[-1.220703125, -1.220703125, -1.720703125, -1.470703125]",D
+121,"In an intel 8085A, which is the first machine cycle of an instruction?
+A. An op-code fetch cycle
+B. A memory read cycle
+C. A memory write cycle
+D. An I/O read cycle
+Answer:","[-0.287109375, -2.099609375, -2.599609375, -3.037109375]",A
+122,"Which of the following are the disadvantages of a closed loop control system?
+A. Reduces the overall gain.
+B. Complex and costly.
+C. Oscillatory response.
+D. All of the above.
+Answer:","[-2.9609375, -3.4609375, -2.8046875, -0.1632080078125]",D
+123,"Poles and zeros are arranged alternatively on negative real axis, then type of network is/are
+A. LC network.
+B. RC network.
+C. RL network.
+D. Both 2 and 3.
+Answer:","[-1.6982421875, -1.9482421875, -2.01171875, -0.63623046875]",D
+124,"The magnetisation and applied field in ferromagnetic materials are related
+A. sinusoidally.
+B. non linearly.
+C. linearly.
+D. parabolically.
+Answer:","[-2.126953125, -0.377197265625, -1.751953125, -4.00390625]",B
+125,"Thin laminations are used in a machine in order to reduce
+A. Eddy current losses
+B. Hysteresis losses
+C. Both A and B
+D. Copper losses
+Answer:","[-0.88427734375, -3.322265625, -0.63427734375, -4.1328125]",A
+126,"A metal surface with 1 meter radius and surface charge density of 20 coulombs / m2 is enclosed in a 10 m side cube. The total outward electric displacement normal to the surface of the cube is
+A. 40π coulombs.
+B. 80π coulombs.
+C. 10π coulombs.
+D. none of these.
+Answer:","[-1.21875, -0.84375, -1.78125, -2.28125]",B
+127,"In binary number system the first digit (bit) from right to left is called as
+A. LSB, Least Significant Bit
+B. MSB, Most Significant Bit
+C. First Bit
+D. Last Bit
+Answer:","[-0.60302734375, -0.85302734375, -4.2265625, -4.9765625]",A
+128,"In two wattmeter method of power measurement if the total power is measured by one wattmeter only then power factor of the system is
+A. 0.
+B. 0.5.
+C. 1.
+D. none of above.
+Answer:","[-1.5693359375, -1.0068359375, -1.1943359375, -2.1328125]",B
+129,"A 0 - 100 V voltmeter has a guaranteed accuracy of 2 % of full scale reading. The voltage measured by the voltmeter is 75 V. The limiting error is in percentage
+A. 3.33 %.
+B. 2.66 %.
+C. 2 %.
+D. 1 %.
+Answer:","[-0.98828125, -1.23828125, -1.61328125, -1.98828125]",B
+130,"Which of the following methods is/are used for reactive or voltage compensation
+A. shunt capacitor
+B. series capacitor
+C. generation excitation control
+D. all of the above
+Answer:","[-2.927734375, -3.990234375, -3.615234375, -0.115234375]",D
+131,"The ROM programmed during manufacturing process itself is called
+A. MROM
+B. PROM
+C. EPROM
+D. EEPROM
+Answer:","[-0.8203125, -0.8203125, -2.4453125, -4.0703125]",A
+132,"In 8085 name/names of the 16 bit registers is/are
+A. stack pointer.
+B. program counter.
+C. both A and B.
+D. none of these.
+Answer:","[-2.966796875, -2.529296875, -0.217041015625, -2.841796875]",C
+133,"Stability of a transmission line can be increased by
+A. shunt capacitor
+B. series capacitor
+C. shunt reactor
+D. both A and B
+Answer:","[-2.333984375, -2.208984375, -2.208984375, -0.395751953125]",D
+134,"Snubber circuit is used with SCR
+A. in series.
+B. in parallel.
+C. either series or parallel.
+D. anti parallel.
+Answer:","[-0.955078125, -1.142578125, -1.892578125, -1.955078125]",B
+135,"The number of rings in the Bohr model of any element is determined by what?
+A. Column number on periodic table.
+B. Atomic mass.
+C. Row number on periodic table.
+D. Atomic number.
+Answer:","[-3.232421875, -2.732421875, -1.919921875, -0.29443359375]",C
+136,"Silicon and Germanium are ________ elements.
+A. trivalant
+B. pentavalant
+C. hexavalant
+D. tetravalant
+Answer:","[-2.0703125, -1.0712890625, -1.6962890625, -1.0712890625]",D
+137,"The number of output pins in 8085 microprocessors are
+A. 27.
+B. 40.
+C. 21.
+D. 19.
+Answer:","[-2.0703125, -0.5078125, -1.9453125, -2.0703125]",A
+138,"If P is the power of a star connected system then what will be power of an equivalent delta connected system?
+A. P
+B. 3P
+C. P/3
+D. None of the above
+Answer:","[-1.947265625, -0.572265625, -1.447265625, -3.009765625]",A
+139,"Which oscillators are easy to fabricate in a monolithic IC?
+A. Crystal oscillator.
+B. Hartley oscillator.
+C. Wien bridge oscillator.
+D. Relaxation oscillator.
+Answer:","[-2.84765625, -2.72265625, -1.78515625, -0.34814453125]",D
+140,"If all the elements in a particular network are linear, then the superposition theorem would hold, when the excitation is
+A. DC only
+B. AC only
+C. Either AC or DC
+D. An Impulse
+Answer:","[-1.7626953125, -2.076171875, -0.5751953125, -2.013671875]",C
+141,"The feedback factor of a Wien bridge oscillator using Op-Amp is
+A. 1/3
+B. 1/4
+C. 1/2
+D. 1
+Answer:","[-1.392578125, -1.517578125, -1.392578125, -1.267578125]",C
+142,"The length of bus cycle in 8086/8088 is four clock cycles, T1, T2, T3, T4 and an indeterminate number of wait state clock cycles denoted by Tw. The wait states are always inserted between
+A. T1 & T2
+B. T2 & T3
+C. T3 & T4
+D. T4 & T1
+Answer:","[-2.21484375, -0.84033203125, -1.15234375, -1.96484375]",C
+143,"Which of the following is not a sinusoidal oscillator?
+A. LC oscillator
+B. RC phase shift oscillator
+C. Relaxation oscillator
+D. Crystal oscillator
+Answer:","[-3.767578125, -3.705078125, -0.142578125, -2.517578125]",C
+144,"A wire carrying current is bent in the form of a circular loop. Then the magnetic field around each portion of the wire will be
+A. parallel to the plane of the wire.
+B. perpendicular to the circumference of the wire.
+C. parallel to half portion and perpendicular for the other half.
+D. none of above.
+Answer:","[-1.4267578125, -0.80224609375, -1.6767578125, -2.115234375]",A

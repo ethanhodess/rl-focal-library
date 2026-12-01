@@ -1,0 +1,910 @@
+idx,question,prediction,label
+0,"The plates of a capacitor are charged to a potential difference of 5 V. If the capacitance is 2 mF, what is the charge on the positive plate?
+A. 0.005 C
+B. 0.01 C
+C. 0.02 C
+D. 0.5 C
+Answer:","[-1.0319029092788696, -0.9694029092788696, -1.4381529092788696, -3.76627779006958]",B
+1,"Which of these quantities decreases as the inverse square of distance for distances far from the objects producing the fields?
+A. the electric field produced by a finite-length charged rod
+B. the electric field produced by an infinitely long charged cylinder
+C. the electric field produced by an infinite plane of charge
+D. the magnetic field produced by an infinitely long, straight current-carrying wire
+Answer:","[-2.757578134536743, -2.460703134536743, -1.0388281345367432, -0.7107030749320984]",A
+2,"A solid, metal object is isolated from other charges and has charge distributed on its surface. The charge distribution is not uniform. It may be correctly concluded that the
+A. electric field outside the object is zero
+B. the electric field outside the object is equal to the electric field inside the object
+C. the electric field outside the object is directly proportional to the distance away from the center of mass of the object
+D. the electric field outside the object, but very close to the surface, is equal to the surface charge density at any location divided by the permittivity of free space
+Answer:","[-4.192197322845459, -3.629697322845459, -3.957822322845459, -0.06719735264778137]",D
+3,"Standing waves are produced by a 100-Hz generator in a string of fixed length. The tension in the string is increased until a new set of standing waves is produced. Will the wavelength of the new standing waves be greater than or less than the wavelength of the original standing waves?
+A. Less, because the tension in the string varies directly with the wave speed, which varies inversely with the wavelength.
+B. Greater, because the tension in the string varies directly with the wave speed, which varies inversely with the wavelength.
+C. Greater, because the tension in the string varies directly with the wave speed, which varies directly with the wavelength.
+D. Less, because the tension in the string varies directly with the wave speed, which varies directly with the wavelength.
+Answer:","[-0.9013922214508057, -1.0107672214508057, -2.7763922214508057, -1.8232672214508057]",C
+4,"Two identical capacitors are hooked in parallel to an external circuit. Which of the following quantities must be the same for both capacitors? I. the charge stored on the capacitor II.  the voltage across the capacitor III. the capacitance of the capacitor
+A. I only
+B. II only
+C. II and III only
+D. (E) I, II, and III
+Answer:","[-2.2999000549316406, -1.7686500549316406, -3.0499000549316406, -0.5030249953269958]",D
+5,"A 1-kg object is released from rest at the top of a rough-surfaced incline. The object slides without rotating to the bottom of the incline. The object’s kinetic energy at the bottom must be
+A. Equal to the block’s gravitational potential energy when it was released, because total mechanical energy must be conserved.
+B. Equal to the block’s gravitational potential energy when it was released, because the gain in kinetic energy compensates for the mechanical energy lost to thermal energy on the rough incline.
+C. Less than the block’s gravitational potential energy when it was released, because the gravitational potential energy was converted both to thermal energy and to kinetic energy.
+D. Less than the block’s gravitational potential energy when it was released, because the work done by the friction force must be greater than the block’s gain in kinetic energy.
+Answer:","[-1.7143864631652832, -1.3706364631652832, -0.7143864035606384, -2.667511463165283]",C
+6,"A student is experimenting with a simple spring-block oscillator of spring constant k and amplitude A. The block attached to the spring has a mass of m. If the student places a small block of mass m on top of the original block, which of the following is true?
+A. The small block is most likely to slide off when the original block is at maximum displacement from the equilibrium position, but will not slide off as long as the coefficient of static friction between the blocks is greater than kA/[(M+m)g].
+B. The small block is most likely to slide off when the original block is at the equilibrium position, but will not slide off as long as the coefficient of static friction between the blocks is greater than kA/[(M+m)g].
+C. The small block is most likely to slide off when the original block is at maximum displacement from the equilibrium position, but will not slide off as long as the coefficient of static friction between the blocks is greater than (M+m)g/(kA).
+D. The small block is most likely to slide off when the original block is at the equilibrium position, but will not slide off as long as the coefficient of static friction between the blocks is greater than (M+m)g/(kA).
+Answer:","[-0.8021978735923767, -1.6146979331970215, -1.8959479331970215, -1.6459479331970215]",A
+7,"How much work is required to charge a 10 µF capacitor to a potential difference of 100 V ?
+A. 0.005 J
+B. 0.01 J
+C. 0.05 J
+D. 0.1 J
+Answer:","[-1.6938002109527588, -1.1156752109527588, -1.3969252109527588, -1.4438002109527588]",C
+8,"A box of mass m slides on a horizontal surface with initial speed v0. It feels no forces other than gravity and the force from the surface. If the coefficient of kinetic friction between the box and the surface is μ, how far does the box slide before coming to rest?
+A. v0^2/(2μg)
+B. v0^2/(μg)
+C. 2v0^2/(μg)
+D. mv0^2/(μg)
+Answer:","[-0.5621155500411987, -1.6558655500411987, -1.9214905500411987, -2.4371156692504883]",A
+9,"A soccer ball, at rest on the ground, is kicked with an initial velocity of 10 m/s at a launch angle of 30°. Calculate its total flight time, assuming that air resistance is negligible.
+A. 0.5 s
+B. 1 s
+C. 2 s
+D. 4 s
+Answer:","[-2.2269773483276367, -1.0863523483276367, -0.9769772887229919, -1.7582273483276367]",B
+10,"Two identical containers are filled with different gases. Container 1 is filled with hydrogen and container 2 is filled with nitrogen. Each container is set on a lab table and allowed to come to thermal equilibrium with the room. Which of the following correctly compares the properties of the two gases?
+A. The average kinetic energy of the hydrogen gas is greater than the nitrogen gas.
+B. The average force exerted on the container by the hydrogen gas is greater than the nitrogen gas.
+C. The density of the hydrogen gas is less than the nitrogen gas.
+D. The pressures of the gases cannot be compared without knowing the number of molecules in each container.
+Answer:","[-1.5075833797454834, -2.2419583797454834, -0.6482084393501282, -1.9450833797454834]",D
+11,"A girl of mass m and a boy of mass 2m are sitting on opposite sides of a see-saw with its fulcrum in the center. Right now, the boy and girl are equally far from the fulcrum, and it tilts in favor of the boy. Which of the following would NOT be a possible method to balance the see-saw?
+A. Move the boy to half his original distance from the fulcrum.
+B. Move the girl to double her original distance from the fulcrum.
+C. Allow a second girl of mass m to join the first.
+D. Move the fulcrum to half its original distance from the boy.
+Answer:","[-1.5053805112838745, -1.7866305112838745, -1.2710055112838745, -1.1303805112838745]",D
+12,"When hot water is poured into a beaker containing cold alcohol, the temperature of the mixture will eventually reach the same temperature. Considering the scale of the size of the molecules of the fluids, which of the following is the primary reason for this phenomenon?
+A. The high temperature water will rise to the top of the container until it has cooled and then mixes with the alcohol.
+B. The molecules of the water continue to have a higher kinetic energy than the molecules of the alcohol, but the two liquids mix until the energy is spread evenly throughout the container.
+C. The hot water produces thermal radiation that is absorbed by the cold alcohol until the kinetic energy of all the molecules is the same.
+D. The water molecules collide with the alcohol molecules, transferring energy until the average kinetic energy of both the water and alcohol molecules are the same.
+Answer:","[-4.442139625549316, -3.5046398639678955, -5.364014625549316, -0.051514819264411926]",D
+13,"A solid sphere (I = 0.06 kg·m^2) spins freely around an axis through its center at an angular speed of 20 rad/s. It is desired to bring the sphere to rest by applying a friction force of magnitude 2.0 N to the sphere’s outer surface, a distance of 0.30 m from the sphere’s center. How much time will it take the sphere to come to rest?
+A. 4 s
+B. 2 s
+C. 0.06 s
+D. 0.03 s
+Answer:","[-1.4205225706100464, -1.2642725706100464, -1.5611475706100464, -1.3423975706100464]",B
+14,"The radius of Mars is about half that of Earth; the mass of Mars is about one-tenth that of Earth. Which of the following is closest to the gravitational field at the surface of Mars?
+A. 10 N/kg
+B. 4 N/kg
+C. 2 N/kg
+D. 0.5 N/kg
+Answer:","[-2.6544528007507324, -1.3888278007507324, -0.7325777411460876, -1.6388278007507324]",B
+15,"Above an infinitely large plane carrying charge density σ, the electric field points up and is equal to σ/2εo. What is the magnitude and direction of the electric field below the plane?
+A. σ/2εo, down
+B. σ/2εo, up
+C. σ/εo, down
+D. σ/εo, up
+Answer:","[-0.8521087765693665, -1.5708587169647217, -1.8208587169647217, -1.6333587169647217]",A
+16,"A beam of electrons has speed 10^7 m/s. It is desired to use the magnetic field of the Earth, 5 × 10−5 T, to bend the electron beam into a circle. What will be the radius of this circle?
+A. 1 nm
+B. 1 μm
+C. 1 mm
+D. 1 m
+Answer:","[-1.5954890251159668, -1.3611140251159668, -1.2204890251159668, -1.4236140251159668]",D
+17,"An object is placed 100 cm from a plane mirror. How far is the image from the object?
+A. 50 cm
+B. 100 cm
+C. 200 cm
+D. 300 cm
+Answer:","[-1.651961326599121, -0.7613363862037659, -1.433211326599121, -2.323836326599121]",C
+18,"A horse is attached to a cart that is at rest behind it. Which force, or combination of forces, explains how the horse-cart system can accelerate from rest?
+A. The forward static friction force of the ground on the horse is greater than any friction forces acting backward on the cart, providing a forward acceleration.
+B. The forward force of the horse on the cart is greater than the backward force of the cart on the horse, providing a forward acceleration.
+C. The force of the horse’s muscles on the rest of the horse-cart system provides the necessary acceleration.
+D. The upward normal force of the ground on the horse is greater than the horse’s weight, providing an upward acceleration.
+Answer:","[-2.2346720695495605, -0.781546950340271, -0.890921950340271, -4.0159220695495605]",A
+19,"In a certain region, the electric field varies with the radius away from origin by the equation Er = –6r^2 + 4r + 3, where r is given in meters and E in N/C. The potential difference between the origin and the point (3, 4) is
+A. –165 V
+B. –120 V
+C. 64 V
+D. 185 V
+Answer:","[-1.1621391773223877, -1.2871391773223877, -2.0215141773223877, -1.3027641773223877]",D
+20,"A gas undergoes an expansion-compression cycle. If, plotted on a P-V diagram, the cycle is counterclockwise and the work is 300 J in magnitude, what was the heat transfer during this cycle?
+A. 300 J into the system
+B. 300 J out of the system
+C. 600 J into the system
+D. 600 J out of the system
+Answer:","[-1.2618523836135864, -1.2462273836135864, -1.6368523836135864, -1.4806023836135864]",B
+21,"An ideal battery of constant voltage V supplies current to a circuit that has total resistance R. If R is doubled, what will happen to the total power dissipated by the circuit?
+A. It will double.
+B. It will quadruple.
+C. It will be halved.
+D. It will remain the same.
+Answer:","[-2.4186835289001465, -2.8874335289001465, -0.37180855870246887, -1.8249335289001465]",C
+22,"Ultraviolet light has a wavelength of about 6 × 10^-8 m. What is the frequency of this light?
+A. 5 × 10^15 Hz
+B. 0.5 Hz
+C. 2 Hz
+D. 20 Hz
+Answer:","[-0.056092265993356705, -4.368592262268066, -4.149842262268066, -3.9623422622680664]",A
+23,"Each of the following ionized isotopes is projected with the same speed into a uniform magnetic field B such that the isotope's initial velocity is perpendicular to B. Which combination of mass and charge would result in a circular path with the largest radius?
+A. m = 16 u, q = –5 e
+B. m = 17 u, q = –4 e
+C. m = 18 u, q = –3 e
+D. m = 20 u, q = –1 e
+Answer:","[-1.326812982559204, -1.748687982559204, -1.936187982559204, -0.8893130421638489]",D
+24,"An electric dipole consists of a pair of equal but opposite point charges of magnitude 4.0 nC separated by a distance of 2.0 cm. What is the electric field strength at the point midway between the charges?
+A. 0
+B. 9.0 × 10^4 N/C
+C. 1.8 × 10^5 N/C
+D. 7.2 × 10^5 N/C
+Answer:","[-2.535552978515625, -1.316802978515625, -0.8168029189109802, -1.582427978515625]",D
+25,"A person can stand outside on a cold day for hours without ill effect, but falling into a cold lake can kill a person in a matter of minutes. Which of the following is the primary reason for this phenomenon?
+A. The molecules of the person are, on average, moving faster than those of the surroundings.
+B. Thermal energy moves from high concentration areas (hot) to low concentration areas (cold).
+C. As heat flows out of the person and warms the fluid surrounding the person, the warmer fluid rises, allowing fresh cool fluid to come in contact with the person and increasing the rate of heat transfer.
+D. Water has more molecules per volume than air, increasing molecular contact with the person.
+Answer:","[-1.9765006303787231, -1.7733756303787231, -0.7733756303787231, -1.4921256303787231]",D
+26,"A liquid flows at a constant flow rate through a pipe with circular cross-sections of varying diameters. At one point in the pipe, the diameter is 2 cm and the flow speed is 18 m/s. What is the flow speed at another point in this pipe, where the diameter is 3 cm?
+A. 4 m/s
+B. 6 m/s
+C. 8 m/s
+D. 12 m/s
+Answer:","[-1.447009801864624, -1.462634801864624, -1.212634801864624, -1.462634801864624]",C
+27,"An ideal fluid flows through a pipe with radius Q and flow speed V. If the pipe splits up into three separate paths, each with radius (Q/2), what is the flow speed through each of the paths?
+A. 1/3 V
+B. 2/3 V
+C. 4/3 V
+D. 4V
+Answer:","[-1.0872472524642944, -1.2278722524642944, -1.4778722524642944, -1.9934972524642944]",C
+28,"A very slow-moving positron interacts with a stationary electron. Which of the following statements correctly describes a possible outcome of this reaction and why it would occur?
+A. Conservation of mass indicates that if a single new particle were created in the reaction, it must have a total mass equal to the combined masses of the electron and positron.
+B. Conservation of charge indicates that all new particles created in the reaction would have no electric charge.
+C. Conservation of momentum indicates that two identical gamma rays moving off in opposite directions could be created.
+D. Conservation of energy indicates that the antimatter positron could annihilate into energy, leaving the stationary electron behind.
+Answer:","[-1.9051473140716553, -2.9520223140716553, -0.28014734387397766, -3.3895223140716553]",C
+29,"A box sits on an inclined plane without sliding. As the angle of the plane (measured from the horizontal) increases, the normal force
+A. increases linearly
+B. decreases linearly
+C. does not change
+D. decreases nonlinearly
+Answer:","[-2.61065936088562, -0.7512844204902649, -1.4700343608856201, -1.5169093608856201]",D
+30,"A small cart of mass m is initially at rest. It collides elastically with a large cart of mass 4m and velocity v. The large cart loses half its kinetic energy to the little cart. The little cart now has a velocity of
+A. 1.41v
+B. v
+C. 2v
+D. 4v
+Answer:","[-0.7510228157043457, -1.5010228157043457, -1.7978978157043457, -2.0322728157043457]",A
+31,"A circuit consists of a battery and a light bulb. At first, the circuit is disconnected. Then, the circuit is connected, and the light bulb lights. After the light bulb has been lit for a few moments, how has the net charge residing on the circuit elements changed?
+A. The net charge has become more positive.
+B. The net charge has become more negative.
+C. The net charge has not changed.
+D. Whether the net charge becomes more positive or more negative depends on the initial net charge residing on the circuit elements before the bulb was lit.
+Answer:","[-2.2697770595550537, -3.3479020595550537, -0.19165214896202087, -3.5041520595550537]",C
+32,"If the force of gravity between the Moon and the Earth were to stop, which statement best describes the resulting motion of the moon?
+A. It would continue rotating on its axis, and it would revolve around the Earth as usual.
+B. It would continue rotating on its axis, but it would stop revolving around the Earth.
+C. It would stop rotating on its axis, but it would revolve around the Earth as usual.
+D. It would stop rotating on its axis, and it would stop revolving around the Earth.
+Answer:","[-2.2733824253082275, -1.3827574253082275, -1.7577574253082275, -0.7577573657035828]",B
+33,"A person stands on a scale in an elevator. He notices that the scale reading is less than his usual weight. Which of the following could possibly describe the motion of the elevator?
+A. It is moving downward and slowing down.
+B. It is moving upward and slowing down.
+C. It is moving upward at a constant speed.
+D. It is moving downward at a constant speed.
+Answer:","[-0.7532545328140259, -1.4407545328140259, -2.2220044136047363, -1.7376295328140259]",B
+34,"A whiffle ball is tossed straight up, reaches a highest point, and falls back down. Air resistance is not negligible. Which of the following statements are true?
+I. The ball’s speed is zero at the highest point.
+II. The ball’s acceleration is zero at the highest point.
+III. The ball takes a longer time to travel up to the highest point than to fall back down.
+A. I only
+B. II only
+C. I & II only
+D. I & III only
+Answer:","[-1.5840636491775513, -2.6778135299682617, -1.7559386491775513, -0.5996886491775513]",C
+35,"If L, M, and T denote the dimensions of length, mass, and time, respectively, what are the dimensions of impulse?
+A. LM/T^3
+B. LM/T^2
+C. LM/T
+D. L^2M/T^2
+Answer:","[-1.7463034391403198, -0.6838034391403198, -1.5275534391403198, -2.4338035583496094]",C
+36,"Traveling at an initial speed of 1.5 × 10^6 m/s, a proton enters a region of constant magnetic field of magnitude 1.5 T. If the proton's initial velocity vector makes an angle of 30° with the magnetic field, compute the proton's speed 4 s after entering the magnetic field.
+A. 5.0 × 10^6 m/s
+B. 7.5 × 10^6 m/s
+C. 1.5 × 10^6 m/s
+D. 3.0 × 10^6 m/s
+Answer:","[-1.4832710027694702, -1.6238960027694702, -1.0770210027694702, -1.4676460027694702]",C
+37,"A man stands on a platform scale in an elevator. The elevator moves upward, speeding up. What is the action-reaction force pair to the man’s weight?
+A. The force of the elevator cable on the man
+B. The force of the man on the scale
+C. The force of the elevator cable on the elevator
+D. The force of the man on the Earth
+Answer:","[-1.3298732042312622, -1.2986232042312622, -1.7829982042312622, -1.2517482042312622]",D
+38,"During an isothermal expansion, a confined ideal gas does 150 J of work against its surroundings. Which of the following describes the heat transfer during this process?
+A. 150 J of heat was added to the gas.
+B. 150 J of heat was removed from the gas.
+C. 300 J of heat was added to the gas.
+D. 300 J of heat was removed from the gas.
+Answer:","[-0.7143688797950745, -1.4956188201904297, -1.8549938201904297, -2.0893688201904297]",A
+39,"An object carries a charge of –1 C. How many excess electrons does it contain?
+A. 6.25 × 10^18
+B. 8.00 × 10^18
+C. 1.60 × 10^19
+D. 3.20 × 10^19
+Answer:","[-2.162287950515747, -1.552912950515747, -1.006037950515747, -1.193537950515747]",A
+40,"A guitar string creates a sound wave of known frequency. Which of the following describes a correct and practical method of measuring the wavelength of the sound wave with a meterstick?
+A. Lightly touch the guitar string in the middle such that a single node is created. Measure the length of the string; this is the wavelength.
+B. Measure the length of the guitar string; this is half the wavelength.
+C. Adjust the length of a pipe placed near the string so that resonances are heard. Measure the difference between the pipe lengths for consecutive resonances; this is half the wavelength.
+D. Measure the peak-to-peak distance of the wave as it passes; this is the wavelength.
+Answer:","[-2.8238282203674316, -2.5113282203674316, -0.1988283097743988, -3.3394532203674316]",C
+41,"Which of the following statements about images is true?
+A. Images produced by concave lenses are always real.
+B. Images produced by concave mirros are always real.
+C. Images produced by convex lenses can be both real and virtual.
+D. Images produced by convex mirrors can be both real and virtual.
+Answer:","[-2.833434581756592, -3.614684581756592, -0.38030949234962463, -1.4896844625473022]",C
+42,"Pretend someone actually managed to dig a hole straight through the center of the Earth all the way to the other side. If an object were dropped down that hole, which of the following would best describe its motion? Assume ideal conditions and that the object cannot be destroyed.
+A. It would fall to the center of the Earth and stop there.
+B. It would fall through the hole to the other side, continue past the opposite side’s opening, and fly into space.
+C. It would oscillate back and forth from one opening to the other indefinitely.
+D. It would fall to the other side and stop there.
+Answer:","[-1.9968931674957275, -1.0906431674957275, -0.7781431674957275, -2.7625181674957275]",C
+43,"A horizontal spring-block oscillator is in motion when a second block of equal mass falls on top of the oscillating block. If the two blocks stick together, what effect will this have on the amplitude of the oscillations?
+A. It will increase the amplitude.
+B. It will decrease the amplitude.
+C. It will have no effect.
+D. It would depend on where the original block was in its cycle when the second block fell.
+Answer:","[-1.1370536088943481, -1.1214286088943481, -1.3401786088943481, -2.4651784896850586]",D
+44,"In which of the following situations involving a source of sound and a detector of the sound is it possible that there is NO perceived Doppler shift?
+A. The source travels toward the stationary detector.
+B. The detector travels toward the stationary source.
+C. Both the source and detector travel in the same direction.
+D. Both the source and detector travel in opposite directions, with the source and detector moving away from each other.
+Answer:","[-2.3717777729034424, -2.2936527729034424, -0.8874028325080872, -0.9499028325080872]",C
+45,"A solid plastic cube with uniform density (side length = 0.5 m) of mass 100 kg is placed in a vat of fluid whose density is 1200 kg/m^3. What fraction of the cube's volume floats above the surface of the fluid?
+A. 1.0/9
+B. 1.0/3
+C. 2.0/3
+D. 4.0/5
+Answer:","[-1.1119459867477417, -1.2369459867477417, -1.4088209867477417, -2.0338211059570312]",B
+46,"A person standing on a horizontal floor is acted upon by two forces: the downward pull of gravity and the upward normal force of the floor. These two forces
+A. have equal magnitudes and form an action-reaction pair
+B. have equal magnitudes and do not form an action-reaction pair
+C. have unequal magnitudes and form an action-reaction pair
+D. have unequal magnitudes and do not form an action-reaction pair
+Answer:","[-1.2084625959396362, -0.7084625959396362, -3.364712715148926, -1.7709625959396362]",B
+47,"A particle of mass m and charge Q and velocity V is directed toward a uniform electric field of strength E and travels a distance d. How far does the particle travel if the original velocity is doubled and the mass is cut in half?
+A. 4d
+B. 2d
+C. d
+D. 1/2d
+Answer:","[-0.8844617009162903, -1.4469616413116455, -1.6500866413116455, -1.8844616413116455]",B
+48,"An object of mass m1 experiences a linear, elastic collision with a stationary object of unknown mass. In addition to m1, what is the minimum necessary information that would allow you to determine the mass of the second object?
+A. The final speed of object 1
+B. The initial speed of object 1
+C. The final speed of object 2
+D. Any 2 of the above values
+Answer:","[-1.9117529392242432, -2.208627939224243, -2.489877939224243, -0.4273779094219208]",D
+49,"In an experiment designed to study the photoelectric effect, it is observed that low-intensity visible light of wavelength 550 nm produced no photoelectrons. Which of the following best describes what would occur if the intensity of this light were increased dramatically?
+A. Almost immediately, photoelectrons would be produced with a kinetic energy equal to the energy of the incident photons.
+B. Almost immediately, photoelectrons would be produced with a kinetic energy equal to the energy of the incident photons minus the work function of the metal.
+C. After several seconds, necessary for the electrons to absorb sufficient energy from the incident light, photoelectrons would be produced with a kinetic energy equal to the energy of the incident photons minus the work function of the metal.
+D. Nothing would happen.
+Answer:","[-2.063138484954834, -2.047513484954834, -2.360013484954834, -0.43813860416412354]",D
+50,"Two traveling waves of equal frequency, one of amplitude 4 cm and the other of amplitude 6 cm, superimpose in a single medium. Which of the following best describes the displacement, D, of the resultant wave?
+A. 2 cm ≤ D ≤ 10 cm
+B. D = 5 cm
+C. D = 10 cm
+D. 10 cm ≤ D ≤ 12 cm
+Answer:","[-0.42125463485717773, -2.0931296348571777, -2.3900046348571777, -2.0931296348571777]",A
+51,"In Collision A, two carts collide and bounce off each other. In Collision B, a ball sticks to a rigid rod, which begins to rotate about the combined center of mass. Which of the following statements about quantities in each collision is correct?
+A. Collision A: each cart experiences the same force, time of collision, and change in kinetic energy. Collision B: the ball and the rod each experience the same torque, time of collision, and change in rotational kinetic energy.
+B. Collision A: each cart experiences the same force, time of collision, and change in linear momentum. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.
+C. Collision A: each cart experiences the same force, time of collision, and change in kinetic energy. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.
+D. Collision A: each cart experiences the same force, time of collision, and change in velocity. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular velocity
+Answer:","[-3.271806001663208, -0.943681001663208, -0.865556001663208, -1.943681001663208]",B
+52,"An object of mass 2 kg is acted upon by three external forces, each of magnitude 4 N. Which of the following could NOT be the resulting acceleration of the object?
+A. 0 m/s^2
+B. 2 m/s^2
+C. 4 m/s^2
+D. 8 m/s^2
+Answer:","[-1.2992157936096191, -2.080465793609619, -1.7835907936096191, -0.8460908532142639]",D
+53,"Spring scales are used to measure the net force applied to an object; a sonic motion detector is used to measure the object’s resulting acceleration. A graph is constructed with the net force on the vertical axis and the acceleration on the horizontal axis. Which of the following quantities is directly measured using the slope of this graph?
+A. Gravitational mass
+B. Weight
+C. Velocity
+D. Inertial mass
+Answer:","[-2.7578845024108887, -1.9141346216201782, -4.304759502410889, -0.25788459181785583]",D
+54,"A wooden block experiences a frictional force, f, as it slides across a table. If a block of the same material with half the height and twice the length were to slide across the table, what would be the frictional force it experienced?
+A. (1/2)f
+B. f
+C. 2f
+D. 4f
+Answer:","[-1.3874915838241577, -1.0593665838241577, -1.2312415838241577, -2.2312417030334473]",B
+55,"An object is placed 10 cm in front of a diverging mirror. What is the focal length of the mirror if the image appears 2 cm behind the mirror?
+A. -3/5 cm
+B. -5/3 cm
+C. -2/5 cm
+D. -5/2 cm
+Answer:","[-1.1990435123443604, -1.2927935123443604, -1.7302935123443604, -1.4177935123443604]",D
+56,"A body moving in the positive x direction passes the origin at time t = 0. Between t = 0 and t = 1 second, the body has a constant speed of 24 meters per second. At t = 1 second, the body is given a constant acceleration of 6 meters per second squared in the negative x direction. The position x of the body at t = 11 seconds is
+A. 99m
+B. 36m
+C. -36m
+D. -99m
+Answer:","[-1.8612459897994995, -1.4393709897994995, -1.1268709897994995, -1.2987459897994995]",C
+57,"A fluid of density ρ flows through a horizontal pipe with negligible viscosity. The flow is streamlined with constant flow rate. The diameter of the pipe at Point 1 is d and the flow speed is V. If the diameter of the pipe at Point 2 is d/3, then the pressure at Point 2 is
+A. less than the pressure at Point 1 by 4 ρv^2
+B. less than the pressure at Point 1 by 40 ρv^2
+C. more than the pressure at Point 1 by 4 ρv^2
+D. more than the pressure at Point 1 by 40 ρv^2
+Answer:","[-1.1334617137908936, -1.5397117137908936, -1.4459617137908936, -1.5084617137908936]",B
+58,"In a spring-block oscillator, the maximum speed of the block is
+A. proportional to amplitude
+B. proportional to the square of amplitude
+C. proportional to the square root of amplitude
+D. inversely proportional to the square root of amplitude
+Answer:","[-2.196585178375244, -2.868460178375244, -0.27471014857292175, -2.696585178375244]",A
+59,"The weight of a box on the Earth is 80 N. What is the weight of the box on the moon if the moon has 1/80th the mass and 1/4th the radius of the Earth?
+A. 1 N
+B. 10 N
+C. 16 N
+D. 20 N
+Answer:","[-2.4040069580078125, -1.0290069580078125, -1.0602569580078125, -1.6071319580078125]",C
+60,"A textbook weighs 30 N at sea level. Earth’s radius is 6,400 km. Which of the following is the best estimate of the textbook’s weight on a mountain peak located 6,000 m above sea level?
+A. 60 N
+B. 15 N
+C. 30 N
+D. 7.5 N
+Answer:","[-3.54191255569458, -1.55753755569458, -1.65128755569458, -0.5731625556945801]",C
+61,"Which of the following correctly describes the motion of a real object in free fall? Assume that the object experiences drag force proportional to speed and that it strikes the ground before reaching terminal sped.
+A. It will fall with increasing speed and increasing acceleration.
+B. It will fall with increasing speed and decreasing acceleration.
+C. It will fall with decreasing speed and increasing acceleration.
+D. It will fall with decreasing speed and decreasing acceleration.
+Answer:","[-2.9090542793273926, -0.4246792197227478, -2.6903042793273926, -1.5184292793273926]",B
+62,"A bi-convex lens has a radius of curvature of magnitude 20 cm. Which of the following best describes the image formed of an object of height 2 cm placed 30 cm from the lens?
+A. Real, inverted, height = 1 cm
+B. Virtual, upright, height = 0.25 cm
+C. Real, upright, height = 1 cm
+D. Virtual, inverted, height = 0.25 cm
+Answer:","[-0.4682493507862091, -1.9838743209838867, -2.9526243209838867, -1.7338743209838867]",A
+63,"Two spheres of net charge +5e and -6e briefly come into contact. Afterward, which of the following is a possible combination of net charges for the two spheres?
+A. +3e and -4e
+B. +1.5e and -2.5e
+C. Both of the above
+D. None of the above
+Answer:","[-3.007075309753418, -2.757075309753418, -0.3039502203464508, -1.9445751905441284]",A
+64,"The circumference of a helium-filled balloon is measured for three different conditions: at room temperature, after being in a warm oven for 30 minutes, and after being in a freezer for 30 minutes. A student plotting the circumference cubed C^3 as a function of temperature T, should expect to find which of the following?
+A. a cubic relationship between C^3 and T
+B. an indirect relationship between C^3 and T
+C. an extrapolated temperature T where C^3 reaches zero
+D. a maximum C^3 as the temperature T increases
+Answer:","[-2.0142531394958496, -0.8892532587051392, -1.9673782587051392, -1.1705032587051392]",C
+65,"The charge on an oil drop is measured in the laboratory. Which of the following measurements should be rejected as highly unlikely to be correct?
+A. 6.4 × 10^-19 C
+B. 8.0 × 10^-19 C
+C. 4.8 × 10^-19 C
+D. 2.4 × 10^-19 C
+Answer:","[-0.4745510220527649, -2.47455096244812, -2.63080096244812, -1.5370509624481201]",D
+66,"Traveling at an initial speed of 1.5 × 10^6 m/s, a proton enters a region of constant magnetic field, B, of magnitude 1.0 T. If the proton's initial velocity vector makes an angle of 30° with the direction of B, compute the proton's speed 4 s after entering the magnetic field.
+A. 5.0 × 10^5 m/s
+B. 7.5 × 10^5 m/s
+C. 1.5 × 10^6 m/s
+D. 3.0 × 10^6 m/s
+Answer:","[-1.2914854288101196, -1.1039854288101196, -1.1977354288101196, -2.43211030960083]",C
+67,"Which of the following changes to a circuit will always bring about an increase in the current?
+A. Increased voltage and increased resistance
+B. Decreased voltage and decreased resistance
+C. Increased voltage and decreased resistance
+D. Decreased voltage and increased resistance
+Answer:","[-4.8889594078063965, -3.6077091693878174, -0.09208418428897858, -3.0139591693878174]",A
+68,"Which of the following concerning uniform circular motion is true?
+A. The centrifugal force is the action-reaction pair of the centripetal force.
+B. The centripetal acceleration and velocity point in the same direction.
+C. The velocity of the object in motion changes whereas the acceleration of the object is constant.
+D. A satellite undergoing uniform circular motion is falling toward the center in a circular path.
+Answer:","[-3.2087693214416504, -2.4431443214416504, -3.1150193214416504, -0.19314433634281158]",D
+69,"It is known that a lab cart is moving east at 25 cm/s at time t1 = 0.10 s, and then moving east at 15 cm/s at t2 = 0.20 s. Is this enough information to determine the direction of the net force acting on the cart between t1 and t2?
+A. Yes, since we know the cart is slowing down, its momentum change is opposite the direction of movement, and the net force is in the direction of momentum change.
+B. No, because we don’t know whether forces such as friction or air resistance might be acting on the cart.
+C. No, because we don’t know the mass of the cart.
+D. Yes, since we know the cart keeps moving to the east, the net force must be in the direction of motion.
+Answer:","[-1.7568786144256592, -0.33500367403030396, -2.678753614425659, -3.303753614425659]",A
+70,"An elevator is rising. In order to determine the tension in the cables pulling it, which values (for the elevator) would you need to know?
+A. Mass, velocity, height, and acceleration
+B. Mass, velocity, and acceleration
+C. Mass and velocity
+D. Mass and acceleration
+Answer:","[-2.26180100440979, -1.33992600440979, -4.386801242828369, -0.4805510640144348]",D
+71,"If two non-zero vectors are added together, and the resultant vector is zero, what must be true of the two vectors?
+A. They have equal magnitude and are pointed in the same direction.
+B. They have equal magnitude and are pointed in opposite directions.
+C. They have different magnitudes and are pointed in opposite directions.
+D. It is not possible for the sum of two non-zero vectors to be zero.
+Answer:","[-4.03659200668335, -0.14596721529960632, -2.5209672451019287, -3.3647172451019287]",B
+72,"A proton enters a solenoid. Upon entry, the proton is moving in a straight line along the axis of the solenoid. Which of the following is a correct description of the proton’s motion within the solenoid?
+A. The proton will be bent in a parabolic path.
+B. The proton will be bent in a circular path.
+C. The proton will continue in its straight path at constant velocity.
+D. The proton will continue in its straight path and slow down.
+Answer:","[-2.4028306007385254, -0.4965806007385254, -1.3872056007385254, -3.0590806007385254]",C
+73,"A sound wave with frequency f travels through air at speed v. With what speed will a sound wave with frequency 4f travel through the air?
+A. v/4
+B. v
+C. 2v
+D. 4v
+Answer:","[-3.2320804595947266, -1.607080340385437, -1.122705340385437, -0.841455340385437]",B
+74,"Under what conditions is the net electric flux through a closed surface proportional to the enclosed charge?
+A. under any conditions
+B. only when the enclosed charge is symmetrically distributed
+C. only when all nearby charges are symmetrically distributed
+D. only when there are no charges outside the surface
+Answer:","[-0.6395741701126099, -2.3583240509033203, -2.8426990509033203, -1.1551991701126099]",A
+75,"A beam of monochromatic light entering a glass window pane from the air will experience a change in
+A. frequency and wavelength
+B. speed and wavelength
+C. speed only
+D. wavelength only
+Answer:","[-4.749975681304932, -0.671850860118866, -1.9218509197235107, -1.1093509197235107]",B
+76,"Data is collected in an experiment preformed on an ideal gas. In the experiment, temperature (in K) is the independent variable and volume (in m^3) is the dependent variable. If a plot is produced where the dependent variable is on the vertical axis, which of the following is true about the slope and y-intercept of the graph?
+A. The slope will be linearly proportional to the pressure of the gas and the intercept will be 0 m^3.
+B. The slope will be inversely proportional to the pressure of the gas and the intercept will be 0 m^3.
+C. The slope will be linearly proportional to the pressure of the gas and the intercept will not be 0 m^3.
+D. The slope will be inversely proportional to the pressure of the gas and the intercept will not be 0 m^3.
+Answer:","[-1.4969019889831543, -0.9031519889831543, -2.4812769889831543, -1.2625269889831543]",B
+77,"A toy car and a toy truck collide. If the toy truck’s mass is double the toy car’s mass, then, compared to the acceleration of the truck, the acceleration of the car during the collision will be
+A. double the magnitude and in the same direction
+B. double the magnitude and in the opposite direction
+C. half the magnitude and in the same direction
+D. half the magnitude and in the opposite direction
+Answer:","[-1.4320679903030396, -2.07269287109375, -1.0570679903030396, -1.2601929903030396]",B
+78,"A sphere, a cube, and a cylinder, all of equal mass, are released from rest from the top of a short incline. The surface of the incline is extremely slick, so much so that the objects do not rotate when released, but rather slide with negligible friction. Which reaches the base of the incline first?
+A. the sphere
+B. the cube
+C. the cylinder
+D. All reach the base at the same time.
+Answer:","[-1.3105144500732422, -3.279264450073242, -2.341764450073242, -0.5292643904685974]",D
+79,"A car starts from rest and uniformly accelerates to a final speed of 20.0 m/s in a time of 15.0 s. How far does the car travel during this time?
+A. 150 m 
+B. 300 m
+C. 450 m
+D. 600 m
+Answer:","[-2.610100746154785, -1.4694756269454956, -0.7663506269454956, -1.5007256269454956]",A
+80,"At what angle to the horizontal should an ideal projectile be launched so that its horizontal displacement (the range) is equal to its maximum vertical displacement?
+A. sin–1 (1/g)
+B. cos–1 (1/g)
+C. 45°
+D. tan–1 4
+Answer:","[-1.3145866394042969, -1.7364616394042969, -1.2677116394042969, -1.3302116394042969]",D
+81,"A cannon is mounted on a truck that moves forward at a speed of 5 m/s. The operator wants to launch a ball from a cannon so the ball goes as far as possible before hitting the level surface. The muzzle velocity of the cannon is 50 m/s. At what angle from the horizontal should the operator point the cannon?
+A. 5°
+B. 41°
+C. 45°
+D. 49°
+Answer:","[-1.9594660997390747, -0.8500910997390747, -1.6938410997390747, -1.4125910997390747]",D
+82,"Two charged, massive particles are isolated from all influence except those between the particles. They have charge and mass such that the net force between them is 0 N. Which of the following is NOT true?
+A. The particles must have the same sign of charge.
+B. If the distance between the particles changes, the force will no longer be 0 N.
+C. The particles must have the same mass.
+D. Such a situation is impossible as the net force between the two particles cannot be 0.
+Answer:","[-2.079942464828491, -2.236192464828491, -0.9236924648284912, -1.0018174648284912]",A
+83,"Which one of the following statements is true concerning the motion of an ideal projectile launched at an angle of 45° to the horizontal?
+A. The acceleration vector points opposite to the velocity vector on the way up and in the same direction as the velocity vector on the way down.
+B. The speed at the top of the trajectory is zero.
+C. The object's total speed remains constant during the entire flight.
+D. The vertical speed decreases on the way up and increases on the way down.
+Answer:","[-0.8745520114898682, -2.187052011489868, -2.921427011489868, -0.8901770114898682]",D
+84,"Two electrically charged balls are separated by a short distance, producing a force of 50 μN between them. Keeping the charge of each ball the same, the mass of one of the balls but not the other is doubled. What is the new electric force between the balls?
+A. 50 μN
+B. 100 μN
+C. 200 μN
+D. 400 μN
+Answer:","[-0.7684644460678101, -1.37783944606781, -1.89346444606781, -2.0497145652770996]",A
+85,"A moving 1.5-kg cart collides with and sticks to a 0.5-kg cart which was initially at rest. Immediately after the collision, the carts each have the same ______ as each other.
+A. Velocity
+B. Kinetic energy
+C. Mass
+D. Linear momentum
+Answer:","[-1.7025983333587646, -3.4994733333587646, -3.6400983333587646, -0.28072336316108704]",A
+86,"A rock is dropped off a cliff and strikes the ground with an impact velocity of 30 m/s. How high was the cliff?
+A. 20 m
+B. 30 m
+C. 45 m
+D. 60 m
+Answer:","[-1.6811168193817139, -1.5404918193817139, -0.9311168193817139, -1.6029918193817139]",C
+87,"A car moving with speed v reaches the foot of an incline of angle θ. The car coasts up the incline without using the engine. Neglecting friction and air resistance, which of the following is correct about the magnitude of the car’s horizontal acceleration ax and vertical acceleration ay?
+A. ax = 0; ay < g
+B. ax = 0; ay = g
+C. ax < g; ay < g
+D. ax < g; ay = g
+Answer:","[-1.213440179824829, -1.525940179824829, -1.244690179824829, -1.650940179824829]",C
+88,"Which of the following would increase the capacitance of a parallel-plate capacitor?
+A. Using smaller plates
+B. Replacing the dielectric material between the plates with one that has a smaller dielectric constant
+C. Decreasing the voltage between the plates
+D. Moving the plates closer together
+Answer:","[-4.682447910308838, -3.916822671890259, -4.823072910308838, -0.04182269796729088]",D
+89,"A man stands with his hands to his sides on a frictionless platform that is rotating. Which of the following could change the angular momentum of the man-platform system?
+A. The man catches a baseball thrown to him by a friend.
+B. The man thrusts his arms out away from his body
+C. The man thrusts his arms out away from his body, and then quickly brings his arms back to his side again.
+D. The man jumps straight up in the air and lands back on the platform.
+Answer:","[-1.6332719326019287, -2.0082719326019287, -0.5551469326019287, -2.5551469326019287]",A
+90,"A cylinder with a movable piston contains a gas at pressure P = 1 × 10^5 Pa, volume V = 20 cm^3, and temperature T = 273 K. The piston is moved downward in a slow steady fashion allowing heat to escape the gas and the temperature to remain constant. If the final volume of the gas is 5 cm^3, what will be the resulting pressure?
+A. 0.25 × 10^5 Pa
+B. 2 × 10^5 Pa
+C. 4 × 10^5 Pa
+D. 8 × 10^5 Pa
+Answer:","[-1.6481282711029053, -2.2418782711029053, -1.3043782711029053, -0.85125333070755]",C
+91,"Which of the following types of electromagnetic radiation has the longest wavelength?
+A. Gamma rays
+B. Ultraviolet
+C. Blue light
+D. Orange light
+Answer:","[-1.1302168369293213, -2.8177168369293213, -3.3802168369293213, -0.5677168369293213]",D
+92,"An electric motor has a label on it that reads: Input: 120V AC, 1.0 Amps, 60 Hz - Efficiency - 75%. At what constant speed can the motor lift up a 6 kg mass?
+A. 0.5 m/s
+B. 1.0 m/s
+C. 1.5 m/s
+D. 2.0 m/s
+Answer:","[-1.4679205417633057, -1.0929205417633057, -1.3741705417633057, -1.7335455417633057]",C
+93,"A convex lens of focal length f = 0.2 m is used to examine a small coin lying on a table. During the examination, the lens is held a distance 0.3 m above the coin and is moved slowly to a distance of 0.1 m above the coin. During this process, what happens to the image of the coin?
+A. The image continually increases in size.
+B. The image continually decreases in size.
+C. The image gets smaller at first and then bigger in size.
+D. The image flips over.
+Answer:","[-1.3516857624053955, -1.7423107624053955, -0.7579357028007507, -2.3985607624053955]",D
+94,"The Space Shuttle orbits 300 km above Earth’s surface; Earth’s radius is 6,400 km. What is the gravitational acceleration experienced by the Space Shuttle?
+A. Zero
+B. 4.9 m/s^2
+C. 9.8 m/s^2
+D. 8.9 m/s^2
+Answer:","[-2.839311122894287, -1.604936122894287, -2.870561122894287, -0.3861861526966095]",D
+95,"An astronaut lands on a planet whose mass and radius are each twice that of Earth. If the astronaut weighs 800 N on Earth, how much will he weigh on this planet?
+A. 200 N
+B. 400 N
+C. 800 N
+D. 1600 N
+Answer:","[-3.329559326171875, -0.8608092665672302, -1.673309326171875, -1.048309326171875]",B
+96,"Two people, one of mass 100 kg and the other of mass 50 kg, stand facing each other on an ice-covered (essentially frictionless) pond. If the heavier person pushes on the lighter one with a force F, then
+A. the force felt by the heavier person is (-1/2)F
+B. the force felt by the person is -2F
+C. the magnitude of the acceleration of the lighter person will be half of the magnitude of the acceleration of the heavier person
+D. the magnitude of the acceleration of the lighter person will be twice the magnitude of the acceleration of the heavier person
+Answer:","[-1.586488127708435, -1.508363127708435, -1.695863127708435, -0.9614881277084351]",D
+97,"A 30 mF capacitor has 6 millicoulombs of charge on each plate. The energy stored in the capacitor is most nearly
+A. 5.4 × 10–10 J
+B. 9.0 × 10–8 J
+C. 0.6 J
+D. 12.5 J
+Answer:","[-2.185399055480957, -0.7166489362716675, -1.4353989362716675, -1.8728989362716675]",C
+98,"Which configuration of battery and resistors will create a circuit with the greatest current?
+A. A high voltage battery with resistors arranged in series
+B. A high voltage battery with resistors arranged in parallel
+C. A low voltage battery with resistors arranged in series
+D. A low voltage battery with resistors arranged in parallel
+Answer:","[-2.36570405960083, -0.8657041788101196, -3.06882905960083, -0.8344541788101196]",A
+99,"A rubber ball (mass = 0.08 kg) is dropped from a height of 3.2 m, and after bouncing off the floor, rises almost to its original height. If the impact time with the floor is measured to be 0.04 s, what average force did the floor exert on the ball?
+A. 0.16 N
+B. 0.16 N
+C. 0.32 N
+D. 0.36 N
+Answer:","[-2.3538002967834473, -1.5256751775741577, -1.0256751775741577, -1.1350501775741577]",C
+100,"Two objects, a sphere and a block of the same mass, are released from rest at the top of an inclined plane. The sphere rolls down the inclined plane without slipping. The block slides down the plane without friction. Which object reaches the bottom of the ramp first?
+A. The sphere, because it gains rotational kinetic energy, but the block does not
+B. The sphere, because it gains mechanical energy due to the torque exerted on it, but the block does not
+C. The block, because it does not lose mechanical energy due to friction, but the sphere does
+D. The block, because it does not gain rotational kinetic energy, but the sphere does
+Answer:","[-1.0026779174804688, -1.9089279174804688, -2.0183029174804688, -1.0651779174804688]",D
+101,"Which of the following changes to a double-slit interference experiment would increase the widths of the fringes in the interference pattern that appears on the screen?
+A. Use light of a shorter wavelength.
+B. Move the screen closer to the slits.
+C. Move the slits closer together.
+D. Use light with a lower wave speed.
+Answer:","[-0.9302324056625366, -0.9927324056625366, -2.102107524871826, -2.227107524871826]",C
+102,"A stone is thrown vertically upward with an initial speed of 5 m/s. What is the velocity of the stone 3 seconds later?
+A. 25 m/s, upward
+B. 25 m/s, downward
+C. 35 m/s, upward
+D. 35 m/s, downward
+Answer:","[-2.091568946838379, -0.8884440064430237, -1.997818946838379, -1.122818946838379]",B
+103,"A particle is subjected to a conservative force whose potential energy function is U(x) = (x – 2)3 – 12x where U is given in joules when x is measured in meters. Which of the following represents a position of stable equilibrium?
+A. x = –4
+B. x = –2
+C. x = 0
+D. x = 4
+Answer:","[-2.688943862915039, -2.423318862915039, -1.642068862915039, -0.43894392251968384]",D
+104,"An electron (mass = m, charge = -E) is rotated with speed V upwards, in the plane of the page, into a region containing a uniform magnetic field B, that is directed into the plane of the page. Describe the electron's subsequent circular motion.
+A. Clockwise rotation; radius of path = mv/(eB)
+B. Counterclockwise rotation; radius of path = mv/(eB)
+C. Clockwise rotation; radius of path = eB/(mv)
+D. Counterclockwise rotation; radius of path = eB/(mv)
+Answer:","[-0.9783880114555359, -1.3533880710601807, -2.0565130710601807, -1.4783880710601807]",A
+105,"A ball of mass is attached to a string connected to the ceiling, forming a pendulum. When the string is raised to an angle of 50 degrees below the horizontal (the ceiling) and released, the ball swings back and forth with a period of 0.4 s. Which of the following changes to the pendulum would decrease the period of the pendulum?
+A. Increasing the mass of the ball
+B. Decreasing the length of the string
+C. Decreasing the angle of the string from the horizontal when released
+D. Decreasing the mass of the ball
+Answer:","[-2.4686741828918457, -0.7655490636825562, -1.6405490636825562, -1.3905490636825562]",B
+106,"What happens to the image formed by a concave mirror as the object is moved from far away to near the focal point?
+A. The image moves away from the mirror and gets shorter.
+B. The image moves away from the mirror and gets taller.
+C. The image moves toward the mirror and gets shorter.
+D. The image moves toward the mirror and gets taller.
+Answer:","[-1.651761770248413, -1.839261770248413, -1.214261770248413, -1.058011770248413]",B
+107,"A disk of radius 0.1 m initially at rest undergoes an angular acceleration of 2.0 rad/s^2. If the disk only rotates, find the total distance traveled by a point on the rim of the disk in 4.0 s.
+A. 0.4 m
+B. 0.8 m
+C. 1.2 m
+D. 1.6 m
+Answer:","[-1.9184465408325195, -1.2621965408325195, -1.1059465408325195, -1.4496965408325195]",D
+108,"A stone is thrown horizontally with an initial speed of 10 m/s from a bridge. Assuming that air resistance is negligible, how long would it take the stone to strike the water 80 m below the bridge?
+A. 1 s
+B. 2 s
+C. 4 s
+D. 8 s
+Answer:","[-2.8202357292175293, -0.8358608484268188, -1.0702358484268188, -1.8358608484268188]",C
+109,"Which of the following statements about electric and magnetic fields is FALSE:
+A. A charge moving along the direction of an electric field will experience a force, but a charge moving along the direction of a magnetic field will not experience a force.
+B. All charges experience a force in an electric field, but only moving charges can experience a force in a magnetic field.
+C. A positive charge moves in the direction of an electric field; a positive charge moves perpendicular to a magnetic field.
+D. All moving charges experience a force parallel to an electric field and perpendicular to a magnetic field.
+Answer:","[-1.2862237691879272, -2.473723888397217, -1.3018487691879272, -1.0205987691879272]",C
+110,"The Space Shuttle orbits 300 km above the Earth’s surface; the Earth’s radius is 6400 km. What is the acceleration due to Earth’s gravity experienced by the Space Shuttle?
+A. 4.9 m/s^2
+B. 8.9 m/s^2
+C. 9.8 m/s^2
+D. 10.8 m/s^2
+Answer:","[-1.2284337282180786, -1.2284337282180786, -1.8846837282180786, -1.3534337282180786]",B
+111,"A confined ideal gas undergoes a cyclical process in three steps—an isobaric step, followed by an isochoric step, followed by an isothermal step. Which of the following must be true?
+A. The change in internal energy of the gas is equal to the work done during the isobaric step.
+B. The change in internal energy of the gas is equal to the work done during the isobaric step minus the work done during the isothermal step.
+C. The total work done during the cycle is positive.
+D. The total work done during the cycle is equal but opposite to the net amount of heat transferred.
+Answer:","[-2.2442541122436523, -1.025504231452942, -2.9005041122436523, -0.7442542314529419]",D
+112,"A sphere starts from rest atop a hill with a constant angle of inclination and is allowed to roll without slipping down the hill. What force provides the torque that causes the sphere to rotate?
+A. Static friction
+B. Kinetic friction
+C. The normal force of the hill on the sphere
+D. Gravity
+Answer:","[-0.2894308865070343, -1.961305856704712, -3.664430856704712, -2.523805856704712]",A
+113,"A block is dragged along a table and experiences a frictional force, f, that opposes its movement. The force exerted on the block by the table is
+A. zero
+B. parallel to the table
+C. perpendicular to the table
+D. neither parallel nor perpendicular to the table
+Answer:","[-1.598124623298645, -0.785624623298645, -1.457499623298645, -2.2699995040893555]",D
+114,"A table supports a wooden block placed on the tabletop. Which fundamental force of nature is responsible for this interaction, and why?
+A. The electric force, because the protons in the nuclei of the top atomic layer of the table repel the nuclei in the bottom atomic layer of the wood.
+B. The gravitational force, because by F = GMm/r^2, the force of the table on the wood at that close range is sufficient to balance the force of the Earth on the wood.
+C. The electric force, because the outer electrons in the top atomic layer of the table repel the outer electrons in the bottom atomic layer of the wood.
+D. The strong nuclear force, because the protons in the nuclei of the top atomic layer of the table repel the nuclei in the bottom atomic layer of the wood.
+Answer:","[-3.6858060359954834, -3.7951810359954834, -0.0608060285449028, -4.998305797576904]",C
+115,"Which of the following is NOT equal to one tesla?
+A. 1 J/(A*m^2)
+B. 1 kg/(C*s)
+C. 1 N/(A*m)
+D. 1 A*N/V
+Answer:","[-1.833016276359558, -1.536141276359558, -1.364266276359558, -1.020516276359558]",D
+116,"A children’s toy consists of a cart whose very light wheels are attached to a rubber band. This rubber band can wind and unwind around the axle supporting the wheels. This toy is given a shove, after which the toy rolls across a flat surface and up a ramp. It is observed that the toy does not go a consistent distance up the ramp—in some trials it ends up higher than in other trials, even though the shove imparts the same kinetic energy to the cart each time. Which of the following is a reasonable explanation for this phenomenon?
+A. Depending on how the rubber band is initially wound, more or less potential energy can be transferred from the rubber band to the kinetic energy of the car’s motion.
+B. The normal force on the cart’s wheels will be different depending on how much the rubber band winds or unwinds.
+C. How much energy is transferred from kinetic energy to gravitational potential energy depends on the vertical height at which the cart ends up.
+D. Some of the cart’s initial kinetic energy will be dissipated due to work done by friction.
+Answer:","[-1.9757587909698486, -2.4757587909698486, -2.8976337909698486, -0.33513379096984863]",A
+117,"An object is released from rest and falls a distance h during the first second of time. How far will it fall during the next second of time?
+A. h
+B. 2h
+C. 3h
+D. 4h
+Answer:","[-2.074789047241211, -1.2935391664505005, -1.0747891664505005, -1.3716641664505005]",C
+118,"Two ice skaters are moving on frictionless ice and are about to collide. The 50-kg skater is moving directly west at 4 m/s. The 75-kg skater is moving directly north at 2 m/s. After the collision they stick together. For this scenario, which of the following is true?
+A. The linear momentum of the system is conserved because the net force on the system is nonzero during the collision.
+B. Only the kinetic energy of the system is conserved because it is an inelastic collision.
+C. Only the kinetic energy of the system is conserved because it is an elastic collision.
+D. The linear momentum of the system is conserved because the net force on the system is zero.
+Answer:","[-4.034657001495361, -3.3159072399139404, -5.019032001495361, -0.06590712815523148]",D
+119,"The mass of the Earth is 5.97 × 10^24 kg. The Moon, whose center is 3.84 × 10^8 m from the Earth’s center, has mass 7.35 × 10^22 kg. Which of the following is the best estimate of the gravitational force of the Earth on the Moon?
+A. 10^39 N
+B. 10^29 N
+C. 10^19 N
+D. 10^9 N
+Answer:","[-2.0178027153015137, -1.0646775960922241, -1.2678025960922241, -1.4396775960922241]",C
+120,"An object of volume 2 × 10^-3 m^3 and weight 6 N is placed into a tank of water, where it floats. What percentage of the object's volume is above the surface of the water?
+A. 12%
+B. 30%
+C. 60%
+D. 70%
+Answer:","[-1.5067670345306396, -1.1786420345306396, -1.1942670345306396, -1.8192670345306396]",D
+121,"The position of an object is given by the equations x = 2.0t^3 + 4.0t + 6.25, where x is in meters and t is in seconds. What is the acceleration of the object at t = 1.50 s?
+A. 6 m/s^2
+B. 12 m/s^2
+C. 18 m/s^2
+D. 24 m/s^2
+Answer:","[-2.3957438468933105, -1.411368727684021, -0.989493727684021, -1.239493727684021]",C
+122,"A man stands in an elevator as it begins to ascend. Does the normal force from the floor do work on the man?
+A. Yes, and the work done will be positive.
+B. Yes, and the work done will be negative.
+C. Yes, but the sign can’t be determined.
+D. No.
+Answer:","[-2.0922603607177734, -2.5610103607177734, -2.7953853607177734, -0.3110102415084839]",A
+123,"How long would it take a car, starting from rest and accelerating uniformly in a straight line at 5 m/s^2, to cover a distance of 200 m ?
+A. 9.0 s
+B. 10.5 s
+C. 12.0 s
+D. 15.5 s
+Answer:","[-1.7507531642913818, -0.9070031046867371, -1.2038781642913818, -2.157003164291382]",A
+124,"Which of the following conditions are necessary for an object to be in static equilibrium? I. The vector sum of all torques on the object must equal zero. II. The vector sum of all forces on the object must equal zero. III. The sum of the object’s potential and kinetic energies must be zero.
+A. I only
+B. II only
+C. III only
+D. I and II only
+Answer:","[-5.524733066558838, -4.196608066558838, -5.805983066558838, -0.024733293801546097]",D
+125,"A student pushes a puck across a table, moving it from position x = 0 to position x = 0.2 m. After he lets go, the puck continues to travel across the table, coming to rest at position x = 1.2 m. When the puck is at position x = 1.0 m, which of the following is a correct assertion about the net force on the puck?
+A. The net force is in the negative direction, because the puck is moving in the positive direction but slowing down.
+B. The net force is down, because the puck is near the Earth, where gravitational acceleration is 10 m/s^2 downward.
+C. The net force is in the positive direction, because the student’s push caused the puck to speed up in the positive direction.
+D. The net force is zero, because the student’s push in the positive direction must equal the force of friction in the negative direction.
+Answer:","[-1.3106999397277832, -1.9200749397277832, -2.076324939727783, -0.7950749397277832]",A
+126,"Experimenter A uses a very small test charge qo, and experimenter B uses a test charge 2qo to measure an electric field produced by two parallel plates. A finds a field that is
+A. greater than the field found by B
+B. the same as the field found by B
+C. less than the field found by B
+D. either greater or less than the field found by B, depending on the accelerations of the test charges
+Answer:","[-1.5669485330581665, -0.7231985330581665, -1.5669485330581665, -2.441948413848877]",B
+127,"Two objects, A and B, have equal charge and equal mass. Neither body is in motion because the gravitational and electrostatic forces between them are equal. If the mass of Object A is halved, equilibrium will be maintained if
+A. the charge on Object A were doubled
+B. the charge on Object B were halved
+C. the charge on Object B were doubled
+D. the mass on Object B were halved
+Answer:","[-1.4228330850601196, -1.5790830850601196, -1.0634580850601196, -1.6103330850601196]",D
+128,"A 2 μF capacitor is connected directly to a battery. When the capacitor is fully charged, it stores 600 μC of charge. An experimenter replaces the 2 μF capacitor with three 18 μF capacitors in series connected to the same battery. Once the capacitors are fully charged, what charge is stored on each capacitor?
+A. 100 μC
+B. 200 μC
+C. 600 μC
+D. 1800 μC
+Answer:","[-0.8382656574249268, -1.3538906574249268, -1.7288906574249268, -2.0570156574249268]",D
+129,"A particle's kinetic energy is changing at a rate of –6.0 J/s when its speed is 3.0 m/s. What is the magnitude of the force on the particle at this moment?
+A. 0.5 N
+B. 2.0 N
+C. 4.5 N
+D. 9.0 N
+Answer:","[-1.6967183351516724, -1.0717183351516724, -1.3529683351516724, -1.5560933351516724]",B
+130,"A car rounds a banked curve of uniform radius. Three forces act on the car: a friction force between the tires and the road, the normal force from the road, and the weight of the car. Which provides the centripetal force which keeps the car in circular motion?
+A. the friction force alone
+B. the normal force alone
+C. the weight alone
+D. a combination of the normal force and the friction force
+Answer:","[-2.1676230430603027, -2.3082480430603027, -4.480123043060303, -0.2613731026649475]",D
+131,"A stone is thrown horizontally with an initial speed of 30 m/s from a bridge. Find the stone's total speed when it enters the water 4 seconds later, assuming that air resistance is negligible.
+A. 30 m/s
+B. 40 m/s
+C. 50 m/s
+D. 60 m/s
+Answer:","[-2.8687007427215576, -1.4624507427215576, -0.9937007427215576, -1.0874507427215576]",C
+132,"What happens to the force of gravitational attraction between two small objects if the mass of each object is doubled and the distance between their centers is doubled?
+A. It is doubled.
+B. It is quadrupled.
+C. It is halved.
+D. It remains the same.
+Answer:","[-2.1773359775543213, -2.6460859775543213, -1.5679609775543213, -0.5054609775543213]",D
+133,"How much current does a 60 W light bulb draw if it operates at a voltage of 120 V ?
+A. 0.25 A
+B. 0.5 A
+C. 2:00 AM
+D. 4:00 AM
+Answer:","[-1.4122049808502197, -0.7090800404548645, -1.8340799808502197, -2.3809549808502197]",B
+134,"What happens to the pressure, P, of an ideal gas if the temperature is increased by a factor of 2 and the volume is increased by a factor of 8 ?
+A. P decreases by a factor of 16.
+B. P decreases by a factor of 4.
+C. P decreases by a factor of 2.
+D. P increases by a factor of 4.
+Answer:","[-1.9354157447814941, -1.6697907447814941, -1.2635407447814941, -0.9666657447814941]",B
+135,"A beam of monochromatic light entering a glass window pane from the air will experience a change in
+A. frequency and wavelength
+B. frequency and speed
+C. speed and wavelength
+D. speed only
+Answer:","[-5.3203630447387695, -3.3672378063201904, -0.22661280632019043, -1.8359878063201904]",C
+136,"A rigid, solid container of constant volume holds an ideal gas of volume v1 and temperature T1 and pressure P1. The temperature is increased in an isochoric process. Which of the following is NOT true?
+A. The average speed of the molecules increases.
+B. The pressure increases.
+C. The kinetic energy of the system increases.
+D. The volume increases.
+Answer:","[-4.851606845855713, -4.085981845855713, -4.601606845855713, -0.039106618613004684]",D
+137,"A string of fixed tension and linear mass density is attached to a vibrating speaker. It is observed that a speaker frequency of 60 Hz does not produce standing waves in the string. Which explanation for this phenomenon is correct?
+A. The string length is not a multiple of half the wavelength of the wave.
+B. The wave speed on the string is fixed.
+C. 60 Hz is in the lowest range of audible sound.
+D. The wavelength of the wave produced by the speaker is equal to the speed of waves on the string divided by 60 Hz.
+Answer:","[-0.4961604177951813, -1.9649103879928589, -3.0117855072021484, -1.6211603879928589]",A
+138,"A spherical charge distribution varies with the radius r by the equation ρ = ar, where ρ is the volume charge density and a is a positive constant. The distribution goes out to a radius R. Which of the following is true of the electric field strength due to this charge distribution at a distance r from the center?
+A. It increases as r approaches infinity.
+B. It decreases linearly for r > R.
+C. It increases linearly for r > R.
+D. It increases non-linearly for r < R.
+Answer:","[-2.2042548656463623, -0.7823798656463623, -1.4386298656463623, -1.6730048656463623]",D
+139,"An alarm whose frequency is 400 Hz is dropped out of a third-floor window. The student who drops it measures the frequency with a very sensitive oscilloscope. The measured frequency
+A. appears higher than 400 Hz and the frequency increase as it falls
+B. appears higher than 400 Hz and the frequency decreases as it falls
+C. appears lower than 400 Hz and the frequency decreases as it falls
+D. appears lower than 400 Hz and the frequency increases as it falls
+Answer:","[-1.368839144706726, -1.150089144706726, -1.290714144706726, -1.931339144706726]",C
+140,"Heat is added to a cylindrical aluminum rod of radius Q and length ℓ. The temperature difference between the two ends of the rod varies from 10°C to 20°C. What geometric factors will influence the rate heat is transferred along the rod?
+A. Only the length
+B. Only the area of the rod
+C. Both the length and area
+D. Neither the length nor area
+Answer:","[-1.2111587524414062, -1.6955337524414062, -0.7892836928367615, -2.8361587524414062]",C
+141,"Optometrists use a linear scale of lens power, measured in diopters, to prescribe corrective lenses. Sufferers of myopia, or nearsightedness, have difficulty resolving distant objects because the lenses in their eyes are too strong. If a myopic person has a prescription of -5 diopters, what image do her corrective lenses create for distant objects?
+A. An upright, real image about 20 cm in front of her eyes
+B. An upright, virtual image about 20 cm in front of her eyes
+C. An inverted, real image about 20 cm behind her eyes
+D. An inverted, virtual image 5 cm behind her eyes
+Answer:","[-0.9319847822189331, -1.556984782218933, -1.994484782218933, -1.369484782218933]",B
+142,"A nonconducting sphere is given a nonzero net electric charge, +Q, and then brought close to a neutral conducting sphere of the same radius. Which of the following will be true?
+A. An electric field will be induced within the conducting sphere.
+B. The conducting sphere will develop a net electric charge of –Q.
+C. The spheres will experience an electrostatic attraction.
+D. The spheres will experience an electrostatic repulsion.
+Answer:","[-1.4153227806091309, -1.8840727806091309, -1.2903227806091309, -1.1496977806091309]",C
+143,"A charged particle moves through a magnetic field and experiences a force f. New particles are sent into the same magnetic field. If the new particles have twice the charge, twice the mass, and twice the velocity, the new force would be
+A. 4F
+B. 2F
+C. F
+D. 1/2 F
+Answer:","[-1.39923095703125, -1.91485595703125, -1.08673095703125, -1.33673095703125]",A
+144,"An electric dipole consists of a pair of equal but opposite point charges of magnitude 4.0 nC separated by a distance of 2.0 cm. What is the electric field strength at the point midway between the charges?
+A. 0
+B. 9.0 × 10^4 V/m
+C. 1.8 × 10^5 V/m
+D. 7.2 × 10^5 V/m
+Answer:","[-2.6828956604003906, -1.3547706604003906, -0.7610206604003906, -1.6047706604003906]",D
+145,"Two isolated particles, A and B, are 4 m apart. Particle A has a net charge of 2Q, and B has a net charge of Q. The ratio of the magnitude of the electric force on A to that on B is
+A. 4:01
+B. 2:01
+C. 1:01
+D. 1:02
+Answer:","[-1.7499076128005981, -1.5155326128005981, -1.1717826128005981, -1.2342826128005981]",C
+146,"A rock drops onto a pond with a smooth surface. A few moments later, the wave produced by the rock’s impact arrives at the shore, touching the ankles of a wading child. Which of the following observations provides evidence that the portion of the wave hitting the child’s ankles carries less energy than the wave did when it was first created by the rock’s impact?
+A. The wave is moving more slowly.
+B. The wave pulse’s width has become greater.
+C. The wave pulse’s width has become smaller.
+D. The wave’s height has become smaller.
+Answer:","[-3.203209638595581, -1.6094595193862915, -3.765709638595581, -0.3125845491886139]",D
+147,"Physics students are checking the constant acceleration equations of kinematics by measuring the velocity of a tennis ball that is dropped and falls 6 meters and then passes through a photogate. The predicted velocity is 20% above the velocity measured by the photogate. Which of the following best describes the cause of the large percent difference?
+A. The ball changes its shape while falling.
+B. The acceleration of gravity varies as the ball is falling.
+C. Air resistance increases the acceleration of the ball.
+D. The acceleration of the balls varies with the velocity.
+Answer:","[-1.8289533853530884, -1.1727033853530884, -1.3914533853530884, -1.2977033853530884]",D
+148,"Mercury orbits the sun in about one-fifth of an Earth year. If 1 AU is defined as the distance from the Earth to the sun, what is the approximate distance between Mercury and the sun?
+A. (1/25) AU
+B. (1/9) AU
+C. (1/5) AU
+D. (1/3) AU
+Answer:","[-2.551873207092285, -1.0518732070922852, -0.7706231474876404, -2.254998207092285]",D
+149,"The Gravitron is a carnival ride that looks like a large cylinder. People stand inside the cylinder against the wall as it begins to spin. Eventually, it is rotating fast enough that the floor can be removed without anyone falling. Given then the coefficient of friction between a person’s clothing and the wall is μ, the tangential speed is v, and the radius of the ride is R, what is greatest mass that a person can be to safely go on this ride?
+A. μv^2/(rg)
+B. r^2v^2/(μg)
+C. rg/(μv^2)
+D. None of the above.
+Answer:","[-0.9402087926864624, -1.6902087926864624, -1.8308337926864624, -1.4089587926864624]",D
+150,"An artificial satellite orbits Earth just above the atmosphere in a circle with constant speed. A small meteor collides with the satellite at point P in its orbit, increasing its speed by 1%, but not changing the instantaneous direction of the satellite’s velocity. Which of the following describes the satellite’s new orbit?
+A. The satellite now orbits in an ellipse, with P as the farthest approach to Earth.
+B. The satellite now orbits in an ellipse, with P as the closest approach to Earth.
+C. The satellite now orbits in a circle of larger radius.
+D. The satellite now orbits in a circle of smaller radius.
+Answer:","[-1.318561315536499, -1.334186315536499, -1.537311315536499, -1.396686315536499]",B

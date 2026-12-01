@@ -1,0 +1,1411 @@
+idx,question,prediction,label
+0,"A 10-N force at an angle 45° above the horizontal has a horizontal component of about
+A. 7 N
+B. 5 N
+C. 10 N
+D. 12 N
+Answer:","[-0.5859375, -1.2109375, -2.578125, -2.703125]",A
+1,"A completely submerged object always displaces its own
+A. weight of fluid.
+B. volume of fluid.
+C. density of fluid.
+D. All of these.
+Answer:","[-1.5546875, -0.427734375, -4.0625, -2.171875]",B
+2,"When a diver points a flashlight upward toward the surface of the water at an angle 20° from the normal, the beam of light
+A. totally internally reflects
+B. passes into the air above
+C. is absorbed
+D. None of these
+Answer:","[-1.484375, -0.486328125, -3.109375, -2.234375]",B
+3,"According to four-dimensional geometry, the angles of a triangle add to 180°
+A. always.
+B. sometimes.
+C. never.
+D. on planet Earth only.
+Answer:","[-2.046875, -1.296875, -0.546875, -4.1875]",B
+4,"A voltage will be induced in a wire loop when the magnetic field within that loop
+A. changes
+B. aligns with the electric field
+C. is at right angles to the electric field
+D. converts to magnetic energy
+Answer:","[-0.05712890625, -4.1875, -3.5625, -4.6875]",A
+5,"Among these colors, the one that has the most energy per photon is
+A. red
+B. yellow-green
+C. blue
+D. violet
+Answer:","[-2.609375, -2.609375, -1.8671875, -0.36328125]",D
+6,"According to general relativity,
+A. mass distorts spacetime.
+B. gravity affects clocks.
+C. light can’t escape from a black hole.
+D. All of these.
+Answer:","[-3.6875, -4.3125, -4.1875, -0.0625]",D
+7,"A step-up transformer in an electric circuit can step up
+A. voltage
+B. energy
+C. Both of these
+D. Neither of these
+Answer:","[-0.3125, -2.8125, -1.9375, -2.8125]",A
+8,"Spectral lines of the elements are
+A. chaotic
+B. ordered
+C. positioned by amplitude
+D. in phase
+Answer:","[-3.078125, -0.08349609375, -3.953125, -4.34375]",B
+9,"A wave transfers
+A. amplitude
+B. wavelength
+C. frequency
+D. energy
+Answer:","[-4.0625, -4.3125, -4.3125, -0.0498046875]",D
+10,"Immediately after two separated charged particles are released from rest, both increase in acceleration. The sign of charge of the particles is therefore
+A. the same
+B. opposite
+C. Either of these
+D. Need more information
+Answer:","[-1.7421875, -0.365234375, -2.234375, -4.25]",B
+11,"The surface of planet Earth loses energy to outer space due mostly to
+A. conduction
+B. convection
+C. radiation
+D. radioactivity
+Answer:","[-4.5625, -3.8125, -0.055908203125, -3.9375]",C
+12,"In a series circuit, if the current in one lamp is 2 A, the current in the lamp next to it is
+A. half, 1 A
+B. 2 A
+C. Depends on which lamp is closer to the battery
+D. Not enough information to say
+Answer:","[-4.53125, -0.04296875, -4.28125, -4.15625]",B
+13,"As a blinking light source approaching you gains speed, you see the frequency of flashes
+A. increase.
+B. decrease.
+C. remain unchanged.
+D. None of these.
+Answer:","[-0.203125, -2.203125, -3.078125, -3.953125]",A
+14,"In the absence of air resistance a ball of mass m is tossed upward to reach a height of 20 m. At the 10-m position half way up the net force on the ball is
+A. 2mg
+B. mg
+C. mg/2
+D. mg/4
+Answer:","[-2.640625, -1.015625, -1.265625, -1.265625]",B
+15,"Pumice is a volcanic rock that floats in water. The density of pumice compared with that of water is
+A. less.
+B. equal.
+C. greater.
+D. none because it sinks.
+Answer:","[-0.189453125, -2.4375, -2.6875, -4.4375]",A
+16,"When you look at the red petals of a rose the color light you're seeing is
+A. red.
+B. green.
+C. white minus red.
+D. a mixture of green and yellow.
+Answer:","[-0.66015625, -2.28125, -1.0390625, -3.78125]",A
+17,"Compared with the sound you hear from the siren of a stationary fire engine the sound you hear when it approaches you has an increased
+A. speed
+B. frequency
+C. wavelength
+D. All of these
+Answer:","[-3.359375, -0.1044921875, -3.484375, -3.609375]",B
+18,"When you squeeze an air-filled party balloon, you increase its
+A. volume
+B. mass
+C. weight
+D. density
+Answer:","[-3.296875, -3.421875, -2.671875, -0.16796875]",D
+19,"Polarization is a property of
+A. transverse waves
+B. longitudinal waves
+C. all waves
+D. None of these
+Answer:","[-0.1181640625, -3.125, -3.125, -4.0]",A
+20,"In a vacuum, an object has no
+A. buoyant force
+B. mass
+C. weight
+D. All of these
+Answer:","[-1.1015625, -2.859375, -0.73046875, -2.109375]",A
+21,"Temperature is generally proportional to a substance’s
+A. thermal energy.
+B. vibrational kinetic energy.
+C. average translational kinetic energy.
+D. rotational kinetic energy.
+Answer:","[-1.9375, -2.4375, -0.435546875, -2.1875]",C
+22,"In a hydraulic press operation, the output piston cannot
+A. move farther than the input piston
+B. exceed the force input
+C. exceed the input piston’s speed
+D. produce increased energy
+Answer:","[-1.5546875, -1.8046875, -1.1796875, -1.1796875]",D
+23,"When a spinning system contracts in the absence of an external torque its rotational speed increases and its angular momentum
+A. decreases
+B. increases
+C. remains unchanged
+D. may increase or decrease
+Answer:","[-2.796875, -0.91796875, -0.66796875, -3.796875]",C
+24,"According to Hooke’s law, if you hang by a tree branch and note how much it bends, then hanging with twice the weight produces
+A. half the bend.
+B. the same bend if the branch doesn’t break.
+C. twice the bend.
+D. 4 times the bend.
+Answer:","[-3.6875, -1.4375, -1.0625, -0.94140625]",C
+25,"When an increase in speed doubles the kinetic energy of a moving body its momentum
+A. increases but less than doubles
+B. doubles
+C. more than doubles
+D. depends on factors not stated
+Answer:","[-2.140625, -0.271484375, -2.640625, -3.015625]",A
+26,"Suppose the number of neutrons in a reactor that is starting up doubles each minute reaching one billion neutrons in 10 minutes. When did the number of neutrons reach half a billion?
+A. 1 minute.
+B. 2 minutes.
+C. 5 minutes.
+D. 9 minutes.
+Answer:","[-2.140625, -2.015625, -0.88671875, -1.140625]",D
+27,"If an object is already moving and the sum of all the vector forces on a mass is zero, then the object will
+A. move at a constant speed in a straight line
+B. accelerate at a constant rate in a straight line
+C. come to rest
+D. increase its amount of inertia
+Answer:","[-0.06298828125, -3.4375, -4.0625, -4.8125]",A
+28,"Relativity equations for time, length, and momentum hold true for
+A. everyday low speeds.
+B. relativistic speeds.
+C. Both of these.
+D. Neither of these.
+Answer:","[-2.09375, -0.58984375, -1.2109375, -3.96875]",C
+29,"Put a saucer of water on your table. A process that then occurs is
+A. evaporation
+B. condensation
+C. Both
+D. Neither
+Answer:","[-0.416015625, -2.671875, -1.5390625, -3.046875]",C
+30,"A barometer that uses water instead of mercury will be
+A. shorter
+B. taller
+C. equal in height
+D. inoperable
+Answer:","[-1.03125, -0.52734375, -3.15625, -4.78125]",B
+31,"A heavy rock and a light rock in free fall (zero air resistance) have the same acceleration. The heavy rock doesn't have a greater acceleration because the
+A. force due to gravity is the same on each.
+B. air resistance is always zero in free fall.
+C. inertia of both rocks is the same.
+D. ratio of force to mass is the same.
+Answer:","[-1.765625, -3.390625, -3.765625, -0.263671875]",D
+32,"When an increase in speed doubles the momentum of a moving body its kinetic energy
+A. increases but less than doubles
+B. doubles
+C. more than doubles
+D. depends on factors not stated
+Answer:","[-1.7890625, -1.6640625, -0.54296875, -2.796875]",C
+33,"The equation E = mc^2 indicates that energy
+A. equals mass moving at the speed of light squared.
+B. equals moving mass.
+C. is fundamentally different than mass.
+D. and mass are closely related.
+Answer:","[-3.8125, -3.6875, -4.4375, -0.0634765625]",D
+34,"General relativity predicts that
+A. light leaving the Sun is slowed by gravity.
+B. light passing the Sun is deflected.
+C. a clock on the Sun’s surface runs faster than on Earth.
+D. All of these.
+Answer:","[-2.6875, -0.93359375, -3.6875, -0.68359375]",D
+35,"When an element ejects an alpha particle, the atomic number of the resulting element
+A. reduces by 2
+B. reduces by 4
+C. increases by 2
+D. increases by 4
+Answer:","[-0.2216796875, -2.71875, -2.21875, -3.84375]",A
+36,"As more lamps are connected in parallel in a circuit, the current in the power source
+A. increases
+B. decreases
+C. remains the same
+D. Not enough information to say
+Answer:","[-0.412109375, -2.28125, -1.6640625, -3.15625]",A
+37,"An airplane with its nose pointing north with an airspeed of 40 km/h in a 30-km/h crosswind (at right angles) has a groundspeed of
+A. 30 km/h
+B. 40 km/h
+C. 50 km/h
+D. 60 km/h
+Answer:","[-2.765625, -1.765625, -0.388671875, -2.515625]",C
+38,"The energy of an emitted photon is related to its
+A. amplitude
+B. polarization
+C. momentum
+D. frequency
+Answer:","[-3.75, -4.0, -2.625, -0.12451171875]",D
+39,"Thermal conduction involves mainly
+A. electrons
+B. protons
+C. neutrons
+D. ions
+Answer:","[-0.12060546875, -3.25, -3.875, -3.0]",A
+40,"Compared with the current in an LED lamp the current in the connecting wire is
+A. less.
+B. more.
+C. the same.
+D. Need more information.
+Answer:","[-1.1875, -1.3125, -1.0625, -2.6875]",C
+41,"Bow waves are produced by waves of water
+A. overlapping one another
+B. constructively interfering
+C. moving slower than the source producing them
+D. All of these
+Answer:","[-3.046875, -3.046875, -0.796875, -0.796875]",D
+42,"The speed of sound is slightly greater on a
+A. cold day
+B. hot day
+C. day with steady temperature
+D. None of these
+Answer:","[-1.7109375, -0.3359375, -2.453125, -4.34375]",B
+43,"Consider two mercury barometers, one having a cross-sectional area of 1 cm2 and the other 2 cm2. The height of mercury in the narrower tube is
+A. half
+B. twice
+C. the same
+D. None of these
+Answer:","[-3.40625, -2.78125, -0.1533203125, -3.28125]",C
+44,"The second law of thermodynamics tells us that heat doesn’t flow from
+A. hot to cold ever
+B. cold to hot ever
+C. hot to cold without external energy
+D. cold to hot without external energy
+Answer:","[-3.25, -0.87109375, -2.125, -0.87109375]",D
+45,"In a mixture of hydrogen oxygen and nitrogen gases at a given temperature the molecules having the greatest average speed are those of
+A. hydrogen.
+B. oxygen.
+C. nitrogen.
+D. But all have the same speed on average.
+Answer:","[-0.25, -3.375, -3.5, -1.875]",A
+46,"Compared with the power input, the power output of an ideal transformer is
+A. greater
+B. less
+C. the same
+D. Any of these
+Answer:","[-2.8125, -3.4375, -0.1845703125, -2.6875]",C
+47,"The amount of air drag on an 0.8-N flying squirrel dropping vertically at terminal velocity is
+A. less than 0.8 N
+B. 0.8 N
+C. greater than 0.8 N
+D. dependent on the orientation of its body
+Answer:","[-2.28125, -0.275390625, -2.53125, -2.90625]",B
+48,"The vibrations in a longitudinal wave move in a direction
+A. along and parallel to the wave
+B. perpendicular to the wave
+C. Both of these
+D. Neither of these
+Answer:","[-0.173828125, -2.421875, -3.046875, -3.921875]",A
+49,"The potential energy of a compressed spring and the potential energy of a charged object both depend on
+A. the work done on them
+B. motion
+C. Both of these
+D. Neither of these
+Answer:","[-0.412109375, -3.53125, -2.40625, -1.5390625]",A
+50,"A step-up transformer in an electrical circuit can step up
+A. voltage
+B. energy
+C. Both of these
+D. Neither of these
+Answer:","[-0.328125, -2.703125, -1.953125, -2.703125]",A
+51,"The neutrons in an atom are normally found
+A. inside the nucleus
+B. outside the nucleus
+C. Either of these
+D. Neither of these
+Answer:","[-0.271484375, -2.140625, -2.390625, -3.765625]",A
+52,"The greenish-blue color of ocean water is due mostly to light that hasn’t been
+A. absorbed
+B. reflected
+C. scattered
+D. refracted
+Answer:","[-0.6796875, -2.0625, -1.1796875, -2.9375]",A
+53,"Noise-canceling devices make use of sound
+A. destruction
+B. interference
+C. resonance
+D. amplification
+Answer:","[-3.46875, -0.0947265625, -3.34375, -3.84375]",B
+54,"Black is the combination of
+A. all the colors together
+B. two or more appropriate colors
+C. light when a prism is held upside down
+D. None of these
+Answer:","[-0.330078125, -2.828125, -2.828125, -1.953125]",D
+55,"In a circuit of two lamps in parallel, if the current in one lamp is 2 A, the current in the other lamp is
+A. about 1 A
+B. 2 A
+C. Depends on which lamp is closer to the battery
+D. Not enough information to say
+Answer:","[-3.234375, -0.11181640625, -3.984375, -3.109375]",D
+56,"Which of these changes when light refracts in passing from one medium to another?
+A. Speed only
+B. Wavelength only
+C. Both speed and wavelength
+D. Neither of these
+Answer:","[-1.2109375, -1.5859375, -1.0859375, -1.8359375]",C
+57,"If the frequency of one source of sound is 500 Hz and a second sound source is 504 Hz, then when the two waves interfere with each other, the beat frequency will be
+A. 2 Hz
+B. 4 Hz
+C. 8 Hz
+D. 16 Hz
+Answer:","[-1.9765625, -0.2255859375, -2.96875, -4.59375]",B
+58,"The loudness of a sound is most closely related to its
+A. frequency
+B. period
+C. wavelength
+D. amplitude
+Answer:","[-3.0, -3.625, -3.375, -0.1201171875]",D
+59,"The electric field inside the dome of a Van de Graaff generator is zero when the dome is
+A. charged
+B. uncharged
+C. Either of these
+D. Neither of these
+Answer:","[-1.3359375, -0.70703125, -1.9609375, -2.328125]",C
+60,"The redness of a sunrise or sunset is due mostly to light that hasn’t been
+A. absorbed
+B. transmitted
+C. scattered
+D. polarized
+Answer:","[-3.0, -3.875, -0.1201171875, -3.25]",C
+61,"When a nucleus of uranium-238 emits an alpha particle, left behind is
+A. thorium-242
+B. thorium-238
+C. thorium-234
+D. radium-214
+Answer:","[-4.0, -2.515625, -0.1376953125, -3.640625]",C
+62,"The Doppler effect occurs when a source of sound moves
+A. toward you
+B. away from you
+C. Both of these
+D. None of these
+Answer:","[-2.828125, -2.578125, -0.2060546875, -3.453125]",C
+63,"When a proton is plucked from an atomic nucleus, the atom has a decrease in
+A. charge
+B. energy
+C. mass
+D. all of these
+Answer:","[-2.03125, -2.15625, -1.2734375, -0.7734375]",D
+64,"If the Sun were twice as massive, its pull on Mars would be
+A. unchanged
+B. twice as much
+C. half as much
+D. four times as much
+Answer:","[-3.921875, -2.171875, -3.921875, -0.171875]",B
+65,"During the time an aircraft produces a sonic boom the aircraft is
+A. breaking the sound barrier
+B. pulling out of a subsonic dive
+C. flying faster than sound
+D. Each of these produces a sonic boom
+Answer:","[-2.6875, -3.1875, -1.1796875, -0.55859375]",C
+66,"When food is exposed to gamma radiation, the food
+A. becomes slightly radioactive
+B. doesn’t become radioactive
+C. will spoil faster
+D. should be avoided
+Answer:","[-2.0625, -0.1806640625, -3.8125, -4.5625]",B
+67,"The red glow in the neon tube of an advertising sign is a result of
+A. fluorescence.
+B. coherence.
+C. polarization.
+D. de-excitation.
+Answer:","[-3.015625, -3.515625, -3.140625, -0.1328125]",D
+68,"Light that is not transmitted by opaque materials is
+A. reflected or converted to internal energy in the material.
+B. mainly reflected.
+C. mainly refracted.
+D. transmitted at a lower frequency.
+Answer:","[-0.10791015625, -2.609375, -3.984375, -4.84375]",A
+69,"Imagine you're standing on the surface of a shrinking planet. If it shrinks to one-tenth its original diameter with no change in mass on the shrunken surface you'd weigh
+A. 1/100 as much
+B. 10 times as much
+C. 100 times as much
+D. 1000 times as much
+Answer:","[-2.6875, -1.1953125, -0.8203125, -1.6953125]",C
+70,"A magnetic force acting on a beam of electrons can change its
+A. direction
+B. energy
+C. Both of these
+D. Neither of these
+Answer:","[-0.470703125, -2.34375, -1.46875, -3.09375]",A
+71,"Microscopic slush in water tends to make the water
+A. more dense
+B. less dense
+C. more slippery
+D. warmer
+Answer:","[-0.1904296875, -2.0625, -3.4375, -4.5625]",A
+72,"The speed of sound in air depends on
+A. frequency.
+B. wavelength.
+C. air temperature.
+D. All of these.
+Answer:","[-3.34375, -3.21875, -0.2138671875, -2.21875]",C
+73,"Heat comes from the Sun to Earth by the process of
+A. conduction
+B. convection
+C. radiation
+D. All of these, although radiation is greatest
+Answer:","[-3.90625, -3.53125, -0.53125, -1.03125]",C
+74,"A torque is a force
+A. like any other force
+B. multiplied by a lever arm
+C. that is fictitious
+D. that accelerates things
+Answer:","[-3.71875, -0.08837890625, -3.21875, -4.09375]",B
+75,"All of the following are electromagnetic waves EXCEPT
+A. microwaves
+B. light waves
+C. X-rays
+D. None is outside the family; all are electromagnetic waves
+Answer:","[-3.03125, -3.15625, -3.65625, -0.15234375]",D
+76,"Big brother and little sister can balance on a seesaw because of balanced
+A. forces
+B. torques
+C. energies
+D. All of these
+Answer:","[-1.9375, -0.185546875, -4.1875, -5.1875]",B
+77,"Any atom that emits an alpha particle or beta particle
+A. becomes an atom of a different element always.
+B. may become an atom of a different element.
+C. becomes a different isotope of the same element.
+D. increases its mass.
+Answer:","[-2.328125, -0.4453125, -1.4453125, -3.828125]",A
+78,"Regelation occurs due to water’s
+A. high specific heat
+B. open-structured ice crystals
+C. high rate of expansion
+D. slight tendency to freeze when its temperature is lowered
+Answer:","[-2.703125, -0.458984375, -2.703125, -1.4609375]",B
+79,"A big fish swims upon and swallows a small fish that is at rest. Right after lunch, the fattened big fish has a change in
+A. speed
+B. momentum
+C. Both
+D. Neither
+Answer:","[-1.828125, -1.328125, -1.328125, -1.203125]",A
+80,"A capacitor can store
+A. charge
+B. energy
+C. Both of these
+D. Neither of these
+Answer:","[-2.28125, -1.28125, -0.53125, -3.90625]",C
+81,"For a tube closed at one end, the length of the tube at a frequency of 256 Hz will be
+A. one-quarter the value for a tube open at both ends
+B. one-half the value for a tube open at both ends
+C. twice the value for a tube open at both ends
+D. four times the value for a tube open at both ends
+Answer:","[-2.03125, -1.0234375, -1.0234375, -1.8984375]",B
+82,"The period of a 10-Hz wave is
+A. 1/10 s
+B. 1.0 s
+C. 10 s
+D. None of these
+Answer:","[-0.56640625, -1.1953125, -2.5625, -3.0625]",A
+83,"If the Sun collapsed to become a black hole Planet Earth would
+A. continue in its present orbit.
+B. likely be sucked into the black hole.
+C. be pulled apart by tidal forces.
+D. Both C and D.
+Answer:","[-0.5, -2.25, -2.25, -1.75]",A
+84,"The electric field between a pair of oppositely charged parallel plates
+A. gets weaker with distance inside the plates
+B. follows the inverse-square law
+C. Both of these
+D. Neither of these
+Answer:","[-0.93359375, -1.8046875, -2.0625, -1.1796875]",D
+85,"The flight of a blimp best illustrates
+A. Archimedes’ principle
+B. Pascal’s principle
+C. Bernoulli’s principle
+D. Boyle’s law
+Answer:","[-0.12890625, -3.0, -3.25, -3.5]",A
+86,"The distance of your image behind a plane mirror is equal to
+A. half your height
+B. half your distance from the mirror
+C. your distance in front of the mirror
+D. more than your distance in front of the mirror
+Answer:","[-4.625, -0.6328125, -1.0078125, -2.390625]",C
+87,"The discrete orbits of electrons are best understood when modeled by
+A. high-speed particles
+B. particles on springs
+C. waves
+D. photons
+Answer:","[-2.796875, -2.796875, -0.1748046875, -3.296875]",C
+88,"Heat engines, such as a jet engine, are more efficient when run at
+A. high temperatures
+B. constant temperatures
+C. low temperatures
+D. a constant rate
+Answer:","[-0.26953125, -2.265625, -2.265625, -3.640625]",A
+89,"The phenomenon of interference occurs for
+A. sound waves
+B. light waves
+C. Both of these
+D. Neither of these
+Answer:","[-2.578125, -1.8359375, -0.333984375, -3.203125]",C
+90,"As more lamps are connected in a series circuit the current in the power source
+A. increases.
+B. decreases.
+C. remains much the same.
+D. Need more information.
+Answer:","[-2.25, -2.375, -0.37109375, -2.25]",B
+91,"When you buy a pipe in a hardware store, the water isn’t included. When you buy copper wire, electrons
+A. must be supplied by you
+B. are included in the wire
+C. may fall out—hence insulation
+D. None of these
+Answer:","[-2.640625, -0.1435546875, -3.390625, -3.640625]",B
+92,"When a uranium nucleus undergoes fission the energy released is primarily in the form of
+A. gamma radiation.
+B. kinetic energy of fission fragments.
+C. kinetic energy of ejected neutrons.
+D. All of these about equally.
+Answer:","[-1.15625, -0.66015625, -2.78125, -2.28125]",B
+93,"Most of the radiation in Earth’s biosphere is
+A. natural background radiation
+B. the result of military activities
+C. from nuclear power plants
+D. in the form of cosmic rays
+Answer:","[-0.1279296875, -3.375, -3.625, -2.875]",A
+94,"When white light enters a prism green light is bent more than
+A. blue light.
+B. violet light.
+C. red light.
+D. None of these choices is correct.
+Answer:","[-2.640625, -2.890625, -0.271484375, -2.265625]",C
+95,"When a ball at rest hangs by a single vertical string tension in the string is mg. If the ball is made to move in amhorizontal circle so that the string describes a cone string tension
+A. is mg
+B. is greater than mg always
+C. is less than mg always
+D. may be greater or less than mg depending on the speed of the ball
+Answer:","[-2.515625, -1.015625, -2.390625, -0.76953125]",B
+96,"When a tin can is whirled in a horizontal circle, the net force on the can acts
+A. inward
+B. outward
+C. upward
+D. None of these
+Answer:","[-0.294921875, -1.921875, -2.921875, -3.046875]",A
+97,"The highest ocean tides occur when Earth and the Moon are
+A. lined up with the Sun
+B. at right angles to the Sun
+C. at any angle to the Sun
+D. lined up during spring
+Answer:","[-0.099609375, -2.96875, -4.09375, -3.71875]",A
+98,"Lift a 100-N crate with an ideal pulley system by pulling a rope downward with 25 N of force. For every 1-m length of rope pulled down, the crate rises
+A. 25 cm
+B. 25 m
+C. 50 cm
+D. None of these
+Answer:","[-1.3203125, -1.4453125, -1.1953125, -1.6953125]",A
+99,"Hot sand cools off faster at night than does vegetation. Compared with vegetation, sand’s specific heat capacity is
+A. lower
+B. higher
+C. about the same
+D. Can’t say
+Answer:","[-0.1376953125, -3.015625, -2.890625, -3.890625]",A
+100,"The color of light most intense in the solar radiation curve is
+A. infrared
+B. red
+C. yellow-green
+D. violet
+Answer:","[-3.203125, -2.578125, -0.2060546875, -2.703125]",C
+101,"If the current in the filament of a lamp is 3 A, the current in the connecting wire is
+A. less than 3 A
+B. 3 A
+C. more than 3 A
+D. Not enough information to say
+Answer:","[-3.421875, -0.1728515625, -2.671875, -2.921875]",B
+102,"If two protons and two neutrons are removed from the nucleus of neon-20, a nucleus of which element remains?
+A. Magnesium-22
+B. Magnesium-20
+C. Oxygen-18
+D. Oxygen-16
+Answer:","[-2.078125, -2.328125, -0.94921875, -0.94921875]",D
+103,"If a star that is 20 light-years from Earth explodes, gravitational waves from the explosion would reach Earth in
+A. less than 20 years.
+B. 20 years.
+C. more than 20 years.
+D. None of these.
+Answer:","[-1.4140625, -0.53515625, -3.03125, -2.28125]",B
+104,"In a mixture of hydrogen, oxygen, and nitrogen gases at a given temperature, the fastest molecules on average are those of
+A. hydrogen
+B. oxygen
+C. nitrogen
+D. All have same average speed
+Answer:","[-0.392578125, -3.140625, -3.515625, -1.390625]",A
+105,"The mutual induction of electric and magnetic fields can produce
+A. light
+B. energy
+C. Both of these
+D. Neither of these
+Answer:","[-0.9921875, -2.359375, -0.7421875, -2.984375]",A
+106,"When a model car speeds up to three times its original speed, its kinetic energy is
+A. the same
+B. twice as great
+C. three times greater
+D. None of these
+Answer:","[-4.8125, -2.8125, -0.55859375, -1.0546875]",D
+107,"If an iron nucleus split in two, its fission fragments would have
+A. less mass per nucleon
+B. more mass per nucleon
+C. the same mass per nucleon
+D. either more or less mass per nucleon
+Answer:","[-0.7109375, -0.9609375, -2.328125, -3.703125]",B
+108,"The surface of Planet Earth loses energy to outer space due mostly to
+A. conduction.
+B. convection.
+C. radiation.
+D. radioactivity.
+Answer:","[-4.3125, -3.8125, -0.064453125, -3.6875]",C
+109,"The direction of natural processes is from states of
+A. higher order to lower order
+B. lower order to higher order
+C. disorganization to organization
+D. disorder to equilibrium
+Answer:","[-0.25, -1.875, -3.25, -3.75]",A
+110,"A principal source of the Earth’s internal energy is
+A. tidal friction.
+B. gravitational pressure.
+C. radioactivity.
+D. solar radiation.
+Answer:","[-2.90625, -2.03125, -0.287109375, -2.78125]",C
+111,"A diffraction grating relies on light
+A. interference
+B. amplitudes
+C. variations in brightness
+D. being composed of photons
+Answer:","[-0.052734375, -4.0625, -4.1875, -4.0625]",A
+112,"A satellite in Earth orbit is above Earth’s
+A. atmosphere
+B. gravitational field
+C. Both
+D. Neither
+Answer:","[-1.0390625, -2.53125, -0.78515625, -2.40625]",A
+113,"The time it takes for a pendulum swinging to and fro refers to its
+A. frequency
+B. period
+C. wavelength
+D. amplitude
+Answer:","[-2.171875, -0.1767578125, -3.671875, -3.921875]",B
+114,"As entropy in a system increases, energy in the system
+A. becomes more ordered
+B. becomes less ordered
+C. reaches equilibrium
+D. moves toward destruction
+Answer:","[-2.921875, -0.1728515625, -2.921875, -3.046875]",B
+115,"When water changes to steam, energy is
+A. absorbed by the water
+B. released by the water
+C. conserved as the phase change occurs
+D. changed to a different form
+Answer:","[-0.23828125, -3.234375, -1.984375, -3.484375]",A
+116,"According to Coulomb, a pair of charged particles placed twice as close to each other experience a force
+A. twice as strong
+B. four times as strong
+C. half as strong
+D. one-fourth as strong
+Answer:","[-4.3125, -0.050537109375, -4.4375, -3.921875]",B
+117,"The factors, both of which will increase the magnetic field strength of an electromagnet, are
+A. increased electrical current and fewer coils of wire
+B. increased diameter of coil and an increase in the number of coils
+C. an increase in the electrical current and using a strong ferromagnetic material like iron
+D. using an air core instead of iron and increasing the diameter of the coil
+Answer:","[-3.875, -2.625, -0.119140625, -4.125]",C
+118,"The team that wins in a tug-of-war is the team that
+A. produces more tension in the rope than the opponent
+B. pushes hardest on the ground
+C. Both
+D. Neither
+Answer:","[-1.2890625, -2.046875, -1.2890625, -1.1640625]",B
+119,"Which type of radiation from cosmic sources predominates on the inside of high-flying commercial airplanes?
+A. Alpha
+B. Beta
+C. Gamma
+D. None of these
+Answer:","[-2.0, -1.5078125, -0.6328125, -2.375]",C
+120,"Thermal convection involves mainly
+A. radiant energy
+B. fluids
+C. insulators
+D. All of these
+Answer:","[-3.375, -0.1279296875, -3.0, -3.375]",B
+121,"A 10-Ω resistor carries 10 A. The voltage across the resistor is
+A. 0
+B. more than 0 but less than 10 V
+C. 10 V
+D. more than 10 V
+Answer:","[-2.484375, -2.109375, -0.98828125, -0.86328125]",D
+122,"A cannonball is fired horizontally at 10 m/s from a cliff. Its speed one second after being fired is about
+A. 10 m/s
+B. 14 m/s
+C. 16 m/s
+D. 20 m/s
+Answer:","[-0.828125, -1.328125, -1.578125, -2.453125]",B
+123,"The average speed of a gazelle traveling a distance of 2 km in a time of one-half hour is
+A. 1 km/h
+B. 2 km/h
+C. 4 km/h
+D. greater than 4 km/h
+Answer:","[-2.203125, -1.5859375, -0.5859375, -2.078125]",C
+124,"The metal detectors people walk through at airports operate via
+A. Ohm’s law
+B. Faraday’s law
+C. Coulomb’s law
+D. Newton’s laws
+Answer:","[-2.625, -0.99609375, -0.87109375, -2.0]",B
+125,"Sound travels in
+A. solids
+B. liquids
+C. gases
+D. All of these
+Answer:","[-2.4375, -3.5625, -3.1875, -0.1884765625]",D
+126,"When a fusion reaction converts a pair of hydrogen isotopes to an alpha particle and a neutron most of the energy released is in the form of
+A. gamma radiation.
+B. kinetic energy of the alpha particle.
+C. kinetic energy of the neutron.
+D. All of these about equally.
+Answer:","[-2.34375, -1.96875, -0.34375, -2.96875]",C
+127,"Polarization is a property of
+A. transverse waves.
+B. longitudinal waves.
+C. all waves.
+D. None of these.
+Answer:","[-0.0771484375, -3.578125, -3.578125, -4.1875]",A
+128,"The phenomenon of beats results from sound
+A. reflection.
+B. refraction.
+C. interference.
+D. All of these.
+Answer:","[-4.25, -3.484375, -0.11083984375, -2.859375]",B
+129,"The lowest possible temperature is absolute zero, at
+A. 0 kelvin
+B. −273°C
+C. Both are the same
+D. None of these
+Answer:","[-1.328125, -1.203125, -0.953125, -3.328125]",C
+130,"Refraction occurs when a wave crosses a boundary and changes
+A. speed and direction
+B. intensity
+C. frequency
+D. amplitude
+Answer:","[-0.06787109375, -3.8125, -3.8125, -3.9375]",A
+131,"When you tap a piece of wood, it will produce a characteristic sound related to its
+A. wavelength
+B. amplitude
+C. period
+D. natural frequency
+Answer:","[-3.015625, -3.515625, -3.140625, -0.134765625]",D
+132,"When wind speeds up as it blows over the top of a hill, atmospheric pressure there
+A. increases
+B. decreases
+C. isn’t affected
+D. reduces to zero
+Answer:","[-2.078125, -0.2099609375, -3.078125, -4.09375]",B
+133,"When white light passes through a prism, the light that bends more than green is
+A. red
+B. yellow
+C. blue
+D. None of these
+Answer:","[-2.703125, -2.828125, -0.208984375, -2.828125]",C
+134,"If you travel at high speed, then compared with your friends who “stay at home,” you are
+A. older.
+B. younger.
+C. neither younger nor older.
+D. longer.
+Answer:","[-2.03125, -0.412109375, -1.6640625, -4.40625]",B
+135,"The component of velocity that can remain constant for a tossed baseball is
+A. horizontal
+B. vertical
+C. Either of these
+D. None of these
+Answer:","[-0.1640625, -2.671875, -2.921875, -3.921875]",A
+136,"The crystals that make up minerals are composed of
+A. atoms with a definite geometrical arrangement.
+B. molecules that perpetually move.
+C. X-ray patterns.
+D. 3-dimensional chessboards.
+Answer:","[-0.0947265625, -2.84375, -4.21875, -4.21875]",A
+137,"Two vectors, one 3 N and the other 4 N, can have a resultant of
+A. 0 N
+B. 5 N
+C. 8 N
+D. Any of these
+Answer:","[-1.9765625, -3.34375, -3.84375, -0.2265625]",B
+138,"Radioactivity has been around on Earth since the
+A. middle of the 1900s
+B. Industrial Revolution
+C. advent of medical technology
+D. Earth formed
+Answer:","[-3.9375, -3.9375, -4.0625, -0.060791015625]",D
+139,"When the shadow of the Moon falls on Earth, we have a
+A. lunar eclipse.
+B. solar eclipse.
+C. solar eclipse if it’s daytime and lunar eclipse if it’s nighttime.
+D. very dangerous event.
+Answer:","[-3.03125, -0.53515625, -1.03125, -5.03125]",B
+140,"In both fission and fusion, energy is released while mass
+A. decreases
+B. remains unchanged; is conserved
+C. increases
+D. may decrease or increase
+Answer:","[-0.265625, -2.265625, -2.640625, -2.890625]",A
+141,"When relatively slow-moving molecules condense from the air, the temperature of the remaining air tends to
+A. remain unchanged
+B. decrease
+C. increase
+D. spread out uniformly
+Answer:","[-3.515625, -0.51953125, -1.015625, -4.40625]",C
+142,"If the volume of an object were to double, with no change in mass, its density would
+A. halve.
+B. double.
+C. be the same.
+D. None of these.
+Answer:","[-0.07080078125, -4.5625, -4.0625, -3.328125]",A
+143,"The pressure at the bottom of a pond does NOT depend on the
+A. acceleration due to gravity.
+B. water density.
+C. depth of the pond.
+D. surface area of the pond.
+Answer:","[-5.03125, -4.90625, -4.78125, -0.0257568359375]",D
+144,"The blueness of the daytime sky is due mostly to light
+A. absorption
+B. transmission
+C. reflection
+D. scattering
+Answer:","[-4.1875, -3.953125, -3.328125, -0.07470703125]",D
+145,"A galvanometer can be calibrated to read electric
+A. current
+B. voltage
+C. Either of these
+D. Neither of these
+Answer:","[-0.59375, -1.96875, -1.46875, -2.59375]",C
+146,"Which of these temperatures is likely when a container of water at 20°C is mixed with water at 28°C?
+A. 19°C
+B. 22°C
+C. 30°C
+D. Higher than 30°C
+Answer:","[-3.609375, -0.36328125, -1.7421875, -2.359375]",B
+147,"To view your full-face image in a steamy mirror compared with the height of your face the minimum height of the patch to wipe away is
+A. one-quarter.
+B. one-half.
+C. the same.
+D. dependent on your distance from the mirror.
+Answer:","[-1.5859375, -0.8359375, -1.4609375, -2.078125]",B
+148,"The vibrations in a transverse wave move in a direction
+A. along the wave
+B. perpendicular to the wave
+C. Both of these
+D. Neither of these
+Answer:","[-2.9375, -0.1845703125, -2.4375, -3.6875]",B
+149,"A 1134-Hz tuning fork is sounded at the same time a piano note is struck. You hear three beats per second. The frequency of the piano string is
+A. 1131 Hz
+B. 1134 Hz
+C. 1137 Hz
+D. More information is needed
+Answer:","[-1.15625, -2.65625, -0.65625, -2.40625]",D
+150,"Huygens’ principle for light is primarily described by
+A. waves
+B. rays
+C. particles
+D. photons
+Answer:","[-0.1533203125, -2.40625, -3.53125, -3.90625]",A
+151,"When the temperature of a strip of iron is increased, the length of the strip
+A. also increases.
+B. actually decreases.
+C. may increase and may decrease.
+D. decreases in width as it gets longer.
+Answer:","[-0.1630859375, -2.90625, -2.53125, -4.28125]",A
+152,"When light undergoes interference, it can sometimes
+A. build up to more than the sum of amplitudes
+B. cancel completely
+C. Both of these
+D. Neither of these
+Answer:","[-2.6875, -1.4296875, -0.4296875, -3.4375]",B
+153,"When the color yellow is seen on your TV screen the phosphors being activated on the screen are
+A. mainly yellow.
+B. blue and red.
+C. green and yellow.
+D. red and green.
+Answer:","[-4.1875, -3.578125, -3.578125, -0.0751953125]",D
+154,"Which of these does NOT belong in the family of electromagnetic waves?
+A. Light
+B. Sound
+C. Radio waves
+D. X-rays
+Answer:","[-4.5625, -0.06884765625, -4.0625, -3.3125]",B
+155,"A math book and a physics book sitting on a table are tied together with a length of string. With the string taut one book is pushed off the edge of the table. As it falls the other book is dragged horizontally across the table surface. With no friction acceleration of the books is
+A. zero
+B. g/2
+C. g
+D. a value between zero and g
+Answer:","[-1.015625, -1.765625, -1.015625, -2.265625]",D
+156,"A motor and a generator are
+A. similar devices
+B. very different devices
+C. forms of transformers
+D. energy sources
+Answer:","[-0.05859375, -3.3125, -4.5625, -4.9375]",A
+157,"As more lamps are connected in parallel in a circuit the current in the power source
+A. increases.
+B. decreases.
+C. remains much the same.
+D. Need more information.
+Answer:","[-0.7578125, -2.25, -1.0078125, -2.875]",A
+158,"Newton’s law of cooling applies to objects that
+A. cool
+B. warm up
+C. Both
+D. Neither
+Answer:","[-2.265625, -3.140625, -0.26171875, -2.765625]",C
+159,"The fact that the Moon always shows its same face to Earth is evidence that the Moon rotates about its axis about once per
+A. day
+B. month
+C. year
+D. None of these for the moon does not rotate about an axis
+Answer:","[-2.453125, -0.2041015625, -3.078125, -3.078125]",B
+160,"Consider a ball rolling in a horizontal circular path on the inside surface of a cone. The normal force on the ball
+A. is mg
+B. is greater than mg always
+C. may be greater or less than mg
+D. is less than mg always
+Answer:","[-2.59375, -1.59375, -0.71484375, -1.46875]",B
+161,"The compressions and rarefactions in sound normally travel
+A. in the same direction
+B. in opposite directions
+C. at right angles to each other
+D. None of these
+Answer:","[-0.2060546875, -1.953125, -3.828125, -3.953125]",A
+162,"The power required to raise a 100-kg crate a vertical distance of 2 m in a time of 4 s is
+A. 200 W
+B. 500 W
+C. 800 W
+D. 2000 W
+Answer:","[-1.765625, -0.890625, -1.515625, -1.640625]",B
+163,"The phenomenon of beats is the result of sound
+A. destruction
+B. interference
+C. resonance
+D. amplification
+Answer:","[-4.0625, -0.06884765625, -3.5625, -3.9375]",B
+164,"Interference is characteristic of
+A. sound waves
+B. light waves
+C. water waves
+D. All of these
+Answer:","[-3.015625, -3.390625, -3.640625, -0.138671875]",D
+165,"In either a fission event or a fusion event, a quantity that remains unchanged is the
+A. kinetic energy
+B. mass
+C. number of nucleons
+D. binding of nucleons
+Answer:","[-3.640625, -3.015625, -0.138671875, -3.015625]",C
+166,"The magnetic force on a moving charged particle can change the particle's
+A. speed
+B. direction
+C. Both of these
+D. Neither of these
+Answer:","[-3.421875, -0.1748046875, -2.546875, -3.046875]",B
+167,"If you were to travel at a speed close to the speed of light, you could notice that your own
+A. mass changes.
+B. pulse decreases.
+C. Both of these.
+D. Neither of these.
+Answer:","[-1.390625, -1.890625, -0.76953125, -2.015625]",D
+168,"Electricity and magnetism connect to form
+A. mass
+B. energy
+C. ultrahigh-frequency sound
+D. light
+Answer:","[-4.6875, -3.421875, -4.8125, -0.05322265625]",D
+169,"Sound travels in air by a series of
+A. compressions
+B. rarefactions
+C. Both of these
+D. Neither of these
+Answer:","[-2.5, -2.5, -0.255859375, -2.875]",C
+170,"When a cannonball is fired from a cannon, both the cannonball and the cannon experience equal
+A. amounts of force
+B. accelerations
+C. Both
+D. Neither
+Answer:","[-0.5859375, -2.59375, -1.4609375, -2.09375]",A
+171,"The nucleus of an electrically neutral iron atom contains 26 protons. The number of electrons this iron atom has is
+A. 52
+B. 26
+C. 24
+D. None.
+Answer:","[-3.546875, -0.166015625, -2.671875, -3.171875]",B
+172,"To say that a rose petal is red is to say that it
+A. absorbs red
+B. reflects red
+C. emits red
+D. transmits red
+Answer:","[-2.46875, -0.224609375, -2.34375, -3.96875]",B
+173,"Compared with a sound of 60 decibels, a sound of 80 decibels has an intensity
+A. 10 times greater
+B. 100 times greater
+C. 1000 times greater
+D. more than 1000 times greater
+Answer:","[-2.921875, -1.1796875, -0.67578125, -2.046875]",B
+174,"When red and blue light are overlapped, the color produced is
+A. magenta
+B. yellow
+C. cyan
+D. white
+Answer:","[-0.419921875, -3.296875, -1.796875, -2.046875]",A
+175,"When 100 J are put into a device that puts out 40 J of useful work, the efficiency of the device is
+A. 40%
+B. 50%
+C. 60%
+D. 140%
+Answer:","[-0.2216796875, -3.21875, -1.96875, -4.09375]",A
+176,"Shock waves are produced by waves of sound
+A. overlapping one another
+B. constructively interfering
+C. moving slower than the source producing them
+D. All of these
+Answer:","[-2.5625, -3.6875, -0.9453125, -0.6953125]",D
+177,"A rock suspended by a weighing scale weighs 5 N out of water and 3 N when submerged in water. What is the buoyant force on the rock?
+A. 3 N
+B. 5 N
+C. 8 N
+D. None of these
+Answer:","[-1.09375, -1.09375, -1.46875, -2.34375]",D
+178,"The work done on a 100-kg crate that is hoisted 2 m in a time of 4 s is
+A. 200 J
+B. 500 J
+C. 800 J
+D. 2000 J
+Answer:","[-2.0, -2.25, -1.2578125, -0.75390625]",D
+179,"A capacitor loses half its remaining charge every second. If after five seconds its charge is q what was its initial charge?
+A. 4q.
+B. 8q.
+C. 16q.
+D. 32q.
+Answer:","[-2.546875, -1.4140625, -0.91796875, -1.2890625]",D
+180,"The mass of an atom comes mostly from its _ ; and its volume from its _.
+A. nucleons; nucleons.
+B. electrons; electrons.
+C. electrons; nucleons.
+D. nucleons; electrons.
+Answer:","[-2.390625, -3.765625, -2.140625, -0.26953125]",D
+181,"The definition of magnetic inclination is the angle between
+A. magnetic north and geographic north
+B. magnetic north and geographic south
+C. the earth’s magnetic field at any point and the vertical
+D. the earth’s magnetic field at any point and the horizontal
+Answer:","[-4.34375, -4.34375, -0.09765625, -2.71875]",D
+182,"The pitch of a sound is mostly related to its
+A. intensity
+B. frequency
+C. amplitude
+D. speed
+Answer:","[-3.484375, -0.10498046875, -3.109375, -3.859375]",B
+183,"As more lamps are connected to a series circuit, the current in the power source
+A. increases
+B. decreases
+C. remains the same
+D. None of these
+Answer:","[-1.59375, -2.09375, -0.466796875, -3.21875]",B
+184,"When an element ejects an alpha particle, the mass number of the resulting element
+A. reduces by 2
+B. reduces by 4
+C. increases by 2
+D. increases by 4
+Answer:","[-0.8125, -0.6875, -3.1875, -4.5625]",B
+185,"An electron can be speeded up by
+A. an electric field
+B. a magnetic field
+C. Both of these
+D. Neither of these
+Answer:","[-0.6796875, -1.8046875, -1.1796875, -4.0625]",A
+186,"A certain element emits 1 alpha particle, and its products then emit 2 beta particles in succession. The atomic number of the resulting element is changed by
+A. zero
+B. minus 1
+C. minus 2
+D. plus 1
+Answer:","[-2.015625, -1.265625, -1.015625, -1.515625]",A
+187,"When an object is set vibrating by a wave that has a matching frequency, what occurs is
+A. forced vibration
+B. resonance
+C. refraction
+D. amplitude reduction
+Answer:","[-1.8359375, -0.2080078125, -4.34375, -4.34375]",B
+188,"The red glow in the neon tube of an advertising sign is a result of
+A. fluorescence
+B. incandescence
+C. de-excitation
+D. polarization
+Answer:","[-2.140625, -2.140625, -0.384765625, -2.515625]",C
+189,"At very high speeds, an object appears to an observer at rest to be
+A. shorter in the direction of travel.
+B. shrunken in all directions.
+C. shorter in the direction perpendicular to travel.
+D. longer in all directions.
+Answer:","[-0.1279296875, -3.25, -2.625, -5.25]",A
+190,"When a wave moves from shallow water to deep water, the
+A. frequency decreases, the wavelength increases, and the speed increases
+B. frequency does not change, the wavelength increases, and the speed increases
+C. frequency does not change, the wavelength decreases, and the speed decreases
+D. frequency does not change, the wavelength increases, and the speed decreases
+Answer:","[-3.640625, -0.1416015625, -3.265625, -2.765625]",B
+191,"When you drop a ball from rest it accelerates downward at 9.8 m/s^2. If you instead throw it downward assuming no air resistance its acceleration immediately after leaving your hand is
+A. 9.8 m/s2
+B. more than 9.8 m/s2
+C. less than 9.8 m/s2
+D. Cannot say unless the speed of throw is given.
+Answer:","[-0.375, -1.875, -2.625, -2.5]",A
+192,"Carbon-14 is primarily produced by cosmic radiation in the
+A. atmosphere
+B. food we eat
+C. Earth’s interior
+D. fallout of nuclear bomb tests
+Answer:","[-0.0888671875, -3.71875, -3.59375, -3.46875]",A
+193,"Chain reactions in a fission reactor are caused by
+A. kinetic energy
+B. energy conversion
+C. mass conversion
+D. ejected neutrons
+Answer:","[-4.1875, -4.0625, -3.6875, -0.061767578125]",D
+194,"Satellites in circular Earth orbit maintain a constant speed because gravitational force on them is
+A. zero
+B. practically zero
+C. appreciably weaker than at Earth’s surface
+D. without a component of force along their circular path
+Answer:","[-3.90625, -3.90625, -2.40625, -0.1513671875]",D
+195,"The complementary color of blue is
+A. magenta
+B. yellow
+C. cyan
+D. white
+Answer:","[-3.828125, -0.2001953125, -1.953125, -4.1875]",B
+196,"The difference between dc and ac in electric circuits is that in dc, charges flow
+A. steadily in one direction
+B. in one direction
+C. to and fro
+D. All of these
+Answer:","[-0.212890625, -2.59375, -2.59375, -3.34375]",B
+197,"To receive an electric shock there must be a
+A. current in one direction.
+B. presence of moisture.
+C. high voltage and low body resistance.
+D. voltage difference across part or all of your body.
+Answer:","[-3.703125, -3.953125, -3.328125, -0.08447265625]",D
+198,"A karate chop delivers a force of 3000 N to a board that breaks. The force that the board exerts on the hand during this event is
+A. less than 3000 N
+B. 3000 N
+C. greater than 3000 N
+D. Need more information
+Answer:","[-3.21875, -0.2119140625, -2.46875, -2.84375]",B
+199,"Find the speed of a wave by multiplying its frequency by its
+A. period
+B. wavelength
+C. amplitude
+D. None of these
+Answer:","[-3.125, -0.1181640625, -3.875, -3.25]",B
+200,"The magnitude of the gravitational force on a satellite is constant if the orbit is
+A. parabolic
+B. circular
+C. elliptical
+D. All of these
+Answer:","[-3.15625, -0.279296875, -2.15625, -2.53125]",B
+201,"The impulse–momentum relationship is a direct result of Newton’s
+A. first law
+B. second law
+C. third law
+D. law of gravity
+Answer:","[-2.625, -0.12060546875, -3.375, -5.75]",B
+202,"A common nuclear fission reactor
+A. heats water
+B. generates electricity directly
+C. gets energy from nothing
+D. is a major polluter of the atmosphere
+Answer:","[-0.080078125, -3.828125, -4.21875, -3.328125]",A
+203,"The process of boiling water tends to
+A. warm the water
+B. cool the water
+C. Both
+D. Neither
+Answer:","[-1.59375, -0.83984375, -1.46875, -2.09375]",B
+204,"When you scale up an object to 3 times its linear size, the surface area increases by
+A. 3 and the volume by 9.
+B. 3 and the volume by 27.
+C. 9 and the volume by 27.
+D. 4 and the volume by 8.
+Answer:","[-3.453125, -2.203125, -0.20703125, -3.328125]",C
+205,"If you change the magnetic field in a closed loop of wire, what is created in the loop is a(n)
+A. current
+B. voltage
+C. electric field
+D. All of these
+Answer:","[-0.7265625, -2.859375, -3.734375, -0.8515625]",D
+206,"Clocks on a fast-moving spaceship whizzing past Earth appear to run slow when viewed from
+A. inside the spaceship.
+B. Earth.
+C. Both of these.
+D. Neither of these.
+Answer:","[-2.75, -0.5, -1.25, -3.375]",B
+207,"The model of light most supported by the photoelectric effect is the
+A. wave model
+B. particle model
+C. Both of these
+D. Neither of these
+Answer:","[-3.109375, -0.11083984375, -3.109375, -4.375]",B
+208,"Compared with a fundamental tone, the frequency of its second harmonic is
+A. half as much
+B. twice as much
+C. the same
+D. four times as much
+Answer:","[-3.84375, -0.09423828125, -2.96875, -4.21875]",B
+209,"A string is plucked producing four loops (antinodes). The length of the string is 12.00 m. The wavelength of the wave must be
+A. 48.0 m
+B. 24.0 m
+C. 6.00 m
+D. 3.00 m
+Answer:","[-2.8125, -1.6875, -0.80859375, -1.1875]",C
+210,"During the time an aircraft produces a sonic boom, the aircraft is
+A. breaking the sound barrier
+B. pulling out of a subsonic dive
+C. flying faster than sound
+D. All of these
+Answer:","[-2.46875, -3.09375, -0.84375, -0.84375]",C
+211,"The principal source of Earth’s internal energy is
+A. tidal friction
+B. gravitational pressure
+C. radioactivity
+D. geothermal heat
+Answer:","[-2.796875, -1.421875, -0.546875, -2.171875]",C
+212,"When you brush your hair and scrape electrons from your hair, the charge of your hair becomes
+A. positive
+B. negative
+C. Both of these
+D. Neither of these
+Answer:","[-0.58984375, -0.96484375, -2.96875, -4.71875]",A
+213,"Astrophysicists are able to identify the elements in the outer layers of a star by studying its
+A. Doppler effect.
+B. molecular structure.
+C. temperature.
+D. spectrum.
+Answer:","[-3.828125, -3.703125, -3.453125, -0.08251953125]",D
+214,"Relativistic equations for time dilation length contraction and relativistic momentum and energy hold true
+A. at speeds near that of light.
+B. at everyday low speeds.
+C. at all speeds.
+D. only approximately.
+Answer:","[-0.6328125, -2.515625, -1.0078125, -3.890625]",C
+215,"In his special theory of relativity, Einstein stated that the laws of physics are
+A. different in different situations.
+B. common sense applied to microscopic and macroscopic things.
+C. the same in all frames of reference.
+D. the same in all uniformly moving frames of reference.
+Answer:","[-3.921875, -3.546875, -2.296875, -0.1650390625]",D
+216,"When an element ejects a beta particle, the atomic number of that element
+A. reduces by 1
+B. increases by 1
+C. reduces by 2
+D. increases by 2
+Answer:","[-3.3125, -0.06884765625, -4.1875, -4.3125]",B
+217,"The amount of heat transferred to a system can be measured in
+A. calories
+B. joules
+C. Either
+D. Neither
+Answer:","[-2.6875, -2.3125, -0.4453125, -2.1875]",C
+218,"Compared with the sound you hear from the siren of a stationary fire engine, its sound when it approaches you has an increased
+A. speed
+B. frequency
+C. Both of these
+D. Neither of these
+Answer:","[-3.46875, -0.2255859375, -2.21875, -2.84375]",B
+219,"Light reflecting from a smooth surface undergoes a change in
+A. frequency.
+B. wavelength.
+C. All of these.
+D. None of these.
+Answer:","[-2.734375, -2.109375, -1.8515625, -0.478515625]",D
+220,"What Einstein discovered about space and time is that they
+A. are separate entities.
+B. are parts of one whole.
+C. follow an inverse-square law.
+D. are special to space travelers.
+Answer:","[-4.15625, -0.038330078125, -4.40625, -4.78125]",B
+221,"All parts of a laser beam have the same
+A. frequency
+B. phase
+C. speed
+D. All of these
+Answer:","[-2.6875, -2.8125, -3.6875, -0.18359375]",D
+222,"The rotational inertia of an object is greater when most of the mass is located
+A. near the rotational axis
+B. away from the axis
+C. on the rotational axis
+D. off center
+Answer:","[-2.078125, -0.20703125, -3.078125, -4.34375]",B
+223,"When small pieces of material are assembled into a larger piece, the combined surface area
+A. greatly increases
+B. slightly increases
+C. decreases
+D. is unchanged
+Answer:","[-1.546875, -1.421875, -0.921875, -1.921875]",C
+224,"A rainbow is the result of light in raindrops that undergoes
+A. internal reflection
+B. dispersion
+C. refraction
+D. All of these
+Answer:","[-3.03125, -2.90625, -3.40625, -0.1630859375]",D
+225,"In the atomic nucleus, electrical forces tend to
+A. hold particles together
+B. push particles apart
+C. produce orbital motion
+D. charge particles
+Answer:","[-2.15625, -0.1494140625, -4.15625, -5.78125]",B
+226,"The fact that the acceleration of free fall is the same for all masses is explained by Newton’s
+A. first law
+B. second law
+C. third law
+D. law of action–reaction
+Answer:","[-2.28125, -0.3984375, -1.8984375, -2.65625]",B
+227,"Compared with radiation from the Sun, terrestrial radiation has a lower
+A. wavelength
+B. frequency
+C. Both
+D. Neither
+Answer:","[-0.91796875, -1.9140625, -1.1640625, -2.046875]",B
+228,"When we speak of time dilation, we mean that time
+A. compresses with speed.
+B. stretches with speed.
+C. is a constant at all speeds.
+D. is related to space.
+Answer:","[-2.078125, -0.2099609375, -3.828125, -3.203125]",B
+229,"The magnetic field lines about a current-carrying wire form
+A. circles
+B. radial lines
+C. eddy currents
+D. energy loops
+Answer:","[-0.275390625, -2.03125, -3.65625, -2.53125]",A
+230,"An inflated balloon with a heavy rock tied to it is dropped into a deep lake. As the balloon sinks deeper and deeper the buoyant force acting on it
+A. increases.
+B. decreases.
+C. remains largely unchanged.
+D. Need more information.
+Answer:","[-1.6875, -0.94140625, -0.94140625, -3.4375]",B
+231,"A radioactive sample has a half-life of 1 hour. If we start with 1.000 gram of it at noon, how much remains at 3:00 pm?
+A. 0.50 g
+B. 0.25 g
+C. 0.125 g
+D. 0.0625 g
+Answer:","[-3.0, -2.25, -0.75390625, -1.0078125]",C
+232,"Boiling and freezing occur when water is subjected to
+A. decreased temperatures
+B. decreased atmospheric pressure
+C. increased temperatures
+D. increased atmospheric pressure
+Answer:","[-2.265625, -0.76171875, -1.765625, -1.390625]",B
+233,"When you bend the branch of a tree by hanging on its end, the top side of the branch is under
+A. tension.
+B. compression.
+C. Both.
+D. Neither.
+Answer:","[-1.1328125, -0.7578125, -1.8828125, -3.0]",A
+234,"A simple and correct way to comprehend satellites orbiting Earth is to view them as
+A. balanced between gravitational and centripetal forces.
+B. beyond the main pull of Earth gravity.
+C. in mechanical equilibrium with a net force of zero.
+D. having sufficient tangential velocities to fall around rather than into Earth.
+Answer:","[-3.109375, -4.09375, -3.359375, -0.10498046875]",D

@@ -1,0 +1,1027 @@
+idx,question,prediction,label
+0,"What can murtis be translated as?
+A. Offerings
+B. Prayers
+C. Apparitions
+D. Idols
+Answer:","[-5.5, -5.375, -5.375, -0.01416015625]",D
+1,"Naturalists who concentrated on natural elements and processes are associated with which of the following?
+A. Daoism
+B. Yin-Yang School
+C. Mengzi
+D. Humanistic Buddhism
+Answer:","[-1.0390625, -0.5390625, -3.671875, -3.296875]",B
+2,"When was the first Buddhist temple constructed in Japan?
+A. 325 CE
+B. 119 CE
+C. 451 CE
+D. 596 CE
+Answer:","[-2.71875, -3.71875, -2.21875, -0.22265625]",D
+3,"What is the name of the ten day New Year festival that celebrated Babylon's culture?
+A. Akitu
+B. Wag and Thoth
+C. Bast
+D. Nehebkau
+Answer:","[-0.006805419921875, -5.5, -6.75, -7.0]",A
+4,"Which of the following terms denote the Japanese art of flower arranging?
+A. Zazen
+B. Tariki
+C. Kami
+D. Ikebana
+Answer:","[-7.625, -7.375, -7.375, -0.002655029296875]",D
+5,"Guru Nanak and his successors instructed the use of particular Sikh Ragas in order to promote which of the following?
+A. Harmony and balance
+B. Devotion and piety
+C. Love and passion
+D. Goodwill and love
+Answer:","[-0.1552734375, -2.65625, -4.03125, -2.90625]",A
+6,"Guru Nanak used what term to denote the ""divine word"" as part of divine revelation?
+A. Shabad
+B. Khalse
+C. Nam
+D. Guru
+Answer:","[-0.1455078125, -5.03125, -2.140625, -4.53125]",A
+7,"What is the mi'raj?
+A. Muhammad's miraculous ascent to heaven
+B. Muhammad's migration to Mecca
+C. Muhammad's first community in Mecca
+D. Muhammad's revelations of the Qur'an
+Answer:","[-0.0020904541015625, -7.25, -8.0, -7.375]",A
+8,"What is the name of the most famous dharmashastras, which probably dates from around the first century?
+A. Laws of Dharma
+B. Laws of Karma
+C. Laws of Vishnu
+D. Laws of Manu
+Answer:","[-7.25, -6.5, -5.25, -0.008056640625]",D
+9,"What does the term ""Qur'an"" literally mean?
+A. The Holy Book
+B. The Narrative
+C. The Recitation
+D. The Pillars
+Answer:","[-6.125, -6.25, -0.00634765625, -6.5]",C
+10,"Mani referred to God by which of the following names?
+A. Mother of Light
+B. Father of Goodness
+C. Ineffable Lover
+D. Eternal Spirit
+Answer:","[-0.6640625, -1.7890625, -1.7890625, -1.9140625]",B
+11,"Which tradition is known to promote ""gradual enlightenment""?
+A. Bushido
+B. Shinto
+C. Nichiren
+D. Soto Zen
+Answer:","[-5.15625, -4.90625, -4.78125, -0.0230712890625]",D
+12,"What is the communal meal offered at the place of worship called in Sikhism?
+A. Sangat
+B. Langar
+C. Gurdwara
+D. Panth
+Answer:","[-5.875, -0.007293701171875, -6.0, -6.625]",B
+13,"To which tradition do the anti-Han rebel group known as the Celestial Masters belong?
+A. Buddhism
+B. Daoism
+C. Confucianism
+D. Shamanism
+Answer:","[-5.28125, -0.018798828125, -5.28125, -4.90625]",B
+14,"What does the word ""Islam"" mean in Arabic?
+A. Worship
+B. Submission
+C. Obedience
+D. Faith
+Answer:","[-5.28125, -0.0157470703125, -5.53125, -5.15625]",B
+15,"What does the term anatman mean?
+A. Suffering
+B. Soul
+C. Impermanence
+D. No-self
+Answer:","[-7.375, -6.5, -6.125, -0.00482177734375]",D
+16,"What genre of Sikh literature is denoted by the term janam-sakhis?
+A. Spiritual narratives
+B. Redemption narratives
+C. Birth narratives
+D. Theological narratives
+Answer:","[-3.21875, -4.09375, -0.09716796875, -3.34375]",C
+17,"Pure Land Buddhism belongs to which school?
+A. Vajrayana
+B. Theravada
+C. Mahayana
+D. Mahavira
+Answer:","[-5.625, -5.125, -0.01080322265625, -7.375]",C
+18,"Which Jaina group only allows women to lead a life of semi-renunciation?
+A. Svetambara
+B. Jina
+C. Agama
+D. Digambara
+Answer:","[-0.6015625, -4.09375, -6.09375, -0.8515625]",D
+19,"What is the most important prayer in Judaism?
+A. The Shema
+B. The Sefirot
+C. Deuteronomy
+D. The Decalogue
+Answer:","[-0.00384521484375, -6.375, -7.75, -6.75]",A
+20,"The socio-political alliance between the kshatriyas and the shramanas was rooted in their shared opposition to which of the following?
+A. Brahminic orthodoxy
+B. Legalistic asceticism
+C. Bhakti devotionals
+D. Unorthodox practices
+Answer:","[-0.026123046875, -4.53125, -5.78125, -4.53125]",A
+21,"Which early battle led to the conversion of Mecca?
+A. The Battle of Uhud
+B. The Battle of Camel
+C. The Battle of the Trench
+D. The Battle of Badr
+Answer:","[-4.75, -5.5, -2.359375, -0.1142578125]",C
+22,"What interior discipline must be adopted to achieve spiritual liberation within Sikhism?
+A. Remembering the Divine Name
+B. Meditating on the sacred hymns
+C. Remembering that death is inevitable
+D. Meditating on the goodness of the created world
+Answer:","[-0.365234375, -1.4921875, -3.234375, -3.234375]",A
+23,"During Japan's occupation of Korea (1910-1945), which of the following was imposed upon the Koreans?
+A. Confucianism
+B. Buddhism
+C. Christianity
+D. Daoism
+Answer:","[-1.1796875, -2.171875, -0.6796875, -2.796875]",A
+24,"What is the meaning of the Punjabi word ""Sikh""?
+A. Disciple
+B. Faithful
+C. Devotee
+D. Enlightened
+Answer:","[-0.03369140625, -4.78125, -4.15625, -4.78125]",A
+25,"Which of the following shuns politics?
+A. The sages of the Zhuangzi
+B. The Songs of the South
+C. The Duke of Zhou
+D. The Confucian ""sage kings""
+Answer:","[-0.036376953125, -4.15625, -4.90625, -4.40625]",A
+26,"What does the Hebrew word mashiach mean?
+A. Anointed one
+B. God
+C. Prophet
+D. The line of David
+Answer:","[-0.00341796875, -6.375, -7.5, -7.375]",A
+27,"According to Jaina traditions, what does the term ajiva mean?
+A. Soul
+B. Sound
+C. Non-matter
+D. Non-soul
+Answer:","[-4.78125, -5.03125, -0.6484375, -0.7734375]",D
+28,"In the Japanese Zen tradition, what is zazen?
+A. A collection of statues
+B. Veneration of ancestors
+C. Seated meditation
+D. Funeral rituals
+Answer:","[-8.375, -7.5, -0.0023956298828125, -6.875]",C
+29,"What is a central component of tantric Buddhism?
+A. Asceticism
+B. Bodily pleasure
+C. Music
+D. Sexual union
+Answer:","[-3.046875, -0.419921875, -3.921875, -1.296875]",D
+30,"How does the Egyptian composition Ludul Bel Nemequi (""I will praise the Lord of wisdom) portray Marduk?
+A. Loving and forgiving
+B. Wrathful and merciful
+C. Judging and vengeful
+D. Transcendent and immanent
+Answer:","[-2.40625, -0.77734375, -1.1484375, -2.03125]",B
+31,"After the Bar Kochba revolt, where were the two main centres for Jewish development?
+A. Palestine and Babylonia
+B. Babylonia and Europe
+C. Palestine and Spain
+D. Spain and France
+Answer:","[-0.05078125, -3.921875, -3.921875, -4.6875]",A
+32,"In addition to Jainism, which other tradition began as a world-renouncing movement?
+A. Buddhism
+B. Hinduism
+C. Judaism
+D. Islam
+Answer:","[-0.015625, -4.375, -7.0, -7.625]",A
+33,"According to Hindu tradition, which age are we in currently?
+A. Kali yuga
+B. Maha yuga
+C. Krita yuga
+D. Satya yuga
+Answer:","[-0.01434326171875, -6.125, -6.375, -4.625]",A
+34,"In the Zoroastrian tradition, the term Gathas refers to which of the following?
+A. Hymns
+B. Laws
+C. Ethics
+D. Myths
+Answer:","[-0.01251220703125, -5.625, -5.125, -6.0]",A
+35,"Which form of Buddhism taught the only hope for salvation was in the saving grace of Amida?
+A. Pure Land
+B. Tendai
+C. Shingon
+D. Soto Zen
+Answer:","[-0.00396728515625, -6.25, -7.625, -7.125]",A
+36,"According to Hindu tradition, who is considered to be the ideal wife?
+A. Sita
+B. Rama
+C. Kali
+D. Durga
+Answer:","[-0.01177978515625, -5.375, -6.125, -5.5]",A
+37,"Who is the woman mystic who exemplified the all-consuming love of the divine?
+A. Rumi
+B. Rabi'a
+C. Fatimah
+D. Khadija
+Answer:","[-6.875, -0.0031585693359375, -7.0, -7.25]",B
+38,"Who is the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu?
+A. Andal
+B. Devi
+C. Ganga
+D. Kali
+Answer:","[-0.00439453125, -6.5, -7.375, -6.5]",A
+39,"Who is associated with the stigmata and preaching to birds?
+A. Paul of Tarsus
+B. Clare of Assisi
+C. Francis of Assisi
+D. John of the Cross
+Answer:","[-8.125, -7.25, -0.002532958984375, -7.125]",C
+40,"In his final work, Laws, Plato shifted from cosmology to which of the following issues?
+A. Epistemology
+B. Morality
+C. Religion
+D. Aesthetics
+Answer:","[-3.046875, -0.5546875, -1.0546875, -3.546875]",B
+41,"Which Christian denomination promotes a stripped-down Christianity?
+A. Greek Orthodox
+B. Roman Catholic
+C. Puritans
+D. Quakers
+Answer:","[-5.28125, -4.65625, -0.158203125, -2.03125]",D
+42,"Rome claimed that their bishop (pope) was the director successor of which leader?
+A. Peter
+B. Paul
+C. Jesus
+D. Matthew
+Answer:","[-0.004302978515625, -6.25, -6.75, -7.75]",A
+43,"When was the current Dalai Lama born?
+A. 1935
+B. 2000
+C. 1965
+D. 1975
+Answer:","[-0.015625, -6.78125, -5.15625, -4.90625]",A
+44,"According to Jaina traditions, who were the caityavasis?
+A. Householders who supported renouncers
+B. Orthodox interpreters of the scriptures
+C. Women ascetics who lived in communities
+D. Temple-dwelling renouncers
+Answer:","[-2.75, -4.5, -3.375, -0.11767578125]",D
+45,"Zhuangzi describes a state as ziran, which means which of the following?
+A. Thoughtfulness
+B. Non-action
+C. Spontaneity
+D. Meditation
+Answer:","[-5.90625, -4.78125, -0.01806640625, -5.15625]",C
+46,"The mudras, which are an important feature of Buddhist art, are also known as what?
+A. hand gestures
+B. saints
+C. religious clothing
+D. temples
+Answer:","[-0.0030975341796875, -6.625, -8.125, -7.125]",A
+47,"The Maccabean Revolt is associated with which ruler?
+A. Julius Caesar
+B. Alexander the Great
+C. Cyrus of Persia
+D. Antiochus IV Epiphanes
+Answer:","[-7.125, -6.875, -7.0, -0.0034942626953125]",D
+48,"How old was Guru Nanak when he started to preach the message of the divine Name?
+A. 30
+B. 40
+C. 33
+D. 52
+Answer:","[-0.37890625, -1.875, -2.25, -2.875]",A
+49,"The widely adored Egyptian goddess Hathor was depicted as which of the following?
+A. Serpent
+B. Eagle
+C. Cheetah
+D. Cow
+Answer:","[-6.5, -6.375, -5.75, -0.007415771484375]",D
+50,"What does the phrase Guru-Panth mean within the Sikh traditions?
+A. Community
+B. Scripture
+C. Worship
+D. Apprenticeship
+Answer:","[-0.5859375, -1.4609375, -2.96875, -1.8359375]",A
+51,"After what event did the Rabbinical period begin within Judaism?
+A. Construction of the Second Temple
+B. Destruction of the Second Temple
+C. The Christianization of the Roman Empire
+D. The emergence of Islam
+Answer:","[-7.125, -0.003631591796875, -6.875, -6.5]",B
+52,"Which monk developed Pure Land Buddhism as we know it today?
+A. Genshin
+B. Dogen
+C. Honen
+D. Shinran
+Answer:","[-2.40625, -4.65625, -0.1552734375, -3.28125]",C
+53,"Which is the largest Muslim country in the world with more than 200 million adherents?
+A. Pakistan
+B. Iraq
+C. Indonesia
+D. Turkey
+Answer:","[-6.375, -7.0, -0.006103515625, -6.0]",C
+54,"Which pope promoted the cults of St. Peter and St. Paul to bolster authority in Rome?
+A. Gregory
+B. Augustine
+C. Athanasius
+D. Francis
+Answer:","[-0.08154296875, -2.953125, -4.46875, -4.34375]",A
+55,"Which of the following does the term ""Arhats"" refer to?
+A. Enlightened being
+B. Worthy ones
+C. Saintly ones
+D. Sages
+Answer:","[-3.078125, -0.07568359375, -4.4375, -4.4375]",A
+56,"Which Guru was martyred when he refused to embrace Islam?
+A. Guru Ram Das
+B. Guru Tegh Bahadur
+C. Guru Gobind Singh
+D. Guru Har Rai
+Answer:","[-6.90625, -0.0230712890625, -3.890625, -7.03125]",B
+57,"Which Guru donned the two swords symbolling temporal and spiritual authority?
+A. Guru Nanak
+B. Guru Arjan
+C. Guru Hargobind
+D. Guru Ram Das
+Answer:","[-7.25, -5.875, -0.00823974609375, -5.5]",C
+58,"Where is the key to liberation found within Sikhism?
+A. In the community
+B. In faith in God
+C. In ascetic renunciation
+D. In the life of the householder
+Answer:","[-1.2109375, -0.58203125, -3.078125, -2.328125]",D
+59,"Which is one of the most fundamental themes of Japanese culture and civilization?
+A. God is eternal and merciful to those who offer worship
+B. Humans can align themselves with life energy through worship of kami
+C. Justice will be the final outcome in the next world
+D. Power and force are the most divine attributes
+Answer:","[-6.15625, -0.0201416015625, -5.15625, -4.53125]",A
+60,"Which goddess is worshipped during the festival of Divali?
+A. Durga
+B. Sri Lakshmi
+C. Kali
+D. Mahavira
+Answer:","[-5.25, -0.01165771484375, -5.875, -5.875]",B
+61,"Where did people believe in the goddess known as Holy Mother of Mount Fairy Peach?
+A. China
+B. Silla
+C. Goguryeo
+D. Joseon
+Answer:","[-0.98828125, -0.86328125, -2.109375, -2.484375]",B
+62,"To whom is the Yoga Sutras attributed?
+A. Madhva
+B. Patanjali
+C. Ramanuja
+D. Aryabhatta
+Answer:","[-8.125, -0.0023193359375, -6.875, -7.625]",B
+63,"Which of the following does NOT describe the Ka'ba?
+A. It was visited by Moses.
+B. It is a haram.
+C. It was built by Abraham.
+D. It is a square building.
+Answer:","[-0.2236328125, -2.46875, -3.21875, -2.59375]",A
+64,"Which elephant-headed Hindu deity is often described as the most beloved?
+A. Parvati
+B. Ganesha
+C. Vishnu
+D. Sita
+Answer:","[-7.25, -0.00457763671875, -6.125, -6.875]",B
+65,"Sacred literature originated with which of the following jina?
+A. Sri Lakshmi
+B. Mahavira
+C. Rsabha
+D. Nanak
+Answer:","[-2.875, -1.1328125, -0.5078125, -4.0]",C
+66,"Who is the author of Admonitions for Women?
+A. Ban Zhao
+B. Laozi
+C. Menicus
+D. Liu Xiang
+Answer:","[-0.0225830078125, -5.03125, -6.65625, -4.28125]",A
+67,"How many female renouncers were under the tutelage of Chandanbala?
+A. 36,000
+B. 12,000
+C. 24,000
+D. 7,000
+Answer:","[-0.85546875, -1.9765625, -1.3515625, -1.7265625]",A
+68,"According to the Sikh tradition, the Mul Mantar illuminates the nature of what?
+A. Ultimate Reality
+B. The gurus
+C. The community
+D. Sikh worship
+Answer:","[-0.01055908203125, -5.125, -6.75, -5.875]",A
+69,"What term refers the divine order as an ell-embracing higher principle in Sikhism?
+A. Sansar
+B. Hukam
+C. Mantar
+D. Karam
+Answer:","[-5.15625, -0.0172119140625, -5.15625, -5.53125]",B
+70,"How many books are in the New Testament?
+A. 30
+B. 29
+C. 27
+D. 47
+Answer:","[-6.375, -5.25, -0.01318359375, -5.25]",C
+71,"Which form of Buddhism focuses on social engagement that attracts lay participation?
+A. Zen Buddhism
+B. Chan Buddhism
+C. Humanistic Buddhism
+D. Pure Land Buddhism
+Answer:","[-4.21875, -3.953125, -0.080078125, -3.203125]",C
+72,"What was one of the distinctive beliefs or practices of the southerners (Digambara)?
+A. They worshipped exclusively outside of the temple
+B. They believed that nakedness was an elemental expression of non-attachment
+C. They included women within the ranks of the leadership
+D. They believed that the omniscient Jina must eat and sleep
+Answer:","[-5.03125, -0.01708984375, -5.28125, -5.53125]",B
+73,"The central prayer in Jainism is known by which of the following names?
+A. Namokar Mantra
+B. The Liberation Mantra
+C. Ahimsa
+D. Archaryas
+Answer:","[-0.0101318359375, -4.875, -6.625, -7.75]",A
+74,"When did the first Jaina temples appear?
+A. Second century CE
+B. Fifth century CE
+C. Fifth century BCE
+D. Eighteenth century CE
+Answer:","[-1.0234375, -0.51953125, -3.265625, -4.90625]",B
+75,"How many Jinas have appeared during our age?
+A. 7
+B. 42
+C. 24
+D. 13
+Answer:","[-4.5625, -4.4375, -0.053955078125, -3.546875]",C
+76,"The title Dalai Lama means which of the following?
+A. Ocean of Love
+B. Lover of Wisdom
+C. Ocean of Wisdom
+D. Stillness of Love
+Answer:","[-6.0, -6.25, -0.0076904296875, -6.0]",C
+77,"Who accompanies Vishnu in many of his incarnations as his consort, and is known as the goddess of good fortune?
+A. Parvati
+B. Sita
+C. Sri (Lakshmi)
+D. Sarasvati
+Answer:","[-7.0, -6.5, -0.0091552734375, -5.125]",C
+78,"What is bhakti often translated as?
+A. Gods
+B. Yoga
+C. Devotion
+D. Religion
+Answer:","[-7.875, -6.5, -0.0042724609375, -6.25]",C
+79,"Which Hindu god or goddess is speech incarnate, the power of the word, and the mother of the Vedas?
+A. Vishnu
+B. Ganesha
+C. Sarasvati
+D. Indra
+Answer:","[-6.125, -5.0, -0.01239013671875, -5.875]",C
+80,"What is the name of the Jewish prayer used for mourning since the Middle Ages?
+A. The Shema
+B. The Kaddish
+C. The K'nesset
+D. The Kippah
+Answer:","[-7.25, -0.0031890869140625, -6.625, -7.5]",B
+81,"Krishna and Rama are incarnations of which Hindu god?
+A. Shiva
+B. Vishnu
+C. Brahma
+D. Ganesha
+Answer:","[-7.0, -0.00262451171875, -7.625, -7.375]",B
+82,"The kshatriyas is the caste name assigned to which group?
+A. Priests
+B. Servants
+C. Rulers, warriors
+D. Merchants
+Answer:","[-7.5, -6.75, -0.003509521484375, -6.625]",C
+83,"When was the Old Babylonian version of Gilgamesh modified into the standard version?
+A. Toward the end of the first millennium BCE
+B. Towards the middle of the first millennium BCE
+C. Toward the end of the second millennium BCE
+D. Toward the middle of the second millennium BCE
+Answer:","[-1.984375, -2.734375, -0.859375, -0.984375]",C
+84,"What is the meaning ofsamyak jnanawithin the Jaina traditions?
+A. Correct knowledge
+B. Correct practice
+C. Correct intiution
+D. Correct belief
+Answer:","[-0.0439453125, -4.28125, -4.78125, -3.921875]",C
+85,"What type of Buddhist organization is the Bodu Bala Sena?
+A. Activist and militant organization in Sri Lanka
+B. Ecumenical organization in India
+C. Modern organization in the United States
+D. Peacekeeping organization in Japan
+Answer:","[-0.004425048828125, -6.25, -7.0, -6.875]",A
+86,"Which mystic believed that evil was a distortion that reveals divine love more clearly?
+A. Julian of Norwich
+B. Catherine of Siena
+C. Teresa of Avila
+D. John of the Cross
+Answer:","[-0.66015625, -2.40625, -2.53125, -1.15625]",A
+87,"In the Jaina traditions ""bad karma"" is known by which of the following terms?
+A. Paap
+B. Punya
+C. Pudgala
+D. Akash
+Answer:","[-0.00946044921875, -5.625, -5.875, -6.5]",A
+88,"During what Japanese festival do the spirits of deceased family members return to receive ritual offerings of food made by their loved ones?
+A. Obon
+B. Mikoshi
+C. Omizutori
+D. Tanabata
+Answer:","[-0.003936767578125, -6.25, -7.75, -6.75]",A
+89,"What does ""Mahavira"" mean?
+A. ""Great Hero""
+B. ""Master""
+C. ""The Lesser One""
+D. ""Mendicant""
+Answer:","[-0.0230712890625, -4.03125, -6.53125, -6.15625]",A
+90,"What does the Tripitaka mean?
+A. Three gems
+B. Three baskets
+C. Three bodhisattvas
+D. Three buddhas
+Answer:","[-6.25, -0.00506591796875, -6.375, -6.875]",B
+91,"Where is the largest network of Confucian shrines in the world?
+A. Indonesia
+B. China
+C. Korea
+D. Singapore
+Answer:","[-3.953125, -1.4609375, -0.3359375, -3.453125]",C
+92,"Ghosa, Apala and Lopamurda, all named in the early Vedas, are which of the following?
+A. Female princesses
+B. Female warriors
+C. Female goddesses
+D. Female poets
+Answer:","[-3.015625, -2.640625, -0.76171875, -0.88671875]",D
+93,"What is the title for the religious and administrative leaders who succeeded the Prophet?
+A. Rasul
+B. Nabi
+C. Caliph
+D. Mahdi
+Answer:","[-6.875, -6.375, -0.005584716796875, -6.25]",C
+94,"Which of the following is NOT included in the Islamic understanding of jurisprudence?
+A. Consensus
+B. Personal reasoning
+C. Interpretation
+D. Divine inspiration
+Answer:","[-3.71875, -1.34375, -1.09375, -0.97265625]",D
+95,"Why is Mahavira a significant person in the Jaina traditions?
+A. He is the last of the ascetic prophets.
+B. He is the first of the ascetic prophets
+C. He is the most learned of the ascetic prophets
+D. He is the most holy of the ascetic prophets
+Answer:","[-0.1669921875, -1.9140625, -5.65625, -5.78125]",A
+96,"The Tibetan Book of the Dead is also known as which of the following?
+A. Bardo Thodol
+B. Bardo Ngawang
+C. Bardo Gyaltsen
+D. Bardo Chogye
+Answer:","[-0.002899169921875, -6.375, -7.875, -7.625]",A
+97,"Which Hindu festival involves decorating the house with lights, setting off firecrackers and wearing new clothes?
+A. Deepavali
+B. Holi
+C. Diwali
+D. Navaratri
+Answer:","[-2.984375, -3.984375, -0.1162109375, -3.234375]",A
+98,"What hours are set aside as the ambrosial hours for the Sikhs?
+A. 5–7 a.m.
+B. 9–11 p.m.
+C. 3–6 p.m.
+D. 3–6 a.m.
+Answer:","[-2.5, -3.875, -4.0, -0.1298828125]",D
+99,"Self-sacrifice is an important theme for which Buddhist thinker?
+A. Thich Nhat Hanh
+B. The Dalai Lama
+C. Daisetsu T. Suzuki
+D. Shaku Soyen
+Answer:","[-1.484375, -1.359375, -1.484375, -1.234375]",A
+100,"How many times a day is the Fatihah recited?
+A. Exactly 17
+B. At least 17
+C. At least 13
+D. Exactly 24
+Answer:","[-1.625, -0.373046875, -2.5, -3.5]",B
+101,"Which branch of Judaism founded by Zacharias Frankel is known for its ""Positive-Historical Judaism""?
+A. Conservative
+B. Reformed
+C. Reconstructionism
+D. Orthodox
+Answer:","[-0.080078125, -2.828125, -5.09375, -4.59375]",A
+102,"What is the term used to describe the ""pure"" as an order of loyal Sikhs bound together?
+A. Khalsa
+B. Rahit
+C. Panj Kakke
+D. Shabad
+Answer:","[-0.017822265625, -4.78125, -5.03125, -6.65625]",A
+103,"Who is the founder of Sikhism?
+A. Guru Gobind Singh
+B. Guru Nanak
+C. Guru Kabir
+D. Guru Hargobind
+Answer:","[-6.5, -0.002777099609375, -8.0, -7.875]",B
+104,"Which term is usually associated with women in Hindu traditions?
+A. Polluted
+B. Ideal
+C. Auspiciousness
+D. Kind
+Answer:","[-0.055419921875, -4.0625, -3.5625, -5.0625]",C
+105,"What is another name for Enuma Elish?
+A. Epic of Creation
+B. Epic of Destruction
+C. Epic of Egypt
+D. Epic of Origins
+Answer:","[-0.01263427734375, -5.0, -6.75, -5.5]",A
+106,"What was the most important female-centered festival in cities throughout Greece?
+A. Thesmophoria
+B. Oracle Days
+C. Isthmian Games
+D. Feast of Athrodite
+Answer:","[-0.00811767578125, -5.625, -6.625, -6.0]",A
+107,"Speaking in tongues is a feature of which Christian denomination?
+A. Evangelicalism
+B. Pietism
+C. Pentecostalism
+D. Fundamentalism
+Answer:","[-5.625, -6.125, -0.0111083984375, -5.375]",C
+108,"Charism can be defined as which of the following?
+A. An oil
+B. Prophecy
+C. A spiritual gift
+D. Authority
+Answer:","[-6.03125, -4.15625, -0.0279541015625, -4.78125]",C
+109,"In Islam, what is the qiblah?
+A. Almsgiving
+B. Pilgrimage
+C. Direction of prayer
+D. Revelation
+Answer:","[-7.625, -7.125, -0.003326416015625, -6.5]",C
+110,"In Tendai Buddhism, what does the term honji mean?
+A. Trace
+B. Original ground
+C. Manifestation
+D. True sign
+Answer:","[-3.25, -0.7578125, -0.7578125, -3.75]",B
+111,"What is the name of a recent revivalist movement in Turkey led by Fetullah Gülen?
+A. Hizmet
+B. Nation of Islam
+C. Muslim Brotherhood
+D. Sufism
+Answer:","[-0.0048828125, -6.5, -6.875, -6.75]",A
+112,"For whom are the Hindu Vedas most significant?
+A. Brahmins
+B. Kshatriyas
+C. Shiva
+D. Yogis
+Answer:","[-0.021728515625, -4.28125, -5.78125, -5.65625]",A
+113,"According to the Korean foundation myth, who transformed into a human in order to father Dangun?
+A. Hwanin
+B. Hwanung
+C. Joseon
+D. Yi
+Answer:","[-2.375, -0.1171875, -4.625, -6.25]",B
+114,"In Buddhism, what are ordained women known as?
+A. Bhikshus
+B. Bhikshunis
+C. The Sangha
+D. Arhats
+Answer:","[-6.125, -0.009765625, -5.25, -6.75]",B
+115,"What is the name of the most authoritative Kabbalah text?
+A. Gemarah
+B. Midrash
+C. Zohar
+D. Septuagint
+Answer:","[-7.0, -6.0, -0.006134033203125, -6.25]",C
+116,"Which Confucian philosopher is described as a mystic due to his focus on qi (or ch'i)?
+A. Dao
+B. Xunzi
+C. Mencius
+D. Confucius
+Answer:","[-4.3125, -3.5625, -0.06201171875, -4.3125]",C
+117,"Which of the following does the Qur'an permit?
+A. Honor Killing
+B. Stoning
+C. Adultery
+D. Polygyny
+Answer:","[-5.375, -5.625, -6.0, -0.01324462890625]",D
+118,"Which is the main form of Buddhism in Sri Lanka?
+A. Theravada
+B. Mahayana
+C. Pure Land
+D. Zen
+Answer:","[-0.004791259765625, -5.75, -7.5, -7.375]",A
+119,"Which leader is known for spreading the dharma of non-violence?
+A. Ngo Dinh Diem
+B. The Dalai Lama
+C. Siddhartha
+D. Ashoka
+Answer:","[-6.375, -5.625, -5.25, -0.01129150390625]",D
+120,"What are the two sacraments that all Christians celebrate?
+A. Baptism and Eucharist
+B. Baptism and Ordination
+C. Eucharist and Marriage
+D. Eucharist and Confession
+Answer:","[-0.0035552978515625, -6.25, -8.125, -7.0]",A
+121,"What is the most important festival for Sikhs?
+A. Holi
+B. Divali
+C. Baisakhi Day
+D. Hola Mahalla
+Answer:","[-4.3125, -3.046875, -0.177734375, -2.296875]",C
+122,"Who declared Muhammad a prophet?
+A. Khadijah
+B. Gabriel
+C. Waraqah
+D. Abu Bakr
+Answer:","[-0.48828125, -2.109375, -1.6171875, -2.734375]",C
+123,"The Jataka tales are a collection of which genre of stories?
+A. Life stories
+B. Warrior stories
+C. Birth stories
+D. Hero stories
+Answer:","[-1.5546875, -2.171875, -0.67578125, -1.8046875]",C
+124,"Which of the following is the timespan for Japan's closure to Christianity and Europe?
+A. 1749-1945
+B. 1052-1616
+C. 1641-1853
+D. 1517-1870
+Answer:","[-6.625, -6.625, -0.00750732421875, -5.5]",C
+125,"In Yiddish, what is the word for covenant?
+A. Haggadah
+B. Halakhah
+C. Brit
+D. Bris
+Answer:","[-5.3125, -3.453125, -0.19921875, -1.953125]",D
+126,"According to the Sumerian King List, where does kingship come from?
+A. Through initiation into the mystery cults
+B. By military victories
+C. Direct lineage of ancestors
+D. Descends from heaven
+Answer:","[-5.15625, -4.90625, -5.28125, -0.01953125]",D
+127,"What is the name of the Hindu community associated with environmental activism?
+A. Puranas
+B. Bishnoi
+C. Rajasthan
+D. Jambho
+Answer:","[-6.75, -0.006195068359375, -6.375, -5.875]",B
+128,"Which bodhisattva is known for conducting the souls of dead children to salvation?
+A. Guan-yin
+B. Kannon
+C. Ojizo-sama
+D. Amitabha
+Answer:","[-5.28125, -4.90625, -0.0223388671875, -4.78125]",C
+129,"The Gospel of John is associated with which theological concept?
+A. Incarnation
+B. Logos of God
+C. Jesus as messiah and saviour
+D. All of the above
+Answer:","[-3.546875, -1.546875, -4.4375, -0.296875]",D
+130,"Which god supplanted the earlier Mesopotamian supreme god Enil?
+A. Horus
+B. Inanna
+C. Marduk
+D. Isis
+Answer:","[-7.0, -6.125, -0.00604248046875, -6.125]",C
+131,"Which of the following movements was founded by Mordechai Kaplan?
+A. Liberal Judaism
+B. Reform Judaism
+C. Conservative Judaism
+D. Reconstructionist Judaism
+Answer:","[-6.875, -6.5, -6.375, -0.00494384765625]",D
+132,"When was the State of Israel established?
+A. 1947
+B. 1948
+C. 1945
+D. 1949
+Answer:","[-5.375, -0.0091552734375, -7.125, -5.75]",B
+133,"Icons are a main feature of which church?
+A. Anglican
+B. Catholic
+C. Orthodox
+D. Lutheran
+Answer:","[-5.875, -4.75, -0.01519775390625, -5.75]",C
+134,"The first of the Four Noble Truths teaches which of the following cannot be escaped?
+A. Pride
+B. Hatred
+C. Suffering
+D. Fate
+Answer:","[-7.125, -6.75, -0.003997802734375, -6.5]",C
+135,"The Continental Reformation started in what year?
+A. 1545
+B. 1517
+C. 1492
+D. 1705
+Answer:","[-4.625, -0.015380859375, -5.875, -6.25]",B
+136,"The minimalism of Haiku is said to be derived from which tradition?
+A. Zen Buddhism
+B. Shinto
+C. Pure Land Buddhism
+D. Confucianism
+Answer:","[-0.0223388671875, -4.65625, -4.90625, -5.40625]",A
+137,"Which deity is the Roman counterpart to the Greek god Zeus?
+A. Jupiter
+B. Juno
+C. Dionysius
+D. Neptune
+Answer:","[-0.002197265625, -7.375, -8.0, -7.25]",A
+138,"The philosopher Laozi is associated with which tradition?
+A. Jainism
+B. Buddhism
+C. Confucianism
+D. Daoism
+Answer:","[-7.75, -6.5, -7.25, -0.004058837890625]",D
+139,"Which Egyptian gods did Akhenaten make a determined effort to eliminate?
+A. Shu and Set
+B. Horus and Isis
+C. Amun and Mut
+D. Khonsu and Nekhbet
+Answer:","[-6.375, -6.0, -0.006134033203125, -6.625]",C
+140,"The term xin refers to which of the following?
+A. Piety
+B. Non-action
+C. Heart-mind
+D. World
+Answer:","[-7.75, -7.125, -0.00335693359375, -6.625]",C
+141,"Which term in the dharma texts of the classical period denotes the four stages of life?
+A. Kama
+B. Samnyasin
+C. Ashramas
+D. Arthas
+Answer:","[-6.375, -5.25, -0.0108642578125, -5.75]",C
+142,"What is the term for commentary on the Qur'an, which means ""unveiling""?
+A. fiqh
+B. dhikr
+C. ijtihad
+D. tafsir
+Answer:","[-7.375, -6.625, -6.375, -0.00433349609375]",D
+143,"With which branch of Islam are the Isma'ilis are associated?
+A. The Sunni
+B. The Shi'a
+C. The Sufi
+D. The Ahmadiyya
+Answer:","[-5.375, -0.007781982421875, -6.625, -6.875]",B
+144,"The term mappo is associated with which of the following?
+A. The dharma
+B. An age of decline
+C. The golden age
+D. Samurai
+Answer:","[-6.0, -0.01458740234375, -4.625, -6.375]",B
+145,"What is the name of the bodhisattva in Japan known for a commitment to alleviating suffering?
+A. Amaterasu
+B. Izanami
+C. Kannon
+D. Guanyin
+Answer:","[-6.3125, -4.9375, -0.053466796875, -3.171875]",C
+146,"Who was the first significant anchorite hermit?
+A. Pachomius
+B. Athanasius
+C. Anthony
+D. Basil
+Answer:","[-4.40625, -4.15625, -0.037353515625, -4.78125]",C
+147,"Which are the synoptic Gospels?
+A. Peter, John, Mark
+B. Matthew, Mark, John
+C. Matthew, Mark, Luke
+D. John, Luke, Mark
+Answer:","[-7.875, -6.875, -0.0026702880859375, -7.125]",C
+148,"What is the English title for the divination text also known as the Yijing?
+A. The Classic of Documents
+B. The Lotus Sutra
+C. The Flower Garland Sutra
+D. The Classic of Changes
+Answer:","[-6.75, -7.375, -6.75, -0.0037994384765625]",D
+149,"Where was the most famous site of the mystery cults in Greece?
+A. Ephesus
+B. Corinth
+C. Athens
+D. Eleusis
+Answer:","[-6.25, -6.5, -6.375, -0.0059814453125]",D
+150,"When did the Babylonian captivity of ""Exile"" begin?
+A. 515 BCE
+B. 535 BCE
+C. 586 BCE
+D. 70 CE
+Answer:","[-5.875, -5.0, -0.01165771484375, -6.625]",C
+151,"The term vajrya means diamond and which of the following?
+A. Emerald
+B. Brilliance
+C. Thunderbolt
+D. Lightning
+Answer:","[-6.53125, -3.90625, -0.0262451171875, -5.78125]",C
+152,"In Jainism, what is the cycle that one must liberate oneself from?
+A. Punya
+B. Samsara
+C. Samayika
+D. Jiva
+Answer:","[-6.375, -0.01092529296875, -5.625, -5.375]",B
+153,"The classic text Daodejing is known by what title in English?
+A. Classic of Changes
+B. Classic of the Way and Power
+C. Classic of Women
+D. Classic of Philosophy
+Answer:","[-6.75, -0.0052490234375, -6.125, -6.625]",B
+154,"The Communidades de Base is associated with which of the following?
+A. Bishop Oscar Romero
+B. Resistance and renewal
+C. Dignity of all human beings
+D. All of the above
+Answer:","[-3.21875, -3.21875, -4.21875, -0.10009765625]",D
+155,"What does the term matsuri mean?
+A. Amulets
+B. Meditation
+C. Rituals
+D. Grand festivals
+Answer:","[-5.09375, -5.46875, -0.8359375, -0.5859375]",D
+156,"Which Roman statesman encouraged civic religion in his work The Laws?
+A. Varro
+B. Plato
+C. Cicero
+D. Augustus
+Answer:","[-4.4375, -4.5625, -0.061279296875, -3.3125]",C
+157,"What does ""Svetambara"" mean?
+A. ""Sky-clad""
+B. ""Naked""
+C. ""White-clad""
+D. ""Clothed""
+Answer:","[-5.5, -4.875, -0.0152587890625, -5.75]",C
+158,"What is seen by Europeans, and many Muslims, as the symbol of Islam?
+A. The Hijab
+B. The Crescent
+C. The Minaret
+D. The Qur'an
+Answer:","[-3.9375, -0.193359375, -1.9453125, -4.4375]",B
+159,"What is the purpose for hearing the Guru's Vak in the morning?
+A. Prayers on behalf of people outside of the Sikh community
+B. Communal confession to cleanse the community
+C. Inspiration for personal meditation throughout the day
+D. Doctrinal instruction for discussion in the community
+Answer:","[-4.4375, -4.5625, -0.072265625, -3.078125]",C
+160,"What are the rabbinical commentaries produced after the Mishnah called?
+A. Septuagint
+B. Talmud
+C. Yeshiva
+D. Gemarah
+Answer:","[-6.46875, -0.5859375, -4.84375, -0.8359375]",D
+161,"What is a mohel?
+A. A ritual circumciser
+B. A type of oil lame
+C. A teacher
+D. A covenant
+Answer:","[-0.0029296875, -6.625, -7.375, -7.875]",A
+162,"The ""Flower Sermon"" is associated with which form of Buddhism?
+A. Theravada
+B. Chan-Zen
+C. Pure Land
+D. Yogicara
+Answer:","[-5.125, -0.01336669921875, -5.5, -5.875]",B
+163,"When was the major shift by Greek philosophers who rejected the anthropomorphic view of the divine?
+A. Early Third Century BCE
+B. Second and First Century BCE
+C. Late Sixth Century BCE
+D. Fourth and Third Century BCE
+Answer:","[-3.453125, -2.703125, -1.078125, -0.578125]",C
+164,"What is the foremost reason for wearing the hijab in the present day?
+A. Islamic identity
+B. Islamic modesty
+C. Islamic obedience
+D. Islamic seclusion
+Answer:","[-0.2294921875, -1.7265625, -4.09375, -4.71875]",A
+165,"The Oral Torah, in its written form, is known as what?
+A. Mishnah
+B. Midrash
+C. Tanakh
+D. Pentateuch
+Answer:","[-0.0556640625, -3.1875, -4.5625, -6.4375]",A
+166,"What has been a central focus of religious traditions in China and Korea?
+A. Peace and harmony
+B. Power and influence
+C. Truth and love
+D. Wisdom and ethics
+Answer:","[-0.421875, -2.921875, -4.15625, -1.296875]",A
+167,"To whom did ordinary folk appeal during a drought in the time of the Han Dynasty?
+A. The Buddha
+B. Laozi
+C. The Queen Mother of the West
+D. Confucius
+Answer:","[-4.40625, -4.03125, -0.045654296875, -4.28125]",C
+168,"The theological term homoousios means which of the following?
+A. of a similar substance
+B. of the same substance
+C. of like substance
+D. of human substance
+Answer:","[-6.125, -0.006134033203125, -6.0, -7.25]",B
+169,"According to the Japanese origin myth, who gives birth to Amaterasu from his left eye?
+A. Es
+B. Izanagi
+C. Izanami
+D. Kami
+Answer:","[-5.34375, -0.09814453125, -2.46875, -5.84375]",B
+170,"The numen of Augustus referred to which of the following characteristics?
+A. Divine power
+B. Sexual virility
+C. Military acumen
+D. Philosophical intellect
+Answer:","[-0.01104736328125, -5.25, -6.0, -6.0]",A
